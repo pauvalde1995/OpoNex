@@ -34,3 +34,10 @@ export const ALLOW_PAST_PLANNING = false;
  * antiga donada per bona fa perdre la confiança en tot el banc.
  */
 export const SHOW_OFICIAL = false;
+
+/**
+ * VALORACIÓ DE PREGUNTES 👎 😐 👍 + comentari (Pau, 01/12/2026: «de moment la
+ * traiem»). Era l'eina de la validació amb amics; el component i les dades
+ * segueixen existint. `true` la torna a mostrar a la correcció de cada pregunta.
+ */
+export const SHOW_QUESTION_FEEDBACK = false;

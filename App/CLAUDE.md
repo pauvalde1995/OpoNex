@@ -473,6 +473,7 @@ La pantalla que faltaba. Vive en la **raíz** (sin tab bar), como `/focus`: haci
   - De regalo: funciona en el metro, sin cobertura.
 
 **Valoración de preguntas** (`QuestionFeedback`) — la materia prima de la validación con amigos:
+- 🔕 **Amagada des del 01/12/2026** (`SHOW_QUESTION_FEEDBACK = false` a `src/core/config.ts`, Pau: «de moment la traiem»). El codi es manté.
 - Escala de **valencia 👎 😐 👍** (ese orden, de peor a mejor), no lista de motivos: recoger solo quejas nunca te dice qué preguntas **funcionan**.
 - **Se guarda al tocar el icono**, sin botón de enviar. Tocar el mismo icono lo desmarca.
 - **Comentario libre siempre visible** e independiente de la valoración: se puede comentar sin puntuar.
@@ -480,7 +481,7 @@ La pantalla que faltaba. Vive en la **raíz** (sin tab bar), como `/focus`: haci
 **Repàs de falladas** — se guarda SIEMPRE, sin preguntar: *"¿quieres guardar tus fallos?"* tiene una sola respuesta sensata.
 - Una pregunta está pendiente si su **última** respuesta fue un fallo. Acertarla la saca del saco; volver a fallarla la devuelve. Guardar todo el histórico haría que la lista solo creciera y acabaras repitiendo lo que ya sabes.
 - Los tests **"de sucre" también cuentan**: no dan nota, pero fallar es fallar.
-- Dos entradas, dos momentos: **botón al acabar el test** (`onRetryFailed`, momento de máxima intención) y el **6º propósito `repas`** del menú, con todo lo acumulado. El propósito **desaparece si no hay nada pendiente** — uno vacío es una promesa rota.
+- Dos entradas, dos momentos: **botón al acabar el test** (`onRetryFailed`, momento de máxima intención) y el **6º propósito `repas`** del menú, con todo lo acumulado. El propósito **se ve siempre** (01/12/2026, Pau): con 0 pendientes explica qué es y no hay botón.
 - Se sirve con `?only=fallades`; `pendingCodis()` en `resultsLog.ts` es quien decide.
 - **«Començar de nou»** (01/12/2026, Pau): dentro del propósito Repàs, a dos toques. No borra nada: guarda `study:repasResetAt` (sincronizada al compte) y `pendingCodis(log, resetAt)` ignora los tests anteriores. Notas y estadísticas intactas.
 

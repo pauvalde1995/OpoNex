@@ -12,6 +12,7 @@ import {
 import { Colors, FitColors, alpha } from '@/core/theme/colors';
 import { AnswerOption, type OptionState } from '@/features/study/components/AnswerOption';
 import { QuestionFeedback } from '@/features/study/components/QuestionFeedback';
+import { SHOW_QUESTION_FEEDBACK } from '@/core/config';
 import { QuizResults } from '@/features/study/components/QuizResults';
 import { QuestionMap } from '@/features/study/components/QuestionMap';
 import { CelebrationOverlay } from '@/shared/components/CelebrationOverlay';
@@ -736,14 +737,17 @@ export default function TestRunScreen() {
                 </View>
               ) : null}
 
-              <View style={s.divider} />
-
-              <QuestionFeedback
-                valoracio={current?.valoracio}
-                comentari={current?.comentari}
-                onValorar={(v?: QuestionValoracio) => patch({ valoracio: v })}
-                onComentar={(text: string) => patch({ comentari: text })}
-              />
+              {SHOW_QUESTION_FEEDBACK ? (
+                <>
+                  <View style={s.divider} />
+                  <QuestionFeedback
+                    valoracio={current?.valoracio}
+                    comentari={current?.comentari}
+                    onValorar={(v?: QuestionValoracio) => patch({ valoracio: v })}
+                    onComentar={(text: string) => patch({ comentari: text })}
+                  />
+                </>
+              ) : null}
             </View>
           ) : null}
         </ScrollView>

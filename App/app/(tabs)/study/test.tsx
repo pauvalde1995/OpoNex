@@ -42,7 +42,7 @@ export default function StudyTestScreen() {
 
   // Cuántas preguntas tienes pendientes: la última vez que las viste, o las
   // fallaste o las dejaste en blanco (simulacre). Si son 0,
-  // la fila de repàs ni se muestra: un propósito vacío es una promesa rota.
+  // la fila se ve igual (Pau, 01/12/2026: explica qué es antes de fallar nada).
   const { results, repasResetAt, setRepasResetAt } = useTestResults();
   const pendents = useMemo(() => pendingCodis(results, repasResetAt).length, [results, repasResetAt]);
 
@@ -60,7 +60,6 @@ export default function StudyTestScreen() {
     setResetArmed(false);
     await resetRepas();
     setRepasResetAt(new Date().toISOString());
-    setOpen(null);   // amb 0 pendents la fila desapareix
   }
   const focusBloc = MOCK_BLOCS.find(b => b.id === blocParam);
 
@@ -100,10 +99,17 @@ export default function StudyTestScreen() {
       case 'repas':
         return (
           <View style={s.repasBody}>
-            <Text style={s.repasText}>
-              Tens {pendents} {pendents === 1 ? 'pregunta pendent' : 'preguntes pendents'}: les que
-              has fallat o has deixat en blanc i encara no has tornat a encertar.
-            </Text>
+            {pendents === 0 ? (
+              <Text style={s.repasText}>
+                {"Aquí s'aniran guardant les preguntes que falles o deixes en blanc. Quan les tornis a encertar, surten de la llista. Ara no en tens cap de pendent."}
+              </Text>
+            ) : (
+              <Text style={s.repasText}>
+                Tens {pendents} {pendents === 1 ? 'pregunta pendent' : 'preguntes pendents'}: les que
+                has fallat o has deixat en blanc i encara no has tornat a encertar.
+              </Text>
+            )}
+            {pendents > 0 ? (<>
             <StartTestButton
               label={pendents === 1 ? 'Repassar-la' : `Repassar les ${pendents}`}
               onPress={() => router.push({
@@ -116,6 +122,7 @@ export default function StudyTestScreen() {
                 {resetArmed ? 'Toca un altre cop per buidar la llista' : 'Començar de nou'}
               </Text>
             </TouchableOpacity>
+            </>) : null}
           </View>
         );
 
@@ -231,7 +238,7 @@ export default function StudyTestScreen() {
               SectionCard se colaría entre ellas y descuadraría el centrado (el
               separador de cada fila va arriba, así que el gap solo sumaría por abajo). */}
           <View style={s.rows}>
-            {TEST_PURPOSES.filter(m => m.id !== 'repas' || pendents > 0).map((meta, i) => (
+            {TEST_PURPOSES.map((meta, i) => (
               <View key={meta.id}>
                 {i > 0 && <View style={s.sep} />}
                 <PurposeRow

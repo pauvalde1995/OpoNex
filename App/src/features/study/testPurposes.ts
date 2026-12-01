@@ -25,8 +25,8 @@ const ALL_PURPOSES: TestPurposeMeta[] = [
   },
   {
     // Va SEGUNDO, pegado al Test: es lo que más veces vas a querer hacer después
-    // de uno. Y la pantalla lo esconde si no tienes nada pendiente, así que
-    // nunca ocupa sitio sin servir.
+    // de uno. Se ve siempre, también con 0 pendientes (Pau, 01/12/2026): así se
+    // entiende qué es antes de fallar nada.
     id: 'repas',
     // "Pendents" y no "falladas": desde el simulacre también entran aquí las
     // que dejaste EN BLANC, y llamarlo falladas dejaría fuera la mitad.
