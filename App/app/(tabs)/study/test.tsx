@@ -264,8 +264,11 @@ export default function StudyTestScreen() {
         <View />
         <View style={{ width: 36 }} />
       </View>
-      {/* Títol «Practica» (Pau, 01/12/2026) en lloc de l'etiqueta «CREA EL TEU…» */}
-      <Text style={s.title}>Practica</Text>
+      {/* Títol de l'opció A (Pau, 01/12/2026): etiqueta PRACTICA + pregunta */}
+      <View style={s.titleBox}>
+        <Text style={s.kicker}>PRACTICA</Text>
+        <Text style={s.title}>Què vols fer avui?</Text>
+      </View>
 
       <ScrollView contentContainerStyle={s.scroll} showsVerticalScrollIndicator={false}>
         {/* Esta card es un CONTENEDOR de las 5 filas, no una tarjeta de
@@ -310,7 +313,9 @@ const s = StyleSheet.create({
   scroll: { paddingHorizontal: 16, paddingBottom: 32, gap: 14 },
 
   header: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: 12, paddingVertical: 8 },
-  title:  { fontFamily: 'Barlow-SemiBold', fontSize: 26, lineHeight: 30, color: Colors.textPrimary, paddingHorizontal: 20, paddingBottom: 14 },
+  titleBox: { paddingHorizontal: 20, paddingBottom: 14, gap: 2 },
+  kicker: { fontFamily: 'Barlow-SemiBold', fontSize: 11, letterSpacing: 1.6, color: Colors.textMuted },
+  title:  { fontFamily: 'Barlow-SemiBold', fontSize: 24, lineHeight: 28, color: Colors.textPrimary },
   back:   { width: 36, height: 36, alignItems: 'center', justifyContent: 'center', borderRadius: 10 },
 
   // gap 0 + margen negativo que ANULA el padding vertical (14) de SectionCard.
