@@ -151,8 +151,8 @@ export default function StudyStatsScreen() {
                 la caixa, com a VISIÓ DETALLADA: a tota l'app els filtres són dins; a la línia
                 del títol només hi va l'ordre */}
             <SectionCard label="VISIÓ GLOBAL">
-              {/* Filtre a dalt a la dreta, sense ratlla: forma part de la caixa (Pau) */}
-              <View style={[s.controls, s.controlsEnd, s.controlsTight]}>{kindSeg(kindMode, setKindMode)}</View>
+              {/* Filtre a dalt, centrat i sense ratlla: forma part de la caixa (Pau) */}
+              <View style={[s.controls, s.controlsCenter, s.controlsTight]}>{kindSeg(kindMode, setKindMode)}</View>
               <View style={s.kindRow}>
                 {kinds.map((k, i) => (
                   <View key={k.key} style={s.kindCell}>
@@ -297,7 +297,7 @@ const s = StyleSheet.create({
   note:     { fontFamily: 'Barlow-Regular', fontSize: 11, lineHeight: 15, color: Colors.textMuted },
 
   // zIndex: el menú del filtro debe flotar sobre la lista de barras de abajo
-  controlsEnd:  { justifyContent: 'flex-end' },
+  controlsCenter: { justifyContent: 'center' },
   controlsTight: { marginTop: -4, marginBottom: -6 },
   controls:     { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 8, zIndex: 20 },
 

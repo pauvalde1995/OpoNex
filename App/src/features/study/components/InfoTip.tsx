@@ -10,13 +10,15 @@ export function InfoTip({ text, label = 'Com es calcula' }: { text: string; labe
   return (
     <TouchableOpacity onPress={() => setOpen(v => !v)} hitSlop={8} activeOpacity={0.7}
       style={s.row} accessibilityLabel={label}>
-      <IconInfoCircle size={13} color={Colors.textMuted} />
+      <IconInfoCircle size={13} color={Colors.textMuted} style={s.icon} />
       {open && <Text style={s.txt}>{text}</Text>}
     </TouchableOpacity>
   );
 }
 
 const s = StyleSheet.create({
-  row: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 5, paddingHorizontal: 12, marginTop: 2 },
-  txt: { flexShrink: 1, fontFamily: 'Barlow-Regular', fontSize: 11, lineHeight: 15, color: Colors.textMuted, textAlign: 'center' },
+  // a l'esquerra (Pau, 01/12/2026): el text es llegeix millor alineat que centrat
+  row: { flexDirection: 'row', alignItems: 'flex-start', justifyContent: 'flex-start', gap: 5, marginTop: 2 },
+  icon: { marginTop: 1 },
+  txt: { flexShrink: 1, fontFamily: 'Barlow-Regular', fontSize: 11, lineHeight: 15, color: Colors.textMuted, textAlign: 'left' },
 });
