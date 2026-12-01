@@ -1,33 +1,30 @@
-import { useMemo } from 'react';
+import { useMemo, useState } from 'react';
 import { View, Text, StyleSheet, ScrollView, TouchableOpacity } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import {
-  IconChevronLeft, IconChevronRight, IconTrendingUp, IconTrendingDown,
+  IconChevronLeft, IconChevronRight, IconTrendingUp, IconTrendingDown, IconMathAvg, IconClockHour4,
 } from '@tabler/icons-react-native';
 import { Colors, alpha } from '@/core/theme/colors';
 import { SectionCard } from '@/features/study/components/SectionCard';
 import { StartTestButton } from '@/features/study/components/StartTestButton';
 import { MOCK_BLOCS, MOCK_TEMES } from '@/features/study/mock';
 import {
-  historyByTema, temaTotals, temaNote, temaNoteRaw,
+  historyByTema, temaTotals, temaNoteRaw,
 } from '@/features/study/resultsLog';
-import { buildExamStats } from '@/features/study/examStats';
+import { IconSeg } from '@/features/study/components/Filters';
+import { InfoTip } from '@/features/study/components/InfoTip';
+import type { ScoreMode } from '@/features/study/types';
 import { useTestResults } from '@/features/study/hooks/useTestResults';
 
 // Fitxa d'un BLOC (Pau, 01/12/2026) — substitueix el llançador de «Test ràpid»,
 // que repetia la pestanya Test. Entrada: tocar un bloc a la targeta Temari.
-// Respon «com vaig en aquest bloc?»: per tema, nota (última + mitjana), volum,
-// encerts i quantes preguntes en cauen per examen. (El repàs NO hi va: Pau, 01/12.)
+// Respon «com vaig en aquest bloc?»: per tema, nota (Mitjana o Últim, com a
+// Estadístiques), preguntes fetes i % d'encerts. Res d'exàmens passats ni del repàs
+// (Pau, 01/12/2026).
 // ⚠️ Sense vermell ni taronja (regla «no alarmar»): baixar es diu en gris.
 
 const fmt = (n: number | null) => (n === null ? '—' : n.toFixed(1).replace('.', ','));
-// «Cau un 1,8 %» no s'entenia (Pau): es diu en preguntes d'un examen de 70 (bases 81/26)
-const EXAM_N = 70;
-const perExam = (pct: number) => {
-  const n = (pct * EXAM_N) / 100;
-  return n >= 10 ? String(Math.round(n)) : n.toFixed(1).replace('.', ',').replace(',0', '');
-};
 
 export default function BlocScreen() {
   const router = useRouter();
@@ -35,33 +32,42 @@ export default function BlocScreen() {
   const bloc = MOCK_BLOCS.find(b => b.id === blocParam) ?? MOCK_BLOCS[0];
 
   const { results } = useTestResults();
+  const [mode, setMode] = useState<ScoreMode>('mean');
   const hist     = useMemo(() => historyByTema(results), [results]);
   const totals   = useMemo(() => temaTotals(results), [results]);
-  const exam     = useMemo(() => buildExamStats(MOCK_BLOCS), []);
-  const examBloc = exam.blocs.find(b => b.blocId === bloc.id);
 
   const temes = bloc.temes.map(numero => {
     const h = hist[numero] ?? [];
-    const last = temaNote(h);   // mitjana dels últims 3
-    const avg = h.length ? h.reduce((a, b) => a + b, 0) / h.length : null;
+    const mean3 = temaNoteRaw(h);                       // mitjana dels últims 3
+    const all = h.length ? h.reduce((a, b) => a + b, 0) / h.length : null;
+    const latest = h.length ? h[h.length - 1] : null;
     const t = totals[numero];
+    // Nota segons el filtre. Fletxa, com a Estadístiques: a Mitjana, els últims 3 contra
+    // tots (amb més de 3); a Últim, l'últim contra la mitjana dels últims 3 (amb 2+)
+    const raw = mode === 'mean' ? mean3 : latest;
+    const trend = mode === 'mean'
+      ? (mean3 !== null && all !== null && h.length > 3 ? mean3 - all : null)
+      : (latest !== null && mean3 !== null && h.length > 1 ? latest - mean3 : null);
     return {
       numero,
       name: MOCK_TEMES[bloc.id]?.find(x => x.numero === numero)?.name ?? `Tema ${numero}`,
-      last, avg, raw: temaNoteRaw(h),
-      // fletxa: els últims 3 contra tots (només si n'hi ha més de 3, si no són el mateix)
-      trend: last !== null && avg !== null && h.length > 3 ? last - avg : null,
-      tests: t?.tests ?? 0,
+      raw, note: raw === null ? null : Math.round(raw * 10) / 10, trend,
+      // Preguntes, no tests (Pau): un test pot tenir-ne 3 o 50 d'aquest tema
+      questions: t?.total ?? 0,
+      encerts: t?.encerts ?? 0,
       accuracy: t?.total ? Math.round((t.encerts / t.total) * 100) : null,
-      freq: examBloc?.temes.find(x => x.numero === numero),
     };
   });
 
-  // Nota del bloc = mitjana de les últimes notes dels temes AMB test (un tema sense
-  // test no és un 0, és una absència — mateix criteri que Estadístiques).
+  // Nota del bloc = mitjana de les notes dels temes AMB test (un tema sense test no és
+  // un 0, és una absència — mateix criteri que Estadístiques). Segueix el filtre.
   const withNote = temes.filter(t => t.raw !== null);
   const blocNote = withNote.length ? withNote.reduce((a, t) => a + t.raw!, 0) / withNote.length : null;
   const nFets = withNote.length;
+  // % d'encerts del bloc: sobre totes les preguntes dels seus temes (en lloc de les
+  // «preguntes per examen», que venien dels exàmens passats: Pau, 01/12/2026)
+  const qBloc = temes.reduce((n, t) => n + t.questions, 0);
+  const blocAcc = qBloc ? Math.round((temes.reduce((n, t) => n + t.encerts, 0) / qBloc) * 100) : null;
   const Icon = bloc.icon;
 
   return (
@@ -82,11 +88,22 @@ export default function BlocScreen() {
         </View>
 
         <SectionCard>
+          {/* Mitjana · Últim, el mateix filtre i al mateix lloc que a VISIÓ GLOBAL */}
+          <View style={s.segRow}>
+            <IconSeg<ScoreMode>
+              options={[
+                { value: 'mean', label: 'Mitjana', icon: IconMathAvg },
+                { value: 'latest', label: 'Últim', icon: IconClockHour4 },
+              ]}
+              value={mode}
+              onChange={setMode}
+            />
+          </View>
           <View style={s.kpiRow}>
             {([
               { value: fmt(blocNote), unit: '/10', label: 'Nota del bloc' },
               { value: String(nFets), unit: `/${bloc.temes.length}`, label: 'Temes amb test' },
-              { value: examBloc?.hasHistory ? `≈${perExam(examBloc.pct)}` : '—', unit: `/${EXAM_N}`, label: 'Preguntes per examen' },
+              { value: blocAcc === null ? '—' : String(blocAcc), unit: '%', label: 'Encerts' },
             ]).map((kpi, i) => (
               <View key={kpi.label} style={s.kpiCell}>
                 {i > 0 && <View style={s.kpiDivider} />}
@@ -100,18 +117,17 @@ export default function BlocScreen() {
               </View>
             ))}
           </View>
+          <InfoTip text={'Mitjana: els últims 3 tests de cada tema; el bloc, la mitjana dels seus temes fets.\nÚltim: l\'últim test de cada tema.\nUn test de diversos temes dona una nota a cada tema, amb només les seves preguntes.'} />
         </SectionCard>
 
-        <SectionCard label="TEMA A TEMA" right={<Text style={s.colHint}>NOTA · ÚLTIMS 3</Text>}>
+        <SectionCard label="TEMA A TEMA" right={<Text style={s.colHint}>{mode === 'mean' ? 'NOTA · MITJANA' : 'NOTA · ÚLTIM'}</Text>}>
           <View style={s.list}>
             {temes.map((t, i) => {
               const up = t.trend !== null && t.trend >= 0.05;
               const down = t.trend !== null && t.trend <= -0.05;
-              const facts = [
-                t.tests ? `${t.tests} ${t.tests === 1 ? 'test' : 'tests'}` : 'Sense test',
-                t.accuracy !== null ? `${t.accuracy} % encerts` : null,
-                t.freq ? (t.freq.hasHistory ? `≈${perExam(t.freq.pct)} preg. per examen` : 'mai ha sortit a examen') : null,
-              ].filter(Boolean).join(' · ');
+              const facts = t.questions
+                ? `${t.questions} ${t.questions === 1 ? 'pregunta' : 'preguntes'} · ${t.accuracy} % encerts`
+                : 'Sense test';
               return (
                 <View key={t.numero}>
                   {i > 0 && <View style={s.rowDivider} />}
@@ -128,15 +144,12 @@ export default function BlocScreen() {
                         </Text>
                         {up ? <IconTrendingUp size={15} color={Colors.teal} /> : null}
                         {down ? <IconTrendingDown size={15} color={Colors.textMuted} /> : null}
-                        <Text style={[s.rowNote, t.last === null && s.rowNoteNone]}>{fmt(t.last)}</Text>
+                        <Text style={[s.rowNote, t.note === null && s.rowNoteNone]}>{fmt(t.note)}</Text>
                       </View>
                       <View style={s.track}>
-                        <View style={[s.fill, { width: `${(t.last ?? 0) * 10}%`, backgroundColor: bloc.color }]} />
+                        <View style={[s.fill, { width: `${(t.note ?? 0) * 10}%`, backgroundColor: bloc.color }]} />
                       </View>
-                      <Text style={s.facts}>
-                        {facts}
-                        {t.avg !== null && t.tests > 3 ? ` · de tots ${fmt(t.avg)}` : ''}
-                      </Text>
+                      <Text style={s.facts}>{facts}</Text>
                     </View>
                     <IconChevronRight size={16} color={Colors.textVeryMuted} />
                   </TouchableOpacity>
@@ -145,22 +158,6 @@ export default function BlocScreen() {
             })}
           </View>
         </SectionCard>
-
-        {/* Què vol dir cada cosa (Pau no entenia «dominat» ni el %) */}
-        <View style={s.legendBox}>
-          <Text style={s.legend}>
-            <Text style={s.legendStrong}>Nota del tema:</Text> la mitjana dels teus últims 3 tests del tema (amb la
-            penalització de l&apos;examen). Si n&apos;has fet més, la fletxa diu si vas millor o pitjor que la mitjana de tots.
-          </Text>
-          <Text style={s.legend}>
-            <Text style={s.legendStrong}>Nota del bloc:</Text> la mitjana de les notes dels temes que ja has fet
-            (els que no has tocat no compten com un 0).
-          </Text>
-          <Text style={s.legend}>
-            <Text style={s.legendStrong}>Preguntes per examen:</Text> quantes en surten de mitjana en un examen de {EXAM_N},
-            segons les 6 últimes convocatòries (2019–2025).
-          </Text>
-        </View>
 
         {/* Botó (Pau): porta a la pestanya Test amb el bloc ja triat */}
         <StartTestButton
@@ -205,8 +202,6 @@ const s = StyleSheet.create({
   fill:       { height: 4, borderRadius: 2 },
   facts:      { fontFamily: 'Barlow-Regular', fontSize: 11.5, lineHeight: 15, color: Colors.textMuted },
 
+  segRow:  { alignItems: 'center', marginTop: -4, marginBottom: -2 },
   colHint: { fontFamily: 'Barlow-SemiBold', fontSize: 9.5, letterSpacing: 0.6, color: Colors.textVeryMuted },
-  legendBox:    { gap: 6, paddingHorizontal: 4, paddingBottom: 4 },
-  legend:       { fontFamily: 'Barlow-Regular', fontSize: 11.5, lineHeight: 16, color: Colors.textMuted },
-  legendStrong: { fontFamily: 'Barlow-SemiBold', color: Colors.textSecondary },
 });

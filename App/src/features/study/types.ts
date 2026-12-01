@@ -173,48 +173,10 @@ export type QuizAnswer = {
 
 // ── Estadísticas (pantalla /study/stats) ──────────────────────────────────
 
-// Convocatorias oficiales procesadas. 19.1/19.2 = las dos de 2019.
-export const CONVOCATORIES = ['19.1', '19.2', '21', '23', '24', '25'] as const;
-export type ConvocatoriaId = (typeof CONVOCATORIES)[number];
-
 // Ejes de la pantalla de stats
-export type StatsView  = 'personal' | 'oficial';   // qué mira el usuario
 export type StatGroupBy = 'bloc' | 'tema';         // granularidad (ambas vistas)
 export type ScoreMode  = 'mean' | 'latest';        // mitjana dels últims 3 · última nota (vista personal)
 export type ScoreSort  = 'desc' | 'asc';           // orden por nota
-
-// Frecuencia con la que un tema/bloc ha caído en las convocatorias seleccionadas.
-// `pct` = % sobre el total de preguntas de la muestra (derivado, nunca a mano).
-export type ExamTemaFreq = {
-  numero: number;    // nº de tema (1..34)
-  name: string;
-  blocId: string;    // para heredar color/icono del bloc en la vista plana
-  count: number;     // preguntas en la muestra
-  pct: number;       // % sobre ExamStats.totalQuestions
-  hasHistory: boolean; // ⚠️ ver nota abajo
-};
-
-export type ExamBlocFreq = {
-  blocId: string;          // slug de StudyBloc
-  count: number;           // suma de sus temes
-  pct: number;
-  hasHistory: boolean;     // true si ALGUNO de sus temes tiene histórico
-  temes: ExamTemaFreq[];   // ordenados de más a menos preguntado
-};
-
-// ⚠️ `hasHistory` ≠ `count > 0`, y la diferencia importa:
-//   count 0 + hasHistory true  → se ha examinado, pero no en las convocatorias
-//                                elegidas. El 0 es una respuesta real.
-//   count 0 + hasHistory false → NUNCA se ha examinado (tema operativo nuevo de
-//                                2026). No hay dato; enseñar un 0 sería mentir.
-// Por eso se calcula sobre TODAS las convocatorias, no sobre la muestra elegida.
-
-export type ExamStats = {
-  totalQuestions: number;          // tamaño de la muestra (solo convocatorias elegidas)
-  convocatories: ConvocatoriaId[]; // las que componen la muestra
-  blocs: ExamBlocFreq[];           // ordenados de más a menos preguntado
-  temes: ExamTemaFreq[];           // mismo dato en plano, ya ordenado
-};
 
 // ── Vista personal ──
 // Nota del usuario por tema/bloc. `last` = último test; `avg` = media histórica.

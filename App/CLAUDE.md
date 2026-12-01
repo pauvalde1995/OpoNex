@@ -269,7 +269,7 @@ src/
     │   │                      El tiempo se deriva de timestamps, NUNCA de ticks (ver "Sesión de estudio")
     │   ├── SessionProvider.tsx  Dueño único de la sesión — vive en el layout raíz. `useStudySession()`
     │   ├── types.ts           StudyBloc, StudyTema, StudySort, TestPurpose, CONVOCATORIES,
-    │   │                      ExamStats/ExamBlocFreq/ExamTemaFreq, PersonalStats/BlocScore/TemaScore,
+    │   │                      PersonalStats/BlocScore/TemaScore,
     │   │                      UserTestStats, TEMPS_OPTIONS, SIMULACRE_SPECS…
     │   ├── mock.ts            ⚠️ 9 blocs OFICIALES (A–I) + 34 temes del temari 2026 — estructura
     │   │                      REAL, no mock (fuente: `OPOVAULT/.../_Index_Temari.md`). Mock solo
@@ -280,9 +280,6 @@ src/
     │   ├── rewards.ts         Premios por tramo de nota (suspès/aprovat/notable/excel·lent):
     │   │                      icono, color, titular y duración. `notaColor` los comparte con
     │   │                      la pantalla de resultado
-    │   ├── examStats.ts       ⚠️ PROVISIONAL — QUESTIONS: { convocatòria: { tema: nº preguntas } }.
-    │   │                      Semilla sacada de los exámenes tageados del vault. Solo counts: los %,
-    │   │                      totales y orden se DERIVAN (buildExamStats). Único sitio a sustituir.
     │   ├── personalStats.ts   ⚠️ PROVISIONAL — SCORE_HISTORY: { tema: [notas…] } cronológico.
     │   │                      última/media/tendencia se derivan (buildPersonalStats): no pueden contradecirse.
     │   ├── hoursLog.ts        Registro de horas (`study:hoursLog`) — **única fuente de las horas**.
@@ -561,7 +558,7 @@ en el `Repàs`, porque no haber contestado no es haber resuelto. El param es
 - 🔴 **Pendiente de confirmar: ¿el examen penaliza los errores?** Si resta (típico 3 fallos = 1 acierto), `nota = encerts/total*10` está **inflada** y entrena a contestar todo en vez de dejar en blanco. No está en el vault: vive en las bases de la convocatoria.
 
 ### Study — Estadísticas (`app/(tabs)/study/stats.tsx`)
-🔄 **Sense pestanyes (01/12/2026, Pau)**: només les teves notes. ❌ **«Exàmens passats» tret de moment** (Pau: massa informació i incongruències; `ExamFreqModal` + `ConvocatoriaPicker` esborrats, recuperables del commit `04656ab`). `buildExamStats` segueix viu per a la fitxa del bloc («preguntes per examen»).
+🔄 **Sense pestanyes (01/12/2026, Pau)**: només les teves notes. ❌ **«Exàmens passats» tret de moment** (Pau: massa informació i incongruències; `ExamFreqModal` + `ConvocatoriaPicker` esborrats, recuperables del commit `04656ab`). ❌ **Cap estadística d'exàmens passats a la app** (Pau, 01/12/2026): `examStats.ts` i els seus tipus esborrats (recuperables del commit `a32321e`).
 - 🔄 **Nota d'un TEMA = mitjana dels seus últims 3 tests** (`temaNote`) — a tot arreu: rajoles del Temari, fitxa del bloc i Estadístiques. **Nota d'un BLOC** = mitjana de les notes dels seus temes fets (sense ponderar; un tema sense test no és un 0).
 - 🔄 **NOTA GLOBAL DE TESTS = mitjana per tema** (`testAverage`, Pau 01/12/2026): `mitjana(temes amb test) de mitjana(últims 3 tests del tema)` — un tema que fa setmanes que no toques segueix comptant. Amb <3 tests d'un tema, els que hi hagi. Simulacres fora (mitjana pròpia: últims 3 simulacres). La fan servir Progrés, Inici, Estadístiques i el casc (`rank.ts`).
 - Explicacions amb **ⓘ plegat** (`InfoTip`, com el de Fit), text curt; res de paràgrafs ni notes al peu. El filtre de VISIÓ GLOBAL va a dalt centrat, sense ratlla; el text de l'ⓘ, a l'esquerra.
@@ -757,7 +754,7 @@ Cargadas en `app/_layout.tsx`. Solo 4 variantes: `BarlowCondensed-Bold`, `Barlow
 - **Study Estadísticas** (`app/(tabs)/study/stats.tsx`) — personal / oficial. Ver "Study — Estadísticas"
 - **Study Foco** (`app/focus.tsx`) — sesión a pantalla completa. Ver "Study — Sesión de foco"
 - **Study Temps d'estudi** (`app/(tabs)/study/hours.tsx`) — objectiu editable · volum (dies/setmanes/mesos, scroll lateral) · mitjanes · registre amb esborrat. Ver "Study — Tiempo de estudio"
-- **Study Fitxa del bloc** (`app/(tabs)/study/bloc.tsx`, 01/12/2026, Pau) — substitueix el llançador de Test ràpid. KPI: nota del bloc · temes amb test · **preguntes per examen** (≈N/70). Per tema: nota (últims 3) + fletxa vs tots (si n'hi ha més de 3) (teal puja, gris baixa: res de vermell) · barra 0–10 · «N tests · X % encerts · ≈N preg. per examen» (`temaTotals`, `buildExamStats`). El «cau un X %» no s'entenia → preguntes en un examen de 70. **Sense el repàs** (Pau). Llegenda que explica nota del tema, del bloc i preguntes per examen. Botó verd «Fer un test d'aquest bloc» (`StartTestButton`) → `/study/test?bloc=`.
+- **Study Fitxa del bloc** (`app/(tabs)/study/bloc.tsx`, 01/12/2026, Pau) — s'hi entra tocant un bloc o un tema del Temari. Filtre **Mitjana · Últim** a dalt (centrat, com VISIÓ GLOBAL) + ⓘ. KPI: nota del bloc · temes amb test · **% d'encerts del bloc**. Per tema: nota + fletxa (com a Estadístiques; teal puja, gris baixa) · barra 0–10 · «**N preguntes** · X % encerts» (preguntes, no tests: un test pot tenir-ne 3 o 50). Res d'exàmens passats ni del repàs. Botó verd «Fer un test d'aquest bloc» → `/study/test?bloc=`.
 - **Temari (targeta) · Blocs | Temes** (01/12/2026, Pau): filtre `[▤ Blocs · Temes]` a l'esquerra i botó-icona 📈 (mateix `iconBtn` que Progrés) → Estadístiques a la dreta. Sense filtre de lletres. Rajola de tema: fletxa de tendència al costat de «T8» (l'últim test vs la mitjana dels últims 3, amb 2+ tests; baixar = apagat). Ordre: **Millor nota · Pitjor nota · Menys fets** (menys preguntes contestades; `TemaScore.questions`). Temes = rajoles (5 columnes, 15 + «+N temes més»), nota dels últims 3; tocar → fitxa del bloc.
 
 ### Constantes locales en `app/(tabs)/index.tsx`
@@ -777,7 +774,7 @@ darkAccentColor entreno: '#B84E14'
 - 🚧 **Persistir nota y valoraciones** — hoy se pierden al salir del test
 - 🔴 **Selector de Vocabulari y Fórmules** — por definir (Pau lo estaba pensando; NO es el selector de temes). Hoy: `SelectorPlaceholder`
 - **Mode estricte** (opcional, sin implementar): el opuesto voluntario del modelo actual — quien lo active, que salir de la app le rompa la sesión. Descartado bloquear el dispositivo (iOS lo prohíbe sin el entitlement FamilyControls; Android rechaza Accessibility) y parar por movimiento (falsos positivos)
-- Datos reales: `examStats.ts` y `personalStats.ts` llevan semilla provisional; `phrases.ts` es una lista corta de muestra
+- Datos reales: `personalStats.ts` lleva semilla provisional; `phrases.ts` es una lista corta de muestra
 - Pantallas Ranking, Perfil (placeholders)
 - Study: conectar mock → datos reales; persistencia (horas ✅ vía `study:hoursLog`; pendiente simulacros, temes); bottom-sheet de "Veure tots"
 - Backend Node.js + PostgreSQL
