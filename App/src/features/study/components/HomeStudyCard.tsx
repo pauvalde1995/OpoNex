@@ -48,9 +48,14 @@ export function HomeStudyCard({ results }: { results: TestResult[] }) {
           </View>
         ))}
       </View>
-      <Text style={s.sub} numberOfLines={1}>
-        <Text style={s.subStrong}>{fmtInt(q.total)}</Text> {q.total === 1 ? 'pregunta' : 'preguntes'}{q.week > 0 ? ` · +${fmtInt(q.week)} setm.` : ''}
-      </Text>
+      {/* «+32 setm.» es llegia com «32 setmanes» (Pau): total de preguntes contestades i,
+          a sota, quantes d'aquesta setmana */}
+      <View>
+        <Text style={s.sub} numberOfLines={1}>
+          <Text style={s.subStrong}>{fmtInt(q.total)}</Text> {q.total === 1 ? 'pregunta contestada' : 'preguntes contestades'}
+        </Text>
+        {q.week > 0 ? <Text style={s.sub} numberOfLines={1}>+{fmtInt(q.week)} aquesta setmana</Text> : null}
+      </View>
       </View>
 
       <View style={s.divider} />

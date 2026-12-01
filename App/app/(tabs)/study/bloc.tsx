@@ -82,9 +82,9 @@ export default function BlocScreen() {
             <Icon size={24} color={bloc.color} />
           </View>
           <View style={s.headText}>
-            {/* Sense «BLOC C» (Pau, 01/12/2026): la lletra no es fa servir enlloc més */}
-            <Text style={s.kicker}>{bloc.temes.length} TEMES</Text>
+            {/* Títol primer i, a sota, els temes (Pau, 01/12/2026). Sense «BLOC C» */}
             <Text style={s.title}>{bloc.name}</Text>
+            <Text style={s.kicker}>{bloc.temes.length} temes</Text>
           </View>
         </View>
 

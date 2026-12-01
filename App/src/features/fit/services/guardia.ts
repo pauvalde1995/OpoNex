@@ -295,19 +295,22 @@ function spotOf(rows: RankRow[], uid: string, name: string, id?: string): RankSp
   return i < 0 ? null : { pos: i + 1, of: ranked.length, name, id };
 }
 
-export async function myRankSpots(barem: Barem | null): Promise<{ torn: RankSpot | null; comunitat: RankSpot | null; inTorn: boolean }> {
-  const none = { torn: null, comunitat: null, inTorn: false };
+// TOTS els teus Torns, no només el primer (Pau, 01/12/2026: «Matins» sí, «Tardes» no sortia)
+export async function myRankSpots(barem: Barem | null): Promise<{ torns: RankSpot[]; comunitat: RankSpot | null; inTorn: boolean }> {
+  const none = { torns: [], comunitat: null, inTorn: false };
   const uid = await myUid();
   if (!uid) return none;
   const g = await loadGuardies();
-  const first = g.ok ? g.data.guardies[0] : undefined;
-  const [tr, cr] = await Promise.all([
-    first ? guardiaRanking(first.id) : Promise.resolve(null),
+  const mine = g.ok ? g.data.guardies : [];
+  const [trs, cr] = await Promise.all([
+    Promise.all(mine.map(x => guardiaRanking(x.id))),
     barem ? communityRanking(barem) : Promise.resolve(null),
   ]);
   return {
-    inTorn: !!first,
-    torn: first && tr?.ok ? spotOf(tr.data, uid, first.name, first.id) : null,
+    inTorn: mine.length > 0,
+    torns: mine
+      .map((x, i) => (trs[i]?.ok ? spotOf(trs[i].data, uid, x.name, x.id) : null))
+      .filter((x): x is RankSpot => x !== null),
     comunitat: cr?.ok ? spotOf(cr.data, uid, 'Comunitat') : null,
   };
 }

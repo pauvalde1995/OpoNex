@@ -13,7 +13,7 @@ import { markColor } from '../markColor';
 import { myRankSpots, type RankSpot } from '../services/guardia';
 
 // Caixa d'ENTRENAMENT de l'Inici (Pau, 29/11/2026). Les sessions ja surten al hero: aquí,
-// la NOTA física (global + cada prova) i la teva POSICIÓ al Torn i a la Comunitat.
+// la NOTA física (global + cada prova) i la teva POSICIÓ a cada Torn i a la Comunitat.
 // 🔜 Sistema de punts: el casc de la categoria anirà al costat de la nota
 const tint = Colors.orange;
 
@@ -22,7 +22,7 @@ const ord = (n: number) => `${n}${n === 1 || n === 3 ? 'r' : n === 2 ? 'n' : n =
 
 export function HomeFitCard({ mark, marks }: { mark: number | null; marks: Record<ExerciseKey, number | null> }) {
   const router = useRouter();
-  const [spots, setSpots] = useState<{ torn: RankSpot | null; comunitat: RankSpot | null; inTorn: boolean } | null>(null);
+  const [spots, setSpots] = useState<{ torns: RankSpot[]; comunitat: RankSpot | null; inTorn: boolean } | null>(null);
   useFocusEffect(useCallback(() => {
     let live = true;
     void AsyncStorage.getItem(BAREM_KEY)
@@ -74,14 +74,16 @@ export function HomeFitCard({ mark, marks }: { mark: number | null; marks: Recor
           <Text style={s.hint}> </Text>
         ) : (
           <>
-            {spots.torn ? (
-              <TouchableOpacity style={s.rankRow} activeOpacity={0.7}
-                onPress={() => router.push({ pathname: '/ranking', params: { guardia: spots.torn!.id! } })}>
+            {/* Una fila per CADA Torn teu + la Comunitat (Pau, 01/12/2026) */}
+            {spots.torns.map(t => (
+              <TouchableOpacity key={t.id} style={s.rankRow} activeOpacity={0.7}
+                onPress={() => router.push({ pathname: '/ranking', params: { guardia: t.id! } })}>
                 <IconTrophy size={13} color={tint} />
-                <Text style={s.rankPos}>{ord(spots.torn.pos)}</Text>
-                <Text style={s.rankOf} numberOfLines={1}>de {spots.torn.of} · {spots.torn.name}</Text>
+                <Text style={s.rankPos}>{ord(t.pos)}</Text>
+                <Text style={s.rankOf} numberOfLines={1}>de {t.of} · {t.name}</Text>
               </TouchableOpacity>
-            ) : !spots.inTorn ? (
+            ))}
+            {!spots.inTorn ? (
               <TouchableOpacity style={s.rankRow} activeOpacity={0.7} onPress={() => router.push('/fit/guardia')}>
                 <IconTrophy size={13} color={Colors.textMuted} />
                 <Text style={s.hint} numberOfLines={1}>Uneix-te a un Torn</Text>
