@@ -46,7 +46,7 @@ export type TestResult = {
   blanques?: string[];
   // Simulacre (des del 23/11/2026). Té mitjana pròpia: barrejar-la amb la dels
   // tests faria pujar o baixar «Mitjana tests» per una prova d'un altre format.
-  // Les notes per tema sí que les compten tots dos.
+  // Les notes PER TEMA, NO (Pau, 01/12/2026): són només de tests; el simulacre va a part.
   simulacre?: boolean;
   // Test DEIXAT A MITGES (Pau, 29/11/2026): les preguntes contestades sumen al comptador
   // i al repàs (pendents), però NO a cap nota ni mitjana (`scoring` el deixa fora)
@@ -89,6 +89,8 @@ const mean = (xs: number[]) => xs.reduce((a, b) => a + b, 0) / xs.length;
 
 /** Los que cuentan: sin los "de sucre" y sin los vacíos. */
 const scoring = (log: TestResult[]) => log.filter(r => !r.isSucre && !r.partial && r.total > 0);
+/** Els que fan NOTA DE TEMA: només tests (Pau, 01/12/2026: el simulacre va a part). */
+const temaScoring = (log: TestResult[]) => scoring(log).filter(r => !r.simulacre);
 
 /**
  * Nota de un test sobre 10, **con la penalización oficial**.
@@ -144,7 +146,7 @@ const tail = (xs: number[], mode: AvgMode) => xs.slice(mode === 'latest' ? -1 : 
  * Els simulacres no hi entren (tenen la seva). null = encara cap test.
  */
 export function testAverage(log: TestResult[], mode: AvgMode = 'mean'): number | null {
-  const hist = historyByTema(log.filter(r => !r.simulacre));
+  const hist = historyByTema(log);
   const perTema = Object.values(hist).map(h => mean(tail(h, mode)));
   return perTema.length ? round1(mean(perTema)) : null;
 }
@@ -167,13 +169,13 @@ export function passRate(log: TestResult[]): { pct: number; passed: number; tota
 }
 
 /**
- * Historial de notas por tema, en orden cronológico. Un test de varios temas
+ * Historial de notas por tema (només TESTS, sense simulacres), en orden cronológico. Un test de varios temas
  * aporta una nota A CADA UNO, calculada solo con sus preguntas: si no, un tema
  * en el que fuiste mal quedaría tapado por otro en el que fuiste bien.
  */
 export function historyByTema(log: TestResult[]): Record<number, number[]> {
   const out: Record<number, number[]> = {};
-  for (const r of scoring(log)) {
+  for (const r of temaScoring(log)) {
     for (const [tema, t] of Object.entries(r.perTema)) {
       if (!t.total) continue;
       (out[Number(tema)] ??= []).push(notaOf(t));
@@ -207,7 +209,7 @@ export function recentNotes(log: TestResult[], n = 10): number[] {
  */
 export function weakestTema(log: TestResult[]): { tema: number; nota: number } | null {
   const acc: Record<number, { total: number; encerts: number; blanks: number }> = {};
-  const recent = [...scoring(log)].sort((a, b) => (a.date < b.date ? 1 : -1));
+  const recent = [...temaScoring(log)].sort((a, b) => (a.date < b.date ? 1 : -1));
   for (const r of recent) {
     for (const [k, t] of Object.entries(r.perTema)) {
       const a = (acc[Number(k)] ??= { total: 0, encerts: 0, blanks: 0 });
@@ -288,7 +290,7 @@ export function pendingByTema(log: TestResult[], resetAt?: string | null): Map<n
  */
 export function temaTotals(log: TestResult[]): Record<number, { tests: number; total: number; encerts: number }> {
   const out: Record<number, { tests: number; total: number; encerts: number }> = {};
-  for (const r of scoring(log)) {
+  for (const r of temaScoring(log)) {
     for (const [k, t] of Object.entries(r.perTema)) {
       if (!t.total) continue;
       const a = (out[Number(k)] ??= { tests: 0, total: 0, encerts: 0 });
