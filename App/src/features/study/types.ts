@@ -223,7 +223,7 @@ export type TemaScore = {
   numero: number;
   name: string;
   blocId: string;
-  last: number | null;   // null = sin test
+  last: number | null;   // mitjana dels ÚLTIMS 3 tests del tema (`temaNote`); null = sense test
   avg: number | null;
   tests: number;         // nº de tests hechos (para saber si la media es fiable)
 };

@@ -10,9 +10,11 @@ import { MOCK_BLOCS } from '../mock';
 import { CONVOCATORIES } from '../types';
 import type { ConvocatoriaId, StatGroupBy } from '../types';
 
-// «QUÈ CAU A L'EXAMEN» (Pau, 01/12/2026) — abans era la 2a pestanya d'Estadístiques
-// («Examen oficial»), i es confonia amb l'examen oficial jugable. Ara és una consulta
-// a part, com el Barem de Fit: un botó i una finestra.
+// «QUÈ VA CAURE ALS EXÀMENS PASSATS» (Pau, 01/12/2026) — abans era la 2a pestanya
+// d'Estadístiques («Examen oficial»), i es confonia amb l'examen oficial jugable. Ara
+// és una consulta a part, com el Barem de Fit: botó «Exàmens passats» a la targeta Temari.
+// Les 556 = les ~630 preguntes de les 6 convocatòries menys les 74 de temes que ja no
+// existeixen al temari 2026 (EXCLOSES.md). Les anul·lades i les de reserva SÍ compten.
 // Quin % de les preguntes de les convocatòries triades ha sortit de cada bloc/tema.
 // Barra RELATIVA al més preguntat (els % reals van del 3 al 16 % i en escala
 // absoluta no es distingirien); el número és sempre el real.
@@ -45,7 +47,7 @@ export function ExamFreqModal({ visible, onClose, onOpenBloc }: {
       <Pressable style={s.backdrop} onPress={onClose}>
         <Pressable style={s.card} onPress={() => {}}>
           <View style={s.header}>
-            <Text style={s.title}>QUÈ CAU A L&apos;EXAMEN</Text>
+            <Text style={s.title}>QUÈ VA CAURE ALS EXÀMENS PASSATS</Text>
             <TouchableOpacity onPress={onClose} hitSlop={10}>
               <IconX size={18} color={Colors.textMuted} />
             </TouchableOpacity>
@@ -56,7 +58,8 @@ export function ExamFreqModal({ visible, onClose, onOpenBloc }: {
             {convos.length === 1
               ? `Convocatòria ${convos[0]} · ${exam.totalQuestions} preguntes.`
               : `${convos.length} convocatòries · ${exam.totalQuestions} preguntes.`}
-            {' '}Percentatge de les preguntes que ha sortit de cada {groupBy === 'bloc' ? 'bloc' : 'tema'}.
+            {' '}Quin % de les preguntes va ser de cada {groupBy === 'bloc' ? 'bloc' : 'tema'}. Només compten
+            les que entren al temari 2026: les de temes que ja no existeixen (74) queden fora.
           </Text>
 
           <SegmentedControl<StatGroupBy>

@@ -157,7 +157,8 @@ export function historyByTema(log: TestResult[]): Record<number, number[]> {
   return out;
 }
 
-// ── Temes DOMINATS (Pau, 23/11/2026) ─────────────────────────────────────────
+// ── Finestra «recent» per tema (abans, «temes dominats»: tret el 01/12/2026, Pau:
+// massa subjectiu). La fa servir `weakestTema` (tema més fluix de l'Inici).
 // Substitueix el «% temari» (un tema comptava com a vist amb UNA pregunta). Un
 // tema està dominat si, sobre les seves preguntes MÉS RECENTS, la nota amb
 // penalització és ≥ 6 — amb el ¼ de penalització, aprovar vol un 60 % d'encerts.
@@ -168,21 +169,6 @@ export function historyByTema(log: TestResult[]): Record<number, number[]> {
 export const DOMINI_NOTA  = 6;
 export const DOMINI_MIN_Q = 10;
 const DOMINI_WINDOW = 20;
-
-export function dominatedTemes(log: TestResult[]): number[] {
-  const acc: Record<number, { total: number; encerts: number }> = {};
-  const recent = [...scoring(log)].sort((a, b) => (a.date < b.date ? 1 : -1));
-  for (const r of recent) {
-    for (const [k, t] of Object.entries(r.perTema)) {
-      const a = (acc[Number(k)] ??= { total: 0, encerts: 0 });
-      if (a.total >= DOMINI_WINDOW || !t.total) continue;
-      a.total += t.total; a.encerts += t.encerts;
-    }
-  }
-  return Object.entries(acc)
-    .filter(([, a]) => a.total >= DOMINI_MIN_Q && notaOf(a) >= DOMINI_NOTA)
-    .map(([k]) => Number(k));
-}
 
 /** Notes dels últims `n` tests (sense sucre ni simulacres), del més vell al més nou. Minigràfica de l'Inici */
 export function recentNotes(log: TestResult[], n = 10): number[] {
@@ -298,6 +284,27 @@ export function recentSimulacreNotes(log: TestResult[], n = 10): number[] {
   return scoring(log).filter(r => r.simulacre).slice(-n).map(notaOf);
 }
 
+/**
+ * NOTA D'UN TEMA (Pau, 01/12/2026) = mitjana dels seus últims 3 tests (`AVG_WINDOW`,
+ * la mateixa finestra que la mitjana de tests). Una sola nota fa saltar massa el
+ * número; tota la vida arrossega com anaves fa mesos. La fan servir les rajoles del
+ * Temari, la fitxa del bloc i Estadístiques («Últims 3»).
+ */
+export function temaNote(h: number[] | undefined): number | null {
+  if (!h?.length) return null;
+  return round1(mean(h.slice(-AVG_WINDOW)));
+}
+
+/** % d'encerts de tots els tests i dels últims 3 (Estadístiques: puja o baixa?). */
+export function accuracyTrend(log: TestResult[]): { all: number | null; recent: number | null } {
+  const s = scoring(log);
+  const acc = (rs: TestResult[]) => {
+    const t = rs.reduce((n, r) => n + r.total, 0);
+    return t ? Math.round((rs.reduce((n, r) => n + r.encerts, 0) / t) * 100) : null;
+  };
+  return { all: acc(s), recent: s.length > AVG_WINDOW ? acc(s.slice(-AVG_WINDOW)) : null };
+}
+
 /** Notas por bloc y por tema — lo que pinta `/study/stats`. */
 export function buildPersonalStats(
   blocs: StudyBloc[],
@@ -313,7 +320,7 @@ export function buildPersonalStats(
         numero,
         name: nameOf(bloc, numero),
         blocId: bloc.id,
-        last: h.length ? round1(h[h.length - 1]) : null,
+        last: temaNote(h),   // = mitjana dels últims 3 (no l'última sola)
         avg: h.length ? round1(mean(h)) : null,
         tests: h.length,
       };
@@ -359,9 +366,9 @@ export function buildUserTestStats(log: TestResult[]): UserTestStats {
 export function blocsWithProgress(blocs: StudyBloc[], log: TestResult[]): StudyBloc[] {
   const hist = historyByTema(log);
   return blocs.map(b => {
-    // ÚLTIMA nota de cada tema (Pau, 01/12/2026): la mateixa que la fitxa del bloc.
-    // Abans era la mitjana de tota la vida i les dues pantalles no quadraven.
-    const notes = b.temes.map(t => hist[t]).filter(h => h?.length).map(h => h![h!.length - 1]);
+    // Nota del bloc = mitjana de les notes dels temes fets (cada tema, els seus últims 3).
+    // La mateixa a la rajola, a la fitxa i a Estadístiques.
+    const notes = b.temes.map(t => temaNote(hist[t])).filter((n): n is number => n !== null);
     return {
       ...b,
       seenTemes: b.temes.filter(t => hist[t]?.length).length,

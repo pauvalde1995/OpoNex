@@ -2,16 +2,15 @@ import { useMemo, useState } from 'react';
 import { View, Text, StyleSheet, ScrollView, TouchableOpacity } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
-import { IconChevronLeft, IconArrowsSort, IconChartPie } from '@tabler/icons-react-native';
-import { Colors, alpha } from '@/core/theme/colors';
+import { IconChevronLeft, IconArrowsSort, IconHistory, IconMathAvg, IconStack2, IconTrendingUp, IconTrendingDown } from '@tabler/icons-react-native';
+import { Colors } from '@/core/theme/colors';
 import { SectionCard } from '@/features/study/components/SectionCard';
-import { SegmentedControl } from '@/features/study/components/SegmentedControl';
 import { Dropdown } from '@/features/study/components/Dropdown';
 import { StatBar } from '@/features/study/components/StatBar';
-import { ExamFreqModal } from '@/features/study/components/ExamFreqModal';
+import { FilterTabs, IconSeg } from '@/features/study/components/Filters';
 import {
   buildPersonalStats, buildUserTestStats, recentNotes, recentSimulacreNotes,
-  testAverage, simulacreAverage, scoringCounts, dominatedTemes,
+  testAverage, simulacreAverage, scoringCounts, accuracyTrend,
 } from '@/features/study/resultsLog';
 import { useTestResults } from '@/features/study/hooks/useTestResults';
 import { MOCK_BLOCS, MOCK_TEMES } from '@/features/study/mock';
@@ -24,8 +23,6 @@ const TEAL = Colors.teal;
 const SORT_LABELS: Record<ScoreSort, string> = { desc: 'Millor nota', asc: 'Pitjor nota' };
 const SORT_BY_LABEL = (label: string): ScoreSort => (label === SORT_LABELS.asc ? 'asc' : 'desc');
 
-const MODE_LABELS: Record<ScoreMode, string> = { last: 'Última nota', avg: 'Mitjana' };
-const MODE_BY_LABEL = (label: string): ScoreMode => (label === MODE_LABELS.avg ? 'avg' : 'last');
 
 const blocById = (id: string) => MOCK_BLOCS.find(b => b.id === id)!;
 const fmt = (n: number | null) => (n === null ? '—' : n.toFixed(1).replace('.', ','));
@@ -37,7 +34,6 @@ const fmt = (n: number | null) => (n === null ? '—' : n.toFixed(1).replace('.'
 export default function StudyStatsScreen() {
   const router = useRouter();
 
-  const [freqOpen, setFreqOpen] = useState(false);   // «Què cau a l'examen»
   const [groupBy, setGroupBy] = useState<StatGroupBy>('bloc');
   const [mode,    setMode]    = useState<ScoreMode>('last');
   const [sort,    setSort]    = useState<ScoreSort>('desc');
@@ -55,17 +51,21 @@ export default function StudyStatsScreen() {
   const kinds = useMemo(() => {
     const c = scoringCounts(results);
     return [
-      { key: 'test', label: 'TESTS', avg: testAverage(results), notes: recentNotes(results), count: c.tests },
-      { key: 'sim', label: 'SIMULACRES', avg: simulacreAverage(results), notes: recentSimulacreNotes(results), count: c.simulacres },
+      // Dues notes (Pau, 01/12/2026): els últims 3 (com vas ara) i tots (com vas en global)
+      { key: 'test', label: 'TESTS', avg: testAverage(results), all: testAverage(results, Infinity), notes: recentNotes(results), count: c.tests },
+      { key: 'sim', label: 'SIMULACRES', avg: simulacreAverage(results), all: simulacreAverage(results, Infinity), notes: recentSimulacreNotes(results), count: c.simulacres },
     ];
   }, [results]);
 
+  const acc = useMemo(() => accuracyTrend(results), [results]);
+  const accDelta = acc.all !== null && acc.recent !== null ? acc.recent - acc.all : null;
+
   const groupControl = (
-    <SegmentedControl<StatGroupBy>
+    <FilterTabs<StatGroupBy>
+      icon={IconStack2}
       options={[{ value: 'bloc', label: 'Blocs' }, { value: 'tema', label: 'Temes' }]}
       value={groupBy}
       onChange={setGroupBy}
-      activeColor={TEAL}
     />
   );
 
@@ -73,7 +73,7 @@ export default function StudyStatsScreen() {
   // La nota mostrada depende del modo; la barra se llena sobre 10 (escala
   // absoluta: aquí un 5 SIEMPRE se ve como medio, no relativo al mejor bloc).
   const scoreOf = (x: { last: number | null; avg: number | null }) => (mode === 'last' ? x.last : x.avg);
-  // tendencia = última − media. Solo tiene sentido mirando la última nota.
+  // tendencia = últims 3 − tots. Només té sentit mirant els últims 3.
   const trendOf = (x: { last: number | null; avg: number | null }) =>
     mode === 'last' && x.last !== null && x.avg !== null ? x.last - x.avg : null;
 
@@ -113,17 +113,11 @@ export default function StudyStatsScreen() {
 
   return (
     <SafeAreaView style={s.root} edges={['top', 'bottom']}>
-      {/* Sense pestanyes (Pau, 01/12/2026): aquí només les TEVES notes. «Què cau a
-          l'examen» és una consulta a part, amb botó, com el Barem de Fit. */}
-      <View style={s.topBar}>
-        <TouchableOpacity style={s.back} onPress={() => router.back()} activeOpacity={0.7}>
-          <IconChevronLeft size={22} color={Colors.textSecondary} />
-        </TouchableOpacity>
-        <TouchableOpacity style={s.freqBtn} onPress={() => setFreqOpen(true)} activeOpacity={0.7}>
-          <IconChartPie size={13} color={TEAL} />
-          <Text style={s.freqText}>Què cau a l&apos;examen</Text>
-        </TouchableOpacity>
-      </View>
+      {/* Només les TEVES notes. «Què va caure als exàmens passats» viu a la targeta
+          Temari (Pau, 01/12/2026). */}
+      <TouchableOpacity style={s.back} onPress={() => router.back()} activeOpacity={0.7}>
+        <IconChevronLeft size={22} color={Colors.textSecondary} />
+      </TouchableOpacity>
 
       <ScrollView contentContainerStyle={s.scroll} showsVerticalScrollIndicator={false}>
 
@@ -140,9 +134,12 @@ export default function StudyStatsScreen() {
                         <Text style={s.kpiValue}>{fmt(k.avg)}</Text>
                         <Text style={s.kpiUnit}>/10</Text>
                       </View>
-                      <Text style={s.kpiLabel}>
-                        {k.count ? `mitjana dels últims 3 · ${k.count} fets` : 'encara cap'}
-                      </Text>
+                      <Text style={s.kpiLabel}>{k.count ? 'mitjana dels últims 3' : 'encara cap'}</Text>
+                      {k.count > 3 ? (
+                        <Text style={s.kindAll}>
+                          Tots ({k.count}): <Text style={s.kindAllNum}>{fmt(k.all)}</Text>
+                        </Text>
+                      ) : k.count ? <Text style={s.kindAll}>{k.count} {k.count === 1 ? 'fet' : 'fets'}</Text> : null}
                       {/* Escala fixa 0–10 amb la ratlla del 5: aquí importa si aproves */}
                       <View style={s.bars}>
                         <View style={s.barsPass} />
@@ -166,10 +163,9 @@ export default function StudyStatsScreen() {
             <SectionCard label="EL TEU RENDIMENT">
               <View style={s.kpiRow}>
                 {([
-                  { value: `${userStats.accuracy}`, unit: '%',   label: 'Encerts' },
-                  { value: `${userStats.temesSeen}`, unit: `/${userStats.temesTotal}`, label: 'Temes vistos' },
-                  // la mitjana de simulacres ja és a TESTS I SIMULACRES
-                  { value: `${dominatedTemes(results).length}`, unit: `/${userStats.temesTotal}`, label: 'Temes dominats' },
+                  { value: `${userStats.accuracy}`, unit: '%',   label: 'Encerts', trend: accDelta },
+                  { value: `${userStats.temesSeen}`, unit: `/${userStats.temesTotal}`, label: 'Temes vistos', trend: null },
+                  { value: `${userStats.questionsAnswered}`, unit: '', label: 'Preguntes', trend: null },
                 ]).map((kpi, i) => (
                   <View key={kpi.label} style={s.kpiCell}>
                     {i > 0 && <View style={s.kpiDivider} />}
@@ -179,13 +175,24 @@ export default function StudyStatsScreen() {
                         <Text style={s.kpiUnit}>{kpi.unit}</Text>
                       </View>
                       <Text style={s.kpiLabel}>{kpi.label}</Text>
+                      {/* Encerts: puja o baixa? Els últims 3 tests contra tots. Gris si baixa (no alarmar) */}
+                      {kpi.trend !== null && Math.abs(kpi.trend) >= 1 ? (
+                        <View style={s.trendRow}>
+                          {kpi.trend > 0
+                            ? <IconTrendingUp size={12} color={TEAL} />
+                            : <IconTrendingDown size={12} color={Colors.textMuted} />}
+                          <Text style={[s.trendTxt, kpi.trend > 0 && { color: TEAL }]}>
+                            {kpi.trend > 0 ? '+' : '−'}{Math.abs(kpi.trend)} als últims 3
+                          </Text>
+                        </View>
+                      ) : null}
                     </View>
                   </View>
                 ))}
               </View>
               <View style={s.divider} />
               <Text style={s.footnote}>
-                {userStats.testsDone} tests · {userStats.questionsAnswered} preguntes respostes
+                {userStats.testsDone} tests i simulacres · sense els de sucre ni els deixats a mitges
               </Text>
             </SectionCard>
 
@@ -205,18 +212,21 @@ export default function StudyStatsScreen() {
               {/* granularidad a la izquierda; qué nota se muestra, como filtro discreto */}
               <View style={s.controls}>
                 <View style={s.controlsMain}>{groupControl}</View>
-                <Dropdown
-                  value={MODE_LABELS[mode]}
-                  options={[MODE_LABELS.last, MODE_LABELS.avg]}
-                  onChange={label => setMode(MODE_BY_LABEL(label))}
-                  transparent
+                {/* Com es llegeix la nota: com el «Millor · Mitjana» de Fit */}
+                <IconSeg<ScoreMode>
+                  options={[
+                    { value: 'last', label: 'Últims 3', icon: IconHistory },
+                    { value: 'avg', label: 'Tots', icon: IconMathAvg },
+                  ]}
+                  value={mode}
+                  onChange={setMode}
                 />
               </View>
 
               <Text style={s.note}>
                 {mode === 'last'
-                  ? 'La fletxa compara la teva última nota amb la teva mitjana.'
-                  : 'Mitjana de tots els tests fets.'}
+                  ? 'Mitjana dels teus últims 3 tests de cada tema. La fletxa diu si vas millor o pitjor que la mitjana de tots. El bloc és la mitjana dels seus temes fets.'
+                  : 'Mitjana de tots els tests que has fet de cada tema. El bloc és la mitjana dels seus temes fets.'}
               </Text>
               <View style={s.divider} />
 
@@ -249,11 +259,6 @@ export default function StudyStatsScreen() {
 
       </ScrollView>
 
-      <ExamFreqModal
-        visible={freqOpen}
-        onClose={() => setFreqOpen(false)}
-        onOpenBloc={id => router.push({ pathname: '/study/bloc', params: { bloc: id } })}
-      />
     </SafeAreaView>
   );
 }
@@ -263,12 +268,6 @@ const s = StyleSheet.create({
   scroll: { paddingHorizontal: 16, paddingBottom: 32, gap: 6 },
   back:   { width: 40, height: 40, alignItems: 'center', justifyContent: 'center', alignSelf: 'flex-start' },
 
-  topBar:   { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingRight: 16 },
-  freqBtn:  {
-    flexDirection: 'row', alignItems: 'center', gap: 5, height: 28, paddingHorizontal: 10, borderRadius: 8,
-    backgroundColor: alpha(TEAL, 0.12),
-  },
-  freqText: { fontFamily: 'Barlow-SemiBold', fontSize: 11.5, color: TEAL },
 
   kpiRow:      { flexDirection: 'row', alignItems: 'center' },
   kpiCell:     { flex: 1, flexDirection: 'row', alignItems: 'center' },
@@ -293,6 +292,10 @@ const s = StyleSheet.create({
   kindRow:     { flexDirection: 'row', alignItems: 'stretch' },
   kindCell:    { flex: 1, flexDirection: 'row', alignItems: 'center' },
   kind:        { flex: 1, alignItems: 'center', gap: 3, paddingHorizontal: 8 },
+  kindAll:     { fontFamily: 'Barlow-Regular', fontSize: 10.5, color: Colors.textMuted },
+  kindAllNum:  { fontFamily: 'Barlow-SemiBold', color: Colors.textSecondary },
+  trendRow:    { flexDirection: 'row', alignItems: 'center', gap: 3, marginTop: 1 },
+  trendTxt:    { fontFamily: 'Barlow-SemiBold', fontSize: 9.5, color: Colors.textMuted },
   kindLabel:   { fontFamily: 'Barlow-SemiBold', fontSize: 10.5, letterSpacing: 0.6, color: Colors.textMuted },
   bars:        { alignSelf: 'stretch', height: 54, marginTop: 6, flexDirection: 'row', alignItems: 'flex-end', gap: 3 },
   barsPass:    { position: 'absolute', left: 0, right: 0, bottom: '50%', borderTopWidth: 1, borderStyle: 'dashed', borderColor: Colors.border },

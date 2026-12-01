@@ -17,8 +17,6 @@ import { PlanOverviewCard, PLAN_WEEKS_FROM, PLAN_WEEKS_TO } from '@/features/fit
 import type { WeekPlan, PlanEntry } from '@/features/fit/planner';
 import { useStudyHours } from '@/features/study/hooks/useStudyHours';
 import { useTestResults } from '@/features/study/hooks/useTestResults';
-import { dominatedTemes } from '@/features/study/resultsLog';
-import { TEMES_TOTAL } from '@/features/study/types';
 import { useFitSummary } from '@/features/fit/hooks/useFitSummary';
 import { EXERCISE_KEYS } from '@/features/fit/types';
 import { useUserInfo } from '@/features/auth/hooks/useUserInfo';
@@ -146,8 +144,8 @@ function StatBox({ value, unit, accentColor, darkAccentColor, delta, label, targ
   );
 }
 
-function HeroBlock({ examIso, examTitle, studyHours, studyDelta, dominats, fitSessions, fitDelta, studyTarget, fitTarget }: {
-  examIso: string; examTitle: string; studyHours: number; studyDelta: number; dominats: number | null; fitSessions: number; fitDelta: number;
+function HeroBlock({ examIso, examTitle, studyHours, studyDelta, fitSessions, fitDelta, studyTarget, fitTarget }: {
+  examIso: string; examTitle: string; studyHours: number; studyDelta: number; fitSessions: number; fitDelta: number;
   studyTarget: Target; fitTarget: Target;
 }) {
   const { months, days } = examCountdown(localDate(examIso));
@@ -176,15 +174,6 @@ function HeroBlock({ examIso, examTitle, studyHours, studyDelta, dominats, fitSe
           <Text style={s.examTileLabel}>DIES</Text>
         </View>
       </View>
-
-      {/* Temes dominats (23/11/2026): quants temes aprovaries avui — fill amb l'accent del compte enrere.
-          Un cop fet el teòric ja no hi ha temari per dominar: no surt (`dominats` null) */}
-      {dominats !== null && <View style={s.heroBarSection}>
-        <Text style={s.heroBarPct}>{dominats}/{TEMES_TOTAL} temes dominats</Text>
-        <View style={s.heroBarTrack}>
-          <View style={[s.heroBarFill, { width: `${(100 * dominats) / TEMES_TOTAL}%` as any, backgroundColor: accent }]} />
-        </View>
-      </View>}
 
       {/* Dos cajas — horas semanales */}
       <View style={s.heroStatRow}>
@@ -340,8 +329,6 @@ export default function Dashboard() {
   const fit = useFitSummary();
   const info = useUserInfo();
 
-  // Temes DOMINATS (nota ≥ 6 a les preguntes recents del tema), no «% vist»
-  const dominats = dominatedTemes(results).length;
   const fitDelta = fit.hasPrior ? fit.weekSessions - fit.lastWeekSessions : 0;
   // Hores d'estudi PLANIFICADES aquesta setmana (totes i fins avui) → barra del hero
   const studyPlanned = (() => {
@@ -373,7 +360,7 @@ export default function Dashboard() {
       <ScrollView contentContainerStyle={s.scroll} showsVerticalScrollIndicator={false}>
 
       {/* 1. Hero */}
-      <HeroBlock examIso={examIso} examTitle={examTitle} studyHours={studyStats.weekHours} studyDelta={studyStats.weekDelta} dominats={toPhysical ? null : dominats}
+      <HeroBlock examIso={examIso} examTitle={examTitle} studyHours={studyStats.weekHours} studyDelta={studyStats.weekDelta}
         fitSessions={fit.weekSessions} fitDelta={fitDelta}
         studyTarget={studyPlanned} fitTarget={{ ...fit.planned, goal: fitGoalOf(info) }} />
 
@@ -419,10 +406,6 @@ const s = StyleSheet.create({
   examTileNum:   { fontFamily: 'BarlowCondensed-Bold', fontSize: 38, lineHeight: 40 },
   examTileLabel: { fontFamily: 'Barlow-SemiBold', fontSize: 9, letterSpacing: 2, color: Colors.textMuted },
   examSep:       { fontFamily: 'BarlowCondensed-Bold', fontSize: 34, lineHeight: 40, color: '#3a4658' },
-  heroBarSection:{ gap: 4 },
-  heroBarPct:    { fontFamily: 'Barlow-SemiBold', fontSize: 11, color: '#9fb0c6', textAlign: 'right' },
-  heroBarTrack:  { height: 3, borderRadius: 2, backgroundColor: Colors.divider, overflow: 'hidden' },
-  heroBarFill:   { height: '100%', borderRadius: 2 },
   heroStatRow:   { flexDirection: 'row', gap: 8 },
   heroStatBox:   { flex: 1, backgroundColor: Colors.bgDark, borderRadius: 10, borderWidth: 1, borderColor: Colors.border, paddingHorizontal: 12, paddingVertical: 7, gap: 2, alignItems: 'center' },
   heroStatTop:   { flexDirection: 'row', alignItems: 'baseline', gap: 5 },

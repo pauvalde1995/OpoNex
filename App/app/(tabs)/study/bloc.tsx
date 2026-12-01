@@ -10,7 +10,7 @@ import { SectionCard } from '@/features/study/components/SectionCard';
 import { StartTestButton } from '@/features/study/components/StartTestButton';
 import { MOCK_BLOCS, MOCK_TEMES } from '@/features/study/mock';
 import {
-  historyByTema, temaTotals, dominatedTemes, DOMINI_NOTA, DOMINI_MIN_Q,
+  historyByTema, temaTotals, temaNote,
 } from '@/features/study/resultsLog';
 import { buildExamStats } from '@/features/study/examStats';
 import { useTestResults } from '@/features/study/hooks/useTestResults';
@@ -37,24 +37,23 @@ export default function BlocScreen() {
   const { results } = useTestResults();
   const hist     = useMemo(() => historyByTema(results), [results]);
   const totals   = useMemo(() => temaTotals(results), [results]);
-  const dominats = useMemo(() => new Set(dominatedTemes(results)), [results]);
   const exam     = useMemo(() => buildExamStats(MOCK_BLOCS), []);
   const examBloc = exam.blocs.find(b => b.blocId === bloc.id);
 
   const temes = bloc.temes.map(numero => {
     const h = hist[numero] ?? [];
-    const last = h.length ? h[h.length - 1] : null;
+    const last = temaNote(h);   // mitjana dels últims 3
     const avg = h.length ? h.reduce((a, b) => a + b, 0) / h.length : null;
     const t = totals[numero];
     return {
       numero,
       name: MOCK_TEMES[bloc.id]?.find(x => x.numero === numero)?.name ?? `Tema ${numero}`,
       last, avg,
-      trend: last !== null && avg !== null && h.length > 1 ? last - avg : null,
+      // fletxa: els últims 3 contra tots (només si n'hi ha més de 3, si no són el mateix)
+      trend: last !== null && avg !== null && h.length > 3 ? last - avg : null,
       tests: t?.tests ?? 0,
       accuracy: t?.total ? Math.round((t.encerts / t.total) * 100) : null,
       freq: examBloc?.temes.find(x => x.numero === numero),
-      dominat: dominats.has(numero),
     };
   });
 
@@ -62,7 +61,7 @@ export default function BlocScreen() {
   // test no és un 0, és una absència — mateix criteri que Estadístiques).
   const withNote = temes.filter(t => t.last !== null);
   const blocNote = withNote.length ? withNote.reduce((a, t) => a + t.last!, 0) / withNote.length : null;
-  const nDominats = temes.filter(t => t.dominat).length;
+  const nFets = withNote.length;
   const Icon = bloc.icon;
 
   return (
@@ -86,7 +85,7 @@ export default function BlocScreen() {
           <View style={s.kpiRow}>
             {([
               { value: fmt(blocNote), unit: '/10', label: 'Nota del bloc' },
-              { value: String(nDominats), unit: `/${bloc.temes.length}`, label: 'Temes dominats' },
+              { value: String(nFets), unit: `/${bloc.temes.length}`, label: 'Temes amb test' },
               { value: examBloc?.hasHistory ? `≈${perExam(examBloc.pct)}` : '—', unit: `/${EXAM_N}`, label: 'Preguntes per examen' },
             ]).map((kpi, i) => (
               <View key={kpi.label} style={s.kpiCell}>
@@ -103,7 +102,7 @@ export default function BlocScreen() {
           </View>
         </SectionCard>
 
-        <SectionCard label="TEMA A TEMA" right={<Text style={s.colHint}>ÚLTIMA NOTA</Text>}>
+        <SectionCard label="TEMA A TEMA" right={<Text style={s.colHint}>NOTA · ÚLTIMS 3</Text>}>
           <View style={s.list}>
             {temes.map((t, i) => {
               const up = t.trend !== null && t.trend >= 0.05;
@@ -135,9 +134,8 @@ export default function BlocScreen() {
                         <View style={[s.fill, { width: `${(t.last ?? 0) * 10}%`, backgroundColor: bloc.color }]} />
                       </View>
                       <Text style={s.facts}>
-                        {t.dominat ? <Text style={s.dominat}>Dominat · </Text> : null}
                         {facts}
-                        {t.avg !== null && t.tests > 1 ? ` · mitjana ${fmt(t.avg)}` : ''}
+                        {t.avg !== null && t.tests > 3 ? ` · de tots ${fmt(t.avg)}` : ''}
                       </Text>
                     </View>
                     <IconChevronRight size={16} color={Colors.textVeryMuted} />
@@ -151,19 +149,16 @@ export default function BlocScreen() {
         {/* Què vol dir cada cosa (Pau no entenia «dominat» ni el %) */}
         <View style={s.legendBox}>
           <Text style={s.legend}>
-            <Text style={s.legendStrong}>Nota del tema:</Text> la del teu últim test (amb la penalització de l&apos;examen).
-            La fletxa diu si és millor o pitjor que la teva mitjana; a sota, la mitjana.
+            <Text style={s.legendStrong}>Nota del tema:</Text> la mitjana dels teus últims 3 tests del tema (amb la
+            penalització de l&apos;examen). Si n&apos;has fet més, la fletxa diu si vas millor o pitjor que la mitjana de tots.
           </Text>
           <Text style={s.legend}>
-            <Text style={s.legendStrong}>Nota del bloc:</Text> la mitjana de les notes dels temes que ja has fet.
-          </Text>
-          <Text style={s.legend}>
-            <Text style={s.legendStrong}>Dominat:</Text> treus un {DOMINI_NOTA} o més a les teves ~20 preguntes més recents
-            del tema (mínim {DOMINI_MIN_Q}). Amb la penalització, vol dir encertar-ne més del 60 %.
+            <Text style={s.legendStrong}>Nota del bloc:</Text> la mitjana de les notes dels temes que ja has fet
+            (els que no has tocat no compten com un 0).
           </Text>
           <Text style={s.legend}>
             <Text style={s.legendStrong}>Preguntes per examen:</Text> quantes en surten de mitjana en un examen de {EXAM_N},
-            segons les 6 últimes convocatòries.
+            segons les 6 últimes convocatòries (2019–2025).
           </Text>
         </View>
 
@@ -209,7 +204,6 @@ const s = StyleSheet.create({
   track:      { height: 4, borderRadius: 2, backgroundColor: Colors.border, overflow: 'hidden' },
   fill:       { height: 4, borderRadius: 2 },
   facts:      { fontFamily: 'Barlow-Regular', fontSize: 11.5, lineHeight: 15, color: Colors.textMuted },
-  dominat:    { fontFamily: 'Barlow-SemiBold', color: Colors.teal },
 
   colHint: { fontFamily: 'Barlow-SemiBold', fontSize: 9.5, letterSpacing: 0.6, color: Colors.textVeryMuted },
   legendBox:    { gap: 6, paddingHorizontal: 4, paddingBottom: 4 },
