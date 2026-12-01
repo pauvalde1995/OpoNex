@@ -264,6 +264,8 @@ export default function StudyTestScreen() {
         <View />
         <View style={{ width: 36 }} />
       </View>
+      {/* Títol «Practica» (Pau, 01/12/2026) en lloc de l'etiqueta «CREA EL TEU…» */}
+      <Text style={s.title}>Practica</Text>
 
       <ScrollView contentContainerStyle={s.scroll} showsVerticalScrollIndicator={false}>
         {/* Esta card es un CONTENEDOR de las 5 filas, no una tarjeta de
@@ -271,7 +273,6 @@ export default function StudyTestScreen() {
             filas de dentro sean lo que destaca. Antes llevaba un hex propio
             (#031426) que se quedó descolgado al cambiar la paleta. */}
         <SectionCard
-          label="CREA EL TEU..."
           cardStyle={{ backgroundColor: Colors.surfaceSunken, borderColor: Colors.border }}
         >
           {/* Las 5 filas van en UN solo hijo: si fueran hijos sueltos, el `gap` de
@@ -286,6 +287,7 @@ export default function StudyTestScreen() {
                   expanded={open === meta.id}
                   onToggle={() => toggle(meta.id)}
                   pending={PENDING.has(meta.id)}
+                  count={meta.id === 'repas' ? pendents : undefined}
                 >
                   {bodyFor(meta.id)}
                 </PurposeRow>
@@ -308,6 +310,7 @@ const s = StyleSheet.create({
   scroll: { paddingHorizontal: 16, paddingBottom: 32, gap: 14 },
 
   header: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: 12, paddingVertical: 8 },
+  title:  { fontFamily: 'Barlow-SemiBold', fontSize: 26, lineHeight: 30, color: Colors.textPrimary, paddingHorizontal: 20, paddingBottom: 14 },
   back:   { width: 36, height: 36, alignItems: 'center', justifyContent: 'center', borderRadius: 10 },
 
   // gap 0 + margen negativo que ANULA el padding vertical (14) de SectionCard.
