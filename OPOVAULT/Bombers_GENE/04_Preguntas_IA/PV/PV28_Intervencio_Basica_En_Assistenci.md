@@ -4,7 +4,7 @@ nom: "Intervenció bàsica en assistència sanitària"
 tipus: vocabulari
 temari: "[[T28_Assistencia_sanitaria]]"
 estat: generat
-preguntes: 50
+preguntes: 48
 generat_per: supabase/gen_vocabulari.py
 ---
 
@@ -14,46 +14,6 @@ generat_per: supabase/gen_vocabulari.py
 > si una definició està malament, corregir-la AL TEMARI i tornar a generar.
 > Pregunta = el terme; opcions = definicions del mateix `###`.
 
-**PV28-HEMOPTISI · ⚠️ Hemorràgies exterioritzades (tot això és Annex — molt preguntable)**
-**Hemoptisi**
-- A) Boca, vòmit (gàstric).
-- B) Digestiu superior (femta negra).
-- C) Boca, esput (pulmonar).
-- D) Digestiu inferior (sang vermella).
-
-*Solució:* **C)** — Hemoptisi: Boca, esput (pulmonar). *(Vocabulari)*
-> **PAU** — ⬜ pendent · Feedback:
-
-**PV28-PLS · Maniobres i material**
-**PLS**
-- A) Cal en sospita d'intoxicació per CO (el pulsioxímetre normal no és fiable).
-- B) 5 compressions abdominals (puny entre melic i estèrnum, endins i amunt). Desaconsellada en embarassades i obesitat → toràciques.
-- C) 4 rescatadors (cap, espatlles, pelvis, cames). Recomanat en sospita de lesió vertebral.
-- D) Posició Lateral de Seguretat: inconscient amb respiració espontània i sense trauma. En embarassades, costat esquerre.
-
-*Solució:* **D)** — PLS: Posició Lateral de Seguretat: inconscient amb respiració espontània i sense trauma. En embarassades, costat esquerre. *(§4.7)*
-> **PAU** — ⬜ pendent · Feedback:
-
-**PV28-COMANDAMENT-UNIC · Maniobres i material**
-**Comandament únic**
-- A) Obertura de la via aèria en víctimes NO traumàtiques.
-- B) Sistema de corretges de fixació a la fusta espinal.
-- C) Una sola persona dirigeix la mobilització en bloc.
-- D) El que es vol prevenir controlant l'hemorràgia.
-
-*Solució:* **C)** — Comandament únic: Una sola persona dirigeix la mobilització en bloc. *(§4.13)*
-> **PAU** — ⬜ pendent · Feedback:
-
-**PV28-HOMOLATERAL-CONTRALATERAL · Postures i termes topogràfics**
-**Homolateral / contralateral**
-- A) D'esquena (esquena al terra).
-- B) Cap al cap / cap als peus.
-- C) Palmell avall / palmell amunt.
-- D) Al mateix costat / al costat contrari.
-
-*Solució:* **D)** — Homolateral / contralateral: Al mateix costat / al costat contrari. *(§2.1)*
-> **PAU** — ⬜ pendent · Feedback:
-
 **PV28-HEMATEMESI · ⚠️ Hemorràgies exterioritzades (tot això és Annex — molt preguntable)**
 **Hematèmesi**
 - A) Digestiu inferior (sang vermella).
@@ -62,66 +22,6 @@ generat_per: supabase/gen_vocabulari.py
 - D) Boca, esput (pulmonar).
 
 *Solució:* **B)** — Hematèmesi: Boca, vòmit (gàstric). *(Vocabulari)*
-> **PAU** — ⬜ pendent · Feedback:
-
-**PV28-RESPIRACIO-PARADOXAL · Valoració**
-**Respiració paradoxal**
-- A) Pupil·les contretes → intoxicació per opioides.
-- B) Pupil·les de mida diferent → lesió intracranial.
-- C) Vòmits projectats, signe de TCE.
-- D) L'abdomen es deprimeix en inspiració.
-
-*Solució:* **D)** — Respiració paradoxal: L'abdomen es deprimeix en inspiració. *(§3.1.3)*
-> **PAU** — ⬜ pendent · Feedback:
-
-**PV28-MANIOBRA-DE-HEIMLICH · Maniobres i material**
-**Maniobra de Heimlich**
-- A) Desfibril·lador Extern Automàtic; no aturar les compressions en col·locar els pegats.
-- B) 5 compressions abdominals (puny entre melic i estèrnum, endins i amunt). Desaconsellada en embarassades i obesitat → toràciques.
-- C) Aixeca la víctima sense voltejar-la; ideal en espais reduïts.
-- D) 3 rescatadors aixequen recte i simultani, dirigits pel del cap.
-
-*Solució:* **B)** — Maniobra de Heimlich: 5 compressions abdominals (puny entre melic i estèrnum, endins i amunt). Desaconsellada en embarassades i obesitat → toràciques. *(§4.3)*
-> **PAU** — ⬜ pendent · Feedback:
-
-**PV28-RIM · Terminologia general**
-**RIM**
-- A) Lesions de Risc Imminent de Mort; el que busca la valoració primària.
-- B) Grup Operatiu de Suport: munta triatge, ACV i punts d'assistència en grans emergències.
-- C) Unitat amb personal mèdic i d'infermeria, capaç de medicalitzar el lloc.
-- D) Dada subjectiva que refereix la víctima (dolor, mareig).
-
-*Solució:* **A)** — RIM: Lesions de Risc Imminent de Mort; el que busca la valoració primària. *(§3.1)*
-> **PAU** — ⬜ pendent · Feedback:
-
-**PV28-ABDUCCIO-ADDUCCIO · Postures i termes topogràfics**
-**Abducció / adducció**
-- A) Prop / lluny del tronc.
-- B) Separa de la línia mitjana / hi aproxima.
-- C) D'esquena (esquena al terra).
-- D) Palmell avall / palmell amunt.
-
-*Solució:* **B)** — Abducció / adducció: Separa de la línia mitjana / hi aproxima. *(§2.1)*
-> **PAU** — ⬜ pendent · Feedback:
-
-**PV28-TRENDELEMBURG · Postures i termes topogràfics**
-**Trendelemburg**
-- A) Supí amb el cap més avall que els peus; afavoreix la circulació (posició antixoc).
-- B) Separa de la línia mitjana / hi aproxima.
-- C) D'esquena (esquena al terra).
-- D) Cap al cap / cap als peus.
-
-*Solució:* **A)** — Trendelemburg: Supí amb el cap més avall que els peus; afavoreix la circulació (posició antixoc). *(§2.1)*
-> **PAU** — ⬜ pendent · Feedback:
-
-**PV28-MIDRIASI · Valoració**
-**Midriasi**
-- A) Pupil·les dilatades → TCE greu, hipòxia, drogues.
-- B) Pupil·les contretes → intoxicació per opioides.
-- C) Coloració blavosa (llavis, dits) per mala oxigenació.
-- D) Coloració facial: possible intoxicació per CO.
-
-*Solució:* **A)** — Midriasi: Pupil·les dilatades → TCE greu, hipòxia, drogues. *(§3.1.5)*
 > **PAU** — ⬜ pendent · Feedback:
 
 **PV28-GEM-GRUP-D-EMERGENCIES-MEDIQUES · Terminologia general**
@@ -138,30 +38,80 @@ generat_per: supabase/gen_vocabulari.py
 **Pronació / supinació**
 - A) Supí amb la part superior aixecada 30–90°; afavoreix la respiració.
 - B) Cap al cap / cap als peus.
-- C) Al mateix costat / al costat contrari.
+- C) Palmell avall / palmell amunt.
+- D) Al mateix costat / al costat contrari.
+
+*Solució:* **C)** — Pronació / supinació: Palmell avall / palmell amunt. *(§2.1)*
+> **PAU** — ⬜ pendent · Feedback:
+
+**PV28-MIDRIASI · Valoració**
+**Midriasi**
+- A) Pupil·les dilatades → TCE greu, hipòxia, drogues.
+- B) Pupil·les contretes → intoxicació per opioides.
+- C) Coloració blavosa (llavis, dits) per mala oxigenació.
+- D) Coloració facial: possible intoxicació per CO.
+
+*Solució:* **A)** — Midriasi: Pupil·les dilatades → TCE greu, hipòxia, drogues. *(§3.1.5)*
+> **PAU** — ⬜ pendent · Feedback:
+
+**PV28-HEMOPTISI · ⚠️ Hemorràgies exterioritzades (tot això és Annex — molt preguntable)**
+**Hemoptisi**
+- A) Boca, vòmit (gàstric).
+- B) Digestiu superior (femta negra).
+- C) Boca, esput (pulmonar).
+- D) Digestiu inferior (sang vermella).
+
+*Solució:* **C)** — Hemoptisi: Boca, esput (pulmonar). *(Vocabulari)*
+> **PAU** — ⬜ pendent · Feedback:
+
+**PV28-PROXIMAL-DISTAL · Postures i termes topogràfics**
+**Proximal / distal**
+- A) D'esquena (esquena al terra).
+- B) Palmell avall / palmell amunt.
+- C) Supí amb la part superior aixecada 30–90°; afavoreix la respiració.
+- D) Prop / lluny del tronc.
+
+*Solució:* **D)** — Proximal / distal: Prop / lluny del tronc. *(§2.1)*
+> **PAU** — ⬜ pendent · Feedback:
+
+**PV28-LLITERA-DE-CULLERA · Maniobres i material**
+**Llitera de cullera**
+- A) Aixeca la víctima sense voltejar-la; ideal en espais reduïts.
+- B) Davant sospita d'inestabilitat pelviana, com abans millor.
+- C) 3 rescatadors aixequen recte i simultani, dirigits pel del cap.
+- D) Girar lateralment mantenint l'alineació, dirigit pel del cap.
+
+*Solució:* **A)** — Llitera de cullera: Aixeca la víctima sense voltejar-la; ideal en espais reduïts. *(§4.13)*
+> **PAU** — ⬜ pendent · Feedback:
+
+**PV28-RIM · Terminologia general**
+**RIM**
+- A) Grup Operatiu de Suport: munta triatge, ACV i punts d'assistència en grans emergències.
+- B) Unitat amb personal mèdic i d'infermeria, capaç de medicalitzar el lloc.
+- C) Dada subjectiva que refereix la víctima (dolor, mareig).
+- D) Lesions de Risc Imminent de Mort; el que busca la valoració primària.
+
+*Solució:* **D)** — RIM: Lesions de Risc Imminent de Mort; el que busca la valoració primària. *(§3.1)*
+> **PAU** — ⬜ pendent · Feedback:
+
+**PV28-ABDUCCIO-ADDUCCIO · Postures i termes topogràfics**
+**Abducció / adducció**
+- A) Prop / lluny del tronc.
+- B) Separa de la línia mitjana / hi aproxima.
+- C) D'esquena (esquena al terra).
 - D) Palmell avall / palmell amunt.
 
-*Solució:* **D)** — Pronació / supinació: Palmell avall / palmell amunt. *(§2.1)*
+*Solució:* **B)** — Abducció / adducció: Separa de la línia mitjana / hi aproxima. *(§2.1)*
 > **PAU** — ⬜ pendent · Feedback:
 
-**PV28-PRIMERA-IMPRESSIO · Valoració**
-**Primera impressió**
-- A) Anamnesi: Succés · Patologies prèvies · Ultima ingesta · Medicació · Al·lèrgies.
-- B) Alteració de la funció o estructura cerebral per força externa.
-- C) Observació global sense contacte (mecanisme, postura, coloració, respiració).
+**PV28-ULL-DE-MAPATXE · Valoració**
+**Ull de mapatxe**
+- A) Coloració facial: possible intoxicació per CO.
+- B) Alerta · resposta Verbal · resposta al Dolor · No respon.
+- C) Pupil·les de mida diferent → lesió intracranial.
 - D) Hematoma periorbitari → fractura de base de crani.
 
-*Solució:* **C)** — Primera impressió: Observació global sense contacte (mecanisme, postura, coloració, respiració). *(§3)*
-> **PAU** — ⬜ pendent · Feedback:
-
-**PV28-SINDROME · Terminologia general**
-**Síndrome**
-- A) Dada observable i mesurable (pal·lidesa, febre).
-- B) No hi ha risc vital imminent; si no s'atén en 24–48 h pot complicar-se.
-- C) Dada subjectiva que refereix la víctima (dolor, mareig).
-- D) Conjunt de signes i símptomes.
-
-*Solució:* **D)** — Síndrome: Conjunt de signes i símptomes. *(§2.1)*
+*Solució:* **D)** — Ull de mapatxe: Hematoma periorbitari → fractura de base de crani. *(§3.3)*
 > **PAU** — ⬜ pendent · Feedback:
 
 **PV28-MELENES · ⚠️ Hemorràgies exterioritzades (tot això és Annex — molt preguntable)**
@@ -174,44 +124,84 @@ generat_per: supabase/gen_vocabulari.py
 *Solució:* **D)** — Melenes: Digestiu superior (femta negra). *(Vocabulari)*
 > **PAU** — ⬜ pendent · Feedback:
 
-**PV28-TRACCIO-MANDIBULAR · Maniobres i material**
-**Tracció mandibular**
-- A) Cànula orofaríngia, en víctima inconscient.
-- B) Obstrucció de la Via Aèria per Cos Estrany.
+**PV28-MANIOBRA-DE-HEIMLICH · Maniobres i material**
+**Maniobra de Heimlich**
+- A) Desfibril·lador Extern Automàtic; no aturar les compressions en col·locar els pegats.
+- B) 5 compressions abdominals (puny entre melic i estèrnum, endins i amunt). Desaconsellada en embarassades i obesitat → toràciques.
+- C) Aixeca la víctima sense voltejar-la; ideal en espais reduïts.
+- D) 3 rescatadors aixequen recte i simultani, dirigits pel del cap.
+
+*Solució:* **B)** — Maniobra de Heimlich: 5 compressions abdominals (puny entre melic i estèrnum, endins i amunt). Desaconsellada en embarassades i obesitat → toràciques. *(§4.3)*
+> **PAU** — ⬜ pendent · Feedback:
+
+**PV28-SVA-SUPORT-VITAL-AVANCAT · Terminologia general**
+**SVA (Suport Vital Avançat)**
+- A) Dada subjectiva que refereix la víctima (dolor, mareig).
+- B) Risc real per a la vida; actuació immediata.
+- C) Conjunt de signes i símptomes.
+- D) Amb equipament, fàrmacs i personal sanitari.
+
+*Solució:* **D)** — SVA (Suport Vital Avançat): Amb equipament, fàrmacs i personal sanitari. *(§2.1)*
+> **PAU** — ⬜ pendent · Feedback:
+
+**PV28-VOLTEIG-EN-BLOC · Maniobres i material**
+**Volteig en bloc**
+- A) Davant sospita d'inestabilitat pelviana, com abans millor.
+- B) Girar lateralment mantenint l'alineació, dirigit pel del cap.
 - C) Obertura de la via aèria en víctimes NO traumàtiques.
 - D) Obertura de la via aèria en víctimes traumàtiques.
 
-*Solució:* **D)** — Tracció mandibular: Obertura de la via aèria en víctimes traumàtiques. *(§4.2)*
+*Solució:* **B)** — Volteig en bloc: Girar lateralment mantenint l'alineació, dirigit pel del cap. *(§4.13)*
 > **PAU** — ⬜ pendent · Feedback:
 
-**PV28-PONT · Maniobres i material**
-**Pont**
-- A) 3 rescatadors aixequen recte i simultani, dirigits pel del cap.
-- B) Obertura de la via aèria en víctimes NO traumàtiques.
-- C) Girar lateralment mantenint l'alineació, dirigit pel del cap.
-- D) Aixeca la víctima sense voltejar-la; ideal en espais reduïts.
+**PV28-URGENCIA · Terminologia general**
+**Urgència**
+- A) No hi ha risc vital imminent; si no s'atén en 24–48 h pot complicar-se.
+- B) Lesions de Risc Imminent de Mort; el que busca la valoració primària.
+- C) Unitat amb personal mèdic i d'infermeria, capaç de medicalitzar el lloc.
+- D) Dada observable i mesurable (pal·lidesa, febre).
 
-*Solució:* **A)** — Pont: 3 rescatadors aixequen recte i simultani, dirigits pel del cap. *(§4.13)*
+*Solució:* **A)** — Urgència: No hi ha risc vital imminent; si no s'atén en 24–48 h pot complicar-se. *(§2.1)*
+> **PAU** — ⬜ pendent · Feedback:
+
+**PV28-TRENDELEMBURG · Postures i termes topogràfics**
+**Trendelemburg**
+- A) Separa de la línia mitjana / hi aproxima.
+- B) D'esquena (esquena al terra).
+- C) Supí amb el cap més avall que els peus; afavoreix la circulació (posició antixoc).
+- D) Cap al cap / cap als peus.
+
+*Solució:* **C)** — Trendelemburg: Supí amb el cap més avall que els peus; afavoreix la circulació (posició antixoc). *(§2.1)*
+> **PAU** — ⬜ pendent · Feedback:
+
+**PV28-PLS · Maniobres i material**
+**PLS**
+- A) Cal en sospita d'intoxicació per CO (el pulsioxímetre normal no és fiable).
+- B) 5 compressions abdominals (puny entre melic i estèrnum, endins i amunt). Desaconsellada en embarassades i obesitat → toràciques.
+- C) 4 rescatadors (cap, espatlles, pelvis, cames). Recomanat en sospita de lesió vertebral.
+- D) Posició Lateral de Seguretat: inconscient amb respiració espontània i sense trauma. En embarassades, costat esquerre.
+
+*Solució:* **D)** — PLS: Posició Lateral de Seguretat: inconscient amb respiració espontània i sense trauma. En embarassades, costat esquerre. *(§4.7)*
 > **PAU** — ⬜ pendent · Feedback:
 
 **PV28-PULSICOOXIMETRE · Maniobres i material**
 **Pulsicooxímetre**
-- A) 3 rescatadors aixequen recte i simultani, dirigits pel del cap.
-- B) Cal en sospita d'intoxicació per CO (el pulsioxímetre normal no és fiable).
+- A) Cal en sospita d'intoxicació per CO (el pulsioxímetre normal no és fiable).
+- B) 3 rescatadors aixequen recte i simultani, dirigits pel del cap.
 - C) Desfibril·lador Extern Automàtic; no aturar les compressions en col·locar els pegats.
 - D) Aixeca la víctima sense voltejar-la; ideal en espais reduïts.
 
-*Solució:* **B)** — Pulsicooxímetre: Cal en sospita d'intoxicació per CO (el pulsioxímetre normal no és fiable). *(§4.8)*
+*Solució:* **A)** — Pulsicooxímetre: Cal en sospita d'intoxicació per CO (el pulsioxímetre normal no és fiable). *(§4.8)*
 > **PAU** — ⬜ pendent · Feedback:
 
-**PV28-LLITERA-DE-CULLERA · Maniobres i material**
-**Llitera de cullera**
-- A) Aixeca la víctima sense voltejar-la; ideal en espais reduïts.
-- B) Davant sospita d'inestabilitat pelviana, com abans millor.
-- C) 3 rescatadors aixequen recte i simultani, dirigits pel del cap.
-- D) Girar lateralment mantenint l'alineació, dirigit pel del cap.
+**PV28-HOMOLATERAL-CONTRALATERAL · Postures i termes topogràfics**
+**Homolateral / contralateral**
+- A) D'esquena (esquena al terra).
+- B) Cap al cap / cap als peus.
+- C) Palmell avall / palmell amunt.
+- D) Al mateix costat / al costat contrari.
 
-*Solució:* **A)** — Llitera de cullera: Aixeca la víctima sense voltejar-la; ideal en espais reduïts. *(§4.13)*
+*Solució:* **D)** — Homolateral / contralateral: Al mateix costat / al costat contrari. *(§2.1)*
 > **PAU** — ⬜ pendent · Feedback:
 
 **PV28-GROS-INDIA · Terminologia general**
@@ -254,24 +244,24 @@ generat_per: supabase/gen_vocabulari.py
 *Solució:* **C)** — Maniobra front-mentó: Obertura de la via aèria en víctimes NO traumàtiques. *(§4.2)*
 > **PAU** — ⬜ pendent · Feedback:
 
-**PV28-URGENCIA · Terminologia general**
-**Urgència**
-- A) Lesions de Risc Imminent de Mort; el que busca la valoració primària.
-- B) Unitat amb personal mèdic i d'infermeria, capaç de medicalitzar el lloc.
-- C) No hi ha risc vital imminent; si no s'atén en 24–48 h pot complicar-se.
-- D) Dada observable i mesurable (pal·lidesa, febre).
+**PV28-RECTORRAGIA · ⚠️ Hemorràgies exterioritzades (tot això és Annex — molt preguntable)**
+**Rectorràgia**
+- A) Boca, vòmit (gàstric).
+- B) Digestiu inferior (sang vermella).
+- C) Digestiu superior (femta negra).
+- D) Boca, esput (pulmonar).
 
-*Solució:* **C)** — Urgència: No hi ha risc vital imminent; si no s'atén en 24–48 h pot complicar-se. *(§2.1)*
+*Solució:* **B)** — Rectorràgia: Digestiu inferior (sang vermella). *(Vocabulari)*
 > **PAU** — ⬜ pendent · Feedback:
 
-**PV28-SVA-SUPORT-VITAL-AVANCAT · Terminologia general**
-**SVA (Suport Vital Avançat)**
-- A) Dada subjectiva que refereix la víctima (dolor, mareig).
-- B) Amb equipament, fàrmacs i personal sanitari.
-- C) Risc real per a la vida; actuació immediata.
-- D) Conjunt de signes i símptomes.
+**PV28-PONT · Maniobres i material**
+**Pont**
+- A) 3 rescatadors aixequen recte i simultani, dirigits pel del cap.
+- B) Obertura de la via aèria en víctimes NO traumàtiques.
+- C) Girar lateralment mantenint l'alineació, dirigit pel del cap.
+- D) Aixeca la víctima sense voltejar-la; ideal en espais reduïts.
 
-*Solució:* **B)** — SVA (Suport Vital Avançat): Amb equipament, fàrmacs i personal sanitari. *(§2.1)*
+*Solució:* **A)** — Pont: 3 rescatadors aixequen recte i simultani, dirigits pel del cap. *(§4.13)*
 > **PAU** — ⬜ pendent · Feedback:
 
 **PV28-ARNES-ARANYA · Maniobres i material**
@@ -297,21 +287,21 @@ generat_per: supabase/gen_vocabulari.py
 **PV28-XOC-HIPOVOLEMIC · Maniobres i material**
 **Xoc hipovolèmic**
 - A) Sistema de corretges de fixació a la fusta espinal.
-- B) El que es vol prevenir controlant l'hemorràgia.
-- C) Una sola persona dirigeix la mobilització en bloc.
-- D) Obertura de la via aèria en víctimes traumàtiques.
+- B) Una sola persona dirigeix la mobilització en bloc.
+- C) Obertura de la via aèria en víctimes traumàtiques.
+- D) El que es vol prevenir controlant l'hemorràgia.
 
-*Solució:* **B)** — Xoc hipovolèmic: El que es vol prevenir controlant l'hemorràgia. *(§4.1)*
+*Solució:* **D)** — Xoc hipovolèmic: El que es vol prevenir controlant l'hemorràgia. *(§4.1)*
 > **PAU** — ⬜ pendent · Feedback:
 
 **PV28-SIGNE · Terminologia general**
 **Signe**
-- A) Lesions de Risc Imminent de Mort; el que busca la valoració primària.
-- B) Dada observable i mesurable (pal·lidesa, febre).
+- A) Dada observable i mesurable (pal·lidesa, febre).
+- B) Lesions de Risc Imminent de Mort; el que busca la valoració primària.
 - C) Conjunt de signes i símptomes.
 - D) Risc real per a la vida; actuació immediata.
 
-*Solució:* **B)** — Signe: Dada observable i mesurable (pal·lidesa, febre). *(§2.1)*
+*Solució:* **A)** — Signe: Dada observable i mesurable (pal·lidesa, febre). *(§2.1)*
 > **PAU** — ⬜ pendent · Feedback:
 
 **PV28-ABDOMEN-EN-TAULA · Valoració**
@@ -324,14 +314,14 @@ generat_per: supabase/gen_vocabulari.py
 *Solució:* **A)** — Abdomen "en taula": Rígid a la palpació → hemorràgia abdominal. *(§3.1.4)*
 > **PAU** — ⬜ pendent · Feedback:
 
-**PV28-PROXIMAL-DISTAL · Postures i termes topogràfics**
-**Proximal / distal**
-- A) Prop / lluny del tronc.
-- B) D'esquena (esquena al terra).
-- C) Palmell avall / palmell amunt.
-- D) Supí amb la part superior aixecada 30–90°; afavoreix la respiració.
+**PV28-COMANDAMENT-UNIC · Maniobres i material**
+**Comandament únic**
+- A) Obertura de la via aèria en víctimes NO traumàtiques.
+- B) Sistema de corretges de fixació a la fusta espinal.
+- C) Una sola persona dirigeix la mobilització en bloc.
+- D) El que es vol prevenir controlant l'hemorràgia.
 
-*Solució:* **A)** — Proximal / distal: Prop / lluny del tronc. *(§2.1)*
+*Solució:* **C)** — Comandament únic: Una sola persona dirigeix la mobilització en bloc. *(§4.13)*
 > **PAU** — ⬜ pendent · Feedback:
 
 **PV28-ENVERMELLIMENT-CIRERA · Valoració**
@@ -344,14 +334,14 @@ generat_per: supabase/gen_vocabulari.py
 *Solució:* **A)** — Envermelliment cirera: Coloració facial: possible intoxicació per CO. *(§3.1.3)*
 > **PAU** — ⬜ pendent · Feedback:
 
-**PV28-TCE · Valoració**
-**TCE**
-- A) Hematoma periorbitari → fractura de base de crani.
-- B) Pupil·les dilatades → TCE greu, hipòxia, drogues.
-- C) Alteració de la funció o estructura cerebral per força externa.
-- D) Pupil·les de mida diferent → lesió intracranial.
+**PV28-TRACCIO-MANDIBULAR · Maniobres i material**
+**Tracció mandibular**
+- A) Cànula orofaríngia, en víctima inconscient.
+- B) Obertura de la via aèria en víctimes traumàtiques.
+- C) Obstrucció de la Via Aèria per Cos Estrany.
+- D) Obertura de la via aèria en víctimes NO traumàtiques.
 
-*Solució:* **C)** — TCE: Alteració de la funció o estructura cerebral per força externa. *(§3.3)*
+*Solució:* **B)** — Tracció mandibular: Obertura de la via aèria en víctimes traumàtiques. *(§4.2)*
 > **PAU** — ⬜ pendent · Feedback:
 
 **PV28-DECUBIT-SUPI · Postures i termes topogràfics**
@@ -384,14 +374,14 @@ generat_per: supabase/gen_vocabulari.py
 *Solució:* **B)** — DEA: Desfibril·lador Extern Automàtic; no aturar les compressions en col·locar els pegats. *(§4.6)*
 > **PAU** — ⬜ pendent · Feedback:
 
-**PV28-ULL-DE-MAPATXE · Valoració**
-**Ull de mapatxe**
-- A) Coloració facial: possible intoxicació per CO.
-- B) Hematoma periorbitari → fractura de base de crani.
-- C) Alerta · resposta Verbal · resposta al Dolor · No respon.
-- D) Pupil·les de mida diferent → lesió intracranial.
+**PV28-SIMPTOMA · Terminologia general**
+**Símptoma**
+- A) Dada observable i mesurable (pal·lidesa, febre).
+- B) Dada subjectiva que refereix la víctima (dolor, mareig).
+- C) Risc real per a la vida; actuació immediata.
+- D) Amb equipament, fàrmacs i personal sanitari.
 
-*Solució:* **B)** — Ull de mapatxe: Hematoma periorbitari → fractura de base de crani. *(§3.3)*
+*Solució:* **B)** — Símptoma: Dada subjectiva que refereix la víctima (dolor, mareig). *(§2.1)*
 > **PAU** — ⬜ pendent · Feedback:
 
 **PV28-FOWLER · Postures i termes topogràfics**
@@ -424,24 +414,24 @@ generat_per: supabase/gen_vocabulari.py
 *Solució:* **B)** — Pont millorat: 4 rescatadors (cap, espatlles, pelvis, cames). Recomanat en sospita de lesió vertebral. *(§4.13)*
 > **PAU** — ⬜ pendent · Feedback:
 
-**PV28-SPUMA · Valoració**
-**SPUMA**
-- A) Anamnesi: Succés · Patologies prèvies · Ultima ingesta · Medicació · Al·lèrgies.
-- B) Alteració de la funció o estructura cerebral per força externa.
-- C) Alerta · resposta Verbal · resposta al Dolor · No respon.
-- D) Hematoma periorbitari → fractura de base de crani.
+**PV28-TCE · Valoració**
+**TCE**
+- A) Alteració de la funció o estructura cerebral per força externa.
+- B) Hematoma periorbitari → fractura de base de crani.
+- C) Pupil·les dilatades → TCE greu, hipòxia, drogues.
+- D) Pupil·les de mida diferent → lesió intracranial.
 
-*Solució:* **A)** — SPUMA: Anamnesi: Succés · Patologies prèvies · Ultima ingesta · Medicació · Al·lèrgies. *(§3.2)*
+*Solució:* **A)** — TCE: Alteració de la funció o estructura cerebral per força externa. *(§3.3)*
 > **PAU** — ⬜ pendent · Feedback:
 
 **PV28-XABCDE · Valoració**
 **XABCDE**
-- A) eXsanguinació · Airway · Breathing · Circulation · Disability · Exposure. L'hemorràgia massiva va primera.
-- B) Anamnesi: Succés · Patologies prèvies · Ultima ingesta · Medicació · Al·lèrgies.
-- C) Hematoma periorbitari → fractura de base de crani.
+- A) Anamnesi: Succés · Patologies prèvies · Ultima ingesta · Medicació · Al·lèrgies.
+- B) Hematoma periorbitari → fractura de base de crani.
+- C) eXsanguinació · Airway · Breathing · Circulation · Disability · Exposure. L'hemorràgia massiva va primera.
 - D) Alteració de la funció o estructura cerebral per força externa.
 
-*Solució:* **A)** — XABCDE: eXsanguinació · Airway · Breathing · Circulation · Disability · Exposure. L'hemorràgia massiva va primera. *(§3.1)*
+*Solució:* **C)** — XABCDE: eXsanguinació · Airway · Breathing · Circulation · Disability · Exposure. L'hemorràgia massiva va primera. *(§3.1)*
 > **PAU** — ⬜ pendent · Feedback:
 
 **PV28-FUSTA-ESPINAL · Maniobres i material**
@@ -464,24 +454,24 @@ generat_per: supabase/gen_vocabulari.py
 *Solució:* **D)** — Emergència: Risc real per a la vida; actuació immediata. *(§2.1)*
 > **PAU** — ⬜ pendent · Feedback:
 
-**PV28-SIMPTOMA · Terminologia general**
-**Símptoma**
-- A) Dada observable i mesurable (pal·lidesa, febre).
-- B) Risc real per a la vida; actuació immediata.
-- C) Dada subjectiva que refereix la víctima (dolor, mareig).
-- D) Amb equipament, fàrmacs i personal sanitari.
+**PV28-SPUMA · Valoració**
+**SPUMA**
+- A) Alteració de la funció o estructura cerebral per força externa.
+- B) Alerta · resposta Verbal · resposta al Dolor · No respon.
+- C) Anamnesi: Succés · Patologies prèvies · Ultima ingesta · Medicació · Al·lèrgies.
+- D) Hematoma periorbitari → fractura de base de crani.
 
-*Solució:* **C)** — Símptoma: Dada subjectiva que refereix la víctima (dolor, mareig). *(§2.1)*
+*Solució:* **C)** — SPUMA: Anamnesi: Succés · Patologies prèvies · Ultima ingesta · Medicació · Al·lèrgies. *(§3.2)*
 > **PAU** — ⬜ pendent · Feedback:
 
-**PV28-RECTORRAGIA · ⚠️ Hemorràgies exterioritzades (tot això és Annex — molt preguntable)**
-**Rectorràgia**
-- A) Boca, vòmit (gàstric).
-- B) Digestiu superior (femta negra).
-- C) Digestiu inferior (sang vermella).
-- D) Boca, esput (pulmonar).
+**PV28-RESPIRACIO-PARADOXAL · Valoració**
+**Respiració paradoxal**
+- A) Pupil·les contretes → intoxicació per opioides.
+- B) Pupil·les de mida diferent → lesió intracranial.
+- C) L'abdomen es deprimeix en inspiració.
+- D) Vòmits projectats, signe de TCE.
 
-*Solució:* **C)** — Rectorràgia: Digestiu inferior (sang vermella). *(Vocabulari)*
+*Solució:* **C)** — Respiració paradoxal: L'abdomen es deprimeix en inspiració. *(§3.1.3)*
 > **PAU** — ⬜ pendent · Feedback:
 
 **PV28-DAMA-D-ELX · Maniobres i material**
@@ -492,16 +482,6 @@ generat_per: supabase/gen_vocabulari.py
 - D) Una sola persona dirigeix la mobilització en bloc.
 
 *Solució:* **A)** — Dama d'Elx: Immobilitzador del cap. *(§4.13)*
-> **PAU** — ⬜ pendent · Feedback:
-
-**PV28-VOLTEIG-EN-BLOC · Maniobres i material**
-**Volteig en bloc**
-- A) Davant sospita d'inestabilitat pelviana, com abans millor.
-- B) Obertura de la via aèria en víctimes NO traumàtiques.
-- C) Obertura de la via aèria en víctimes traumàtiques.
-- D) Girar lateralment mantenint l'alineació, dirigit pel del cap.
-
-*Solució:* **D)** — Volteig en bloc: Girar lateralment mantenint l'alineació, dirigit pel del cap. *(§4.13)*
 > **PAU** — ⬜ pendent · Feedback:
 
 **PV28-CRANIAL-CAUDAL · Postures i termes topogràfics**

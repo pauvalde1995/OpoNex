@@ -1,0 +1,175 @@
+# Vocabulari tret per Pau (01/12/2026): no cal preguntar-ho. Un codi per línia.
+# Ho llegeix supabase/gen_vocabulari.py. Treure una línia = la paraula torna.
+PV01-TITOL-PRELIMINAR  # Títol preliminar
+PV01-STC-31-2010  # STC 31/2010
+PV01-DESCONCENTRACIO  # Desconcentració
+PV01-DESCENTRALITZACIO  # Descentralització
+PV01-MERIT-I-CAPACITAT  # Mèrit i capacitat
+PV03-CONDICIO-DE-TREBALL  # Condició de treball
+PV03-FITXA-TECNICA  # Fitxa tècnica
+PV03-VIGILANCIA-DE-LA-SALUT  # Vigilància de la salut
+PV03-DANYS-DERIVATS-DEL-TREBALL  # Danys derivats del treball
+PV03-PLANIFICACIO-DE-L-ACTIVITAT-PREV  # Planificació de l'activitat preventiva
+PV03-PARALITZACIO-DE-L-ACTIVITAT  # Paralització de l'activitat
+PV03-COORDINACIO-D-ACTIVITATS-EMPRESA  # Coordinació d'activitats empresarials
+PV05-CAPACITACIO-LINGUISTICA  # Capacitació lingüística
+PV05-CONTRACTE-D-ADHESIO  # Contracte d'adhesió
+PV05-AUTORITAT-LINGUISTICA  # Autoritat lingüística
+PV05-ACREDITACIO-DEL-CATALA  # Acreditació del català
+PV05-UNITAT-DE-LA-LLENGUA  # Unitat de la llengua
+PV05-NORMALITZACIO-LINGUISTICA  # Normalització lingüística
+PV05-LLENGUES-OFICIALS  # Llengües oficials
+PV05-LLENGUA-PREFERENTMENT-EMPRADA  # Llengua preferentment emprada
+PV05-FEDATARI-PUBLIC  # Fedatari públic
+PV06-PLA-DE-PROTECCIO-CIVIL-DE-CATALU  # Pla de protecció civil de Catalunya
+PV06-PLA-D-AUTOPROTECCIO  # Pla d'autoprotecció
+PV06-AGENT-DE-L-AUTORITAT  # Agent de l'autoritat
+PV06-BOMBERS-VOLUNTARIS  # Bombers voluntaris
+PV07-PARC  # Parc
+PV07-COMUNICAT-D-ACTUACIO  # Comunicat d'actuació
+PV08-FUM  # Fum
+PV08-COMBUSTIO  # Combustió
+PV08-FOC  # Foc
+PV08-FLAMA  # Flama
+PV08-COMBUSTIBLE  # Combustible
+PV09-SISTEMA-AILLAT  # Sistema aïllat
+PV09-FORCA  # Força
+PV09-FORCA-RESULTANT  # Força resultant
+PV09-SENTIT  # Sentit
+PV09-PUNT-D-APLICACIO  # Punt d'aplicació
+PV09-DINAMICA  # Dinàmica
+PV09-MODUL  # Mòdul
+PV09-ENERGIA  # Energia
+PV09-MAGNITUD  # Magnitud
+PV09-DIRECCIO  # Direcció
+PV10-FORMULA-QUIMICA  # Fórmula química
+PV10-REACTIUS-PRODUCTES  # Reactius → Productes
+PV11-ELECTROCUCIO  # Electrocució
+PV11-ELEMENTS-D-UN-CIRCUIT  # Elements d'un circuit
+PV12-REIXETES-DE-VENTILACIO  # Reixetes de ventilació
+PV12-PINCA-AMPERIMETRICA  # Pinça amperimètrica
+PV13-FLUID  # Fluid
+PV13-HIDRAULICA  # Hidràulica
+PV13-LLANCA  # Llança
+PV13-ASPIRACIO  # Aspiració
+PV14-PLAQUES-SOLARS  # Plaques solars
+PV14-CURSOS-D-AIGUA  # Cursos d'aigua
+PV14-CARTOGRAFIA  # Cartografia
+PV14-ORIENTAR-EL-MAPA  # Orientar el mapa
+PV14-PRECAUCIONS-DE-LA-BRUIXOLA  # Precaucions de la brúixola
+PV14-MERIDIANS  # Meridians
+PV14-CONSCIENCIA-SITUACIONAL-COMUNA  # Consciència situacional comuna
+PV16-CONTACTE-VISUAL-AMB-GOSSOS  # Contacte visual amb gossos
+PV16-ABSORBENTS  # Absorbents
+PV16-DESCONNEXIO-D-ALARMA  # Desconnexió d'alarma
+PV16-ESTAMPIDA  # Estampida
+PV16-PANTALONS-ANTITALL  # Pantalons antitall
+PV16-PRINCIPI-BASIC  # Principi bàsic
+PV16-LLADRUC-AGUT-I-REPETITIU  # Lladruc agut i repetitiu
+PV16-OLI-DE-CADENA  # Oli de cadena
+PV16-MORRIO  # Morrió
+PV16-LLADRUC-GREU-I-MANTINGUT  # Lladruc greu i mantingut
+PV16-LLADRUC-FEBLE-I-ESPAIAT  # Lladruc feble i espaiat
+PV17-TRUCADA-D-EMERGENCIA  # Trucada d'emergència
+PV17-CARACTERISTIQUES-DE-RESCAT  # Característiques de Rescat
+PV17-TRUCADA-INDIVIDUAL  # Trucada individual
+PV17-PARTICULARITATS-DE-LA-RADIO  # Particularitats de la ràdio
+PV17-SILENCI-DE-RADIO  # Silenci de ràdio
+PV17-BONA-COMUNICACIO-OPERATIVA  # Bona comunicació operativa
+PV17-DIGITS-SEPARATS  # Dígits separats
+PV17-COMPROVACIO-D-EMISSORA  # Comprovació d'emissora
+PV17-AFIRMATIU-NEGATIU  # Afirmatiu / negatiu
+PV17-ELEMENTS-DE-LA-COMUNICACIO  # Elements de la comunicació
+PV17-PRINCIPIS-BASICS  # Principis bàsics
+PV18-AUTOBOMBA  # Autobomba
+PV18-REVISIO-DIARIA  # Revisió diària
+PV18-HELIBASE  # Helibase
+PV18-PLA-DE-MANTENIMENT-PERIODIC  # Pla de manteniment periòdic
+PV19-CONDUCCIO-D-EMERGENCIA  # Conducció d'emergència
+PV19-FUM-DE-COLOR-ANOMAL  # Fum de color anòmal
+PV19-COMBOI  # Comboi
+PV20-EPI  # EPI
+PV20-PICTOGRAMA  # Pictograma
+PV20-CRITERI-D-US  # Criteri d'ús
+PV20-GUANT-PESANT  # Guant pesant
+PV20-BOTES-D-INTERVENCIO  # Botes d'intervenció
+PV20-CORRESPONSABILITAT  # Corresponsabilitat
+PV20-COMPOSITE  # Composite
+PV21-RISC-COM-A-CONSTRUCCIO-SOCIAL  # Risc com a construcció social
+PV21-VOLUNTARIAT-DE-PC  # Voluntariat de PC
+PV21-REDUCCIO-DEL-RISC  # Reducció del risc
+PV21-RESILIENCIA  # Resiliència
+PV21-ORIGEN-DE-LA-PC  # Origen de la PC
+PV21-PLANS-ESPECIALS  # Plans especials
+PV21-PROTECCIO-CIVIL  # Protecció civil
+PV22-INTEROPERABILITAT  # Interoperabilitat
+PV22-GRUP  # Grup
+PV22-PER-QUE-GESTIONAR-ELS-INCIDENTS  # Per què gestionar els incidents senzills amb SISCOM
+PV22-EQUIP  # Equip
+PV22-TASCA  # Tasca
+PV22-TERMINOLOGIA-COMUNA  # Terminologia comuna
+PV22-ZONA  # Zona
+PV22-MANIOBRA  # Maniobra
+PV22-SECTOR  # Sector
+PV23-CAMPANA-DE-CUINA  # Campana de cuina
+PV23-ESPAI-DE-MANIOBRA  # Espai de maniobra
+PV23-SEGURETAT-EN-CAS-D-INCENDI  # Seguretat en cas d'incendi
+PV23-VENTILACIO-NATURAL  # Ventilació natural
+PV24-INCENDI-ESTRUCTURAL  # Incendi estructural
+PV24-TREBALL-EN-BINOMI  # Treball en binomi
+PV24-VENTILACIO-NATURAL  # Ventilació natural
+PV24-PUNTS-HABITUALS-DE-REFUGI  # Punts habituals de refugi
+PV24-RASTREIG-TOTAL  # Rastreig total
+PV25-FLANCS  # Flancs
+PV25-ZONA-DE-SEGURETAT  # Zona de seguretat
+PV25-CAP  # Cap
+PV25-CUA  # Cua
+PV25-PERIMETRE  # Perímetre
+PV26-CONTENIDORS-SOTERRATS  # Contenidors soterrats
+PV26-REMOCIO-DEL-MATERIAL  # Remoció del material
+PV26-ORGANICA  # Orgànica
+PV26-DETECTOR-DE-GASOS  # Detector de gasos
+PV26-ABOCAR-EL-CONTINGUT-A-LA-VIA  # Abocar el contingut a la via
+PV26-ENVASOS  # Envasos
+PV26-INCENDI-DE-VEHICLE  # Incendi de vehicle
+PV26-REBUIG  # Rebuig
+PV26-VIDRE  # Vidre
+PV26-RISCOS-OCULTS  # Riscos ocults
+PV27-TRANSVASAMENT  # Transvasament
+PV27-RECIPIENT-DE-FORTUNA  # Recipient de fortuna
+PV27-RISC-QUIMIC  # Risc químic
+PV28-PRIMERA-IMPRESSIO  # Primera impressió
+PV28-SINDROME  # Síndrome
+PV29-ETIQUETATGE  # Etiquetatge
+PV29-ILLICIT-PENAL  # Il·lícit penal
+PV29-OBJECTIU-DE-LA-INTERVENCIO  # Objectiu de la intervenció
+PV29-DESGAST-EMOCIONAL  # Desgast emocional
+PV29-CARACTERISTIQUES-D-UN-IMV  # Característiques d'un IMV
+PV30-DESALLOTJAMENT-PREVENTIU  # Desallotjament preventiu
+PV30-GUAITA  # Guaita
+PV30-CAMERA  # Càmera
+PV30-RECERCA-FISICA  # Recerca física
+PV31-DRONS  # Drons
+PV31-GESTIO-DE-CORDES  # Gestió de cordes
+PV31-SALVAMENT-EN-MEDI-NATURAL-TERRES  # Salvament en medi natural terrestre
+PV31-HIPOTESI-DE-TREBALL  # Hipòtesi de treball
+PV31-RISC-OBJECTIU  # Risc objectiu
+PV31-CENTRE-DE-COMANDAMENT  # Centre de Comandament
+PV32-POLICARBONAT  # Policarbonat
+PV32-SOBREACCIDENT  # Sobreaccident
+PV32-ESTABILITZACIO  # Estabilització
+PV32-PORTA-POSTERIOR  # Porta posterior
+PV32-PRIMERA-ACTUACIO  # Primera actuació
+PV32-EPI-PER-TRENCAR-VIDRES  # EPI per trencar vidres
+PV32-BIOMECANICA  # Biomecànica
+PV32-DESCONNECTOR-DE-BATERIA  # Desconnector de bateria
+PV33-CONTRAPES  # Contrapès
+PV33-CLAUS-DE-DESBLOQUEIG  # Claus de desbloqueig
+PV33-RESCAT-URBA  # Rescat urbà
+PV33-AUTOPROTECCIO-INNEGOCIABLE  # Autoprotecció innegociable
+PV34-ZONA-HUMIDA  # Zona humida
+PV34-VISIO-PERMANENT  # Visió permanent
+PV34-RETIRADA-DE-VEHICLES  # Retirada de vehicles
+PV34-TORRENTS-I-RIERES  # Torrents i rieres
+PV34-INUNDACIO-URBANA  # Inundació urbana
+PV34-SATURACIO-DEL-SOL  # Saturació del sòl

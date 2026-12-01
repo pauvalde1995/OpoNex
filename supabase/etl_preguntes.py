@@ -257,14 +257,14 @@ def retire_missing(url: str, key: str, codis_vault: set, dry: bool) -> None:
         bloquearía el DELETE — y está puesta a propósito.
       · Aunque no las tuviera, borrarla tiraría el feedback que justificaba
         retirarla, que es justo lo que queremos conservar.
-    Solo toca las de origen 'ia': las oficiales no salen de estos .md y no le
+    Solo toca las de origen 'ia' y 'glossari' (vocabulari): las oficiales no salen de estos .md y no le
     corresponde a este script opinar sobre ellas.
     """
     h = {'apikey': key, 'Authorization': f'Bearer {key}'}
     vivas, page = [], 1000
     for start in range(0, 100000, page):
         req = urllib.request.Request(
-            f"{url}/rest/v1/questions?select=codi&origen=eq.ia&status=neq.rejected",
+            f"{url}/rest/v1/questions?select=codi&origen=in.(ia,glossari)&status=neq.rejected",
             headers={**h, 'Range-Unit': 'items', 'Range': f'{start}-{start + page - 1}'})
         got = json.loads(urllib.request.urlopen(req).read().decode())
         vivas += [r['codi'] for r in got]

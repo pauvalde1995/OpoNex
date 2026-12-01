@@ -4,7 +4,7 @@ nom: "Conducció i mecànica"
 tipus: vocabulari
 temari: "[[T19_Conduccio_i_mecanica]]"
 estat: generat
-preguntes: 26
+preguntes: 23
 generat_per: supabase/gen_vocabulari.py
 ---
 
@@ -13,6 +13,16 @@ generat_per: supabase/gen_vocabulari.py
 > 🤖 **Generat automàticament** de la taula `## Vocabulari` del temari. No editar a mà:
 > si una definició està malament, corregir-la AL TEMARI i tornar a generar.
 > Pregunta = el terme; opcions = definicions del mateix `###`.
+
+**PV19-INTARDER-RETARDADOR · Mecànica**
+**Intarder / retardador**
+- A) Màxima tracció sacrificant velocitat (com el plat petit d'una bicicleta).
+- B) Dispositiu auxiliar de frenada en vehicles pesants.
+- C) Cal garantir-ne nivell suficient en arribar a parc.
+- D) Símptoma d'avaria: blau, blanc o negre.
+
+*Solució:* **B)** — Intarder / retardador: Dispositiu auxiliar de frenada en vehicles pesants. *(§5.3.1)*
+> **PAU** — ⬜ pendent · Feedback:
 
 **PV19-CELLA-DE-SUPERVIVENCIA · Seguretat**
 **Cel·la de supervivència**
@@ -24,24 +34,14 @@ generat_per: supabase/gen_vocabulari.py
 *Solució:* **D)** — Cel·la de supervivència: La cabina rígida, mentre les zones d'absorció es deformen progressivament. *(§6.1)*
 > **PAU** — ⬜ pendent · Feedback:
 
-**PV19-REDUCTORA · Mecànica**
-**Reductora**
-- A) Bosses d'aire comprimit; permet ajustar altura i duresa; més manteniment.
-- B) Frontal / posterior / central (per no tocar amb el xassís).
-- C) Màxima tracció sacrificant velocitat (com el plat petit d'una bicicleta).
-- D) Permet que les rodes girin a diferent nombre de revolucions (necessari en corbes).
-
-*Solució:* **C)** — Reductora: Màxima tracció sacrificant velocitat (com el plat petit d'una bicicleta). *(§5.4)*
-> **PAU** — ⬜ pendent · Feedback:
-
-**PV19-CENTRE-DE-GRAVETAT-ELEVAT · Conducció**
-**Centre de gravetat elevat**
+**PV19-FRE-MOTOR · Conducció**
+**Fre motor**
 - A) Característica dels vehicles de bombers: afecta maniobrabilitat, fre i estabilitat; risc més alt de bolcada.
-- B) S'usa en baixades prolongades per prevenir el sobreescalfament dels frens.
-- C) Formació organitzada; adaptar la velocitat al vehicle més lent, mantenir la línia de visió.
-- D) El vehicle actua com a vehicle prioritari.
+- B) Gel NO visible; pot causar pèrdua total d'adherència.
+- C) S'usa en baixades prolongades per prevenir el sobreescalfament dels frens.
+- D) Formació organitzada; adaptar la velocitat al vehicle més lent, mantenir la línia de visió.
 
-*Solució:* **A)** — Centre de gravetat elevat: Característica dels vehicles de bombers: afecta maniobrabilitat, fre i estabilitat; risc més alt de bolcada. *(§2.2)*
+*Solució:* **C)** — Fre motor: S'usa en baixades prolongades per prevenir el sobreescalfament dels frens. *(§4.1.4 · §5.3.1)*
 > **PAU** — ⬜ pendent · Feedback:
 
 **PV19-ABS · Seguretat**
@@ -54,14 +54,74 @@ generat_per: supabase/gen_vocabulari.py
 *Solució:* **A)** — ABS: Evita el bloqueig de les rodes mantenint la direcció. *(§6.1)*
 > **PAU** — ⬜ pendent · Feedback:
 
-**PV19-ESP-ESC-VDC-VSC · Seguretat**
-**ESP / ESC / VDC / VSC**
-- A) Control de tracció: evita que les rodes patinin en accelerar.
-- B) Trucada automàtica al 112 amb posició exacta i dades del vehicle.
-- C) Control d'estabilitat: corregeix la trajectòria si no coincideix amb el volant.
-- D) Dues capes amb làmina adhesiva: no es trenca en trossos tallants.
+**PV19-BARRA-ESTABILITZADORA · Mecànica**
+**Barra estabilitzadora**
+- A) Màxima tracció sacrificant velocitat (com el plat petit d'una bicicleta).
+- B) Redueix el balanceig en corbes; especialment important en camions alts i pesants.
+- C) Reparteix el parell entre eixos davanter i posterior; hi sol haver la reductora.
+- D) Permet que les rodes girin a diferent nombre de revolucions (necessari en corbes).
 
-*Solució:* **C)** — ESP / ESC / VDC / VSC: Control d'estabilitat: corregeix la trajectòria si no coincideix amb el volant. *(§6.1)*
+*Solució:* **B)** — Barra estabilitzadora: Redueix el balanceig en corbes; especialment important en camions alts i pesants. *(§5.3.2)*
+> **PAU** — ⬜ pendent · Feedback:
+
+**PV19-GEL-NEGRE · Conducció**
+**Gel negre**
+- A) S'usa en baixades prolongades per prevenir el sobreescalfament dels frens.
+- B) Pèrdua d'adherència per aigua; es previu controlant estat i pressió dels pneumàtics.
+- C) Formació organitzada; adaptar la velocitat al vehicle més lent, mantenir la línia de visió.
+- D) Gel NO visible; pot causar pèrdua total d'adherència.
+
+*Solució:* **D)** — Gel negre: Gel NO visible; pot causar pèrdua total d'adherència. *(§4.4)*
+> **PAU** — ⬜ pendent · Feedback:
+
+**PV19-REDUCTORA · Mecànica**
+**Reductora**
+- A) Bosses d'aire comprimit; permet ajustar altura i duresa; més manteniment.
+- B) Frontal / posterior / central (per no tocar amb el xassís).
+- C) Permet que les rodes girin a diferent nombre de revolucions (necessari en corbes).
+- D) Màxima tracció sacrificant velocitat (com el plat petit d'una bicicleta).
+
+*Solució:* **D)** — Reductora: Màxima tracció sacrificant velocitat (com el plat petit d'una bicicleta). *(§5.4)*
+> **PAU** — ⬜ pendent · Feedback:
+
+**PV19-DIFERENCIAL-AUTOBLOCANT · Mecànica**
+**Diferencial autoblocant**
+- A) Aprofita l'energia de la cadena cinemàtica per moure la bomba d'aigua o sistemes hidràulics.
+- B) Làmines superposades; molt resistents i duradores, per a camions pesants; menys confort.
+- C) Es bloqueja automàticament en detectar pèrdua de tracció (Torsen, Haldex, viscoacoblador).
+- D) Redueix el balanceig en corbes; especialment important en camions alts i pesants.
+
+*Solució:* **C)** — Diferencial autoblocant: Es bloqueja automàticament en detectar pèrdua de tracció (Torsen, Haldex, viscoacoblador). *(§5.5.1)*
+> **PAU** — ⬜ pendent · Feedback:
+
+**PV19-VIDRE-LAMINAT · Seguretat**
+**Vidre laminat**
+- A) La cabina rígida, mentre les zones d'absorció es deformen progressivament.
+- B) Trucada automàtica al 112 amb posició exacta i dades del vehicle.
+- C) Dues capes amb làmina adhesiva: no es trenca en trossos tallants.
+- D) Evita el bloqueig de les rodes mantenint la direcció.
+
+*Solució:* **C)** — Vidre laminat: Dues capes amb làmina adhesiva: no es trenca en trossos tallants. *(§6.1)*
+> **PAU** — ⬜ pendent · Feedback:
+
+**PV19-FOER · Seguretat**
+**FOER**
+- A) Evita el bloqueig de les rodes mantenint la direcció.
+- B) Fitxes de risc per definir l'itinerari més segur.
+- C) Dues capes amb làmina adhesiva: no es trenca en trossos tallants.
+- D) La cabina rígida, mentre les zones d'absorció es deformen progressivament.
+
+*Solució:* **B)** — FOER: Fitxes de risc per definir l'itinerari més segur. *(§6.2)*
+> **PAU** — ⬜ pendent · Feedback:
+
+**PV19-PRESA-DE-FORCA · Mecànica**
+**Presa de força**
+- A) Permet que les rodes girin a diferent nombre de revolucions (necessari en corbes).
+- B) Els pesants poden bloquejar fins a TRES diferencials, amb sistema pneumàtic.
+- C) Aprofita l'energia de la cadena cinemàtica per moure la bomba d'aigua o sistemes hidràulics.
+- D) Làmines superposades; molt resistents i duradores, per a camions pesants; menys confort.
+
+*Solució:* **C)** — Presa de força: Aprofita l'energia de la cadena cinemàtica per moure la bomba d'aigua o sistemes hidràulics. *(§5.7)*
 > **PAU** — ⬜ pendent · Feedback:
 
 **PV19-ANGLE-D-ATAC-DE-SORTIDA-VENTRAL · Mecànica**
@@ -74,94 +134,14 @@ generat_per: supabase/gen_vocabulari.py
 *Solució:* **C)** — Angle d'atac / de sortida / ventral: Frontal / posterior / central (per no tocar amb el xassís). *(§5.6)*
 > **PAU** — ⬜ pendent · Feedback:
 
-**PV19-CONDUCCIO-D-EMERGENCIA · Conducció**
-**Conducció d'emergència**
-- A) Característica dels vehicles de bombers: afecta maniobrabilitat, fre i estabilitat; risc més alt de bolcada.
-- B) S'usa en baixades prolongades per prevenir el sobreescalfament dels frens.
-- C) El vehicle actua com a vehicle prioritari.
-- D) Gel NO visible; pot causar pèrdua total d'adherència.
-
-*Solució:* **C)** — Conducció d'emergència: El vehicle actua com a vehicle prioritari.  L'objectiu NO és arribar ràpid a qualsevol preu, sinó reduir els riscos i minimitzar el temps GLOBAL de la intervenció. *(§2.1)*
-> **PAU** — ⬜ pendent · Feedback:
-
-**PV19-HIDROPLANATGE-AQUAPLANING · Conducció**
-**Hidroplanatge (aquaplaning)**
-- A) Formació organitzada; adaptar la velocitat al vehicle més lent, mantenir la línia de visió.
-- B) S'usa en baixades prolongades per prevenir el sobreescalfament dels frens.
-- C) Característica dels vehicles de bombers: afecta maniobrabilitat, fre i estabilitat; risc més alt de bolcada.
-- D) Pèrdua d'adherència per aigua; es previu controlant estat i pressió dels pneumàtics.
-
-*Solució:* **D)** — Hidroplanatge (aquaplaning): Pèrdua d'adherència per aigua; es previu controlant estat i pressió dels pneumàtics. *(§4.2)*
-> **PAU** — ⬜ pendent · Feedback:
-
-**PV19-GEL-NEGRE · Conducció**
-**Gel negre**
-- A) S'usa en baixades prolongades per prevenir el sobreescalfament dels frens.
-- B) Pèrdua d'adherència per aigua; es previu controlant estat i pressió dels pneumàtics.
-- C) Gel NO visible; pot causar pèrdua total d'adherència.
-- D) Formació organitzada; adaptar la velocitat al vehicle més lent, mantenir la línia de visió.
-
-*Solució:* **C)** — Gel negre: Gel NO visible; pot causar pèrdua total d'adherència. *(§4.4)*
-> **PAU** — ⬜ pendent · Feedback:
-
-**PV19-BARRA-ESTABILITZADORA · Mecànica**
-**Barra estabilitzadora**
-- A) Màxima tracció sacrificant velocitat (com el plat petit d'una bicicleta).
-- B) Redueix el balanceig en corbes; especialment important en camions alts i pesants.
-- C) Reparteix el parell entre eixos davanter i posterior; hi sol haver la reductora.
-- D) Permet que les rodes girin a diferent nombre de revolucions (necessari en corbes).
-
-*Solució:* **B)** — Barra estabilitzadora: Redueix el balanceig en corbes; especialment important en camions alts i pesants. *(§5.3.2)*
-> **PAU** — ⬜ pendent · Feedback:
-
-**PV19-INTARDER-RETARDADOR · Mecànica**
-**Intarder / retardador**
-- A) Dispositiu auxiliar de frenada en vehicles pesants.
-- B) Màxima tracció sacrificant velocitat (com el plat petit d'una bicicleta).
-- C) Cal garantir-ne nivell suficient en arribar a parc.
-- D) Símptoma d'avaria: blau, blanc o negre.
-
-*Solució:* **A)** — Intarder / retardador: Dispositiu auxiliar de frenada en vehicles pesants. *(§5.3.1)*
-> **PAU** — ⬜ pendent · Feedback:
-
-**PV19-ECALL · Seguretat**
-**eCall**
-- A) Evita el bloqueig de les rodes mantenint la direcció.
-- B) Trucada automàtica al 112 amb posició exacta i dades del vehicle.
-- C) Fitxes de risc per definir l'itinerari més segur.
-- D) Control d'estabilitat: corregeix la trajectòria si no coincideix amb el volant.
-
-*Solució:* **B)** — eCall: Trucada automàtica al 112 amb posició exacta i dades del vehicle. *(§6.1)*
-> **PAU** — ⬜ pendent · Feedback:
-
-**PV19-SUSPENSIO-PNEUMATICA · Mecànica**
-**Suspensió pneumàtica**
-- A) Bosses d'aire comprimit; permet ajustar altura i duresa; més manteniment.
-- B) Frontal / posterior / central (per no tocar amb el xassís).
-- C) Reparteix el parell entre eixos davanter i posterior; hi sol haver la reductora.
+**PV19-DIFERENCIAL · Mecànica**
+**Diferencial**
+- A) Es bloqueja automàticament en detectar pèrdua de tracció (Torsen, Haldex, viscoacoblador).
+- B) Permet que les rodes girin a diferent nombre de revolucions (necessari en corbes).
+- C) Màxima tracció sacrificant velocitat (com el plat petit d'una bicicleta).
 - D) Redueix el balanceig en corbes; especialment important en camions alts i pesants.
 
-*Solució:* **A)** — Suspensió pneumàtica: Bosses d'aire comprimit; permet ajustar altura i duresa; més manteniment. *(§5.3.2)*
-> **PAU** — ⬜ pendent · Feedback:
-
-**PV19-FOER · Seguretat**
-**FOER**
-- A) Evita el bloqueig de les rodes mantenint la direcció.
-- B) Dues capes amb làmina adhesiva: no es trenca en trossos tallants.
-- C) La cabina rígida, mentre les zones d'absorció es deformen progressivament.
-- D) Fitxes de risc per definir l'itinerari més segur.
-
-*Solució:* **D)** — FOER: Fitxes de risc per definir l'itinerari més segur. *(§6.2)*
-> **PAU** — ⬜ pendent · Feedback:
-
-**PV19-FUM-DE-COLOR-ANOMAL · Mecànica**
-**Fum de color anòmal**
-- A) Els pesants poden bloquejar fins a TRES diferencials, amb sistema pneumàtic.
-- B) Símptoma d'avaria: blau, blanc o negre.
-- C) Dispositiu auxiliar de frenada en vehicles pesants.
-- D) Màxima tracció sacrificant velocitat (com el plat petit d'una bicicleta).
-
-*Solució:* **B)** — Fum de color anòmal: Símptoma d'avaria: blau, blanc o negre. *(§5.8)*
+*Solució:* **B)** — Diferencial: Permet que les rodes girin a diferent nombre de revolucions (necessari en corbes). *(§5.5)*
 > **PAU** — ⬜ pendent · Feedback:
 
 **PV19-BALLESTES-MOLLS-DE-FULLA · Mecànica**
@@ -174,44 +154,34 @@ generat_per: supabase/gen_vocabulari.py
 *Solució:* **A)** — Ballestes (molls de fulla): Làmines superposades; molt resistents i duradores, per a camions pesants; menys confort. *(§5.3.2)*
 > **PAU** — ⬜ pendent · Feedback:
 
-**PV19-COMBOI · Conducció**
-**Comboi**
-- A) Gel NO visible; pot causar pèrdua total d'adherència.
-- B) Formació organitzada; adaptar la velocitat al vehicle més lent, mantenir la línia de visió.
-- C) Característica dels vehicles de bombers: afecta maniobrabilitat, fre i estabilitat; risc més alt de bolcada.
-- D) Pèrdua d'adherència per aigua; es previu controlant estat i pressió dels pneumàtics.
+**PV19-CENTRE-DE-GRAVETAT-ELEVAT · Conducció**
+**Centre de gravetat elevat**
+- A) Característica dels vehicles de bombers: afecta maniobrabilitat, fre i estabilitat; risc més alt de bolcada.
+- B) S'usa en baixades prolongades per prevenir el sobreescalfament dels frens.
+- C) Formació organitzada; adaptar la velocitat al vehicle més lent, mantenir la línia de visió.
+- D) El vehicle actua com a vehicle prioritari.
 
-*Solució:* **B)** — Comboi: Formació organitzada; adaptar la velocitat al vehicle més lent, mantenir la línia de visió. *(§2.4)*
+*Solució:* **A)** — Centre de gravetat elevat: Característica dels vehicles de bombers: afecta maniobrabilitat, fre i estabilitat; risc més alt de bolcada. *(§2.2)*
 > **PAU** — ⬜ pendent · Feedback:
 
-**PV19-VIDRE-LAMINAT · Seguretat**
-**Vidre laminat**
-- A) La cabina rígida, mentre les zones d'absorció es deformen progressivament.
-- B) Dues capes amb làmina adhesiva: no es trenca en trossos tallants.
+**PV19-ECALL · Seguretat**
+**eCall**
+- A) Evita el bloqueig de les rodes mantenint la direcció.
+- B) Fitxes de risc per definir l'itinerari més segur.
+- C) Control d'estabilitat: corregeix la trajectòria si no coincideix amb el volant.
+- D) Trucada automàtica al 112 amb posició exacta i dades del vehicle.
+
+*Solució:* **D)** — eCall: Trucada automàtica al 112 amb posició exacta i dades del vehicle. *(§6.1)*
+> **PAU** — ⬜ pendent · Feedback:
+
+**PV19-ESP-ESC-VDC-VSC · Seguretat**
+**ESP / ESC / VDC / VSC**
+- A) Control d'estabilitat: corregeix la trajectòria si no coincideix amb el volant.
+- B) Control de tracció: evita que les rodes patinin en accelerar.
 - C) Trucada automàtica al 112 amb posició exacta i dades del vehicle.
-- D) Evita el bloqueig de les rodes mantenint la direcció.
+- D) Dues capes amb làmina adhesiva: no es trenca en trossos tallants.
 
-*Solució:* **B)** — Vidre laminat: Dues capes amb làmina adhesiva: no es trenca en trossos tallants. *(§6.1)*
-> **PAU** — ⬜ pendent · Feedback:
-
-**PV19-DIFERENCIAL · Mecànica**
-**Diferencial**
-- A) Es bloqueja automàticament en detectar pèrdua de tracció (Torsen, Haldex, viscoacoblador).
-- B) Màxima tracció sacrificant velocitat (com el plat petit d'una bicicleta).
-- C) Redueix el balanceig en corbes; especialment important en camions alts i pesants.
-- D) Permet que les rodes girin a diferent nombre de revolucions (necessari en corbes).
-
-*Solució:* **D)** — Diferencial: Permet que les rodes girin a diferent nombre de revolucions (necessari en corbes). *(§5.5)*
-> **PAU** — ⬜ pendent · Feedback:
-
-**PV19-DIFERENCIAL-AUTOBLOCANT · Mecànica**
-**Diferencial autoblocant**
-- A) Es bloqueja automàticament en detectar pèrdua de tracció (Torsen, Haldex, viscoacoblador).
-- B) Aprofita l'energia de la cadena cinemàtica per moure la bomba d'aigua o sistemes hidràulics.
-- C) Làmines superposades; molt resistents i duradores, per a camions pesants; menys confort.
-- D) Redueix el balanceig en corbes; especialment important en camions alts i pesants.
-
-*Solució:* **A)** — Diferencial autoblocant: Es bloqueja automàticament en detectar pèrdua de tracció (Torsen, Haldex, viscoacoblador). *(§5.5.1)*
+*Solució:* **A)** — ESP / ESC / VDC / VSC: Control d'estabilitat: corregeix la trajectòria si no coincideix amb el volant. *(§6.1)*
 > **PAU** — ⬜ pendent · Feedback:
 
 **PV19-CAIXA-DE-TRANSFERENCIA · Mecànica**
@@ -226,12 +196,12 @@ generat_per: supabase/gen_vocabulari.py
 
 **PV19-SEGURETAT-ACTIVA · Seguretat**
 **Seguretat activa**
-- A) Dues capes amb làmina adhesiva: no es trenca en trossos tallants.
-- B) La cabina rígida, mentre les zones d'absorció es deformen progressivament.
-- C) Fitxes de risc per definir l'itinerari més segur.
-- D) Prevé l'accident.
+- A) Prevé l'accident.
+- B) Dues capes amb làmina adhesiva: no es trenca en trossos tallants.
+- C) La cabina rígida, mentre les zones d'absorció es deformen progressivament.
+- D) Fitxes de risc per definir l'itinerari més segur.
 
-*Solució:* **D)** — Seguretat activa: Prevé l'accident.  El factor més important continua sent la conducció del conductor. *(§6.1)*
+*Solució:* **A)** — Seguretat activa: Prevé l'accident.  El factor més important continua sent la conducció del conductor. *(§6.1)*
 > **PAU** — ⬜ pendent · Feedback:
 
 **PV19-ASR-TCS · Seguretat**
@@ -244,14 +214,14 @@ generat_per: supabase/gen_vocabulari.py
 *Solució:* **D)** — ASR / TCS: Control de tracció: evita que les rodes patinin en accelerar. *(§6.1)*
 > **PAU** — ⬜ pendent · Feedback:
 
-**PV19-FRE-MOTOR · Conducció**
-**Fre motor**
-- A) S'usa en baixades prolongades per prevenir el sobreescalfament dels frens.
-- B) Característica dels vehicles de bombers: afecta maniobrabilitat, fre i estabilitat; risc més alt de bolcada.
-- C) Gel NO visible; pot causar pèrdua total d'adherència.
-- D) Formació organitzada; adaptar la velocitat al vehicle més lent, mantenir la línia de visió.
+**PV19-HIDROPLANATGE-AQUAPLANING · Conducció**
+**Hidroplanatge (aquaplaning)**
+- A) Pèrdua d'adherència per aigua; es previu controlant estat i pressió dels pneumàtics.
+- B) Formació organitzada; adaptar la velocitat al vehicle més lent, mantenir la línia de visió.
+- C) S'usa en baixades prolongades per prevenir el sobreescalfament dels frens.
+- D) Característica dels vehicles de bombers: afecta maniobrabilitat, fre i estabilitat; risc més alt de bolcada.
 
-*Solució:* **A)** — Fre motor: S'usa en baixades prolongades per prevenir el sobreescalfament dels frens. *(§4.1.4 · §5.3.1)*
+*Solució:* **A)** — Hidroplanatge (aquaplaning): Pèrdua d'adherència per aigua; es previu controlant estat i pressió dels pneumàtics. *(§4.2)*
 > **PAU** — ⬜ pendent · Feedback:
 
 **PV19-ADBLUE · Mecànica**
@@ -264,12 +234,12 @@ generat_per: supabase/gen_vocabulari.py
 *Solució:* **B)** — AdBlue: Cal garantir-ne nivell suficient en arribar a parc. *(§6.2)*
 > **PAU** — ⬜ pendent · Feedback:
 
-**PV19-PRESA-DE-FORCA · Mecànica**
-**Presa de força**
-- A) Permet que les rodes girin a diferent nombre de revolucions (necessari en corbes).
-- B) Aprofita l'energia de la cadena cinemàtica per moure la bomba d'aigua o sistemes hidràulics.
-- C) Els pesants poden bloquejar fins a TRES diferencials, amb sistema pneumàtic.
-- D) Làmines superposades; molt resistents i duradores, per a camions pesants; menys confort.
+**PV19-SUSPENSIO-PNEUMATICA · Mecànica**
+**Suspensió pneumàtica**
+- A) Frontal / posterior / central (per no tocar amb el xassís).
+- B) Bosses d'aire comprimit; permet ajustar altura i duresa; més manteniment.
+- C) Reparteix el parell entre eixos davanter i posterior; hi sol haver la reductora.
+- D) Redueix el balanceig en corbes; especialment important en camions alts i pesants.
 
-*Solució:* **B)** — Presa de força: Aprofita l'energia de la cadena cinemàtica per moure la bomba d'aigua o sistemes hidràulics. *(§5.7)*
+*Solució:* **B)** — Suspensió pneumàtica: Bosses d'aire comprimit; permet ajustar altura i duresa; més manteniment. *(§5.3.2)*
 > **PAU** — ⬜ pendent · Feedback:

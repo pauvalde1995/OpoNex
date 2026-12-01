@@ -30,6 +30,11 @@ ROOT = Path(__file__).resolve().parent.parent / 'OPOVAULT' / 'Bombers_GENE'
 TEMARI = ROOT / '01_Temario'
 OUT = ROOT / '04_Preguntas_IA' / 'PV'
 
+# Termes que Pau ha tret del vocabulari (no cal preguntar-los). Un codi per línia;
+# el que va després de # és només per llegir. El terme segueix servint de distractor.
+FORA_FILE = OUT / '_FORA.txt'
+FORA = {l.split('#')[0].strip() for l in FORA_FILE.read_text().splitlines()} - {''} if FORA_FILE.exists() else set()
+
 MAX_DEF = 150     # opció més llarga que això → es retalla a la 1a frase
 
 
@@ -105,6 +110,8 @@ def build(tema: int, entries: list[dict]) -> list[dict]:
         while codi in used:
             codi, k = f"{base}-{k}", k + 1
         used.add(codi)
+        if codi in FORA:
+            continue
         rnd = random.Random(int(hashlib.md5(codi.encode()).hexdigest(), 16))
 
         def cands(pool):
@@ -196,6 +203,10 @@ def main() -> None:
               f"  correcta=més llarga {longest}")
         if not stats and qs:
             write(tema, titol, qs)
+        elif not stats:
+            # tema sense cap terme (tots a _FORA): fora el fitxer vell, o l'ETL el pujaria
+            for old in OUT.glob(f'PV{tema:02d}_*.md'):
+                old.unlink()
     print(f"\nTotal: {total} preguntes de vocabulari")
 
 
