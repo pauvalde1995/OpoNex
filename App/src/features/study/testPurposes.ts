@@ -58,8 +58,8 @@ const ALL_PURPOSES: TestPurposeMeta[] = [
   },
   {
     id: 'formules',
-    label: 'Fórmules i magnituds',
-    hint: 'Xuleta: totes les fórmules i propietats del temari.',
+    label: 'Xuleta',   // abans «Fórmules i magnituds» (Pau, 01/12/2026)
+    hint: 'Totes les fórmules i propietats del temari.',
     icon: IconMathFunction,
     givesMark: false,
   },
