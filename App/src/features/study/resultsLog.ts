@@ -165,7 +165,7 @@ export function simulacreAverage(log: TestResult[], mode: AvgMode = 'mean'): num
 export const EXAM_QUESTIONS = 77;
 export const EXAM_MINUTES = 80;
 export function timePerQuestion(log: TestResult[]): { sec: number; examMin: number } | null {
-  const s = scoring(log).filter(r => r.msTotal > 0);
+  const s = scoring(log).filter(r => r.msTotal > 0).slice(-RENDIMENT_WINDOW);
   const q = s.reduce((n, r) => n + answeredOf(r), 0);
   if (!q) return null;
   const sec = s.reduce((n, r) => n + r.msTotal, 0) / 1000 / q;
@@ -332,14 +332,21 @@ export function temaNoteRaw(h: number[] | undefined): number | null {
   return h?.length ? mean(h.slice(-AVG_WINDOW)) : null;
 }
 
-/** % d'encerts de tots els tests i dels últims 3 (Estadístiques: puja o baixa?). */
-export function accuracyTrend(log: TestResult[]): { all: number | null; recent: number | null } {
+/**
+ * EL TEU RENDIMENT es calcula amb les últimes 10 proves (Pau, 01/12/2026): amb 3 el
+ * número saltava massa; amb totes, arrossegava com anaves fa mesos.
+ */
+export const RENDIMENT_WINDOW = 10;
+
+/** % d'encerts de les últimes 10 proves i de les 10 d'abans (puja o baixa?). */
+export function accuracyTrend(log: TestResult[]): { recent: number | null; prev: number | null } {
   const s = scoring(log);
   const acc = (rs: TestResult[]) => {
     const t = rs.reduce((n, r) => n + r.total, 0);
     return t ? Math.round((rs.reduce((n, r) => n + r.encerts, 0) / t) * 100) : null;
   };
-  return { all: acc(s), recent: s.length > AVG_WINDOW ? acc(s.slice(-AVG_WINDOW)) : null };
+  const W = RENDIMENT_WINDOW;
+  return { recent: acc(s.slice(-W)), prev: s.length > W ? acc(s.slice(-2 * W, -W)) : null };
 }
 
 /** Notas por bloc y por tema — lo que pinta `/study/stats`. */
