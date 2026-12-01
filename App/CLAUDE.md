@@ -528,6 +528,7 @@ la cita (`T9 · Física · §2.5`) deja de ser una referencia muerta: abre el te
   tablas (305 líneas solo en el T9) y las librerías de RN las pintan mal. Las
   tablas scrollean en horizontal dentro de su caja, con columnas de ancho fijo
   — en RN no hay `table-layout`, y repartir a ojo parte los textos letra a letra.
+- **Frase clau marcada** (01/12/2026, Pau): `test-run` passa `clau` (resposta correcta) i `expl`; `findKeySpot` (`src/features/study/keyPhrase.ts`) tria dins la secció citada la frase / ítem / fila de taula que comparteix més paraules amb la resposta (pes 3) i l'explicació (pes 1), mínim 4 — si no, no es marca res. Es pinta amb fons de retolador **ÀMBAR** (la secció ja és teal) i s'hi fa scroll. Calibrat amb les 2.247 preguntes amb cita: marca el 92 %. El parser és pur a `markdownBlocks.ts` (també arregla els punts de llista partits en 2 línies, 205 al temari).
 - NO sustituye a `/study/temari`, que sigue siendo el lanzador de tests.
 
 ### Simulacre — el MISMO `test-run.tsx` con `?mode=simulacre`

@@ -726,7 +726,11 @@ export default function TestRunScreen() {
                         style={s.explMore}
                         onPress={() => router.push({
                           pathname: '/tema',
-                          params: { tema: String(q.tema), cita: citaTarget },
+                          // clau + expl: perquè el temari marqui la frase on hi ha la dada
+                          params: {
+                            tema: String(q.tema), cita: citaTarget,
+                            clau: q.opcions[q.correcta], expl: q.explicacio ?? '',
+                          },
                         })}
                         activeOpacity={0.7}
                       >

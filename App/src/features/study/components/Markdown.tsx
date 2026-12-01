@@ -1,6 +1,9 @@
 import { useMemo } from 'react';
-import { View, Text, StyleSheet, ScrollView } from 'react-native';
+import { View, Text, StyleSheet, ScrollView, type StyleProp, type TextStyle } from 'react-native';
 import { Colors, alpha } from '@/core/theme/colors';
+import { splitSentences, type KeySpot } from '../keyPhrase';
+import { parseBlocks } from '../markdownBlocks';
+export { parseBlocks };
 
 // Renderizador de markdown MÍNIMO, hecho a medida del vault.
 //
@@ -21,116 +24,7 @@ import { Colors, alpha } from '@/core/theme/colors';
 // Lo que NO soporta a propósito: imágenes y enlaces `[[wiki]]` del vault, que
 // dentro de la app no llevan a ningún sitio. Los `[[…]]` se limpian a texto.
 
-type Block =
-  | { kind: 'p'; text: string }
-  | { kind: 'ul'; items: string[] }
-  | { kind: 'ol'; items: string[] }
-  | { kind: 'quote'; text: string }
-  | { kind: 'table'; head: string[]; rows: string[][] }
-  | { kind: 'code'; text: string }
-  | { kind: 'hr' };
-
-const WIKI = /\[\[([^\]|]+)(?:\|[^\]]+)?\]\]/g;
-
-function cleanInline(s: string): string {
-  // Los enlaces del vault se quedan en su texto: `[[T09_Fisica|Física]]` → Física
-  return s.replace(WIKI, (_, t) => String(t).split('/').pop() || t);
-}
-
-function splitRow(line: string): string[] {
-  return line.trim().replace(/^\|/, '').replace(/\|$/, '').split('|').map(c => c.trim());
-}
-
-const SEP_ROW = /^\|?\s*:?-{2,}:?\s*(\|\s*:?-{2,}:?\s*)*\|?$/;
-
-export function parseBlocks(src: string): Block[] {
-  const lines = src.split('\n');
-  const out: Block[] = [];
-  let i = 0;
-
-  const flushPara = (buf: string[]) => {
-    if (buf.length) out.push({ kind: 'p', text: cleanInline(buf.join(' ').trim()) });
-  };
-
-  let para: string[] = [];
-
-  while (i < lines.length) {
-    const line = lines[i];
-    const t = line.trim();
-
-    // bloque de código (fórmulas del temario)
-    if (t.startsWith('```')) {
-      flushPara(para); para = [];
-      const body: string[] = [];
-      i++;
-      while (i < lines.length && !lines[i].trim().startsWith('```')) { body.push(lines[i]); i++; }
-      i++;
-      out.push({ kind: 'code', text: body.join('\n') });
-      continue;
-    }
-
-    // tabla: una fila `| … |` seguida de la de separación
-    if (t.startsWith('|') && i + 1 < lines.length && SEP_ROW.test(lines[i + 1].trim())) {
-      flushPara(para); para = [];
-      const head = splitRow(t).map(cleanInline);
-      i += 2;
-      const rows: string[][] = [];
-      while (i < lines.length && lines[i].trim().startsWith('|')) {
-        rows.push(splitRow(lines[i]).map(cleanInline));
-        i++;
-      }
-      out.push({ kind: 'table', head, rows });
-      continue;
-    }
-
-    if (!t) { flushPara(para); para = []; i++; continue; }
-
-    if (/^(-{3,}|\*{3,})$/.test(t)) {
-      flushPara(para); para = [];
-      out.push({ kind: 'hr' });
-      i++; continue;
-    }
-
-    if (t.startsWith('>')) {
-      flushPara(para); para = [];
-      const body: string[] = [];
-      while (i < lines.length && lines[i].trim().startsWith('>')) {
-        // `> [!warning] Títol` → se queda el título; el tipo de callout no se pinta
-        body.push(lines[i].trim().replace(/^>\s?/, '').replace(/^\[!\w+\]\s*/, ''));
-        i++;
-      }
-      out.push({ kind: 'quote', text: cleanInline(body.join(' ').trim()) });
-      continue;
-    }
-
-    if (/^[-*+]\s+/.test(t)) {
-      flushPara(para); para = [];
-      const items: string[] = [];
-      while (i < lines.length && /^\s*[-*+]\s+/.test(lines[i])) {
-        items.push(cleanInline(lines[i].trim().replace(/^[-*+]\s+/, '')));
-        i++;
-      }
-      out.push({ kind: 'ul', items });
-      continue;
-    }
-
-    if (/^\d+[.)]\s+/.test(t)) {
-      flushPara(para); para = [];
-      const items: string[] = [];
-      while (i < lines.length && /^\s*\d+[.)]\s+/.test(lines[i])) {
-        items.push(cleanInline(lines[i].trim().replace(/^\d+[.)]\s+/, '')));
-        i++;
-      }
-      out.push({ kind: 'ol', items });
-      continue;
-    }
-
-    para.push(t);
-    i++;
-  }
-  flushPara(para);
-  return out;
-}
+// El parser és a `../markdownBlocks.ts` (pur, sense React: el fa servir també `keyPhrase`).
 
 // ── Texto con formato ──────────────────────────────────────────────────────
 // Se parte por los marcadores y se reconstruye con <Text> anidados. Anidar es
@@ -138,7 +32,7 @@ export function parseBlocks(src: string): Block[] {
 // contiene, sin repetir la fuente en cada trozo.
 const INLINE = /(\*\*[^*]+\*\*|`[^`]+`|\*[^*]+\*)/g;
 
-function Inline({ text, style }: { text: string; style?: object }) {
+function Inline({ text, style }: { text: string; style?: StyleProp<TextStyle> }) {
   const parts = useMemo(() => text.split(INLINE).filter(Boolean), [text]);
   return (
     <>
@@ -158,24 +52,57 @@ function Inline({ text, style }: { text: string; style?: object }) {
   );
 }
 
-export function Markdown({ source }: { source: string }) {
+// Text amb UNA frase marcada (la frase clau d'una pregunta). Les altres frases
+// es pinten igual que sempre; la marcada porta fons de retolador.
+function Marked({ text, style, sentence }: { text: string; style: StyleProp<TextStyle>; sentence?: number }) {
+  if (sentence === undefined) return <Inline text={text} style={style} />;
+  return (
+    <>
+      {splitSentences(text).map((t, j) => (
+        j === sentence
+          ? <Text key={j} style={[style, s.hl]}><Inline text={t} style={[style, s.hlText]} /></Text>
+          : <Inline key={j} text={t} style={style} />
+      ))}
+    </>
+  );
+}
+
+type Props = {
+  source: string;
+  // Frase clau a marcar (`findKeySpot`) i on queda, per fer-hi scroll
+  spot?: KeySpot | null;
+  onSpotLayout?: (y: number) => void;
+};
+
+export function Markdown({ source, spot, onSpotLayout }: Props) {
   const blocks = useMemo(() => parseBlocks(source), [source]);
+  const at = (k: number) => spot?.block === k;
+  const report = (k: number) => at(k) && onSpotLayout
+    ? { onLayout: (e: { nativeEvent: { layout: { y: number } } }) => onSpotLayout(e.nativeEvent.layout.y) }
+    : {};
 
   return (
     <View style={s.wrap}>
       {blocks.map((b, k) => {
         switch (b.kind) {
           case 'p':
-            return <Text key={k} style={s.p}><Inline text={b.text} style={s.p} /></Text>;
+            return (
+              <Text key={k} style={s.p} {...report(k)}>
+                <Marked text={b.text} style={s.p} sentence={at(k) ? spot?.sentence : undefined} />
+              </Text>
+            );
 
           case 'ul':
           case 'ol':
             return (
-              <View key={k} style={s.list}>
+              <View key={k} style={s.list} {...report(k)}>
                 {b.items.map((it, j) => (
                   <View key={j} style={s.li}>
                     <Text style={s.bullet}>{b.kind === 'ol' ? `${j + 1}.` : '·'}</Text>
-                    <Text style={s.liText}><Inline text={it} style={s.liText} /></Text>
+                    <Text style={s.liText}>
+                      <Marked text={it} style={s.liText}
+                        sentence={at(k) && spot?.item === j ? spot?.sentence : undefined} />
+                    </Text>
                   </View>
                 ))}
               </View>
@@ -183,8 +110,10 @@ export function Markdown({ source }: { source: string }) {
 
           case 'quote':
             return (
-              <View key={k} style={s.quote}>
-                <Text style={s.quoteText}><Inline text={b.text} style={s.quoteText} /></Text>
+              <View key={k} style={s.quote} {...report(k)}>
+                <Text style={s.quoteText}>
+                  <Marked text={b.text} style={s.quoteText} sentence={at(k) ? spot?.sentence : undefined} />
+                </Text>
               </View>
             );
 
@@ -205,7 +134,7 @@ export function Markdown({ source }: { source: string }) {
             // hay `table-layout`: repartir a ojo deja textos partidos en
             // vertical, letra por letra.
             return (
-              <ScrollView key={k} horizontal showsHorizontalScrollIndicator={false} style={s.tableScroll}>
+              <ScrollView key={k} horizontal showsHorizontalScrollIndicator={false} style={s.tableScroll} {...report(k)}>
                 <View style={s.table}>
                   <View style={[s.tr, s.trHead]}>
                     {b.head.map((c, j) => (
@@ -213,9 +142,11 @@ export function Markdown({ source }: { source: string }) {
                     ))}
                   </View>
                   {b.rows.map((row, j) => (
-                    <View key={j} style={[s.tr, j % 2 ? s.trAlt : null]}>
+                    <View key={j} style={[s.tr, j % 2 ? s.trAlt : null, at(k) && spot?.item === j && s.hl]}>
                       {row.map((c, m) => (
-                        <Text key={m} style={s.td}><Inline text={c} style={s.td} /></Text>
+                        <Text key={m} style={[s.td, at(k) && spot?.item === j && s.hlText]}>
+                          <Inline text={c} style={[s.td, at(k) && spot?.item === j && s.hlText]} />
+                        </Text>
                       ))}
                     </View>
                   ))}
@@ -258,4 +189,9 @@ const s = StyleSheet.create({
   trAlt:       { backgroundColor: alpha(Colors.teal, 0.04) },
   td:          { width: COL_W, paddingHorizontal: 9, paddingVertical: 7, fontFamily: 'Barlow-Regular', fontSize: 13, lineHeight: 18, color: Colors.textSecondary },
   th:          { fontFamily: 'Barlow-SemiBold', fontSize: 12.5, color: Colors.textDim },
+
+  // Frase clau: fons de retolador ÀMBAR, no teal — la secció ja va tenyida de
+  // teal i un segon teal no es distingiria. Text en blanc perquè salti a la vista.
+  hl:     { backgroundColor: alpha(Colors.amber, 0.3), borderRadius: 3 },
+  hlText: { color: Colors.textPrimary },
 });

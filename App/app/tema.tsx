@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { View, Text, StyleSheet, ScrollView, TouchableOpacity, ActivityIndicator } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useLocalSearchParams, useRouter } from 'expo-router';
@@ -7,6 +7,7 @@ import { Colors, alpha } from '@/core/theme/colors';
 import { Markdown } from '@/features/study/components/Markdown';
 import { temaLabel } from '@/features/study/mock';
 import { fetchTema, resolveCita, type TemariSeccio } from '@/features/study/temariService';
+import { findKeySpot } from '@/features/study/keyPhrase';
 
 // LECTOR DE TEMA — el destino del "Veure més" de una explicación.
 //
@@ -23,7 +24,8 @@ import { fetchTema, resolveCita, type TemariSeccio } from '@/features/study/tema
 // (decisión de Pau): esta pantalla solo se abre desde una cita.
 export default function TemaScreen() {
   const router = useRouter();
-  const { tema: temaParam, cita } = useLocalSearchParams<{ tema?: string; cita?: string }>();
+  const { tema: temaParam, cita, clau, expl } =
+    useLocalSearchParams<{ tema?: string; cita?: string; clau?: string; expl?: string }>();
   const tema = Number(temaParam) || 0;
 
   const [seccions, setSeccions] = useState<TemariSeccio[] | null>(null);
@@ -48,6 +50,25 @@ export default function TemaScreen() {
 
   const target = seccions && cita ? resolveCita(seccions, cita) : null;
 
+  // Frase clau dins la secció citada (Pau, 01/12/2026): la resposta correcta i
+  // l'explicació de la pregunta d'on venim. Si no se'n troba cap prou clara, res.
+  const spot = useMemo(
+    () => (seccions && target !== null && clau ? findKeySpot(seccions[target].cos, clau, expl ?? '') : null),
+    [seccions, target, clau, expl],
+  );
+  // On cau la frase: y de la secció + y del Markdown dins la secció + y del bloc.
+  const mdTop = useRef<number | undefined>(undefined);
+  const spotTop = useRef<number | undefined>(undefined);
+  const spotJumped = useRef(false);
+  const tryJumpToSpot = useCallback(() => {
+    const sec = target !== null ? tops.current[target] : undefined;
+    if (spotJumped.current || sec === undefined || mdTop.current === undefined || spotTop.current === undefined) return;
+    spotJumped.current = true;
+    // Un terç de pantalla per sobre: es veu la frase i una mica de context.
+    const y = sec + mdTop.current + spotTop.current - 160;
+    requestAnimationFrame(() => scrollRef.current?.scrollTo({ y: Math.max(0, y), animated: true }));
+  }, [target]);
+
   // El salto se hace cuando la sección de destino YA se ha medido, no al
   // cargar: si se lanzara antes, `tops` estaría vacío y el scroll se quedaría
   // en 0 sin avisar de nada.
@@ -58,7 +79,8 @@ export default function TemaScreen() {
     // El -14 deja la cabecera de la sección despegada del borde: pegada arriba
     // parece cortada y no se ve que empieza ahí.
     requestAnimationFrame(() => scrollRef.current?.scrollTo({ y: Math.max(0, y - 14), animated: false }));
-  }, [target]);
+    tryJumpToSpot();
+  }, [target, tryJumpToSpot]);
 
   const header = (
     <View style={s.header}>
@@ -140,7 +162,17 @@ export default function TemaScreen() {
               {sec.numero ? <Text style={s.hNum}>{sec.numero}. </Text> : null}
               {sec.titol}
             </Text>
-            {sec.cos.trim() ? <Markdown source={sec.cos} /> : null}
+            {sec.cos.trim() ? (
+              i === target && spot ? (
+                <View onLayout={e => { mdTop.current = e.nativeEvent.layout.y; tryJumpToSpot(); }}>
+                  <Markdown
+                    source={sec.cos}
+                    spot={spot}
+                    onSpotLayout={y => { spotTop.current = y; tryJumpToSpot(); }}
+                  />
+                </View>
+              ) : <Markdown source={sec.cos} />
+            ) : null}
           </View>
         ))}
 
