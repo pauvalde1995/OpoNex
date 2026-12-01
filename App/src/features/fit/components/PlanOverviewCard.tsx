@@ -10,7 +10,7 @@ import { TickButton } from './TickButton';
 import { usePlanTicks } from '../hooks/usePlanTicks';
 import { useExamDates, isoOf, EXAM_KIND_LABEL, type ExamKind } from '@/shared/hooks/useExamDates';
 import {
-  DAY_NAMES, DAY_FULL, ENTRY_COLORS, GOLDEN_COLOR, fitSubsOf, isFitSession, isTickable, todayIndex, dateAt, weekDayOf,
+  DAY_NAMES, ENTRY_COLORS, GOLDEN_COLOR, fitSubsOf, isFitSession, isTickable, todayIndex, dateAt, weekDayOf,
   type WeekPlan, type PlanEntry, type EntryType,
 } from '../planner';
 
@@ -192,7 +192,8 @@ function WeekView({ width, entriesAt, examAt, onOpen, onTick, armedId }: {
             <View style={s.colHead}>
               {tag && <Text style={[s.colTag, isToday && { color: Colors.blue }]}>{tag}</Text>}
               <Text style={[s.colDay, (past || !isToday) && { color: Colors.textMuted }]}>
-                {DAY_FULL[day].slice(0, 3)} {date.getDate()}
+                {/* Dl/Dt/Dc… (abans les 3 primeres lletres: dimarts i dimecres sortien «Dim») */}
+                {DAY_NAMES[day]} {date.getDate()}
               </Text>
             </View>
             {exam && (
