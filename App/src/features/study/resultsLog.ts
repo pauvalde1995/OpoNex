@@ -221,14 +221,29 @@ export function weakestTema(log: TestResult[]): { tema: number; nota: number } |
  * Los tests "de sucre" TAMBIÉN cuentan aquí: no dan nota, pero fallar es fallar
  * y lo que quieres repasar es lo que no sabes.
  */
-export function pendingCodis(log: TestResult[]): string[] {
+// Reinici del repàs (Pau, 01/12/2026): l'usuari pot buidar la llista i començar
+// de nou. NO s'esborra res del registre (notes i estadístiques intactes): només
+// es guarda QUAN es va buidar, i `pendingCodis` ignora els tests d'abans.
+const REPAS_RESET_KEY = 'study:repasResetAt';
+
+export async function readRepasReset(): Promise<string | null> {
+  try { return await AsyncStorage.getItem(REPAS_RESET_KEY); } catch { return null; }
+}
+
+export async function resetRepas(): Promise<void> {
+  await AsyncStorage.setItem(REPAS_RESET_KEY, new Date().toISOString());
+}
+
+export function pendingCodis(log: TestResult[], resetAt?: string | null): string[] {
   // Cronológico: la última mención de cada código manda.
   //
   // 🔴 Una pregunta EN BLANCO cuenta como pendiente igual que una fallada
   // (decisión de Pau): no haberla contestado no es haberla resuelto. Y como se
   // recorre en orden, acertarla después la saca del saco igual de bien.
   const last = new Map<string, boolean>();   // codi → pendent
+  const since = resetAt ? Date.parse(resetAt) : -Infinity;
   for (const r of log) {
+    if (Date.parse(r.date) <= since) continue;
     for (const c of r.encertades ?? []) last.set(c, false);
     for (const c of r.fallades ?? []) last.set(c, true);
     for (const c of r.blanques ?? []) last.set(c, true);

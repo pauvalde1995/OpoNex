@@ -27,7 +27,7 @@ import { MERGERS } from './merge';
 const KEYS = new Set([
   'fit:physical', 'fit:barem', 'fit:splitCuts', 'fit:medalSeen', 'fit:splitsTogether',
   'fit:physicalExamDate', 'fit:lastGym', 'fit:gyms',
-  'study:hoursLog', 'study:goalHours', 'study:resultsLog', 'study:examDate',
+  'study:hoursLog', 'study:goalHours', 'study:resultsLog', 'study:examDate', 'study:repasResetAt',
   'rank:state',   // casc de la categoria (30/11/2026)
 ]);
 const PREFIXES = ['fit:weeklyPlan'];   // una clau per setmana

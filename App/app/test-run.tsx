@@ -22,7 +22,7 @@ import { getProfile, type LocalProfile } from '@/features/study/profileService';
 import { saveSession } from '@/features/study/sessionService';
 import { appendHours, MIN_LOGGABLE_HOURS } from '@/features/study/hoursLog';
 import { markTodayDone } from '@/features/fit/planner';
-import { appendResult, notaOf, pendingCodis, readResults, questionsStats } from '@/features/study/resultsLog';
+import { appendResult, notaOf, pendingCodis, readRepasReset, readResults, questionsStats } from '@/features/study/resultsLog';
 import { rewardFor } from '@/features/study/rewards';
 import type { QuizAnswer, QuizQuestion, QuestionValoracio } from '@/features/study/types';
 import { TEMPS_EXAMEN, examMinutesFor } from '@/features/study/types';
@@ -107,7 +107,10 @@ export default function TestRunScreen() {
   // Los códigos pendientes se leen UNA vez al montar: si se recalcularan al
   // guardar el resultado, la lista cambiaría bajo los pies del test en curso.
   const [pendingSet, setPendingSet] = useState<Set<string>>(new Set());
-  useEffect(() => { void readResults().then(r => setPendingSet(new Set(pendingCodis(r)))); }, []);
+  useEffect(() => {
+    void Promise.all([readResults(), readRepasReset()])
+      .then(([r, reset]) => setPendingSet(new Set(pendingCodis(r, reset))));
+  }, []);
 
   useEffect(() => {
     let alive = true;

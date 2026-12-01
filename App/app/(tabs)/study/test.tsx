@@ -1,4 +1,4 @@
-import { useState, useMemo } from 'react';
+import { useState, useMemo, useRef } from 'react';
 import { View, Text, StyleSheet, ScrollView, TouchableOpacity } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useLocalSearchParams, useRouter } from 'expo-router';
@@ -11,7 +11,7 @@ import { PurposeRow } from '@/features/study/components/PurposeRow';
 import { StartTestButton } from '@/features/study/components/StartTestButton';
 import { TEST_PURPOSES } from '@/features/study/testPurposes';
 import { MOCK_BLOCS } from '@/features/study/mock';
-import { pendingCodis } from '@/features/study/resultsLog';
+import { pendingCodis, resetRepas } from '@/features/study/resultsLog';
 import { useTestResults } from '@/features/study/hooks/useTestResults';
 import { TEMARI } from '@/features/study/temariTheme';
 import { SIMULACRE_SPECS, examMinutesFor } from '@/features/study/types';
@@ -43,8 +43,25 @@ export default function StudyTestScreen() {
   // Cuántas preguntas tienes pendientes: la última vez que las viste, o las
   // fallaste o las dejaste en blanco (simulacre). Si son 0,
   // la fila de repàs ni se muestra: un propósito vacío es una promesa rota.
-  const { results } = useTestResults();
-  const pendents = useMemo(() => pendingCodis(results).length, [results]);
+  const { results, repasResetAt, setRepasResetAt } = useTestResults();
+  const pendents = useMemo(() => pendingCodis(results, repasResetAt).length, [results, repasResetAt]);
+
+  // Buidar el repàs a DOS TOCS (mateix gest que esborrar a la resta de l'app):
+  // el primer arma, el segon confirma; si no, es desarma sol als 2,5 s.
+  const [resetArmed, setResetArmed] = useState(false);
+  const resetTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
+  async function onResetRepas() {
+    clearTimeout(resetTimer.current);
+    if (!resetArmed) {
+      setResetArmed(true);
+      resetTimer.current = setTimeout(() => setResetArmed(false), 2500);
+      return;
+    }
+    setResetArmed(false);
+    await resetRepas();
+    setRepasResetAt(new Date().toISOString());
+    setOpen(null);   // amb 0 pendents la fila desapareix
+  }
   const focusBloc = MOCK_BLOCS.find(b => b.id === blocParam);
 
   const [open, setOpen] = useState<TestPurpose | null>(purposeFromParam(mode, blocParam));
@@ -94,6 +111,11 @@ export default function StudyTestScreen() {
                 params: { n: 'all', only: 'pendents' },
               })}
             />
+            <TouchableOpacity onPress={onResetRepas} activeOpacity={0.7} style={s.resetBtn}>
+              <Text style={[s.resetText, resetArmed && s.resetTextArmed]}>
+                {resetArmed ? 'Toca un altre cop per buidar la llista' : 'Començar de nou'}
+              </Text>
+            </TouchableOpacity>
           </View>
         );
 
@@ -232,6 +254,9 @@ export default function StudyTestScreen() {
 const s = StyleSheet.create({
   repasBody: { gap: 12, paddingTop: 2 },
   repasText: { fontFamily: 'Barlow-Regular', fontSize: 13.5, lineHeight: 19, color: Colors.textSecondary },
+  resetBtn:  { alignSelf: 'center', paddingVertical: 6, paddingHorizontal: 12 },
+  resetText: { fontFamily: 'Barlow-Medium', fontSize: 12.5, color: Colors.textMuted, textDecorationLine: 'underline' },
+  resetTextArmed: { color: Colors.textPrimary, textDecorationLine: 'none' },
   root:   { flex: 1, backgroundColor: TEMARI.bg },
   scroll: { paddingHorizontal: 16, paddingBottom: 32, gap: 14 },
 

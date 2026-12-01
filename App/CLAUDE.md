@@ -482,6 +482,7 @@ La pantalla que faltaba. Vive en la **raíz** (sin tab bar), como `/focus`: haci
 - Los tests **"de sucre" también cuentan**: no dan nota, pero fallar es fallar.
 - Dos entradas, dos momentos: **botón al acabar el test** (`onRetryFailed`, momento de máxima intención) y el **6º propósito `repas`** del menú, con todo lo acumulado. El propósito **desaparece si no hay nada pendiente** — uno vacío es una promesa rota.
 - Se sirve con `?only=fallades`; `pendingCodis()` en `resultsLog.ts` es quien decide.
+- **«Començar de nou»** (01/12/2026, Pau): dentro del propósito Repàs, a dos toques. No borra nada: guarda `study:repasResetAt` (sincronizada al compte) y `pendingCodis(log, resetAt)` ignora los tests anteriores. Notas y estadísticas intactas.
 
 **Premios por tramo** (`rewards.ts`) — escala académica española (5 / 7 / 9):
 
