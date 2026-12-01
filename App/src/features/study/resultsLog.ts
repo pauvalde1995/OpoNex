@@ -188,46 +188,27 @@ export function historyByTema(log: TestResult[]): Record<number, number[]> {
   return out;
 }
 
-// ── Finestra «recent» per tema (abans, «temes dominats»: tret el 01/12/2026, Pau:
-// massa subjectiu). La fa servir `weakestTema` (tema més fluix de l'Inici).
-// Substitueix el «% temari» (un tema comptava com a vist amb UNA pregunta). Un
-// tema està dominat si, sobre les seves preguntes MÉS RECENTS, la nota amb
-// penalització és ≥ 6 — amb el ¼ de penalització, aprovar vol un 60 % d'encerts.
-//   · Finestra: les últimes ~20 preguntes del tema (tests sencers, del més nou
-//     enrere): reflecteix com estàs ARA, no fa tres mesos
-//   · Mínim 10 preguntes: amb 2 encerts de 2 no se sap si el domines
-//   · Sucre fora (com a totes les notes)
-export const DOMINI_NOTA  = 6;
-export const DOMINI_MIN_Q = 10;
-const DOMINI_WINDOW = 20;
-
-/** Notes dels últims `n` tests (sense sucre ni simulacres), del més vell al més nou. Minigràfica de l'Inici */
-export function recentNotes(log: TestResult[], n = 10): number[] {
-  return scoring(log).filter(r => !r.simulacre).slice(-n).map(notaOf);
-}
+// Mínim de preguntes d'un tema per poder dir que és el MÉS FLUIX (Inici): amb 2 de 2
+// no se sap res. Abans `DOMINI_MIN_Q` dels temes dominats (trets el 01/12/2026).
+export const WEAK_MIN_Q = 10;
 
 /**
- * El tema MÉS FLUIX ara (Inici, 29/11/2026): la nota sobre les preguntes més recents de
- * cada tema (mateixa finestra que «dominats»), entre els que en tenen prou per saber-ho.
+ * El tema MÉS FLUIX (Inici). Mateix criteri que les rajoles del Temari (Pau, 01/12/2026):
+ * la nota de tema (mitjana dels últims 3 tests, només tests), entre els temes amb
+ * almenys `WEAK_MIN_Q` preguntes fetes. Abans mirava les últimes ~20 preguntes i podia
+ * assenyalar un tema que no era el més baix de les rajoles.
  * null = encara cap tema amb prou preguntes.
  */
 export function weakestTema(log: TestResult[]): { tema: number; nota: number } | null {
-  const acc: Record<number, { total: number; encerts: number; blanks: number }> = {};
-  const recent = [...temaScoring(log)].sort((a, b) => (a.date < b.date ? 1 : -1));
-  for (const r of recent) {
-    for (const [k, t] of Object.entries(r.perTema)) {
-      const a = (acc[Number(k)] ??= { total: 0, encerts: 0, blanks: 0 });
-      if (a.total >= DOMINI_WINDOW || !t.total) continue;
-      a.total += t.total; a.encerts += t.encerts; a.blanks += t.blanks ?? 0;
-    }
+  const hist = historyByTema(log);
+  const totals = temaTotals(log);
+  let best: { tema: number; nota: number; raw: number } | null = null;
+  for (const [k, h] of Object.entries(hist)) {
+    if ((totals[Number(k)]?.total ?? 0) < WEAK_MIN_Q) continue;
+    const raw = temaNoteRaw(h);
+    if (raw !== null && (!best || raw < best.raw)) best = { tema: Number(k), nota: round1(raw), raw };
   }
-  let best: { tema: number; nota: number } | null = null;
-  for (const [k, a] of Object.entries(acc)) {
-    if (a.total < DOMINI_MIN_Q) continue;
-    const nota = round1(notaOf(a));
-    if (!best || nota < best.nota) best = { tema: Number(k), nota };
-  }
-  return best;
+  return best && { tema: best.tema, nota: best.nota };
 }
 
 /**
@@ -308,11 +289,6 @@ export function temaTotals(log: TestResult[]): Record<number, { tests: number; t
 export function scoringCounts(log: TestResult[]): { tests: number; simulacres: number } {
   const sc = scoring(log);
   return { tests: sc.filter(r => !r.simulacre).length, simulacres: sc.filter(r => r.simulacre).length };
-}
-
-/** Notes dels últims `n` simulacres, del més vell al més nou (gràfica d'Estadístiques). */
-export function recentSimulacreNotes(log: TestResult[], n = 10): number[] {
-  return scoring(log).filter(r => r.simulacre).slice(-n).map(notaOf);
 }
 
 /**

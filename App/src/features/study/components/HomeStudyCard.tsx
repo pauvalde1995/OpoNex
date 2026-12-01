@@ -1,11 +1,11 @@
 import { View, Text, StyleSheet, TouchableOpacity } from 'react-native';
 import { useRouter } from 'expo-router';
 import { IconChevronRight, IconClipboardCheck } from '@tabler/icons-react-native';
-import { Colors, alpha } from '@/core/theme';
+import { Colors } from '@/core/theme';
 import { StudyIcon } from '@/features/onboarding/components/ServiceIcons';
 import { STUDY_SUBJECTS } from '@/features/fit/planner';
 import { fmtMark } from '@/features/fit/types';
-import { testAverage, recentNotes, weakestTema, questionsStats, type TestResult } from '../resultsLog';
+import { testAverage, simulacreAverage, weakestTema, questionsStats, type TestResult } from '../resultsLog';
 
 // Caixa d'ESTUDI de l'Inici (Pau, 29/11/2026). Les hores ja surten al hero: aquí, COM
 // estàs (nota dels tests sobre quantes preguntes) i QUÈ et toca (el tema més fluix, amb
@@ -16,9 +16,11 @@ const fmtInt = (n: number) => n.toLocaleString('ca-ES');
 
 export function HomeStudyCard({ results }: { results: TestResult[] }) {
   const router = useRouter();
-  const avg = testAverage(results);
-  const notes = recentNotes(results);
-  const lo = Math.min(...notes), hi = Math.max(...notes);
+  // Les dues notes de VISIÓ GLOBAL (Estadístiques, «Mitjana»): tests per tema i simulacres
+  const marks = [
+    { label: 'Tests', value: testAverage(results) },
+    { label: 'Simulacres', value: simulacreAverage(results) },
+  ];
   const q = questionsStats(results);
   const weak = weakestTema(results);
   const weakTitle = weak ? STUDY_SUBJECTS.find(t => t.num === weak.tema)?.title ?? '' : '';
@@ -36,27 +38,19 @@ export function HomeStudyCard({ results }: { results: TestResult[] }) {
       {/* Bloc de dalt d'ALÇADA FIXA, igual que a la caixa d'Entrenament: les dues ratlles
           divisòries queden alineades (Pau, 29/11/2026) */}
       <View style={s.top}>
-      {/* Nota dels tests + sobre quantes preguntes (el número que creix cada dia) */}
-      <View style={s.markRow}>
-        <Text style={s.label}>Tests</Text>
-        <Text style={[s.big, { color: avg === null ? Colors.textMuted : tint }]}>{avg === null ? '—' : fmtMark(avg)}</Text>
+      {/* Tests i simulacres, com a Estadístiques (Pau, 01/12/2026). La minigràfica dels
+          últims 10 tests, fora: eren notes soltes i podia pujar mentre la nota baixava */}
+      <View style={s.marks}>
+        {marks.map((m, i) => (
+          <View key={m.label} style={[s.markCell, i > 0 && s.markCellSep]}>
+            <Text style={s.label}>{m.label}</Text>
+            <Text style={[s.big, { color: m.value === null ? Colors.textMuted : tint }]}>{m.value === null ? '—' : fmtMark(m.value)}</Text>
+          </View>
+        ))}
       </View>
       <Text style={s.sub} numberOfLines={1}>
         <Text style={s.subStrong}>{fmtInt(q.total)}</Text> {q.total === 1 ? 'pregunta' : 'preguntes'}{q.week > 0 ? ` · +${fmtInt(q.week)} setm.` : ''}
       </Text>
-
-      {/* Minigràfica: els últims 10 tests (alçada = nota) */}
-      <View style={s.spark}>
-        {notes.length === 0
-          ? <View style={s.sparkEmpty} />
-          : notes.map((n, i) => (
-            <View key={i} style={[s.sparkBar, {
-              // escala entre la pitjor i la millor (amb 0–10 totes semblaven iguals)
-              height: `${hi > lo ? 20 + (80 * (n - lo)) / (hi - lo) : 60}%`,
-              backgroundColor: alpha(tint, i === notes.length - 1 ? 1 : 0.45),
-            }]} />
-          ))}
-      </View>
       </View>
 
       <View style={s.divider} />
@@ -110,9 +104,9 @@ export const homeCardStyles = StyleSheet.create({
 
 const s = StyleSheet.create({
   ...homeCardStyles,
-  spark:      { height: 26, flexDirection: 'row', alignItems: 'flex-end', gap: 3 },
-  sparkBar:   { flex: 1, borderRadius: 2 },
-  sparkEmpty: { flex: 1, height: 2, borderRadius: 1, backgroundColor: Colors.divider },
+  marks:       { flexDirection: 'row', marginTop: 4 },
+  markCell:    { flex: 1, gap: 2 },
+  markCellSep: { borderLeftWidth: 1, borderLeftColor: Colors.divider, paddingLeft: 8 },
   weak:       { gap: 5 },
   weakRow:    { flexDirection: 'row', alignItems: 'baseline', gap: 6 },
   weakTema:   { flex: 1, fontFamily: 'Barlow-Medium', fontSize: 12, color: Colors.textSecondary },
