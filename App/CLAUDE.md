@@ -562,9 +562,9 @@ en el `Repàs`, porque no haber contestado no es haber resuelto. El param es
 - 🔴 **Pendiente de confirmar: ¿el examen penaliza los errores?** Si resta (típico 3 fallos = 1 acierto), `nota = encerts/total*10` está **inflada** y entrena a contestar todo en vez de dejar en blanco. No está en el vault: vive en las bases de la convocatoria.
 
 ### Study — Estadísticas (`app/(tabs)/study/stats.tsx`)
-Dos vistas conmutadas arriba, ambas con granularidad **Blocs / Temes**:
+🔄 **Sense pestanyes (01/12/2026, Pau)**: només les teves notes. «Examen oficial» es confonia amb l'examen jugable: ara és **«Què cau a l'examen»**, un botó a dalt a la dreta (com el Barem de Fit) que obre `ExamFreqModal`.
 - **Les meves notes** — 🆕 **TESTS I SIMULACRES** (01/12/2026, Pau): dues columnes, mitjana dels últims 3 + nº fets + barres de les últimes 10 notes (escala fixa 0–10, ratlla al 5; `recentNotes` / `recentSimulacreNotes`). Després KPI (encerts · temes vistos · temes dominats) + nota por bloc/tema (tocar un tema → fitxa del bloc). Filtro `Última nota` / `Mitjana` (estilo discreto, como el de orden) + orden `Millor/Pitjor nota`. En modo "última" cada fila lleva **flecha de tendencia** (última − media): verde sube, rojo baja.
-- **Examen oficial** — cuánto pesa cada bloc/tema en las convocatorias elegidas. `ConvocatoriaPicker` multi-selección: con varias, los counts se suman y el % se recalcula sobre la muestra agregada (eso ES la media ponderada).
+- **Què cau a l'examen** (`ExamFreqModal`) — cuánto pesa cada bloc/tema en las convocatorias elegidas. `ConvocatoriaPicker` multi-selección: con varias, los counts se suman y el % se recalcula sobre la muestra agregada (eso ES la media ponderada).
 - **Escalas distintas a propósito**: las barras personales se llenan sobre 10 (un 5,0 siempre es media barra); las oficiales se normalizan contra el bloc más preguntado (los % reales van de 3% a 16% y en escala absoluta serían invisibles). Los números mostrados son siempre los reales.
 - Sin nota → `—` y **al final en ambos sentidos de orden**: un bloc sin test no es un 0.
 
@@ -751,7 +751,8 @@ Cargadas en `app/_layout.tsx`. Solo 4 variantes: `BarlowCondensed-Bold`, `Barlow
 - **Study Estadísticas** (`app/(tabs)/study/stats.tsx`) — personal / oficial. Ver "Study — Estadísticas"
 - **Study Foco** (`app/focus.tsx`) — sesión a pantalla completa. Ver "Study — Sesión de foco"
 - **Study Temps d'estudi** (`app/(tabs)/study/hours.tsx`) — objectiu editable · volum (dies/setmanes/mesos, scroll lateral) · mitjanes · registre amb esborrat. Ver "Study — Tiempo de estudio"
-- **Study Fitxa del bloc** (`app/(tabs)/study/bloc.tsx`, 01/12/2026, Pau) — substitueix el llançador de Test ràpid. KPI: nota del bloc (mitjana de les últimes notes dels temes amb test) · temes dominats · % de l'examen. Per tema: última nota + fletxa vs mitjana (teal puja, gris baixa: res de vermell) · barra 0–10 · «N tests · X % encerts · N al repàs · cau un X %» (`temaTotals`, `pendingByTema`, `buildExamStats`).
+- **Study Fitxa del bloc** (`app/(tabs)/study/bloc.tsx`, 01/12/2026, Pau) — substitueix el llançador de Test ràpid. KPI: nota del bloc (mitjana de les ÚLTIMES notes dels temes amb test) · temes dominats · **preguntes per examen** (≈N/70). Per tema: ÚLTIMA nota + fletxa vs mitjana (teal puja, gris baixa: res de vermell) · barra 0–10 · «N tests · X % encerts · ≈N preg. per examen» (`temaTotals`, `buildExamStats`). El «cau un X %» no s'entenia → preguntes en un examen de 70. **Sense el repàs** (Pau). Llegenda que explica nota, dominat i preguntes per examen. Botó verd «Fer un test d'aquest bloc» (`StartTestButton`) → `/study/test?bloc=`.
+- **Temari (targeta) · Blocs | Temes** (01/12/2026, Pau): `SegmentedControl` dins la targeta; Temes = rajoles T1–T34 (5 columnes, 15 + «+19 temes més»), color del bloc, ÚLTIMA nota; tocar → fitxa del bloc. 🔄 `blocsWithProgress` ara fa la mitjana de les **últimes** notes (abans, la de tota la vida: no quadrava amb la fitxa).
 
 ### Constantes locales en `app/(tabs)/index.tsx`
 ```ts

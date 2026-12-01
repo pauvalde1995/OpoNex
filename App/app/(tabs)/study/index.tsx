@@ -9,8 +9,8 @@ import { TemarioCard } from '@/features/study/components/TemarioCard';
 import { AddHoursModal } from '@/features/study/components/AddHoursModal';
 import { TimerModal } from '@/features/study/components/TimerModal';
 import { useRouter } from 'expo-router';
-import { MOCK_BLOCS } from '@/features/study/mock';
-import { testAverage, simulacreAverage, questionsStats, blocsWithProgress } from '@/features/study/resultsLog';
+import { MOCK_BLOCS, MOCK_TEMES } from '@/features/study/mock';
+import { testAverage, simulacreAverage, questionsStats, blocsWithProgress, buildPersonalStats } from '@/features/study/resultsLog';
 import { useTestResults } from '@/features/study/hooks/useTestResults';
 import { getProfile, createProfile, profileFromSession, type LocalProfile } from '@/features/study/profileService';
 import { WelcomeModal } from '@/features/study/components/WelcomeModal';
@@ -51,6 +51,10 @@ export default function StudyPage() {
 
   // Los tiles del Temari llevan la nota y los temes vistos REALES del usuario.
   const blocs = useMemo(() => blocsWithProgress(MOCK_BLOCS, results), [results]);
+  // Per a la vista «Temes» de la targeta Temari: última nota de cada un dels 34
+  const temes = useMemo(() => buildPersonalStats(
+    MOCK_BLOCS, results, (b, n) => MOCK_TEMES[b.id]?.find(t => t.numero === n)?.name ?? `Tema ${n}`,
+  ).temes, [results]);
 
   return (
     <SafeAreaView style={s.root} edges={['top']}>
@@ -72,7 +76,7 @@ export default function StudyPage() {
           todayHours={stats.todayHours}
           onOpenTimer={() => setTimerOpen(true)}
         />
-        <TemarioCard blocs={blocs} />
+        <TemarioCard blocs={blocs} temes={temes} />
       </ScrollView>
 
       <AddHoursModal

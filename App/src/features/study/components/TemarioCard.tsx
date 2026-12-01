@@ -4,8 +4,9 @@ import { useRouter } from 'expo-router';
 import { IconChevronDown, IconChevronRight, IconCheck, IconArrowsSort, IconChartLine, IconChartHistogram } from '@tabler/icons-react-native';
 import { Colors } from '@/core/theme/colors';
 import { SectionCard } from './SectionCard';
+import { SegmentedControl } from './SegmentedControl';
 import { BlocTile } from './BlocTile';
-import type { StudyBloc, StudySort } from '../types';
+import type { StudyBloc, StudySort, TemaScore } from '../types';
 
 const INFO = Colors.blue;       // acento azul para el control de orden
 const INITIAL = 8;              // blocs visibles antes de desplegar
@@ -37,22 +38,50 @@ function sortBlocs(blocs: StudyBloc[], sort: StudySort): StudyBloc[] {
   }
 }
 
-type Props = { blocs: StudyBloc[] };
+type Props = { blocs: StudyBloc[]; temes: TemaScore[] };
+type View_ = 'bloc' | 'tema';
+
+const TEMA_COLS = 5;
+const TEMA_INITIAL = 15;   // 3 files; la resta, «+N temes més»
+
+// Mateixos criteris que els blocs. «Menys vistos» → els que tenen menys tests.
+function sortTemes(temes: TemaScore[], sort: StudySort): TemaScore[] {
+  const arr = [...temes];
+  if (sort === 'leastSeenPct' || sort === 'leastSeenAbs') return arr.sort((a, b) => a.tests - b.tests || a.numero - b.numero);
+  const dir = sort === 'bestMark' ? -1 : 1;
+  return arr.sort((a, b) => {
+    if (a.last === null && b.last === null) return a.numero - b.numero;
+    if (a.last === null) return 1;
+    if (b.last === null) return -1;
+    return dir * (a.last - b.last);
+  });
+}
 
 // Todavía sin datos: la rejilla de blocs a cero dice la verdad pero no dice qué
 // hacer con ella. Nueve caselles buides es fácil leerlas como "app a medias" en
 // vez de "encara no has començat". Se sustituye por una frase y la acción.
 const isEmpty = (blocs: StudyBloc[]) => blocs.every(b => b.seenTemes === 0);
 
-export function TemarioCard({ blocs }: Props) {
+export function TemarioCard({ blocs, temes }: Props) {
   const router = useRouter();
+  // Filtre Blocs | Temes (Pau, 01/12/2026)
+  const [view, setView] = useState<View_>('bloc');
   const [sort,     setSort]     = useState<StudySort>('bestMark');
   const [menu,     setMenu]     = useState(false);
   const [expanded, setExpanded] = useState(false);
 
   const sorted  = useMemo(() => sortBlocs(blocs, sort), [blocs, sort]);
   const visible = expanded ? sorted : sorted.slice(0, INITIAL);
-  const rest    = blocs.length - INITIAL;
+  const rest    = view === 'bloc' ? blocs.length - INITIAL : temes.length - TEMA_INITIAL;
+
+  const sortedTemes  = useMemo(() => sortTemes(temes, sort), [temes, sort]);
+  const visibleTemes = expanded ? sortedTemes : sortedTemes.slice(0, TEMA_INITIAL);
+  const temaRows: (TemaScore | null)[][] = [];
+  for (let i = 0; i < visibleTemes.length; i += TEMA_COLS) {
+    const row: (TemaScore | null)[] = visibleTemes.slice(i, i + TEMA_COLS);
+    while (row.length < TEMA_COLS) row.push(null);
+    temaRows.push(row);
+  }
 
   // partir en filas de 4 y rellenar la última con huecos para conservar tamaño
   const rows: (StudyBloc | null)[][] = [];
@@ -127,6 +156,39 @@ export function TemarioCard({ blocs }: Props) {
     <SectionCard label="TEMARI" right={sortControl}>
       {/* matriz de blocs 4 columnas — tocar un tile = fitxa del bloc (/study/bloc):
           com vas a cada tema. Abans obria el «Test ràpid» (Pau, 01/12/2026) */}
+      <SegmentedControl<View_>
+        options={[{ value: 'bloc', label: 'Blocs' }, { value: 'tema', label: 'Temes' }]}
+        value={view}
+        onChange={v => { setView(v); setExpanded(false); }}
+        activeColor={Colors.teal}
+      />
+
+      {view === 'tema' ? (
+        <View style={s.grid}>
+          {temaRows.map((row, i) => (
+            <View key={i} style={s.gridRow}>
+              {row.map((t, j) => {
+                if (!t) return <View key={`gap-${j}`} style={s.gap} />;
+                const bloc = blocs.find(b => b.id === t.blocId)!;
+                const has = t.last !== null;
+                return (
+                  <TouchableOpacity
+                    key={t.numero}
+                    style={[s.temaTile, has ? { backgroundColor: bloc.bgColor ?? Colors.surfaceRaised } : s.temaTileEmpty]}
+                    onPress={() => router.push({ pathname: '/study/bloc', params: { bloc: t.blocId } })}
+                    activeOpacity={0.8}
+                  >
+                    <Text style={[s.temaNum, { color: has ? (bloc.textColor ?? Colors.textSecondary) : Colors.textDim }]}>T{t.numero}</Text>
+                    <Text style={[s.temaScore, { color: has ? '#FFFFFF' : Colors.textMuted }]}>
+                      {has ? t.last!.toFixed(1).replace('.', ',') : '—'}
+                    </Text>
+                  </TouchableOpacity>
+                );
+              })}
+            </View>
+          ))}
+        </View>
+      ) : (
       <View style={s.grid}>
         {rows.map((row, i) => (
           <View key={i} style={s.gridRow}>
@@ -138,11 +200,12 @@ export function TemarioCard({ blocs }: Props) {
           </View>
         ))}
       </View>
+      )}
 
       {/* desplegar / colapsar */}
       {rest > 0 && (
         <TouchableOpacity style={s.moreBtn} onPress={() => setExpanded(e => !e)} activeOpacity={0.7}>
-          <Text style={s.moreText}>{expanded ? 'Mostrar menys' : `+${rest} blocs més`}</Text>
+          <Text style={s.moreText}>{expanded ? 'Mostrar menys' : `+${rest} ${view === 'bloc' ? 'blocs' : 'temes'} més`}</Text>
         </TouchableOpacity>
       )}
 
@@ -178,6 +241,12 @@ const s = StyleSheet.create({
   grid:    { gap: 6 },
   gridRow: { flexDirection: 'row', gap: 6 },
   gap:     { flex: 1 },
+
+  // rajola de tema: més petita que la de bloc (n'hi ha 34). Mateixos colors del bloc
+  temaTile:      { flex: 1, aspectRatio: 1, borderRadius: 12, alignItems: 'center', justifyContent: 'center', gap: 1 },
+  temaTileEmpty: { backgroundColor: Colors.bgDark, borderWidth: 1, borderColor: Colors.border },
+  temaNum:       { fontFamily: 'Barlow-SemiBold', fontSize: 10.5 },
+  temaScore:     { fontFamily: 'BarlowCondensed-Bold', fontSize: 15, lineHeight: 16 },
 
   // desplegar/colapsar: es navegación auxiliar, no una acción del core — bien atenuada
   moreBtn:  { alignItems: 'center', paddingVertical: 8, marginTop: 2 },

@@ -3,13 +3,14 @@ import { View, Text, StyleSheet, ScrollView, TouchableOpacity } from 'react-nati
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import {
-  IconChevronLeft, IconChevronRight, IconTrendingUp, IconTrendingDown, IconArrowRight,
+  IconChevronLeft, IconChevronRight, IconTrendingUp, IconTrendingDown,
 } from '@tabler/icons-react-native';
 import { Colors, alpha } from '@/core/theme/colors';
 import { SectionCard } from '@/features/study/components/SectionCard';
+import { StartTestButton } from '@/features/study/components/StartTestButton';
 import { MOCK_BLOCS, MOCK_TEMES } from '@/features/study/mock';
 import {
-  historyByTema, temaTotals, dominatedTemes, pendingByTema,
+  historyByTema, temaTotals, dominatedTemes, DOMINI_NOTA, DOMINI_MIN_Q,
 } from '@/features/study/resultsLog';
 import { buildExamStats } from '@/features/study/examStats';
 import { useTestResults } from '@/features/study/hooks/useTestResults';
@@ -17,22 +18,26 @@ import { useTestResults } from '@/features/study/hooks/useTestResults';
 // Fitxa d'un BLOC (Pau, 01/12/2026) — substitueix el llançador de «Test ràpid»,
 // que repetia la pestanya Test. Entrada: tocar un bloc a la targeta Temari.
 // Respon «com vaig en aquest bloc?»: per tema, nota (última + mitjana), volum,
-// encerts, pendents al repàs i quant cau a l'examen.
+// encerts i quantes preguntes en cauen per examen. (El repàs NO hi va: Pau, 01/12.)
 // ⚠️ Sense vermell ni taronja (regla «no alarmar»): baixar es diu en gris.
 
 const fmt = (n: number | null) => (n === null ? '—' : n.toFixed(1).replace('.', ','));
-const pct = (n: number) => `${n.toFixed(1).replace('.', ',')} %`;
+// «Cau un 1,8 %» no s'entenia (Pau): es diu en preguntes d'un examen de 70 (bases 81/26)
+const EXAM_N = 70;
+const perExam = (pct: number) => {
+  const n = (pct * EXAM_N) / 100;
+  return n >= 10 ? String(Math.round(n)) : n.toFixed(1).replace('.', ',').replace(',0', '');
+};
 
 export default function BlocScreen() {
   const router = useRouter();
   const { bloc: blocParam } = useLocalSearchParams<{ bloc?: string }>();
   const bloc = MOCK_BLOCS.find(b => b.id === blocParam) ?? MOCK_BLOCS[0];
 
-  const { results, repasResetAt } = useTestResults();
+  const { results } = useTestResults();
   const hist     = useMemo(() => historyByTema(results), [results]);
   const totals   = useMemo(() => temaTotals(results), [results]);
   const dominats = useMemo(() => new Set(dominatedTemes(results)), [results]);
-  const pendents = useMemo(() => pendingByTema(results, repasResetAt), [results, repasResetAt]);
   const exam     = useMemo(() => buildExamStats(MOCK_BLOCS), []);
   const examBloc = exam.blocs.find(b => b.blocId === bloc.id);
 
@@ -48,7 +53,6 @@ export default function BlocScreen() {
       trend: last !== null && avg !== null && h.length > 1 ? last - avg : null,
       tests: t?.tests ?? 0,
       accuracy: t?.total ? Math.round((t.encerts / t.total) * 100) : null,
-      pendents: pendents.get(numero) ?? 0,
       freq: examBloc?.temes.find(x => x.numero === numero),
       dominat: dominats.has(numero),
     };
@@ -83,7 +87,7 @@ export default function BlocScreen() {
             {([
               { value: fmt(blocNote), unit: '/10', label: 'Nota del bloc' },
               { value: String(nDominats), unit: `/${bloc.temes.length}`, label: 'Temes dominats' },
-              { value: examBloc?.hasHistory ? examBloc.pct.toFixed(1).replace('.', ',') : '—', unit: '%', label: "De l'examen" },
+              { value: examBloc?.hasHistory ? `≈${perExam(examBloc.pct)}` : '—', unit: `/${EXAM_N}`, label: 'Preguntes per examen' },
             ]).map((kpi, i) => (
               <View key={kpi.label} style={s.kpiCell}>
                 {i > 0 && <View style={s.kpiDivider} />}
@@ -99,7 +103,7 @@ export default function BlocScreen() {
           </View>
         </SectionCard>
 
-        <SectionCard label="TEMA A TEMA">
+        <SectionCard label="TEMA A TEMA" right={<Text style={s.colHint}>ÚLTIMA NOTA</Text>}>
           <View style={s.list}>
             {temes.map((t, i) => {
               const up = t.trend !== null && t.trend >= 0.05;
@@ -107,8 +111,7 @@ export default function BlocScreen() {
               const facts = [
                 t.tests ? `${t.tests} ${t.tests === 1 ? 'test' : 'tests'}` : 'Sense test',
                 t.accuracy !== null ? `${t.accuracy} % encerts` : null,
-                t.pendents ? `${t.pendents} al repàs` : null,
-                t.freq ? (t.freq.hasHistory ? `cau un ${pct(t.freq.pct)}` : 'sense històric') : null,
+                t.freq ? (t.freq.hasHistory ? `≈${perExam(t.freq.pct)} preg. per examen` : 'mai ha sortit a examen') : null,
               ].filter(Boolean).join(' · ');
               return (
                 <View key={t.numero}>
@@ -145,20 +148,30 @@ export default function BlocScreen() {
           </View>
         </SectionCard>
 
-        <Text style={s.legend}>
-          La nota és la del teu últim test del tema; la fletxa la compara amb la teva mitjana.
-          Un tema està dominat amb un 6 o més a les seves últimes preguntes.
-        </Text>
+        {/* Què vol dir cada cosa (Pau no entenia «dominat» ni el %) */}
+        <View style={s.legendBox}>
+          <Text style={s.legend}>
+            <Text style={s.legendStrong}>Nota del tema:</Text> la del teu últim test (amb la penalització de l&apos;examen).
+            La fletxa diu si és millor o pitjor que la teva mitjana; a sota, la mitjana.
+          </Text>
+          <Text style={s.legend}>
+            <Text style={s.legendStrong}>Nota del bloc:</Text> la mitjana de les notes dels temes que ja has fet.
+          </Text>
+          <Text style={s.legend}>
+            <Text style={s.legendStrong}>Dominat:</Text> treus un {DOMINI_NOTA} o més a les teves ~20 preguntes més recents
+            del tema (mínim {DOMINI_MIN_Q}). Amb la penalització, vol dir encertar-ne més del 60 %.
+          </Text>
+          <Text style={s.legend}>
+            <Text style={s.legendStrong}>Preguntes per examen:</Text> quantes en surten de mitjana en un examen de {EXAM_N},
+            segons les 6 últimes convocatòries.
+          </Text>
+        </View>
 
-        {/* Drecera, no llançador: porta a la pestanya Test amb el bloc triat */}
-        <TouchableOpacity
-          style={s.cta}
+        {/* Botó (Pau): porta a la pestanya Test amb el bloc ja triat */}
+        <StartTestButton
+          label="Fer un test d'aquest bloc"
           onPress={() => router.push({ pathname: '/study/test', params: { bloc: bloc.id } })}
-          activeOpacity={0.7}
-        >
-          <Text style={s.ctaText}>Fer un test d&apos;aquest bloc</Text>
-          <IconArrowRight size={15} color={Colors.teal} />
-        </TouchableOpacity>
+        />
       </ScrollView>
     </SafeAreaView>
   );
@@ -198,8 +211,8 @@ const s = StyleSheet.create({
   facts:      { fontFamily: 'Barlow-Regular', fontSize: 11.5, lineHeight: 15, color: Colors.textMuted },
   dominat:    { fontFamily: 'Barlow-SemiBold', color: Colors.teal },
 
-  legend: { fontFamily: 'Barlow-Regular', fontSize: 11, lineHeight: 15, color: Colors.textVeryMuted, paddingHorizontal: 4 },
-
-  cta:     { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6, paddingVertical: 12 },
-  ctaText: { fontFamily: 'Barlow-SemiBold', fontSize: 14, color: Colors.teal },
+  colHint: { fontFamily: 'Barlow-SemiBold', fontSize: 9.5, letterSpacing: 0.6, color: Colors.textVeryMuted },
+  legendBox:    { gap: 6, paddingHorizontal: 4, paddingBottom: 4 },
+  legend:       { fontFamily: 'Barlow-Regular', fontSize: 11.5, lineHeight: 16, color: Colors.textMuted },
+  legendStrong: { fontFamily: 'Barlow-SemiBold', color: Colors.textSecondary },
 });

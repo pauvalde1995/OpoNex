@@ -359,7 +359,9 @@ export function buildUserTestStats(log: TestResult[]): UserTestStats {
 export function blocsWithProgress(blocs: StudyBloc[], log: TestResult[]): StudyBloc[] {
   const hist = historyByTema(log);
   return blocs.map(b => {
-    const notes = b.temes.map(t => hist[t]).filter(Boolean).map(h => mean(h!));
+    // ÚLTIMA nota de cada tema (Pau, 01/12/2026): la mateixa que la fitxa del bloc.
+    // Abans era la mitjana de tota la vida i les dues pantalles no quadraven.
+    const notes = b.temes.map(t => hist[t]).filter(h => h?.length).map(h => h![h!.length - 1]);
     return {
       ...b,
       seenTemes: b.temes.filter(t => hist[t]?.length).length,

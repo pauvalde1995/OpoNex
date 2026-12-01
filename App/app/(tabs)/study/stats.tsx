@@ -2,23 +2,21 @@ import { useMemo, useState } from 'react';
 import { View, Text, StyleSheet, ScrollView, TouchableOpacity } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
-import { IconChevronLeft, IconArrowsSort, IconUser, IconBuildingBank } from '@tabler/icons-react-native';
-import { Colors } from '@/core/theme/colors';
+import { IconChevronLeft, IconArrowsSort, IconChartPie } from '@tabler/icons-react-native';
+import { Colors, alpha } from '@/core/theme/colors';
 import { SectionCard } from '@/features/study/components/SectionCard';
 import { SegmentedControl } from '@/features/study/components/SegmentedControl';
 import { Dropdown } from '@/features/study/components/Dropdown';
 import { StatBar } from '@/features/study/components/StatBar';
-import { ConvocatoriaPicker } from '@/features/study/components/ConvocatoriaPicker';
-import { buildExamStats, convocatoriaSize } from '@/features/study/examStats';
+import { ExamFreqModal } from '@/features/study/components/ExamFreqModal';
 import {
   buildPersonalStats, buildUserTestStats, recentNotes, recentSimulacreNotes,
   testAverage, simulacreAverage, scoringCounts, dominatedTemes,
 } from '@/features/study/resultsLog';
 import { useTestResults } from '@/features/study/hooks/useTestResults';
 import { MOCK_BLOCS, MOCK_TEMES } from '@/features/study/mock';
-import { CONVOCATORIES } from '@/features/study/types';
 import type {
-  ConvocatoriaId, ScoreMode, ScoreSort, StatGroupBy, StatsView, TemaScore,
+  ScoreMode, ScoreSort, StatGroupBy, TemaScore,
 } from '@/features/study/types';
 
 const TEAL = Colors.teal;
@@ -39,11 +37,10 @@ const fmt = (n: number | null) => (n === null ? '—' : n.toFixed(1).replace('.'
 export default function StudyStatsScreen() {
   const router = useRouter();
 
-  const [view,    setView]    = useState<StatsView>('personal');
+  const [freqOpen, setFreqOpen] = useState(false);   // «Què cau a l'examen»
   const [groupBy, setGroupBy] = useState<StatGroupBy>('bloc');
   const [mode,    setMode]    = useState<ScoreMode>('last');
   const [sort,    setSort]    = useState<ScoreSort>('desc');
-  const [convos,  setConvos]  = useState<ConvocatoriaId[]>([...CONVOCATORIES]);
   const [openId,  setOpenId]  = useState<string | null>(null);   // bloc desplegado
 
   // Notas y KPIs salen del registro LOCAL de resultados, no de un mock.
@@ -53,7 +50,6 @@ export default function StudyStatsScreen() {
 
   const personal = useMemo(() => buildPersonalStats(MOCK_BLOCS, results, temaName), [results]);
   const userStats = useMemo(() => buildUserTestStats(results), [results]);
-  const exam     = useMemo(() => buildExamStats(MOCK_BLOCS, convos), [convos]);
   // Tests i simulacres per separat (Pau, 01/12/2026): són dues proves diferents
   // i barrejar-les amagava com vas en cadascuna.
   const kinds = useMemo(() => {
@@ -115,45 +111,23 @@ export default function StudyStatsScreen() {
     );
   }
 
-  // ── vista OFICIAL ──
-  // Aquí la barra es RELATIVA al más preguntado (llena el 100%): los % reales
-  // son todos pequeños (3-16%) y en escala absoluta no se distinguirían.
-  const maxBlocPct = exam.blocs[0]?.pct ?? 0;
-  const maxTemaPct = exam.temes[0]?.pct ?? 0;
-
-  // Un tema SIN histórico (operatiu nou del temari 2026) no es un 0%: es que no
-  // hay dato. Enseñar 0,0% lo pondría al lado de temes que sí se han examinado y
-  // han salido poco — dos cosas distintas con el mismo número. Mismo trato que
-  // "sense test" en la vista personal: guion y apostilla.
-  const freqValue = (f: { pct: number; hasHistory: boolean }) =>
-    f.hasHistory ? `${f.pct.toFixed(1).replace('.', ',')}%` : '—';
-  const freqNote = (f: { count: number; hasHistory: boolean }) =>
-    f.hasHistory ? `${f.count} preg.` : 'sense històric';
-  const freqFill = (pct: number, max: number, hasHistory: boolean) =>
-    !hasHistory || max === 0 ? 0 : (pct / max) * 100;
-
   return (
     <SafeAreaView style={s.root} edges={['top', 'bottom']}>
-      <TouchableOpacity style={s.back} onPress={() => router.back()} activeOpacity={0.7}>
-        <IconChevronLeft size={22} color={Colors.textSecondary} />
-      </TouchableOpacity>
-
-      <View style={s.viewSwitch}>
-        <SegmentedControl<StatsView>
-          options={[
-            { value: 'personal', label: 'Les meves notes', icon: IconUser },
-            { value: 'oficial',  label: 'Examen oficial',  icon: IconBuildingBank },
-          ]}
-          value={view}
-          onChange={v => { setView(v); setOpenId(null); }}
-          activeColor={TEAL}
-        />
+      {/* Sense pestanyes (Pau, 01/12/2026): aquí només les TEVES notes. «Què cau a
+          l'examen» és una consulta a part, amb botó, com el Barem de Fit. */}
+      <View style={s.topBar}>
+        <TouchableOpacity style={s.back} onPress={() => router.back()} activeOpacity={0.7}>
+          <IconChevronLeft size={22} color={Colors.textSecondary} />
+        </TouchableOpacity>
+        <TouchableOpacity style={s.freqBtn} onPress={() => setFreqOpen(true)} activeOpacity={0.7}>
+          <IconChartPie size={13} color={TEAL} />
+          <Text style={s.freqText}>Què cau a l&apos;examen</Text>
+        </TouchableOpacity>
       </View>
 
       <ScrollView contentContainerStyle={s.scroll} showsVerticalScrollIndicator={false}>
 
-        {view === 'personal' ? (
-          <>
+        <>
             {/* Tests i simulacres: mitjana (últims 3) + les últimes 10 notes */}
             <SectionCard label="TESTS I SIMULACRES">
               <View style={s.kindRow}>
@@ -271,76 +245,15 @@ export default function StudyStatsScreen() {
                     })}
               </View>
             </SectionCard>
-          </>
-        ) : (
-          <SectionCard label="EXAMEN OFICIAL">
-            <ConvocatoriaPicker selected={convos} onChange={setConvos} />
-            <Text style={s.note}>
-              {convos.length === 1
-                ? `Convocatòria ${convos[0]} · ${exam.totalQuestions} preguntes.`
-                : `Mitjana de ${convos.length} convocatòries · ${exam.totalQuestions} preguntes.`}
-              {' '}Percentatge de l&apos;examen que ocupa cada {groupBy === 'bloc' ? 'bloc' : 'tema'}.
-            </Text>
-            <View style={s.divider} />
-
-            {groupControl}
-
-            <View style={s.list}>
-              {groupBy === 'bloc'
-                ? exam.blocs.map(freq => {
-                    const b = blocById(freq.blocId);
-                    return (
-                      <StatBar
-                        key={freq.blocId}
-                        color={b.color}
-                        icon={b.icon}
-                        label={b.name}
-                        value={freqValue(freq)}
-                        note={freqNote(freq)}
-                        fillPct={freqFill(freq.pct, maxBlocPct, freq.hasHistory)}
-                        expanded={openId === freq.blocId}
-                        onToggle={() => setOpenId(id => (id === freq.blocId ? null : freq.blocId))}
-                      >
-                        {freq.temes.map(tema => (
-                          <StatBar
-                            key={tema.numero}
-                            color={b.color}
-                            label={`T${String(tema.numero).padStart(2, '0')} · ${tema.name}`}
-                            value={freqValue(tema)}
-                            note={tema.hasHistory ? undefined : 'sense històric'}
-                            fillPct={freqFill(tema.pct, maxTemaPct, tema.hasHistory)}
-                            compact
-                            onPress={() => router.push({ pathname: '/study/bloc', params: { bloc: freq.blocId } })}
-                          />
-                        ))}
-                      </StatBar>
-                    );
-                  })
-                : exam.temes.map(tema => {
-                    const b = blocById(tema.blocId);
-                    return (
-                      <StatBar
-                        key={tema.numero}
-                        color={b.color}
-                        icon={b.icon}
-                        label={`T${String(tema.numero).padStart(2, '0')} · ${tema.name}`}
-                        value={freqValue(tema)}
-                        note={freqNote(tema)}
-                        fillPct={freqFill(tema.pct, maxTemaPct, tema.hasHistory)}
-                        onPress={() => router.push({ pathname: '/study/bloc', params: { bloc: tema.blocId } })}
-                      />
-                    );
-                  })}
-            </View>
-
-            <View style={s.divider} />
-            <Text style={s.footnote}>
-              {convos.map(c => `${c} (${convocatoriaSize(c)})`).join(' · ')}
-            </Text>
-          </SectionCard>
-        )}
+        </>
 
       </ScrollView>
+
+      <ExamFreqModal
+        visible={freqOpen}
+        onClose={() => setFreqOpen(false)}
+        onOpenBloc={id => router.push({ pathname: '/study/bloc', params: { bloc: id } })}
+      />
     </SafeAreaView>
   );
 }
@@ -350,7 +263,12 @@ const s = StyleSheet.create({
   scroll: { paddingHorizontal: 16, paddingBottom: 32, gap: 6 },
   back:   { width: 40, height: 40, alignItems: 'center', justifyContent: 'center', alignSelf: 'flex-start' },
 
-  viewSwitch: { paddingHorizontal: 16, paddingBottom: 6 },
+  topBar:   { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingRight: 16 },
+  freqBtn:  {
+    flexDirection: 'row', alignItems: 'center', gap: 5, height: 28, paddingHorizontal: 10, borderRadius: 8,
+    backgroundColor: alpha(TEAL, 0.12),
+  },
+  freqText: { fontFamily: 'Barlow-SemiBold', fontSize: 11.5, color: TEAL },
 
   kpiRow:      { flexDirection: 'row', alignItems: 'center' },
   kpiCell:     { flex: 1, flexDirection: 'row', alignItems: 'center' },
