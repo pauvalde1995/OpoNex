@@ -3,9 +3,9 @@ tema: 15
 nom: Construcció
 temari: "[[T15_Construccio]]"
 estat: esborrany
-voltes: 3
-preguntes: 55
-ultima_volta: "21/11/2026"
+voltes: 4
+preguntes: 85
+ultima_volta: "01/12/2026"
 ---
 
 # P15 · Tests de Construcció
@@ -26,13 +26,16 @@ ultima_volta: "21/11/2026"
 >
 > ⚫ **3a volta — Molt difícil (21/11/2026): +5 preguntes ⚫** (EST-12 · MAT-10 · FON-07 · VER-07 · SIS-12). Nivell per sobre de 🔴, definit a `REGLES.md` §3: creuen apartats, CORRECTA/INCORRECTA amb dues dades per opció, càlculs de més d'un pas o condicions simultànies.
 >
+> 🆕 **4a volta — Ampliació de difícils (01/12/2026): +20 🔴 · +10 ⚫.** **Propòsit:** endurir els simulacres (nou repartiment de Pau: 0 % 🟢 · 10 % 🟡 · 50 % 🔴 · 40 % ⚫) sense que es repeteixin: les ⚫ passen de 5 a 15 per tema i les 🔴 arriben a un mínim de 30. A les noves, la correcta **no** és l'opció més llarga (la llargada delatava la resposta, Simulacre 3). IDs: EST-13 · EST-14 · EST-15 · EST-16 · EST-17 · MAT-11 · MAT-12 · MAT-13 · MAT-14 · FON-08 · FON-09 · VER-08 · VER-09 · VER-10 · HOR-08 · HOR-09 · HOR-10 · SIS-13 · SIS-14 · SIS-15 · EST-18 · EST-19 · MAT-15 · MAT-16 · FON-10 · VER-11 · HOR-11 · HOR-12 · SIS-16 · SIS-17.
+>
 > ### 🔁 Historial de voltes
 >
 > | Volta | Data | Noves | Acumulat |
 > |---|---|---|---|
 > | **1a** | 01/08/2026 | 47 | 47 |
 > | **2a** | 10/10/2026 | +3 | 50 |
-> | **3a · ⚫** | 21/11/2026 | +5 | **55** |
+> | **3a · ⚫** | 21/11/2026 | +5 | 55 |
+> | **4a · 🔴⚫** | 01/12/2026 | +30 | **85** |
 >
 > *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
 >
@@ -172,6 +175,83 @@ Indica la resposta **INCORRECTA** sobre els esforços:
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P15-EST-13 · 🔴 Avançat**
+Segons la classificació del manual, quin tipus d'acció és un sisme?
+- A) Permanent, perquè forma part del terreny on s'assenta l'edifici.
+- B) Variable, igual que el vent o la neu que suporta la coberta.
+- C) Una acció accidental.
+- D) Interna, perquè genera esforços de torsió a l'estructura.
+
+*Solució:* **C)** — les accions poden ser **permanents** (pes propi), **variables** (ocupació, mobiliari, vent, neu) o **accidentals** (**explosions, impactes o sismes**). *(§2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P15-EST-14 · 🔴 Avançat**
+Quan les deformacions d'un element superen els límits previstos, què hi apareix i què indica?
+- A) Lesions, indicador d'una patologia estructural.
+- B) Reaccions, que tornen l'element a l'equilibri inicial sense danys.
+- C) Un col·lapse immediat, sense cap senyal previ visible a l'element.
+- D) Tensions de ruptura, que són el valor normal de treball del material.
+
+*Solució:* **A)** — en condicions normals les deformacions són previstes i acceptables; **quan superen certs límits apareixen lesions**, **indicador d'una patologia estructural**. El col·lapse arriba si la deformació assoleix el límit de resistència de l'element. *(§2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P15-EST-15 · 🔴 Avançat**
+De què depèn la naturalesa i la direcció d'una reacció en un element estructural?
+- A) Només del material de l'element, sigui fusta, acer o formigó.
+- B) Del color i del gruix del revestiment que el recobreix.
+- C) De la temperatura de l'element en el moment de la càrrega.
+- D) Del tipus d'unió i de les càrregues.
+
+*Solució:* **D)** — la naturalesa i la direcció de les **reaccions** depenen del **tipus d'unió (recolzada, articulada, encastada…)** i de les **càrregues**. Són especialment visibles als extrems de bigues, pilars o murs de càrrega. *(§2.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P15-EST-16 · 🔴 Avançat**
+En quins elements apareix sobretot l'esforç de torsió?
+- A) Als fonaments i a les parets de càrrega de pedra o de formigó.
+- B) Als pals o mastelers, banderes i elements asimètrics.
+- C) A les bigues properes al suport i a les unions cargolades.
+- D) Als tirants i cables que estabilitzen els coberts lleugers.
+
+*Solució:* **B)** — la **torsió** apareix en **pals o mastelers, banderes, cercles perimetrals i elements asimètrics**, i la resisteix bé l'acer. Les bigues prop del suport i les unions cargolades són pròpies del **tallant**; els tirants, de la **tracció**; i els fonaments, de la **compressió**. *(§2.4.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P15-EST-17 · 🔴 Avançat**
+Què passa amb els tirants i cables que treballen a tracció durant un incendi?
+- A) Es contrauen amb la calor i augmenten la seva tensió.
+- B) Passen a treballar a compressió i pateixen vinclament.
+- C) Poden allargar-se i perdre tensió i estabilitat.
+- D) No es veuen afectats, perquè l'acer no perd resistència.
+
+*Solució:* **C)** — els **tirants, cables o barres** que treballen a **tracció** poden **allargar-se per l'escalfament**, perdent tensió i estabilitat. *(§2.4.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P15-EST-18 · ⚫ Molt difícil**
+Quina parella d'esforç i elements on apareix sobretot és correcta?
+- A) Tallant: als tirants i cables dels coberts lleugers.
+- B) Compressió: a les bigues, jàsseres i mènsules dels balcons.
+- C) Flexió: a les bigues, les jàsseres i les mènsules.
+- D) Vinclament: a les unions cargolades i als perns.
+
+*Solució:* **C)** — la **flexió** (compressió + tracció en una peça que es corba) és la de la major part de les **bigues, jàsseres i mènsules (balcons)**. Els tirants treballen a **tracció**; la **compressió** és de pilars, parets, arcs, voltes i fonaments; i les unions cargolades són del **tallant**. *(§2.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P15-EST-19 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre el vinclament:
+- A) És una deformació lateral sobtada d'un element llarg sotmès a compressió.
+- B) Depèn molt de l'esveltesa, és a dir, de la relació entre llargada i secció.
+- C) Afecta sobretot les bigues a flexió i les mènsules dels balcons.
+- D) La calor o una reducció de secció n'augmenten molt el risc.
+
+*Solució:* **C)** — és falsa perquè el vinclament afecta sobretot **pilars, parets altes, barres de jàssera o elements en gelosia**, que treballen a **compressió**; les bigues i mènsules treballen a **flexió**. La resta és literal: **deformació lateral sobtada**, depèn de l'**esveltesa** i **la calor o la pèrdua de secció** n'augmenten el risc. *(§2.4.6)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 2. Materials *(§3)*
 
 **P15-MAT-01 · 🟢 Bàsic**
@@ -284,6 +364,72 @@ Assenyala la resposta **CORRECTA** sobre els materials:
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P15-MAT-11 · 🔴 Avançat**
+Quin conglomerant NO s'esmenta al manual com a base de les mescles de pastes, morters i formigons?
+- A) El guix.
+- B) La calç.
+- C) El ciment.
+- D) El betum.
+
+*Solució:* **D)** — les mescles s'obtenen amb un **conglomerant: ciment, calç o guix**, barrejat amb aigua i, segons el cas, sorra o àrids. El **betum** apareix a les **làmines impermeabilitzants bituminoses**, no com a conglomerant. *(§3.1 · §3.6)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P15-MAT-12 · 🔴 Avançat**
+Què són els revoltons i els cassetons?
+- A) Peces ceràmiques que complementen els forjats.
+- B) Perfils laminats d'acer en forma d'I i d'H.
+- C) Plaques d'aïllament sintètic de tipus XPS o EPS col·locades entre biguetes.
+- D) Pedres tallades en peces regulars per a parets de càrrega.
+
+*Solució:* **A)** — els **revoltons i cassetons** són **complements de forjats** de **ceràmica**. Les pedres tallades en peces regulars són els **carreus**, i els perfils I i H, formats de l'**acer**. *(§3.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P15-MAT-13 · 🔴 Avançat**
+Quins d'aquests són formats habituals de la fusta com a material de construcció?
+- A) Perfils laminats, barres corrugades i xapa grecada.
+- B) Fusta serrada, fusta laminada i taulers.
+- C) Rotllos de PVC i de làmina bituminosa multicapa.
+- D) Grànuls a granel de tipus arlita i projectats de perlita.
+
+*Solució:* **B)** — la **fusta** es presenta en **fusta serrada** (bigues, pilars), **fusta laminada** (bigues, parets) i **taulers** (aglomerat, DM, tricapa, multicapa). Perfils i barres corrugades són d'**acer**; els rotllos, de **làmines impermeabilitzants**; i els grànuls i projectats, d'**aïllaments**. *(§3.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P15-MAT-14 · 🔴 Avançat**
+Quin d'aquests és un aïllament projectat segons el manual?
+- A) La cel·lulosa a granel.
+- B) La llana de roca en rotlle.
+- C) La vermiculita.
+- D) Les plaques sintètiques d'XPS.
+
+*Solució:* **C)** — els aïllaments **projectats** són de **tipus perlita o vermiculita**. La cel·lulosa i l'arlita són **a granel**, la llana de roca o de vidre va en rotllos o plaques, i l'XPS/EPS són **plaques sintètiques**. *(§3.7)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P15-MAT-15 · ⚫ Molt difícil**
+Assenyala la resposta CORRECTA sobre les mescles de conglomerants:
+- A) El morter és conglomerant i aigua; la pasta hi afegeix sorra.
+- B) La pasta és conglomerant i aigua; el formigó hi afegeix àrids.
+- C) El formigó és conglomerant i sorra, sense aigua; el morter hi afegeix àrids.
+- D) La pasta és conglomerant i sorra; el morter hi afegeix aigua i àrids.
+
+*Solució:* **B)** — **pasta** = conglomerant + aigua; **morter** = conglomerant + aigua + **sorra**; **formigó** = conglomerant + aigua + **àrids**. Cada distractor intercanvia un dels components. *(§3.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P15-MAT-16 · ⚫ Molt difícil**
+Observes una paret des de l'exterior i en llegeixes el gruix. Quina interpretació és coherent amb el manual?
+- A) Si fa uns 15 cm, és un mur de càrrega tradicional de pedra o de tàpia.
+- B) Si fa 30 cm o més, és un mur robust, amb més capacitat portant.
+- C) Si és un envà lleuger, pot ser una pantalla de formigó armat.
+- D) Si fa més de 30 cm, segur que és un tancament sense funció.
+
+*Solució:* **B)** — llegir la paret permet distingir **un envà lleuger, una paret de 15 cm o un mur més robust de 30 cm o més**, informació essencial per valorar-ne la **resistència i la capacitat portant**. Els murs de càrrega tradicionals fan de 30 a 60 cm (no 15), i un gruix gran no indica un tancament sense funció. *(§3.3 · §5.4.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 3. Fonaments *(§4.1)*
 
 **P15-FON-01 · 🟢 Bàsic**
@@ -360,6 +506,39 @@ Quin tipus de fonamentació correspon a cadascun d'aquests dos casos? **(1)** Un
 - D) (1) Sabates corregudes; (2) mur de contenció o pantalles.
 
 *Solució:* **C)** — quan la càrrega es reparteix al llarg d'un **mur**, el fonament és **lineal**: la **sabata correguda**, típica dels murs de càrrega. Quan el terreny de dalt és feble i cal portar les càrregues a **capes més profundes i resistents**, es fan servir **pilots o micropilots**. Els paranys: les **sabatilles aïllades** són per a càrregues **puntuals** (pilars); la **llosa** reparteix les càrregues sobre tota la superfície quan el terreny és poc resistent, però no les porta a fondària; els **encepats** només **uneixen** sabates o pilots; i les **pantalles** serveixen per **retenir terres**. *(§4.1.1 · §4.1.2 · §4.1.3 · §4.1.4 · §4.1.5 · §4.1.6)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P15-FON-08 · 🔴 Avançat**
+Quina fonamentació s'usa quan el terreny és poc resistent i cal repartir molt bé les càrregues de tot l'edifici?
+- A) Les sabates aïllades sota cada pilar, que concentren la càrrega en un punt.
+- B) Les sabates corregudes, sota els murs de càrrega del sistema tradicional.
+- C) Una llosa de fonamentació.
+- D) Les bigues de lligam soles, sense cap altre element de fonamentació.
+
+*Solució:* **C)** — la **llosa de fonamentació** és una gran **placa de formigó armat que ocupa tota la superfície** de l'edifici: es fa servir quan el **terreny és poc resistent** o cal **repartir molt bé les càrregues**. Si el terreny superficial és feble, també s'usen **pilots** per arribar a capes profundes. *(§4.1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P15-FON-09 · 🔴 Avançat**
+De quins materials poden ser els pilots o micropilots?
+- A) Només de formigó armat in situ, perquè han de suportar compressió.
+- B) De formigó, acer o fusta.
+- C) De maó massís o de pedra, com els murs tradicionals.
+- D) Només d'acer, perquè han de ser clavats al subsòl a cops.
+
+*Solució:* **B)** — els **pilots o micropilots** són elements **cilíndrics clavats o perforats** al subsòl per transmetre les càrregues a capes més profundes i resistents, i **poden ser de formigó, acer o fusta**. *(§4.1.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P15-FON-10 · ⚫ Molt difícil**
+Quina parella de cas i fonamentació és correcta?
+- A) Pilars aïllats d'un porticat: sabata correguda sota cada pilar.
+- B) Mur de càrrega tradicional: sabata aïllada sota el mur.
+- C) Soterrani que ha de retenir terres: mur de contenció o pantalla.
+- D) Terreny superficial feble: bigues de lligam soles, sense pilots.
+
+*Solució:* **C)** — per **retenir terres i sostenir soterranis** s'usen **murs de contenció o pantalles** (fonaments verticals, que també poden ser portants). Els **pilars aïllats** van sobre **sabates aïllades**, els **murs** sobre **sabates corregudes**, i amb terreny superficial feble calen **pilots**. *(§4.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -442,6 +621,50 @@ Assenyala la resposta **CORRECTA** sobre els elements estructurals:
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P15-VER-08 · 🔴 Avançat**
+Quines funcions tenen les pantalles estructurals en un edifici modern?
+- A) Repartir les càrregues verticals dels pilars al terreny com una llosa.
+- B) Tancar l'edifici i aïllar-lo tèrmicament, sense cap funció estructural.
+- C) Donar rigidesa i resistir el vent i els sismes.
+- D) Reforçar puntualment els murs antics, encastades a la façana.
+
+*Solució:* **C)** — les **pantalles estructurals** són murs de formigó armat esvelts que **donen rigidesa** (anti-descavalcament i anti-balanceig), **resisteixen càrregues de vent i sismes** i formen part de soterranis i murs de contenció. El reforç puntual encastat en murs és la **pilastra**. *(§4.2.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P15-VER-09 · 🔴 Avançat**
+Quin d'aquests NO és un risc dels murs de càrrega que recull el manual?
+- A) Les reformes que n'han eliminat parts.
+- B) La corrosió de les biguetes metàl·liques encastades.
+- C) La fallada sobtada en obertures grans o llindes febles.
+- D) Que no tenen cap funció portant i poden caure sols.
+
+*Solució:* **D)** — els **murs de càrrega** sí que són portants (suporten directament sostres i coberta). Els riscos del manual són les **reformes que n'han eliminat parts**, la degradació per humitats o **corrosió de biguetes encastades** i la **fallada sobtada en obertures grans o llindes febles**. *(§4.2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P15-VER-10 · 🔴 Avançat**
+Per què les pilastres poden donar una falsa sensació de seguretat?
+- A) Perquè poden estar degradades o desenganxades del mur.
+- B) Perquè sempre són de formigó armat, encara que semblin de pedra.
+- C) Perquè formen sempre part de l'estructura original de l'edifici.
+- D) Perquè resisteixen el foc millor que qualsevol pilar de formigó.
+
+*Solució:* **A)** — les **pilastres** són petits reforços verticals encastats en murs o façanes; **no sempre formen part del sistema estructural original** i **poden estar degradades o desenganxades del mur**: falsejar-ne la funció pot donar una falsa sensació de seguretat. *(§4.2.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P15-VER-11 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre els pilars:
+- A) Formen part del sistema porticat, el més habitual en edificacions modernes.
+- B) El formigó armat és el material més comú, i l'acer apareix en naus industrials.
+- C) Són l'element més crític d'un porticat: la seva fallada afecta diversos nivells.
+- D) Són elements verticals continus que suporten directament sostres i coberta.
+
+*Solució:* **D)** — és falsa perquè els **pilars** són elements verticals **puntuals** que concentren les càrregues dels forjats; els elements **continus** que suporten directament sostres i coberta són els **murs de càrrega**. La resta és literal: **sistema porticat**, **formigó armat** com a més comú i **element més crític**. *(§4.2.1 · §4.2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 5. Elements horitzontals i no estructurals *(§4.3 · §4.4)*
 
 **P15-HOR-01 · 🟢 Bàsic**
@@ -518,6 +741,61 @@ Assenyala la resposta **CORRECTA** sobre els elements **no estructurals**:
 - D) Les façanes són sempre elements estructurals.
 
 *Solució:* **C)** — els elements **no estructurals** poden **col·lapsar sense afectar l'estructura principal**, però suposen un **perill per a intervinents i víctimes** i poden **ocultar patologies**. El doble matís és el que cau: **no** sostenen càrregues, però **sí** que maten, i a més **amaguen** el que passa a darrere. Els tancaments (façanes sense funció portadora, cobertes, soleres), les divisions interiors (envans, falsos sostres) i els revestiments hi entren tots. Distingir-los dels estructurals és el primer que ha de fer un bomber en arribar. *(§4.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P15-HOR-08 · 🔴 Avançat**
+Per què un forjat de formigó armat pot fallar en un incendi tot i el seu bon comportament al foc?
+- A) Perquè les biguetes de fusta del seu interior es carbonitzen.
+- B) Per la pèrdua de capacitat del ferro intern.
+- C) Perquè el formigó es dilata més que l'acer i esclata sempre.
+- D) Perquè els revoltons ceràmics es fonen per sobre dels 300 °C.
+
+*Solució:* **B)** — el forjat de **formigó armat** té **bon comportament al foc si té recobriment suficient**, però **pot fallar per pèrdua de capacitat del ferro intern**. La dilatació del metall que provoca despreniments és el risc dels forjats **metàl·lics**. *(§4.3.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P15-HOR-09 · 🔴 Avançat**
+Quins punts d'inspecció clau assenyala el manual a les bigues?
+- A) Les unions biga-pilar i biga-mur.
+- B) El centre de la llum, on el moment flector és màxim sempre.
+- C) Els revestiments de guix, que amaguen les esquerdes.
+- D) Els falsos sostres, perquè sostenen part del forjat.
+
+*Solució:* **A)** — les bigues suporten càrrega concentrada (la fallada d'una afecta tota una zona del forjat) i les **unions biga-pilar i biga-mur** són **punts d'inspecció clau**. Els falsos sostres són elements **no estructurals**. *(§4.3.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P15-HOR-10 · 🔴 Avançat**
+Quins d'aquests són elements no estructurals?
+- A) Les jàsseres i les lloses de formigó.
+- B) Els pilars i les pantalles de soterrani.
+- C) Els murs de trava i els encepats dels pilots.
+- D) Els envans i els falsos sostres.
+
+*Solució:* **D)** — són **no estructurals** els **tancaments** (façanes, cobertes, soleres i parets exteriors sense funció portadora), les **divisions interiors** (envans i falsos sostres) i els auxiliars (revestiments, aïllaments…). Jàsseres, lloses, pilars, pantalles, murs de trava i encepats sí que són estructurals. *(§4.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P15-HOR-11 · ⚫ Molt difícil**
+Quina combinació de forjat i comportament al foc és correcta?
+- A) Fusta: vulnerabilitat baixa, perquè es carbonitza i fa de protecció.
+- B) Metall: el metall es dilata i pot provocar despreniments de sostres.
+- C) Formigó armat: vulnerabilitat alta, encara que tingui recobriment suficient.
+- D) Metall: bon comportament si té recobriment suficient del ferro.
+
+*Solució:* **B)** — als forjats **de metall** (bigues d'acer amb revoltons ceràmics), **el metall es dilata amb la calor i pot provocar despreniments de sostres**. Els de **fusta** tenen vulnerabilitat **alta**, i el **bon comportament amb recobriment suficient** és el del **formigó armat**. *(§4.3.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P15-HOR-12 · ⚫ Molt difícil**
+Segons el principi de jerarquia estructural, quin element és més greu que falli en un porticat?
+- A) Una biga secundària d'una planta alta.
+- B) Un envà de la planta baixa.
+- C) Una jàssera de la coberta, que recull només bigues de coberta.
+- D) Un pilar de planta baixa.
+
+*Solució:* **D)** — les càrregues es transmeten **de dalt a baix** (bigues → jàsseres → pilars o murs → fonaments) i **com més avall és un element en la jerarquia, més càrrega acumula i més greu és el seu col·lapse**: un **pilar de planta baixa** compromet diversos nivells. L'envà no és estructural. *(§5.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -652,5 +930,60 @@ Indica la resposta **INCORRECTA** sobre els sistemes constructius:
 - D) Els pòrtics prefabricats de formigó tenen bona resistència al foc, i el que menys cal vigilar-hi són les unions, que en són el punt més robust.
 
 *Solució:* **D)** — la falsa és la de les unions: els pòrtics prefabricats de formigó sí que tenen **bona resistència al foc**, però el seu pes elevat fa que la fallada d'un **punt crític** —els **recolzaments o les unions**— pugui provocar **col·lapses molt greus**; les unions són precisament el que **més** cal vigilar. Les altres són certes: llums petites de **4–8 m** i grans llums de **més de 8 m** sense pilars intermedis; el **porticat** s'estén a partir dels **anys 70** i les parets hi són **tancaments**; i l'**acer** perd resistència **molt de pressa** (col·lapses sobtats), mentre que la **fusta** és **més previsible**. *(§5.4.1 · §5.4.2 · §5.5.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P15-SIS-13 · 🔴 Avançat**
+Quin gruix tenen els murs del sistema tradicional de murs de càrrega i de quins materials són?
+- A) De 10 a 15 cm, de totxana i guix.
+- B) De 30 a 60 cm, de maó massís, pedra o tàpia.
+- C) De 15 a 20 cm, de formigó armat esvelt i continu.
+- D) De 60 a 100 cm, sempre de carreus de pedra.
+
+*Solució:* **B)** — al **sistema tradicional**, els murs són de **maó massís, pedra o tàpia**, amb gruix de **30 a 60 cm**. (Com a element, els murs de càrrega es donen de 20 a 60 cm.) *(§5.4.1 · §4.2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P15-SIS-14 · 🔴 Avançat**
+Quins sistemes s'utilitzen en naus, magatzems i pavellons per cobrir espais amplis sense pilars intermedis?
+- A) Els de grans llums (més de 8 m), basats en pòrtics.
+- B) Els de llums petites, de 4 a 8 m, amb murs de càrrega gruixuts.
+- C) Els porticats d'habitatge, amb pilars de formigó cada 4 m.
+- D) Els de lloses de fonamentació, sense cap element vertical.
+
+*Solució:* **A)** — els **sistemes de grans llums (superiors a 8 m)** cobreixen espais amplis **sense pilars intermedis** (naus, magatzems, pavellons, centres logístics) i l'**element clau són els pòrtics**. Els de **llums petites** són de **4 a 8 m**. *(§5.4.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P15-SIS-15 · 🔴 Avançat**
+Quin element garanteix l'estabilitat d'alguns sistemes constructius, a més de la trava i les unions rígides?
+- A) Les creus de Sant Andreu.
+- B) Les làmines impermeabilitzants de la coberta plana.
+- C) Els falsos sostres de plaques de guix laminat.
+- D) Els envans de totxana que separen les naus.
+
+*Solució:* **A)** — cada sistema garanteix l'estabilitat de manera diferent: **trava**, **unions rígides** o **creus de Sant Andreu**. Làmines, falsos sostres i envans no tenen funció estructural. *(§5.4.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P15-SIS-16 · ⚫ Molt difícil**
+Quina combinació de pòrtic de grans llums i risc al foc és correcta?
+- A) Metàl·lic: col·lapse sobtat, perquè l'acer perd resistència.
+- B) De fusta: col·lapse imprevisible, per la seva lleugeresa.
+- C) Prefabricat de formigó: risc baix, perquè és molt lleuger i ràpid de muntar.
+- D) Metàl·lic: comportament previsible, però amb proteccions.
+
+*Solució:* **A)** — als **pòrtics metàl·lics** l'acer **perd resistència amb molta rapidesa** i pot provocar **col·lapses sobtats**. La **fusta** té un comportament **més previsible**; el **prefabricat de formigó** és robust però, pel **pes elevat**, pot donar **col·lapses molt greus** si falla un recolzament o una unió. *(§5.4.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P15-SIS-17 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre el sistema porticat:
+- A) Es generalitza a partir dels anys 70 i permet plantes flexibles i edificis alts.
+- B) La unió entre pilars i forjats és l'element clau de la seva estabilitat global.
+- C) Les façanes i els envans hi conserven la funció estructural dels murs.
+- D) En incendi, l'acer i el formigó perden capacitat portant, sobretot als pilars.
+
+*Solució:* **C)** — és falsa perquè al **sistema porticat** les parets **ja no tenen funció estructural**: fan de tancaments o divisions, cosa que permet espais més oberts. La resta és literal: **anys 70**, la **unió pilar-forjat** com a element clau i la pèrdua de capacitat dels **pilars** en incendi. *(§5.4.1 · §5.5.2)*
 
 > **PAU** — ⬜ pendent · Feedback:

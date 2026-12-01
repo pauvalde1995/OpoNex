@@ -3,9 +3,9 @@ tema: 10
 nom: Química
 temari: "[[T10_Quimica]]"
 estat: esborrany
-voltes: 3
-preguntes: 55
-ultima_volta: "21/11/2026"
+voltes: 4
+preguntes: 84
+ultima_volta: "01/12/2026"
 ---
 
 # P10 · Tests de Química
@@ -24,13 +24,16 @@ ultima_volta: "21/11/2026"
 >
 > ⚫ **3a volta — Molt difícil (21/11/2026): +5 preguntes ⚫** (GAS-05 · CAL-08 · REA-07 · FAS-08 · PROP-07). Nivell per sobre de 🔴, definit a `REGLES.md` §3: creuen apartats, CORRECTA/INCORRECTA amb dues dades per opció, càlculs de més d'un pas o condicions simultànies.
 >
+> 🆕 **4a volta — Ampliació de difícils (01/12/2026): +19 🔴 · +10 ⚫.** **Propòsit:** endurir els simulacres (nou repartiment de Pau: 0 % 🟢 · 10 % 🟡 · 50 % 🔴 · 40 % ⚫) sense que es repeteixin: les ⚫ passen de 5 a 15 per tema i les 🔴 arriben a un mínim de 30. A les noves, la correcta **no** és l'opció més llarga (la llargada delatava la resposta, Simulacre 3). IDs: EST-08 · EST-09 · EST-10 · GAS-06 · GAS-07 · GAS-08 · CAL-09 · CAL-10 · CAL-11 · MAT-07 · MAT-08 · ENL-05 · ENL-06 · REA-08 · REA-09 · FAS-09 · FAS-10 · HC-04 · PROP-08 · EST-11 · EST-12 · GAS-09 · GAS-10 · CAL-12 · CAL-13 · REA-10 · FAS-11 · PROP-09 · PROP-10.
+>
 > ### 🔁 Historial de voltes
 >
 > | Volta | Data | Noves | Acumulat |
 > |---|---|---|---|
 > | **1a** | 02/08/2026 | 43 | 43 |
 > | **2a** | 10/10/2026 | +7 | 50 |
-> | **3a · ⚫** | 21/11/2026 | +5 | **55** |
+> | **3a · ⚫** | 21/11/2026 | +5 | 55 |
+> | **4a · 🔴⚫** | 01/12/2026 | +29 | **84** |
 >
 > *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
 >
@@ -119,6 +122,61 @@ En la combustió completa del metà, 16 g de CH₄ reaccionen amb 64 g d'O₂. Q
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P10-EST-08 · 🔴 Avançat**
+Quants mols hi ha en 88 g de CO₂? (C = 12 · O = 16)
+- A) 0,5 mol.
+- B) 2 mol.
+- C) 4 mol.
+- D) 44 mol.
+
+*Solució:* **B)** — la massa molar del CO₂ és 12 + 2 · 16 = **44 g/mol**, i **n = m/M = 88/44 = 2 mol**. Els 44 són la massa molar, no els mols. *(§5.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P10-EST-09 · 🔴 Avançat**
+Quin volum ocupen 66 g de CO₂ en condicions normals? (M = 44 g/mol)
+- A) 22,4 L.
+- B) 44,8 L.
+- C) 1,5 L.
+- D) 33,6 L.
+
+*Solució:* **D)** — **n = 66/44 = 1,5 mol**, i en condicions normals 1 mol de gas ocupa **22,4 L**: 1,5 × 22,4 = **33,6 L**. 22,4 L és el volum d'un sol mol, i 44,8 L, el de dos. *(§5.2 · §5.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P10-EST-10 · 🔴 Avançat**
+Com s'identifica el reactiu limitant d'una reacció?
+- A) És el reactiu del qual hi ha menys grams a l'inici de la reacció.
+- B) És el reactiu amb el coeficient estequiomètric més gran.
+- C) És sempre l'oxigen en qualsevol reacció de combustió.
+- D) El de menor quocient entre mols i coeficient.
+
+*Solució:* **D)** — es calculen els **mols** de cada reactiu, es **divideixen pel seu coeficient estequiomètric** i **el valor més petit indica el reactiu limitant**, el que s'esgota primer. No depèn dels grams ni és sempre l'oxigen. *(§5.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P10-EST-11 · ⚫ Molt difícil**
+Amb 4 mol de C₃H₈ i 15 mol d'O₂ (C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O), quin és el reactiu limitant i quants mols de CO₂ es formen?
+- A) El propà; es formen 12 mol de CO₂.
+- B) L'oxigen; es formen 9 mol de CO₂.
+- C) L'oxigen; es formen 12 mol de CO₂.
+- D) El propà; es formen 9 mol de CO₂.
+
+*Solució:* **B)** — propà 4/1 = **4**; oxigen 15/5 = **3** → el valor més petit és el de l'**oxigen**, que és el limitant. Amb 15 mol d'O₂ es cremen 3 mol de propà i es formen **3 × 3 = 9 mol de CO₂**. Calcular amb tot el propà (4 × 3 = 12) suposa que l'oxigen sobra. *(§5.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P10-EST-12 · ⚫ Molt difícil**
+Quants grams d'aigua es formen en cremar completament 32 g de metà? (CH₄ + 2 O₂ → CO₂ + 2 H₂O)
+- A) 36 g.
+- B) 72 g.
+- C) 88 g.
+- D) 144 g.
+
+*Solució:* **B)** — el manual dona que **16 g de CH₄ produeixen 44 g de CO₂ i 36 g d'H₂O**; amb **32 g** (el doble), es formen **72 g d'aigua**. 36 g és la quantitat per a 16 g, i 88 g la massa de CO₂ per a 32 g. *(§4.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ### 2. Lleis dels gasos *(§6.3)*
 
 **P10-GAS-01 · 🟢 Bàsic**
@@ -173,6 +231,61 @@ Una ampolla de gas de **50 L** a **200 bar** i **27 °C** s'escalfa en un incend
 - D) 400 bar, i 10.000 L.
 
 *Solució:* **D)** — primer, **Gay-Lussac** a volum constant, amb les temperatures en **kelvin** (27 °C = 300 K i 327 °C = 600 K): P₂ = 200 · 600 / 300 = **400 bar**. Després, **Boyle-Mariotte** a temperatura constant amb les condicions inicials: 200 · 50 = 1 · V₂ → **10.000 L**. Els paranys: fer servir els graus Celsius (200 · 327 / 27 ≈ 2.422 bar); invertir la proporció (100 bar); o aplicar Boyle amb la pressió de l'ampolla escalfada (400 · 50 = 20.000 L), que no és la temperatura que demana l'enunciat. *(§6.3.3 · §6.3.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P10-GAS-06 · 🔴 Avançat**
+Segons la llei de Charles, què passa amb el volum d'un gas si s'escalfa a pressió constant?
+- A) Augmenta, perquè V/T es manté constant.
+- B) Disminueix, perquè la pressió i el volum són inversament proporcionals.
+- C) No varia, perquè la massa de gas es manté igual.
+- D) Augmenta la pressió i el volum es manté constant en tot moment.
+
+*Solució:* **A)** — la **llei de Charles** diu que a **pressió constant V/T = constant**: si augmenta la temperatura, el gas s'ha d'**expandir**. La relació inversa P·V és la de **Boyle-Mariotte** (T constant) i P/T, la de **Gay-Lussac** (V constant). *(§6.3.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P10-GAS-07 · 🔴 Avançat**
+En quina unitat s'ha d'expressar la temperatura per aplicar la llei de Gay-Lussac?
+- A) En graus Celsius.
+- B) En graus Fahrenheit.
+- C) En qualsevol escala.
+- D) En Kelvin.
+
+*Solució:* **D)** — a la **llei de Gay-Lussac** (P/T = constant, a volum constant) **la temperatura s'ha d'expressar en Kelvin**: amb Celsius, una ampolla a 0 °C donaria una divisió per zero. *(§6.3.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P10-GAS-08 · 🔴 Avançat**
+Quin postulat de la teoria cinètico-molecular fa referència a les col·lisions?
+- A) Que són perfectament elàstiques.
+- B) Que provoquen forces d'atracció permanents entre les partícules del gas.
+- C) Que fan perdre energia cinètica a cada impacte contra la paret.
+- D) Que només es produeixen quan el gas és a una temperatura elevada.
+
+*Solució:* **A)** — segons la teoria cinètico-molecular, les col·lisions entre partícules i amb les parets són **perfectament elàstiques**: no hi ha pèrdua neta d'energia cinètica. A més, no hi ha forces d'atracció ni repulsió significatives entre partícules. *(§6.3.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P10-GAS-09 · ⚫ Molt difícil**
+Una ampolla d'ERA de 6 L a 300 bar es buida a l'atmosfera (1 bar) a temperatura constant. Quants litres d'aire allibera?
+- A) 50 L.
+- B) 306 L.
+- C) 1.800 L.
+- D) 18.000 L.
+
+*Solució:* **C)** — per **Boyle-Mariotte** (T constant), **P₁·V₁ = P₂·V₂** → 300 · 6 = 1 · V₂ → **V₂ = 1.800 L**. 50 L és dividir en lloc de multiplicar; 18.000 L, un zero de més. *(§6.3.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P10-GAS-10 · ⚫ Molt difícil**
+Una ampolla rígida és a 20 °C i 150 bar. Fins a quina temperatura aproximada s'ha d'escalfar per arribar als 300 bar?
+- A) A 40 °C.
+- B) A 586 °C.
+- C) A 313 °C.
+- D) A 293 °C.
+
+*Solució:* **C)** — a volum constant (**Gay-Lussac**), P/T es manté amb T en **Kelvin**: 20 °C = **293 K**; per doblar la pressió cal doblar la temperatura absoluta: **586 K = 313 °C**. Doblar els graus Celsius (40 °C) és l'error de no passar a Kelvin; 586 °C és oblidar de tornar a Celsius. *(§6.3.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -266,6 +379,61 @@ Quanta calor cal per convertir en vapor **2 litres d'aigua a 10 °C**, a pressi�
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P10-CAL-09 · 🔴 Avançat**
+Per què pots tenir menys energia tèrmica en un cos calent que en un de més fred?
+- A) Perquè la calor sempre va del cos fred al calent.
+- B) Perquè la temperatura no indica l'energia que té.
+- C) Perquè els cossos calents tenen sempre menys massa.
+- D) Perquè al zero absolut els cossos tenen més energia.
+
+*Solució:* **B)** — la temperatura marca **si hi haurà transmissió** d'energia, però **no la quantitat d'energia que emmagatzema un cos**: això depèn de la **calor específica** del material (i de la massa). La calor va sempre del calent al fred. *(§7.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P10-CAL-10 · 🔴 Avançat**
+Quina de les substàncies de la taula del manual té la calor específica més baixa?
+- A) El coure.
+- B) El ferro.
+- C) La sorra.
+- D) El gel.
+
+*Solució:* **A)** — segons la taula: aigua **4.180**, gel **2.100**, sorra **840**, ferro **460** i **coure 400 J/(kg·°C)**: el coure és el que menys calor necessita per escalfar-se 1 °C. *(§7.3.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P10-CAL-11 · 🔴 Avançat**
+Per què és més útil l'aigua polvoritzada que l'aigua a raig per refredar?
+- A) Perquè les gotes petites tenen més calor específica que el raig.
+- B) Perquè el raig no arriba a escalfar-se per sobre dels 20 °C.
+- C) Perquè les gotes es vaporitzen i absorbeixen més calor.
+- D) Perquè la polvorització redueix la tensió superficial a zero.
+
+*Solució:* **C)** — l'aigua absorbeix **molta més calor quan es vaporitza** (539 cal/g) que quan s'escalfa (1 cal/g·°C); les **gotes petites** de l'aigua polvoritzada es poden **vaporitzar**, i per això és més útil que el raig. *(§7.3.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P10-CAL-12 · ⚫ Molt difícil**
+Quanta calor cal per convertir 500 g d'aigua a 30 °C en vapor a 100 °C? (Ce = 1 cal/g·°C · Lv = 539 cal/g)
+- A) 35 kcal.
+- B) 269,5 kcal.
+- C) 304,5 kcal.
+- D) 609 kcal.
+
+*Solució:* **C)** — **Q1** (escalfar de 30 a 100 °C) = 500 · 1 · 70 = **35.000 cal**; **Q2** (vaporitzar) = 500 · 539 = **269.500 cal**; **total = 304.500 cal = 304,5 kcal**. Les dues primeres opcions són cada pas per separat, i 609 kcal, fer-ho per 1 kg. *(§7.3.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P10-CAL-13 · ⚫ Molt difícil**
+Quanta calor cal per passar 1 kg de gel a 0 °C a aigua líquida a 100 °C? (Lf = 79,7 cal/g · Ce aigua = 1 cal/g·°C)
+- A) 79,7 kcal.
+- B) 100 kcal.
+- C) 179,7 kcal.
+- D) 718,7 kcal.
+
+*Solució:* **C)** — cal **fondre** el gel (1.000 · 79,7 = **79,7 kcal**) i després **escalfar** l'aigua de 0 a 100 °C (1.000 · 1 · 100 = **100 kcal**): **179,7 kcal**. 718,7 kcal inclouria la vaporització (539), que l'enunciat no demana. *(§7.3.1 · §7.3.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## Teòrics
 
 ### 4. Estructura de la matèria *(§2)*
@@ -338,6 +506,28 @@ Assenyala la resposta **CORRECTA** respecte a la **polaritat** de les molècules
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P10-MAT-07 · 🔴 Avançat**
+Quina diferència hi ha entre el deuteri i el triti?
+- A) El triti té un protó més que el deuteri.
+- B) El deuteri té càrrega positiva i el triti, negativa.
+- C) El triti té un neutró més; tots dos tenen un sol protó.
+- D) El deuteri és un ió de l'hidrogen i el triti, un àtom neutre.
+
+*Solució:* **C)** — tots dos són **isòtops de l'hidrogen**: mateix **nombre atòmic** (1 protó) i diferent nombre màssic. El **deuteri** és **H-2** (1 neutró) i el **triti**, **H-3** (2 neutrons). Si canviés el nombre de protons seria un altre element; si canviés el d'electrons, un ió. *(§2.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P10-MAT-08 · 🔴 Avançat**
+Què passa si un àtom té més electrons dels normals?
+- A) Esdevé un isòtop.
+- B) Canvia d'element químic.
+- C) Augmenta el seu nombre màssic en una unitat.
+- D) Esdevé un anió.
+
+*Solució:* **D)** — quan un àtom té **més o menys electrons** del normal parlem d'**ions**: amb electrons de més, l'àtom **esdevé un anió** (càrrega negativa). Variar els neutrons fa **isòtops**, i variar els protons, un **altre element**; el nombre màssic només compta protons i neutrons. *(§2.1 · §3.1.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 **P10-ENL-01 · 🟢 Bàsic**
 Entre quins tipus d'àtoms es forma l'enllaç iònic?
 - A) Entre dos no metalls.
@@ -379,6 +569,28 @@ Com són les forces intermoleculars comparades amb els enllaços interatòmics?
 - D) Només existeixen en els metalls.
 
 *Solució:* **A)** — les intermoleculars actuen **entre** molècules (no dins) i són **considerablement més febles** que els enllaços iònic, covalent i metàl·lic. Tot i això, són les que expliquen si una substància és sòlida, líquida o gasosa i què s'evapora més ràpid. Les **més febles** de totes són les de **Van der Waals**. *(§3.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P10-ENL-05 · 🔴 Avançat**
+En l'enllaç iònic, en què es converteixen el metall i el no metall?
+- A) El metall en anió i el no metall en catió.
+- B) Tots dos en dipols, perquè comparteixen electrons.
+- C) Tots dos en àtoms neutres envoltats d'un núvol electrònic.
+- D) El metall en catió i el no metall en anió.
+
+*Solució:* **D)** — en l'**enllaç iònic** el **metall cedeix** electrons i es converteix en **catió** (+), i el **no metall en capta** i es converteix en **anió** (−). Els dipols són de l'enllaç **covalent** i el núvol electrònic, del **metàl·lic**. *(§3.1.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P10-ENL-06 · 🔴 Avançat**
+Quines forces intermoleculars mantenen la cohesió dels gasos nobles?
+- A) Els ponts d'hidrogen.
+- B) Les forces de Van der Waals o de London.
+- C) Les interaccions iòniques entre cations i anions.
+- D) Els enllaços covalents entre àtoms.
+
+*Solució:* **B)** — les **forces de Van der Waals** (de dispersió o de London) es presenten en totes les substàncies moleculars i són importants per a la cohesió dels **gasos nobles** i les molècules orgàniques no polars. Els ponts d'hidrogen necessiten un H unit a O, N o F. *(§3.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -460,6 +672,39 @@ En la combustió del propà, `C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O`, es dispo
 - D) No n'hi ha cap de limitant; es formen 9 mol de CO₂ i no sobra res.
 
 *Solució:* **B)** — es divideixen els mols pels coeficients: propà 3 / 1 = 3; oxigen 10 / 5 = **2**. El valor més petit indica que l'**oxigen és el limitant**. Amb 10 mol d'O₂ només reaccionen **2 mol de propà**, que formen 2 · 3 = **6 mol de CO₂**, i **sobra 1 mol** de propà (3 − 2). Els paranys: triar com a limitant el reactiu amb menys mols (el propà) sense dividir pels coeficients; calcular el CO₂ amb tot el propà disponible (9 mol); o restar el quocient en comptes dels mols que han reaccionat (sobrarien 2). *(§4.1.6 · §5.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P10-REA-08 · 🔴 Avançat**
+Quin tipus de reacció és Zn + CuSO₄ → ZnSO₄ + Cu?
+- A) Substitució simple.
+- B) Substitució doble.
+- C) Síntesi de dos compostos.
+- D) Neutralització àcid-base.
+
+*Solució:* **A)** — un element (el **zinc**) **reemplaça** un altre (el coure) en un compost: **A + BC → AC + B**, una **substitució simple**. A la doble, dos compostos intercanvien ions. *(§4.1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P10-REA-09 · 🔴 Avançat**
+Quina llei estableix que hi ha una relació constant entre les masses de les substàncies d'una reacció?
+- A) La llei de Lavoisier.
+- B) La llei de Proust.
+- C) La llei de Boyle-Mariotte.
+- D) La llei de Charles.
+
+*Solució:* **B)** — la **llei de Proust** estableix la **relació constant entre les masses** que intervenen; la de **Lavoisier** (1789), que **la massa es conserva**. Boyle i Charles són lleis dels gasos. *(§4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P10-REA-10 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre la termoquímica:
+- A) Si un sistema absorbeix calor, q és positiva i la reacció és endotèrmica.
+- B) A pressió constant, la variació d'entalpia coincideix amb la calor intercanviada.
+- C) Si un gas s'expandeix, fa treball sobre l'entorn i w és positiu.
+- D) Els canvis de sòlid a líquid i de líquid a gas són endotèrmics.
+
+*Solució:* **C)** — és falsa pel signe: amb **W = −Pext·ΔV**, si el sistema **s'expandeix** (ΔV > 0) fa treball sobre l'entorn i **w < 0**; només és positiu si es comprimeix. La resta és literal: **q > 0 endotèrmic**, **ΔH = qp** a pressió constant, i **sòlid → líquid → gas** són endotèrmics. *(§7.2 · §7.3.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -553,6 +798,39 @@ Assenyala la resposta **CORRECTA** sobre el punt crític i la classificació fí
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P10-FAS-09 · 🔴 Avançat**
+Per què un augment de temperatura en un dipòsit de gas liquat pot acabar en explosió?
+- A) Perquè el gas es converteix en sòlid i trenca les parets del dipòsit.
+- B) Perquè baixa la pressió necessària per mantenir-lo líquid i es condensa.
+- C) Perquè la calor fa disminuir la pressió de vapor del líquid.
+- D) Perquè cal més pressió per evitar que es vaporitzi.
+
+*Solució:* **D)** — als **gasos liquats**, a la línia líquid-gas del diagrama de fases, **com més temperatura, més pressió cal per evitar la vaporització**; qualsevol augment de temperatura o pèrdua de pressió pot provocar la vaporització i augmentar la possibilitat d'una **explosió**. La pressió de vapor **augmenta** amb la temperatura. *(§6.2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P10-FAS-10 · 🔴 Avançat**
+Quin d'aquests factors NO afavoreix l'evaporació d'un líquid?
+- A) Una gran superfície de líquid.
+- B) Una humitat ambiental alta.
+- C) Una bona ventilació.
+- D) Una temperatura alta.
+
+*Solució:* **B)** — l'evaporació l'afavoreixen **una gran superfície de líquid, temperatures altes, ventilació i baixa humitat ambiental**; una **humitat alta** la frena. *(§6.2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P10-FAS-11 · ⚫ Molt difícil**
+Segons la taula de temperatures crítiques del manual, quina parella està ben classificada físicament?
+- A) CO₂, gas liquat; oxigen, gas comprimit.
+- B) Metà, gas liquat; acetilè, gas comprimit.
+- C) Nitrogen, gas liquat; CO₂, gas comprimit.
+- D) Acetilè, gas comprimit; hidrogen, gas liquat.
+
+*Solució:* **A)** — **comprimits**: Tc **inferior a −10 °C**; **liquats**: Tc **entre −10 i 70 °C**. El **CO₂** (Tc 30,1 °C) i l'**acetilè** (35,2 °C) són liquats; l'**oxigen** (−118,4 °C), el metà (−82,1 °C), el nitrogen (−146,8 °C) i l'hidrogen (−239,9 °C) són comprimits. Cada distractor inverteix almenys una de les dues classificacions. *(§6.2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 **P10-HC-01 · 🟢 Bàsic**
 Quina és la fórmula general dels alcans?
 - A) CnH₂ₙ₊₂.
@@ -583,6 +861,17 @@ Què diferencia un alquè d'un alcà?
 - D) Que té un doble enllaç C=C i és insaturat.
 
 *Solució:* **D)** — els **alquens** són **insaturats** (`CnH₂ₙ`), acaben en **–è** (etè, propè, butè) i el doble enllaç els fa **altament reactius** (hidrogenació, halogenació, hidròlisi), amb una combustió **més ràpida i més calòrica** que la dels alcans. *(§8.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P10-HC-04 · 🔴 Avançat**
+Per què els alquens tenen una combustió més ràpida i calòrica que els alcans?
+- A) Perquè són saturats, amb enllaços senzills C–C.
+- B) Perquè són més polars i es dissolen en aigua.
+- C) Per la seva major densitat d'enllaços.
+- D) Perquè tenen la fórmula general CnH₂ₙ₊₂.
+
+*Solució:* **C)** — els **alquens** (doble enllaç C=C, **CnH₂ₙ**) tenen una **combustió més ràpida i més calòrica** que els alcans **per la seva major densitat d'enllaços**. Els saturats amb enllaços senzills i fórmula CnH₂ₙ₊₂ són els **alcans**. *(§8.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -662,5 +951,38 @@ Indica la resposta **INCORRECTA** sobre els hidrocarburs i les propietats físiq
 - D) La viscositat d'un oli disminueix quan n'augmenta la temperatura, i no té res a veure amb la seva densitat.
 
 *Solució:* **B)** — la falsa és la de la solubilitat: els alcans de **C₅ a C₁₇** sí que són **líquids** a temperatura ambient, però són **no polars** i, per tant, **insolubles en aigua**. Les altres són certes: els **alquens** són **CnH₂n**, acaben en **-è** i són **altament reactius** al doble enllaç; la **gasolina** (0,72) **sura** sobre l'aigua i el **gas natural** (densitat relativa < 1) **puja**; i la **viscositat** **disminueix** amb la temperatura i és una propietat diferent de la **densitat**. *(§2.2 · §8.1 · §8.2 · §9.1 · §9.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P10-PROP-08 · 🔴 Avançat**
+Per què l'aire deixa de ser un bon aïllant quan és humit?
+- A) Perquè l'aigua condueix la calor 20 vegades més que l'aire.
+- B) Perquè l'aigua té molta menys calor específica que l'aire sec de l'EPI.
+- C) Perquè la humitat fa que l'aire sigui conductor elèctric.
+- D) Perquè l'aire humit pesa menys i surt de l'EPI.
+
+*Solució:* **A)** — l'aire passa de bon aïllant a bon conductor **quan té humitat**: l'**aigua és 20 vegades més conductora tèrmica que l'aire**. Per això, en un foc confinat, el **vapor d'aigua** pot provocar cremades malgrat l'EPI. *(§9.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P10-PROP-09 · ⚫ Molt difícil**
+Es vessen alhora alcohol (0,79), un líquid insoluble de densitat relativa 1,3 i gasolina (0,72) sobre aigua. Què passa a cada un?
+- A) Tots tres suren, perquè els líquids inflamables són menys densos que l'aigua.
+- B) L'alcohol es dissol, el líquid de 1,3 s'enfonsa i la gasolina sura.
+- C) L'alcohol sura, el líquid de 1,3 sura i la gasolina s'enfonsa.
+- D) L'alcohol s'enfonsa, el líquid de 1,3 es dissol i la gasolina sura.
+
+*Solució:* **B)** — els de densitat relativa **< 1** suren i els de **> 1** s'enfonsen, però **si el líquid és soluble s'acaba dissolent**: l'**alcohol** és soluble en aigua (polar), el líquid **insoluble de 1,3 s'enfonsa** i la **gasolina** (0,72, insoluble) **sura**. *(§9.1 · §2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P10-PROP-10 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre la conductivitat elèctrica i la viscositat:
+- A) L'aigua destil·lada és un bon aïllant, perquè no té ions lliures.
+- B) L'índex SAE dels olis és una unitat de mesura de la viscositat.
+- C) La viscositat de l'aigua a 20 °C és d'1 cp i la de l'oli d'oliva, 84 cp.
+- D) La viscositat disminueix a mesura que augmenta la temperatura.
+
+*Solució:* **B)** — és falsa perquè l'**índex SAE no és una unitat de mesura**, sinó un indicatiu de com de viscós és l'oli en fred i en calent; la viscositat es mesura en **centipoises (cp)**. La resta és literal: **aigua destil·lada aïllant**, **1 cp i 84 cp**, i la viscositat **baixa amb la temperatura**. *(§9.3 · §9.4)*
 
 > **PAU** — ⬜ pendent · Feedback:

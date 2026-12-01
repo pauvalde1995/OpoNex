@@ -3,9 +3,9 @@ tema: 17
 nom: Comunicacions per ràdio
 temari: "[[T17_Comunicacions_radio]]"
 estat: esborrany
-voltes: 3
-preguntes: 55
-ultima_volta: "21/11/2026"
+voltes: 4
+preguntes: 76
+ultima_volta: "01/12/2026"
 ---
 
 # P17 · Tests de Comunicacions per ràdio
@@ -24,13 +24,16 @@ ultima_volta: "21/11/2026"
 >
 > ⚫ **3a volta — Molt difícil (21/11/2026): +5 preguntes ⚫** (MARC-12 · FON-06 · MODE-07 · AVAN-05 · RESC-04). Nivell per sobre de 🔴, definit a `REGLES.md` §3: creuen apartats, CORRECTA/INCORRECTA amb dues dades per opció, càlculs de més d'un pas o condicions simultànies.
 >
+> 🆕 **4a volta — Ampliació de difícils (01/12/2026): +11 🔴 · +10 ⚫.** **Propòsit:** endurir els simulacres (nou repartiment de Pau: 0 % 🟢 · 10 % 🟡 · 50 % 🔴 · 40 % ⚫) sense que es repeteixin: les ⚫ passen de 5 a 15 per tema i les 🔴 arriben a un mínim de 30. A les noves, la correcta **no** és l'opció més llarga (la llargada delatava la resposta, Simulacre 3). IDs: FON-07 · FON-08 · TEC-08 · ESTR-08 · ESTR-09 · CANAL-08 · CANAL-09 · RESC-05 · MODE-08 · MODE-09 · MARC-13 · FON-09 · TEC-09 · ESTR-10 · ESTR-11 · CANAL-10 · CANAL-11 · RESC-06 · MODE-10 · AVAN-06 · MARC-14.
+>
 > ### 🔁 Historial de voltes
 >
 > | Volta | Data | Noves | Acumulat |
 > |---|---|---|---|
 > | **1a** | 01/08/2026 | 40 | 40 |
 > | **2a** | 10/10/2026 | +10 | 50 |
-> | **3a · ⚫** | 21/11/2026 | +5 | **55** |
+> | **3a · ⚫** | 21/11/2026 | +5 | 55 |
+> | **4a · 🔴⚫** | 01/12/2026 | +21 | **76** |
 >
 > *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
 >
@@ -101,6 +104,39 @@ Indica la resposta **INCORRECTA** sobre els principis de les comunicacions en le
 - D) En entorns difícils, cal parlar més a poc a poc i dir els números dígit per dígit, com "u-cinc-zero" per 150.
 
 *Solució:* **C)** — la falsa és la del PTT: la distància de **2 o 3 cm** és correcta, però cal **esperar l'entrada en xarxa** (un parell de segons després de prémer) abans de parlar, per evitar missatges **escapçats** com "tiu" en lloc d'"afirmatiu". Les altres són certes: el principi **+1/−1** (informar el **+1**, ordenar només el **−1**); l'ordre de prioritat **seguretat → operativa → no operativa**; i en entorns difícils, parlar **a poc a poc** i **dígit per dígit**. *(§2.5 · §2.6.1 · §2.6.2 · §2.6.7)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P17-FON-07 · 🔴 Avançat**
+Què vol dir el principi de cadena i línia de comandament «+1/−1»?
+- A) Que cada missatge s'ha de repetir una vegada i confirmar-se una altra.
+- B) Que cada comandament parla per un canal i escolta per un altre.
+- C) Que es pot saltar un nivell de comandament si el missatge és urgent.
+- D) Informar el +1 i donar ordres només a qui depèn de mi.
+
+*Solució:* **D)** — el principi **+1/−1** és **comunicar/informar el comandament directe (+1)** i **donar ordres només al personal que depèn directament de mi (−1)**. Només es poden saltar nivells per un aspecte crític operatiu o de seguretat. *(§2.6.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P17-FON-08 · 🔴 Avançat**
+Quin element del procés de comunicació falla si el canal està saturat?
+- A) El codi.
+- B) El receptor.
+- C) El canal.
+- D) El context.
+
+*Solució:* **C)** — el **canal** és el mitjà físic pel qual es transmet el missatge; si està **saturat**, és aquest element el que falla. El manual posa també d'exemple el missatge massa llarg (missatge) i el receptor desconcentrat (receptor). *(§2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P17-FON-09 · ⚫ Molt difícil**
+Assenyala la resposta CORRECTA sobre els principis de les comunicacions per ràdio:
+- A) El primer en prioritat són els aspectes operatius, i després la seguretat.
+- B) Per transmetre «150» en un entorn sorollós es diu «u-cinc-zero».
+- C) Es pot interrompre qualsevol missatge per guanyar temps.
+- D) Es fa servir «sí» i «no» perquè són les paraules més curtes.
+
+*Solució:* **B)** — en entorns difícils cal **pronunciar els dígits separats**: **«u-cinc-zero»** per 150. La prioritat és primer la **seguretat de les persones**; no s'interromp un missatge tret que sigui prioritari o crític; i «sí» i «no» se substitueixen per **«afirmatiu» i «negatiu»**. *(§2.6)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -183,6 +219,28 @@ Quant s'ha d'esperar després de prémer el **PTT** abans de començar a parlar?
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P17-TEC-08 · 🔴 Avançat**
+Quin tipus de confirmació és recomanable en comunicacions crítiques o ordres?
+- A) La confirmació d'ordre o maniobra, amb un breu resum.
+- B) Una confirmació simple: «Rebut per…».
+- C) Cap: el silenci del receptor ja indica que ha entès el missatge.
+- D) Un missatge SDS de confirmació des de l'emissora.
+
+*Solució:* **A)** — la validació pot ser **simple** («Rebut per…») o **confirmació d'ordre o maniobra** («Rebut, iniciem maniobra d'extinció»), recomanable en comunicacions **crítiques**, en què el receptor repeteix un breu resum del missatge. *(§2.6.6 · §3.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P17-TEC-09 · ⚫ Molt difícil**
+Un missatge arriba escapçat com a «tiu» en lloc d'«afirmatiu». Quina és la causa més probable i la solució?
+- A) Micròfon massa a prop; cal separar-lo a 10 cm.
+- B) Parlar en prémer el PTT; cal esperar.
+- C) Canal saturat; cal canviar al mode directe.
+- D) Bateria baixa; cal canviar-la abans de tornar a parlar.
+
+*Solució:* **B)** — cal respectar el **temps de connexió i desconnexió** (entrada en xarxa): primer es prem el PTT i **després d'un parell de segons** es parla; si no, el missatge arriba escapçat («tiu»). El micròfon ha d'anar a **2 o 3 cm**. *(§2.5 · §5.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 3. Estructura de les comunicacions *(§3)*
 
 **P17-ESTR-01 · 🟡 Mitjà**
@@ -259,6 +317,50 @@ Assenyala la resposta **CORRECTA** respecte a l'escala de qualitat del senyal:
 - D) El valor 4 vol dir perfectament intel·ligible, fort i clar.
 
 *Solució:* **A)** — l'escala va d'**1 a 5**: **1 inintel·ligible**, **2 intel·ligible de manera intermitent**, **3 intel·ligible amb dificultat**, **4 intel·ligible** i **5 perfectament intel·ligible**, fort i clar. D'aquí ve el **«cinc sobre cinc»**, que és la recepció òptima; els valors descartats desplacen l'escala un lloc amunt o avall, que és el parany habitual. *(§3.5.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P17-ESTR-08 · 🔴 Avançat**
+Quin marcador fa servir el receptor per indicar que està preparat per escoltar el missatge?
+- A) {REBUT PER}.
+- B) {CANVI}.
+- C) {ATENT}.
+- D) {ENDAVANT}.
+
+*Solució:* **D)** — quan la unitat receptora està preparada respon **{ENDAVANT}** seguit de l'indicatiu de l'emissor («Endavant 10.40»). {CANVI} cedeix el torn, {REBUT} confirma la recepció i {ATENT} demana l'atenció d'una unitat. *(§3.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P17-ESTR-09 · 🔴 Avançat**
+Què vol dir un senyal de qualitat 2 en l'escala de comprovació d'emissora?
+- A) Intel·ligible de manera intermitent.
+- B) Inintel·ligible del tot, no s'entén res.
+- C) Intel·ligible amb dificultat i esforç.
+- D) Perfectament intel·ligible.
+
+*Solució:* **A)** — l'escala va d'1 a 5: **1** inintel·ligible, **2 intel·ligible de manera intermitent**, **3** intel·ligible amb dificultat, **4** intel·ligible i **5** perfectament intel·ligible. *(§3.5.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P17-ESTR-10 · ⚫ Molt difícil**
+Quina seqüència correspon a una comunicació completa i correcta?
+- A) «10.40 per Control» → «Endavant» → missatge i «canvi i tallo».
+- B) «Control, per 10.40» → «Endavant 10.40» → missatge, «canvi» → «Rebut».
+- C) «Control, per 10.40, canvi» → «Rebut» → missatge → «Endavant».
+- D) «Per 10.40, Control» → «Rebut per Control» → missatge sencer i «canvi i tallo».
+
+*Solució:* **B)** — l'encapçalament anomena **primer el receptor i després l'emissor** («Control, per 10.40», sense {CANVI}); el receptor respon **{ENDAVANT}** amb l'indicatiu; l'emissor transmet i tanca amb **{CANVI}**; i el receptor confirma amb **{REBUT PER}**. *(§3.2 · §3.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P17-ESTR-11 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre les comunicacions habituals:
+- A) Si no hi ha resposta, l'emissor espera 30 segons abans de repetir el missatge.
+- B) El silenci de ràdio el pot ordenar el cap d'intervenció en moments crítics.
+- C) El primer missatge de l'encapçalament acaba sempre amb el marcador {CANVI}.
+- D) Per lletrejar un nom de carrer s'utilitza l'alfabet radiofònic internacional.
+
+*Solució:* **C)** — és falsa perquè **en el primer missatge de l'encapçalament no cal el marcador {CANVI}** («Control, per 10.40…»). La resta és literal: esperar **30 segons** abans de repetir, el **silenci de ràdio** l'ordena el cap d'intervenció i es lletreja amb l'**alfabet radiofònic**. *(§3.2 · §3.5)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -341,6 +443,50 @@ Quin és el **canal principal** en una **gran emergència** i qui l'utilitza?
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P17-CANAL-08 · 🔴 Avançat**
+Qui gestiona el canal de trànsit en una gran emergència?
+- A) El cap del sector.
+- B) Cada vehicle de manera autònoma.
+- C) El Centre de Comandament Avançat.
+- D) La SCT o el Punt de trànsit.
+
+*Solució:* **D)** — el **canal de trànsit**, per als vehicles i dotacions que es desplacen cap al lloc, el gestiona **la SCT o el Punt de trànsit**; la seva funció és descongestionar el canal de servei. *(§4.3.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P17-CANAL-09 · 🔴 Avançat**
+Per a quines unitats s'activen grups especials de comunicació en intervencions concretes?
+- A) Per als mitjans aeris i les unitats marítimes.
+- B) Per als vehicles en trànsit cap a la intervenció.
+- C) Per als equips que treballen en interiors.
+- D) Per als comandaments del canal de servei.
+
+*Solució:* **A)** — en intervencions concretes s'activen **grups específics** per enllaçar amb **aeronaus** d'extinció o salvament i amb **unitats marítimes** (Salvament Marítim), segons protocols i autorització del comandament. *(§4.2.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P17-CANAL-10 · ⚫ Molt difícil**
+En una gran emergència, una unitat no ha fet el canvi al canal de sector assignat. Quin és el risc principal i com es prevé?
+- A) Que saturi el canal de servei; es prevé amb silenci de ràdio.
+- B) Que quedi aïllada; el cap de grup confirma el canvi.
+- C) Que perdi la posició GPS; es prevé passant al mode directe.
+- D) Cap risc: les ordres també arriben pel canal de trànsit.
+
+*Solució:* **B)** — una unitat que no ha canviat de canal pot quedar **aïllada**, sense rebre ordres ni poder demanar ajuda; per això cal un missatge clar i repetit, que el **responsable de cada grup confirmi** que totes les unitats han fet el canvi, i fer-lo sense dilació. *(§4.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P17-CANAL-11 · ⚫ Molt difícil**
+Quina parella de canal i funció en gran emergència és correcta?
+- A) Canal de trànsit: ordres generals i informes de progrés dels sectors.
+- B) Canal de sector: vehicles en desplaçament i indicacions de ruta.
+- C) Canal del servei: columna vertebral del comandament, amb el CCA.
+- D) Canal directe: comunicació amb la SCT a llarga distància.
+
+*Solució:* **C)** — el **canal del servei** és el **principal**, centralitzat pel cap d'intervenció, els comandaments i el **CCA**: la **«columna vertebral»** del comandament. El de **trànsit** és per als vehicles que es desplacen; el de **sector**, per a la coordinació interna de cada sector; i el **directe**, per proximitat. *(§4.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 5. La xarxa RESCAT *(§5.1)*
 
 **P17-RESC-01 · 🟢 Bàsic**
@@ -384,6 +530,28 @@ Indica la resposta **INCORRECTA** sobre les comunicacions dels transceptors de l
 - D) La trucada telefònica només la poden iniciar terminals amb permisos especials i, durant la trucada, l'emissora continua rebent els missatges del canal.
 
 *Solució:* **D)** — la falsa és la segona part: la trucada telefònica sí que només la poden iniciar **terminals amb permisos especials**, però, igual que la individual, **durant la trucada no es reben missatges del canal**. Per això cal evitar-les durant la maniobra. Les altres són certes: la **trucada individual** és **privada** i aïlla el terminal del canal; els **SDS** arriben a **120 caràcters**; i la **tecla 0** envia la posició ("POSICIO"). *(§5.3.3 · §5.3.4 · §5.3.5 · §5.3.6 · §5.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P17-RESC-05 · 🔴 Avançat**
+Què es pot desplegar a la xarxa RESCAT en un punt sense cobertura?
+- A) Un repetidor mòbil.
+- B) Una antena de telefonia mòbil.
+- C) Un canal de trànsit.
+- D) Un pont de satèl·lit.
+
+*Solució:* **A)** — la cobertura de la xarxa RESCAT (tecnologia **TETRA**) és pràcticament tot el territori; en punts sense cobertura es pot desplegar un **repetidor mòbil**. *(§5.1.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P17-RESC-06 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre la xarxa RESCAT:
+- A) No es veu afectada per la saturació de les xarxes mòbils.
+- B) Té sistemes d'alimentació alternatius davant un tall elèctric.
+- C) La fan servir només els Bombers de la Generalitat.
+- D) Permet localitzar terminals i vehicles sobre el territori.
+
+*Solució:* **C)** — és falsa perquè la **xarxa RESCAT** és compartida per diversos cossos: **Bombers, Mossos, SEM, Agents Rurals, policies locals, ACA o serveis tècnics**. La resta és literal: **no se satura** com la mòbil, té **alimentació alternativa** i permet **localitzar terminals i vehicles**. *(§5 · §5.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -466,6 +634,39 @@ Un equip treballa en **mode directe** dins d'un soterrani, i un bomber activa la
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P17-MODE-08 · 🔴 Avançat**
+Què és el que NO es pot fer en mode directe?
+- A) Parlar amb emissores properes del mateix canal.
+- B) Fer una trucada d'emergència dins del canal directe.
+- C) Comunicar-se en interiors sense passar per repetidors.
+- D) Enviar la posició GPS o missatges SDS.
+
+*Solució:* **D)** — el **mode directe** comunica només per proximitat (entre **500 m i 1 km**), sense repetidors; **no permet enviar posició GPS ni missatges SDS**, que requereixen la xarxa. *(§5.2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P17-MODE-09 · 🔴 Avançat**
+Quina limitació comparteixen la trucada individual i la telefònica?
+- A) Que només es poden fer en mode directe.
+- B) Que mentre duren no es rep el canal.
+- C) Que interrompen totes les comunicacions del canal.
+- D) Que totes les emissores les poden iniciar.
+
+*Solució:* **B)** — mentre una emissora manté una **trucada individual o telefònica**, **no rep les comunicacions del canal operatiu**: per això cal evitar-les durant la maniobra. Només alguns terminals amb permisos les poden iniciar. *(§5.3.3 · §5.3.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P17-MODE-10 · ⚫ Molt difícil**
+Un bomber vol enviar la seva posició a la sala. Quina combinació és correcta?
+- A) Prémer la tecla 0 en mode xarxa, que envia l'última posició GPS.
+- B) Prémer la tecla 0 en mode directe, que envia la posició al company.
+- C) Escriure un SDS de 200 caràcters amb les coordenades.
+- D) Fer una trucada d'emergència en mode directe.
+
+*Solució:* **A)** — els **missatges d'estat** (mode xarxa) s'envien amb una pulsació; la **tecla 0** envia l'**última posició GPS** pròpia («POSICIO»). En **mode directe** no es pot enviar posició, els SDS són de **fins a 120 caràcters**, i l'emergència en mode directe **no arriba a la sala**. *(§5.3.5 · §5.3.6 · §5.2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 7. Funcionalitats avançades *(§5.4 · §5.5)*
 
 **P17-AVAN-01 · 🔴 Avançat**
@@ -520,6 +721,17 @@ Quina funcionalitat cal activar en cadascun d'aquests casos? **(1)** Un equip tr
 - D) (1) Trucada telefònica; (2) mode repetidor.
 
 *Solució:* **B)** — el **pont ràdio** connecta un transceptor en **mode directe** amb un canal en **mode xarxa**: fa d'enllaç entre la zona sense cobertura i la resta del dispositiu. El **mode repetidor** amplia l'abast del **mode directe** entre dos transceptors que no es veuen, per exemple amb un terminal en un **punt elevat**. Els paranys: intercanviar les dues funcions; creure que es poden posar diversos terminals a la mateixa zona, quan **només un terminal per zona** pot fer-les servir alhora; i la trucada telefònica, que necessita la xarxa. *(§5.4 · §5.4.1 · §5.4.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P17-AVAN-06 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre el Pont ràdio i el Mode repetidor:
+- A) El Pont ràdio enllaça un canal en mode directe amb un en mode xarxa.
+- B) El terminal en Mode repetidor pot parlar i escoltar.
+- C) Pont ràdio i repetidor es combinen al mateix canal.
+- D) El terminal que fa de Pont ràdio no participa en la conversa.
+
+*Solució:* **C)** — és falsa perquè **no es poden combinar**: només un pont per canal i zona, només un repetidor per canal directe i zona, i el repetidor **no es pot activar amb un Pont ràdio al mateix canal**. La resta és literal: el **pont** enllaça directe i xarxa i **no parla**; el **repetidor** sí que **parla i escolta**. *(§5.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -654,5 +866,27 @@ Assenyala la resposta **CORRECTA** sobre l'estructura de les comunicacions per r
 - D) En una comprovació d'emissora, "es rep quatre sobre cinc" vol dir que el missatge s'entén amb dificultat.
 
 *Solució:* **B)** — l'encapçalament anomena **primer la unitat receptora i després l'emissora** (*"Control, per 10.40..."*), i en aquest **primer missatge no cal {CANVI}**. Els paranys: invertir l'ordre de les unitats; esperar **30 segons**, no 10, abans de repetir un missatge sense resposta; i, en l'escala de qualitat, el **4** és **intel·ligible** (es rep amb claredat), mentre que **"amb dificultat" és el 3**. *(§3.2 · §3.5.3 · §3.5.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P17-MARC-13 · 🔴 Avançat**
+Quin marcador indica que una informació encara està pendent de confirmació?
+- A) {CONFIRMADA}.
+- B) {INTERROGO}.
+- C) {AVALUANT}.
+- D) {VISUAL}.
+
+*Solució:* **C)** — **{AVALUANT}** indica informació **pendent de confirmació** («Columna de fum al nord, avaluant si es tracta de pols»). {CONFIRMADA} diu que una acció ja està completa; {INTERROGO} inicia una pregunta. *(Annex 1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P17-MARC-14 · ⚫ Molt difícil**
+Quina parella de codi de l'annex 2 i significat és correcta?
+- A) ZULU MIKE: serveis policials; ZULU 6: ferit greu.
+- B) ZULU 5: ferit greu; ZULU ALFA: intent d'autòlisi.
+- C) ZULU 55: persona morta; ZULU DELTA: serveis sanitaris.
+- D) ZULU PAPA: situació delictiva; ZULU 5: bomber ferit.
+
+*Solució:* **B)** — **ZULU 5** és **ferit greu** i **ZULU ALFA**, **intent d'autòlisi**. ZULU PAPA són serveis policials; ZULU MIKE, sanitaris; ZULU 55, **bomber** ferit greu; ZULU 6, èxitus; i ZULU DELTA, situació delictiva. *(Annex 2)*
 
 > **PAU** — ⬜ pendent · Feedback:

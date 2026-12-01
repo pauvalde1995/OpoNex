@@ -3,9 +3,9 @@ tema: 19
 nom: Conducció i mecànica de vehicles d'emergència
 temari: "[[T19_Conduccio_i_mecanica]]"
 estat: esborrany
-voltes: 3
-preguntes: 55
-ultima_volta: "21/11/2026"
+voltes: 4
+preguntes: 75
+ultima_volta: "01/12/2026"
 ---
 
 # P19 · Tests de Conducció i mecànica
@@ -26,13 +26,16 @@ ultima_volta: "21/11/2026"
 >
 > ⚫ **3a volta — Molt difícil (21/11/2026): +5 preguntes ⚫** (TRAC-08 · MEC-07 · SEN-05 · SEG-13 · METEO-07). Nivell per sobre de 🔴, definit a `REGLES.md` §3: creuen apartats, CORRECTA/INCORRECTA amb dues dades per opció, càlculs de més d'un pas o condicions simultànies.
 >
+> 🆕 **4a volta — Ampliació de difícils (01/12/2026): +10 🔴 · +10 ⚫.** **Propòsit:** endurir els simulacres (nou repartiment de Pau: 0 % 🟢 · 10 % 🟡 · 50 % 🔴 · 40 % ⚫) sense que es repeteixin: les ⚫ passen de 5 a 15 per tema i les 🔴 arriben a un mínim de 30. A les noves, la correcta **no** és l'opció més llarga (la llargada delatava la resposta, Simulacre 3). IDs: COND-06 · SEN-06 · FOR-07 · METEO-08 · MEC-08 · MEC-09 · FRE-05 · TRAC-09 · SEG-14 · SEG-15 · SEN-07 · FOR-08 · METEO-09 · MEC-10 · MEC-11 · TRAC-10 · TRAC-11 · SEG-16 · SEG-17 · SEG-18.
+>
 > ### 🔁 Historial de voltes
 >
 > | Volta | Data | Noves | Acumulat |
 > |---|---|---|---|
 > | **1a** | 01/08/2026 | 42 | 42 |
 > | **2a** | 10/10/2026 | +8 | 50 |
-> | **3a · ⚫** | 21/11/2026 | +5 | **55** |
+> | **3a · ⚫** | 21/11/2026 | +5 | 55 |
+> | **4a · 🔴⚫** | 01/12/2026 | +20 | **75** |
 >
 > *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
 >
@@ -95,6 +98,17 @@ Quin fet concret dona el manual per justificar que el cinturó és obligatori **
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P19-COND-06 · 🔴 Avançat**
+En un comboi, a quin vehicle s'ha d'adaptar la velocitat?
+- A) Al vehicle més lent.
+- B) Al vehicle del cap de sortida, que obre el comboi.
+- C) Al vehicle més pesant, encara que sigui el més ràpid.
+- D) A la velocitat màxima permesa a la via.
+
+*Solució:* **A)** — en **comboi** cal comunicació clara, mantenir les distàncies de seguretat i **adaptar la velocitat al vehicle més lent**, sense avançaments innecessaris i mantenint la línia de visió. *(§2.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 2. Senyalització prioritària *(§3)*
 
 **P19-SEN-01 · 🟢 Bàsic**
@@ -149,6 +163,28 @@ Indica la resposta **INCORRECTA** sobre la senyalització dels vehicles d'emerg�
 - D) La prioritat de pas només és efectiva quan el vehicle circula amb els senyals lluminosos i acústics activats alhora.
 
 *Solució:* **A)** — la falsa és la de l'autòlisi: en serveis amb indicis de **conducta d'autòlisi**, és recomanable que en la **fase final** del desplaçament es **desactivin sirenes i llums prioritaris**, per reduir l'impacte emocional i afavorir una **aproximació discreta**, sempre que no comprometi la seguretat viària. Les altres són certes: les **sirenes** només en **urgència** i **simultàniament amb els llums**; llums **blaus** a la part **superior i davantera**; i la **prioritat de pas** només amb **els dos senyals activats alhora**. *(§3.1.1 · §3.1.2 · §3.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P19-SEN-06 · 🔴 Avançat**
+En quines situacions recomana el manual reduir l'ús de sirenes i llums?
+- A) En autopistes i vies ràpides, per no distreure els conductors.
+- B) En comboi, perquè només el primer vehicle els necessita.
+- C) En camins forestals, on no hi ha trànsit.
+- D) En zones escolars i durant la nit.
+
+*Solució:* **D)** — cal activar els senyals **només quan siguin realment necessaris** i **reduir-ne l'ús en zones escolars o durant la nit**, on poden generar alarma o confusió. *(§3.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P19-SEN-07 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre la senyalització dels vehicles d'emergència:
+- A) Les sirenes només s'usen en serveis d'urgència i amb els llums activats.
+- B) La prioritat de pas val amb llums blaus i sirena apagada.
+- C) Els llums blaus van a la part superior i davantera, i opcionalment al darrere.
+- D) En un servei per possible autòlisi es poden apagar en la fase final.
+
+*Solució:* **B)** — és falsa perquè **la prioritat de pas només és efectiva quan el vehicle circula amb els senyals lluminosos i acústics activats simultàniament**. La resta és literal: sirenes sempre **amb els llums**, llums **blaus** a la part superior i davantera, i a l'**autòlisi** es poden desactivar al final. *(§3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -217,6 +253,28 @@ Indica la resposta **INCORRECTA** pel que fa als **bloquejadors de diferencial**
 - D) Circular amb els diferencials bloquejats en asfalt pot **trencar paliers** i augmentar el radi de gir.
 
 *Solució:* **B)** — és justament al contrari: els bloquejadors s'han d'activar **SEMPRE abans d'arribar a l'obstacle**, **mai amb el vehicle encallat**. La resta és correcta: l'ordre és **central → posterior → anterior**, el bloqueig **anterior impedeix qualsevol gir**, i en terreny adherent com l'asfalt el bloqueig pot **trencar paliers**, desgastar rodes i **augmentar el radi de gir**. Les velocitats màximes són **40 km/h** el central i **5 km/h** el posterior i l'anterior, sempre en línia recta. *(§5.5.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P19-FOR-07 · 🔴 Avançat**
+Quina marxa i règim es recomanen per circular per camins forestals?
+- A) Una marxa llarga amb revolucions baixes.
+- B) Una marxa curta amb revolucions altes, per tenir sempre força.
+- C) Punt mort a les baixades, per estalviar combustible.
+- D) La reductora sempre engranada, també a les pistes planes i dures.
+
+*Solució:* **A)** — la tècnica recomanada és **suau, progressiva i anticipada**, amb una **marxa llarga amb revolucions baixes** per aprofitar la inèrcia, sense aturar-se a mitja pujada i amb **fre motor** a les baixades prolongades. *(§4.1.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P19-FOR-08 · ⚫ Molt difícil**
+Un vehicle 4x4 opcional ha d'entrar en una pista amb fang i un pendent fort. Quina seqüència és correcta?
+- A) Entrar en 2H i, quan s'encalli, bloquejar els diferencials.
+- B) Engranar la reductora en marxa, sense aturar-se, per no perdre inèrcia.
+- C) Bloquejar els diferencials a l'asfalt, molt abans d'arribar a la pista.
+- D) 4x4 abans d'entrar, reductora aturat i bloqueig abans del fang.
+
+*Solució:* **D)** — en el **4x4 opcional** cal **activar-lo abans** d'entrar en camins de baixa adherència; la **reductora** s'engrana **amb el vehicle completament aturat**; i els diferencials es bloquegen **abans** d'entrar a la zona complicada, **mai quan ja està encallat** ni **en asfalt**. *(§4.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -299,6 +357,28 @@ Un camió pesant ha de pujar per una carretera de muntanya a **4 °C**, amb neu 
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P19-METEO-08 · 🔴 Avançat**
+Quina il·luminació recomana el manual per conduir amb pluja?
+- A) Llums llargs, per veure més lluny la calçada.
+- B) Les balises blaves enceses en tot moment.
+- C) Només els llums de posició, per no enlluernar.
+- D) Llums curts i antiboira posteriors.
+
+*Solució:* **D)** — amb pluja cal una il·luminació correcta: **llums curts i antiboira posteriors**, i **evitar els llums llargs** amb pluja intensa. *(§4.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P19-METEO-09 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre la conducció amb condicions adverses:
+- A) Per sota de 7 °C els pneumàtics convencionals perden gran part de l'adherència.
+- B) Amb boira, l'article 106 del Codi de circulació demana evitar els llums llargs.
+- C) Amb cadenes, es pot circular a 70 km/h si la via és recta.
+- D) Amb vent lateral, els trams elevats, ponts i túnels són especialment perillosos.
+
+*Solució:* **C)** — és falsa perquè amb **cadenes** no s'han de superar **40 o 50 km/h**, i només s'usen sobre neu o gel. La resta és literal: **7 °C**, **art. 106** amb boira evitant els llums llargs, i el **vent lateral** en trams elevats, ponts i túnels. *(§4.3 · §4.4 · §4.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 5. Mecànica bàsica *(§5.1 · §5.2 · §5.6 · §5.7 · §5.8)*
 
 **P19-MEC-01 · 🟡 Mitjà**
@@ -378,6 +458,50 @@ Indica la resposta **INCORRECTA** sobre l'ús de la reductora i la tracció en u
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P19-MEC-08 · 🔴 Avançat**
+Quin angle determina si un vehicle pot superar una cresta sense que el xassís toqui a terra?
+- A) L'angle d'atac frontal.
+- B) L'angle de sortida posterior.
+- C) L'angle de bolcada lateral.
+- D) L'angle ventral.
+
+*Solució:* **D)** — l'**angle ventral o de panxa** és l'angle màxim per superar un **obstacle central** (un turonet, una cresta) sense que la part inferior del xassís toqui a terra. L'**angle d'atac** és el frontal i el **de sortida**, el posterior. *(§5.6)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P19-MEC-09 · 🔴 Avançat**
+Quin color de fum NO és un dels que el manual cita com a anòmals?
+- A) Blau.
+- B) Blanc.
+- C) Negre.
+- D) Groc.
+
+*Solució:* **D)** — el manual cita com a símptomes d'avaria el **fum de color anòmal (blau, blanc o negre)**, a més de sorolls estranys, vibracions, pèrdua de potència, temperatura alta o olor de cremat. *(§5.8)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P19-MEC-10 · ⚫ Molt difícil**
+Quina parella de tipus de moll i característica és correcta?
+- A) De fulla (ballestes): molt confortables, ideals per a turismes lleugers.
+- B) Helicoïdals: els més adequats per a càrregues extremes de camions.
+- C) Pneumàtics: ajusten altura i duresa, però tenen més manteniment.
+- D) De fulla: permeten ajustar l'altura segons la càrrega.
+
+*Solució:* **C)** — els **molls pneumàtics** (bosses d'aire comprimit) permeten **ajustar l'altura i la duresa** segons la càrrega i el terreny, amb gran confort, però són **més complexos i amb més manteniment**. Els **de fulla** són resistents i ideals per a camions però **menys confortables**; els **helicoïdals**, més suaus però **menys adequats** per a càrregues extremes. *(§5.3.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P19-MEC-11 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre la presa de força i el manteniment:
+- A) La presa de força aprofita la cadena cinemàtica per moure la bomba d'aigua.
+- B) Molts pesants també tenen preses de força hidràuliques amb una bomba d'oli.
+- C) Amb alerta vermella, el conductor repara l'avaria al lloc.
+- D) El manteniment preventiu és una tasca diària del conductor.
+
+*Solució:* **C)** — és falsa perquè davant una alerta **vermella** cal **aturar el vehicle immediatament**; el conductor **no ha de solucionar l'avaria** (és tasca del taller), sinó **detectar-la, descriure-la i actuar amb seguretat**. La resta és literal: **presa de força** per a la bomba, **preses hidràuliques** amb bomba d'oli i **manteniment diari**. *(§5.7 · §5.8)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 6. Frenada i suspensió *(§5.3)*
 
 **P19-FRE-01 · 🟡 Mitjà**
@@ -421,6 +545,17 @@ Quina funció fan les **barres estabilitzadores**?
 - D) Connecten els dos eixos motrius per repartir el parell.
 
 *Solució:* **A)** — les **barres estabilitzadores** uneixen les suspensions d'un mateix eix i **reparteixen la força en corbes, reduint el balanceig**. El **balanceig** (la inclinació en corba) és **especialment perillós en camions alts i pesants**, precisament pel centre de gravetat elevat. ⚠️ Un mal estat dels **amortidors** augmenta el temps de frenada, el desgast dels pneumàtics i la pèrdua d'estabilitat en corbes. *(§5.3.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P19-FRE-05 · 🔴 Avançat**
+Què passa si els amortidors estan en mal estat?
+- A) Frena pitjor i perd estabilitat en corbes.
+- B) El vehicle perd força de tracció només en pujada.
+- C) S'activa automàticament el retardador.
+- D) Les barres estabilitzadores deixen de funcionar.
+
+*Solució:* **A)** — els **amortidors** controlen el moviment dels molls; en mal estat **augmenta el temps de frenada, el desgast dels pneumàtics i la pèrdua d'estabilitat en corbes**. *(§5.3.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -511,6 +646,39 @@ Un vehicle pesant amb **tres diferencials bloquejables** s'acosta a una zona de 
 - D) Primer el central, fins a 40 km/h; després el posterior, fins a 5 km/h; i finalment l'anterior, fins a 5 km/h, que es pot bloquejar mentre es gira.
 
 *Solució:* **C)** — la seqüència és **central (o longitudinal) → posterior → anterior**, sempre **abans d'arribar a l'obstacle**. En moviment, el **central** es pot bloquejar fins a **40 km/h** i el **posterior** i l'**anterior**, fins a **5 km/h**, tots **en línia recta**. A més, l'anterior **impedeix qualsevol gir**. Els paranys: l'ordre a l'inrevés; aplicar els 40 km/h del central als altres dos; i creure que l'anterior es pot bloquejar girant. Si no es compleixen les condicions, millor aturar-se i bloquejar. *(§4.1.3 · §5.5.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P19-TRAC-09 · 🔴 Avançat**
+Quins d'aquests són diferencials autoblocants segons el manual?
+- A) Els de bloqueig pneumàtic dels pesants de la DGPEIS.
+- B) Els Torsen i els Haldex.
+- C) Els dels turismes 4x2 convencionals.
+- D) Els de la caixa de transferència amb reductora.
+
+*Solució:* **B)** — els **autoblocants** es bloquegen sols en detectar pèrdua de tracció: mecànics o electrònics (cons o discos de fricció, viscoacoblador, **Torsen** o **Haldex**). Els de la DGPEIS són **bloquejables manualment** (sistema pneumàtic), i els turismes 4x2 en solen tenir de **no bloquejables**. *(§5.5.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P19-TRAC-10 · ⚫ Molt difícil**
+Un conductor vol canviar de 4H a 4L i, després, tornar de 4H a 2H. Quina combinació de precaucions és correcta?
+- A) 4H→4L en marxa a menys de 40 km/h; 4H→2H aturat i en punt mort.
+- B) 4H→4L aturat i en punt mort; 4H→2H en marxa.
+- C) Tots dos canvis en marxa i en línia recta, a menys de 5 km/h.
+- D) 4H→4L sense aturar-se; 4H→2H aturat i en punt mort.
+
+*Solució:* **B)** — **4H ↔ 4L**: **aturar-se completament i passar per punt mort**; **4H → 2H**: **sense necessitat d'aturar**. El canvi en marxa a menys de 40 km/h i en recta és el de **2H → 4H**. *(§5.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P19-TRAC-11 · ⚫ Molt difícil**
+Un conductor bloqueja el diferencial anterior a 4 km/h en línia recta. Quina conseqüència té?
+- A) Cap: és la condició correcta i el vehicle es pot girar amb normalitat.
+- B) Si no ha fet abans central i posterior, salta l'ordre; i no podrà girar.
+- C) Que ha excedit la velocitat màxima per bloquejar-lo, que és d'1 km/h.
+- D) Que el bloqueig es desactiva sol i de manera automàtica en superar els 5 km/h.
+
+*Solució:* **B)** — la seqüència lògica és **central → posterior → anterior**, i l'**anterior** es bloqueja **fins a 5 km/h en línia recta** però **impedeix qualsevol gir**. Bloquejar-lo primer trenca l'ordre; la velocitat (4 km/h) sí que és correcta. *(§5.5.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -656,5 +824,60 @@ Assenyala la resposta **CORRECTA** sobre els elements de seguretat dels vehicles
 - D) Els vidres laminats i els reposacaps són elements de seguretat activa, perquè ajuden a prevenir l'accident.
 
 *Solució:* **A)** — l'**ABS** és obligatori des del **2004** i l'**ESP**, des del **2014**. Els paranys: intercanviar els anys dels **airbags (2006)** i de l'**ESP (2014)**; l'**eCall** sí que és obligatori des del **2018** i truca al **112**, però l'**ABS** és **seguretat activa** (prevé l'accident); i els **vidres laminats** i els **reposacaps** són **seguretat passiva**, perquè protegeixen un cop l'accident s'ha produït. *(§6.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P19-SEG-14 · 🔴 Avançat**
+Quin sistema de seguretat activa evita que les rodes patinin en acceleracions fortes?
+- A) L'ASR.
+- B) L'ESP d'estabilitat.
+- C) L'ABS antibloqueig.
+- D) L'eCall automàtic.
+
+*Solució:* **A)** — el **control de tracció (ASR, TCS, TC)** evita que les rodes **patinin en acceleracions fortes** sobre superfícies lliscants. L'**ABS** evita el bloqueig en frenar, l'**ESP** corregeix derrapatges, i l'**eCall** és de seguretat passiva. *(§6.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P19-SEG-15 · 🔴 Avançat**
+Què és la «cel·la de supervivència»?
+- A) La cabina rígida envoltada de zones deformables.
+- B) El compartiment estanc on es guarden els ERA del vehicle.
+- C) La zona de seguretat forestal on s'atura el vehicle.
+- D) El conjunt d'airbags laterals i de cortina.
+
+*Solució:* **A)** — la **carrosseria deformable** té zones d'absorció programada que es deformen progressivament, mentre la **cabina de seguretat es manté rígida**: és el concepte de **«cel·la de supervivència»**. *(§6.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P19-SEG-16 · ⚫ Molt difícil**
+Quina parella de sistema i any d'obligatorietat a la UE és correcta?
+- A) ABS: 2014; ESP: 2004.
+- B) Airbags: 2006; eCall: 2018.
+- C) eCall: 2006; airbags: 2018.
+- D) ESP: 2018; ABS: 2006.
+
+*Solució:* **B)** — **airbags** obligatoris als vehicles fabricats a la UE des del **2006** i **eCall**, a Europa des del **2018**. L'**ABS** és obligatori des del **2004** i l'**ESP**, des del **2014**. *(§6.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P19-SEG-17 · ⚫ Molt difícil**
+Assenyala la resposta CORRECTA sobre els criteris de seguretat en la conducció:
+- A) El conductor pot portar protectors d'oïda si la sirena és molt forta.
+- B) Els accidents a Bombers es produeixen sobretot en trajectes urgents.
+- C) És el cap de sortida qui valora si cal l'EPI complet abans de sortir.
+- D) En arribar al parc, només cal posar combustible al vehicle.
+
+*Solució:* **C)** — el **cap de sortida** valora si cal vestir tot l'EPI abans del trajecte o completar-lo al lloc. El conductor **no pot usar taps ni protectors d'oïda**; molts accidents passen en **trajectes no urgents**; i en arribar al parc cal també **AdBlue** i, en vehicles de nova generació, **deixar-los endollats**. *(§6.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P19-SEG-18 · ⚫ Molt difícil**
+Quina parella d'element de seguretat i tipus és correcta?
+- A) ESP: seguretat passiva.
+- B) Vidres laminats: seguretat activa.
+- C) Pretensors: seguretat passiva.
+- D) Control de tracció: seguretat passiva.
+
+*Solució:* **C)** — els **cinturons amb pretensors** (es tensen en detectar una frenada brusca) són **seguretat passiva**: protegeixen un cop l'accident és inevitable. L'**ESP** i el **control de tracció** són seguretat **activa** (prevenen); els **vidres laminats**, **passiva**. *(§6.1)*
 
 > **PAU** — ⬜ pendent · Feedback:

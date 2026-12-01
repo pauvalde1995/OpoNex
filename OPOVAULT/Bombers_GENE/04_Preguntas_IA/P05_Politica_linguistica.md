@@ -3,9 +3,9 @@ tema: 5
 nom: Política lingüística
 temari: "[[T05_Politica_linguistica]]"
 estat: esborrany
-voltes: 3
-preguntes: 78
-ultima_volta: "21/11/2026"
+voltes: 4
+preguntes: 88
+ultima_volta: "01/12/2026"
 ---
 
 # P05 · Tests de Política lingüística
@@ -26,13 +26,16 @@ ultima_volta: "21/11/2026"
 >
 > ⚫ **3a volta — Molt difícil (21/11/2026): +5 preguntes ⚫** (DOC-12 · DOC-13 · CAP-09 · ADM-06 · LLEN-08). Nivell per sobre de 🔴, definit a `REGLES.md` §3: creuen apartats, CORRECTA/INCORRECTA amb dues dades per opció, càlculs de més d'un pas o condicions simultànies.
 >
+> 🆕 **4a volta — Ampliació de difícils (01/12/2026): +10 ⚫.** **Propòsit:** endurir els simulacres (nou repartiment de Pau: 0 % 🟢 · 10 % 🟡 · 50 % 🔴 · 40 % ⚫) sense que es repeteixin: les ⚫ passen de 5 a 15 per tema i les 🔴 arriben a un mínim de 30. A les noves, la correcta **no** és l'opció més llarga (la llargada delatava la resposta, Simulacre 3). IDs: DOC-14 · DOC-15 · PROC-05 · CAP-10 · EST-07 · REG-09 · ADM-07 · LLEN-09 · UNI-05 · OBJ-08.
+>
 > ### 🔁 Historial de voltes
 >
 > | Volta | Data | Noves | Acumulat |
 > |---|---|---|---|
 > | **1a** | 01–02/08/2026 | 48 | 48 |
 > | **2a** | 19/09/2026 | +25 | 73 |
-> | **3a · ⚫** | 21/11/2026 | +5 | **78** |
+> | **3a · ⚫** | 21/11/2026 | +5 | 78 |
+> | **4a · 🔴⚫** | 01/12/2026 | +10 | **88** |
 >
 > *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
 >
@@ -114,6 +117,17 @@ Què fa la Llei 1/1998 respecte de l'**aranès** al seu article 1.1?
 - D) Inclou l'ús de l'aranès a la Vall d'Aran dins del seu objecte.
 
 *Solució:* **D)** — ⚠️ El matís que decideix: el que consta **«No vigent»** és l'**art. 7**, que el desplegava; l'**objecte de la llei (art. 1.1) SÍ segueix citant l'aranès**. Dir que «la llei ja no en parla» és fals. *(§1.1.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P05-OBJ-08 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre l'objecte de la Llei 1/1998:
+- A) Desenvolupa l'article 3 de l'Estatut d'autonomia.
+- B) Empara només el català, no el castellà.
+- C) Inclou l'ús de l'aranès a la Vall d'Aran.
+- D) Vol assegurar l'extensió del coneixement del català.
+
+*Solució:* **B)** — és falsa perquè l'art. 1.1 també vol **garantir l'ús normal i oficial del català i del castellà**: no empara **només el català**. La resta és literal: desenvolupa l'**art. 3 de l'Estatut**, inclou l'**aranès** i vol l'**extensió del coneixement** del català. *(§1.1.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -204,6 +218,17 @@ Indica la resposta **INCORRECTA** sobre els principis de la Llei 1/1998:
 - D) L'autoritat lingüística correspon a l'Institut d'Estudis Catalans.
 
 *Solució:* **B)** — la falsa és la de l'aranès: l'**art. 7** consta **no vigent** (la matèria es regeix per la **Llei 35/2010**), però l'aranès **continua a l'objecte de la llei (art. 1.1)**, que sí que és vigent i parla de l'ús de l'**aranès a la Vall d'Aran**. Les altres són certes: el català és la **llengua pròpia** i és **oficial** amb el castellà (arts. 2 i 3); és la llengua **preferentment emprada** per l'**Administració de l'Estat a Catalunya** i per les **empreses que ofereixen serveis al públic** (art. 2.2.b); i l'**autoritat lingüística** és de l'**IEC** (art. 6). *(§1.1.1 · §1.1.2 · §1.1.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P05-LLEN-09 · ⚫ Molt difícil**
+Assenyala la resposta CORRECTA sobre el castellà a Catalunya segons la Llei 1/1998:
+- A) És llengua pròpia i oficial, igual que el català.
+- B) És oficial, però no pròpia.
+- C) És la preferent per l'Administració de l'Estat a Catalunya.
+- D) No és oficial davant l'Administració local.
+
+*Solució:* **B)** — el castellà és **oficial** (art. 3) com el català, però la llengua **pròpia** és només el català (art. 2), que és també la **preferentment emprada** per l'Administració de l'Estat a Catalunya. *(§1.1.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -367,6 +392,17 @@ Què ha de fer la Generalitat respecte de la **unitat** de la llengua catalana (
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P05-UNI-05 · ⚫ Molt difícil**
+Quina parella d'institució i funció lingüística és correcta?
+- A) Govern: fa la versió oficial castellana de les lleis.
+- B) IEC: autoritat lingüística.
+- C) Síndic de Greuges: protecció judicial del dret a la llengua.
+- D) Generalitat: autoritat lingüística del català.
+
+*Solució:* **B)** — a l'**IEC** li correspon l'**autoritat lingüística** (art. 6). La versió oficial castellana de les lleis la fa el **Parlament** (art. 8), i la **protecció judicial** correspon als **jutjats i tribunals**. *(§1.1.3 · §1.1.5 · §1.2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 6. La publicació de les normes *(§1.2.1)*
 
 **P05-PUB-01 · 🔴 Avançat**
@@ -470,6 +506,17 @@ Assenyala la resposta **CORRECTA** sobre l'ús institucional del català segons 
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P05-ADM-07 · ⚫ Molt difícil**
+L'empresa concessionària del servei municipal d'aigües s'adreça per escrit a l'ajuntament. Quina llengua ha d'emprar (art. 9.1)?
+- A) El català.
+- B) La que triï l'empresa, perquè és una entitat privada.
+- C) El castellà, si l'empresa té la seu fora de Catalunya.
+- D) Totes dues, en exemplars separats.
+
+*Solució:* **A)** — l'art. 9.1 obliga les administracions, les empreses que en depenen i **els concessionaris de llurs serveis** a emprar el **català** en les actuacions internes i **en la relació entre ells**. *(§1.2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 8. Els procediments administratius *(§1.2.3)*
 
 **P05-PROC-01 · 🔴 Avançat**
@@ -513,6 +560,17 @@ Assenyala la resposta **CORRECTA** sobre la testimoniança traduïda de l'articl
 - D) Interromp el còmput dels terminis del procediment.
 
 *Solució:* **C)** — Les quatre prohibicions van juntes a l'art. 10.2: **ni despesa, ni perjudici, ni retard, ni suspensió** de la tramitació o dels terminis. Demanar la traducció **no pot costar-li res** a qui la demana, que és tot el sentit de la garantia. *(§1.2.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P05-PROC-05 · ⚫ Molt difícil**
+Un ciutadà demana una testimoniança traduïda al castellà d'un expedient que l'afecta. Quina conseqüència té per a la tramitació (art. 10.2)?
+- A) Se suspenen els terminis fins que arribi la traducció.
+- B) Només es lliura si l'expedient s'ha tramitat en castellà.
+- C) Ha de pagar la taxa de traducció corresponent.
+- D) Cap despesa, retard ni suspensió.
+
+*Solució:* **D)** — la sol·licitud de traducció **no pot comportar cap perjudici ni despesa** al sol·licitant, ni **retards**, ni **suspendre** la tramitació ni els terminis. *(§1.2.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -617,6 +675,17 @@ Assenyala la resposta **CORRECTA** sobre la capacitació lingüística del perso
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P05-CAP-10 · ⚫ Molt difícil**
+Quina parella d'apartat de l'art. 11 i contingut és correcta?
+- A) Art. 11.1: domini oral i escrit de les dues llengües.
+- B) Art. 11.3: s'acrediten les dues llengües en la selecció.
+- C) Art. 11.3: s'exclou el personal laboral de l'acreditació.
+- D) Art. 11.1: un nivell C1 fix per a tot el personal.
+
+*Solució:* **A)** — l'**art. 11.1** exigeix un coneixement adequat i suficient de **les dues llengües** oficials, en l'expressió **oral** i l'**escrita**. L'**11.3** demana acreditar **només el català** en la selecció, **inclòs el personal laboral**, i el grau és l'adequat a les funcions. *(§1.2.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 10. Administració de l'Estat i actuacions judicials *(§1.2.5)*
 
 **P05-EST-01 · 🔴 Avançat**
@@ -682,6 +751,17 @@ Quin dret afegeix l'article 13.3 sobre les **sentències i actes resolutoris**?
 - D) Que la llengua de la sentència la triï la part demandada.
 
 *Solució:* **C)** — No obliga a dictar-les en les dues llengües: garanteix la **testimoniança en la llengua demanada** i que demanar-la **no comporti retards**. És el mateix principi de l'art. 10.2 per als procediments administratius. *(§1.2.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P05-EST-07 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre l'Administració de l'Estat i les actuacions judicials (arts. 12–13):
+- A) Les actuacions judicials en català són vàlides sense traducció.
+- B) El règim s'aplica també als tribunals eclesiàstics i arbitrals.
+- C) L'Estat a Catalunya pot exigir-ne traducció.
+- D) Es poden rebre les sentències en la llengua demanada.
+
+*Solució:* **C)** — és falsa perquè davant l'**Administració de l'Estat** a Catalunya es té dret a ser atès **sense que se li pugui exigir cap traducció**. La resta és literal: validesa **sense traducció**, **tribunals eclesiàstics i arbitrals** i testimoniances de **sentències** en la llengua demanada. *(§1.2.5)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -830,6 +910,28 @@ Indica la resposta **INCORRECTA** sobre els documents segons la Llei 1/1998:
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P05-DOC-14 · ⚫ Molt difícil**
+El notari no pregunta la llengua i els atorgants d'una escriptura no n'escullen cap expressament. En quina llengua es redacta (art. 14)?
+- A) En català.
+- B) En castellà, perquè és oficial a tot l'Estat.
+- C) En totes dues llengües, en exemplars separats.
+- D) En la llengua habitual del notari.
+
+*Solució:* **A)** — s'ha de preguntar explícitament als atorgants i, **si no s'escull expressament**, el document públic **es redacta en català**. Totes dues llengües és el cas de **desacord** entre atorgants. *(§1.2.6)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P05-DOC-15 · ⚫ Molt difícil**
+Quina parella de document i llengua és correcta segons la Llei 1/1998?
+- A) Contractes d'adhesió: en la llengua que triï l'empresa.
+- B) Convenis col·lectius sense acord: només en català.
+- C) Xecs i pagarés bancaris: si més no en català.
+- D) Documents privats: només vàlids en llengua oficial.
+
+*Solució:* **C)** — els **xecs, pagarés** i talonaris de les entitats financeres s'han de redactar **si més no en català**. Els **contractes d'adhesió** van en la llengua que **escullin els consumidors**; els **convenis** sense acord, **en les dues**; i els **documents privats** són vàlids en **qualsevol idioma**. *(§1.2.6 · §1.2.7)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 12. Convenis col·lectius i registres públics *(§1.2.7)*
 
 **P05-REG-01 · 🔴 Avançat**
@@ -916,6 +1018,17 @@ Què han de garantir les oficines dels registres respecte de les dues llengües 
 - D) Que els registradors coneguin el català a nivell C2.
 
 *Solució:* **B)** — Les dues exigències de l'art. 17 són **atenció en les dues llengües** i **interpretació i traducció amb immediatesa i fiabilitat**. La llei fixa el **resultat**, no com s'organitza la plantilla ni cap nivell concret. *(§1.2.7)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P05-REG-09 · ⚫ Molt difícil**
+Es presenta un document bilingüe a un registre de la propietat. En quina llengua es fa l'assentament (art. 17)?
+- A) Sempre en català, perquè és la llengua pròpia.
+- B) En la que triï el registrador.
+- C) En totes dues, en assentaments separats.
+- D) En la que indiqui qui el presenta.
+
+*Solució:* **D)** — els assentaments es fan en la llengua del document; si el document és **bilingüe**, en la llengua que **indiqui qui el presenta**. *(§1.2.7)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

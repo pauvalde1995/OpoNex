@@ -3,9 +3,9 @@ tema: 22
 nom: Sistema de Comandament del Cos de Bombers
 temari: "[[T22_Sistema_de_comandament]]"
 estat: esborrany
-voltes: 3
-preguntes: 55
-ultima_volta: "21/11/2026"
+voltes: 4
+preguntes: 71
+ultima_volta: "01/12/2026"
 ---
 
 # P22 · Tests del Sistema de Comandament (SISCOM)
@@ -26,13 +26,16 @@ ultima_volta: "21/11/2026"
 >
 > ⚫ **3a volta — Molt difícil (21/11/2026): +5 preguntes ⚫** (COM-11 · FUNC-09 · ORG-12 · PRIN-13 · ICS-07). Nivell per sobre de 🔴, definit a `REGLES.md` §3: creuen apartats, CORRECTA/INCORRECTA amb dues dades per opció, càlculs de més d'un pas o condicions simultànies.
 >
+> 🆕 **4a volta — Ampliació de difícils (01/12/2026): +6 🔴 · +10 ⚫.** **Propòsit:** endurir els simulacres (nou repartiment de Pau: 0 % 🟢 · 10 % 🟡 · 50 % 🔴 · 40 % ⚫) sense que es repeteixin: les ⚫ passen de 5 a 15 per tema i les 🔴 arriben a un mínim de 30. A les noves, la correcta **no** és l'opció més llarga (la llargada delatava la resposta, Simulacre 3). IDs: ICS-08 · COM-12 · COM-13 · PRIN-14 · FUNC-10 · ORG-13 · ICS-09 · COM-14 · COM-15 · PRIN-15 · PRIN-16 · PRIN-17 · FUNC-11 · FUNC-12 · ORG-14 · ORG-15.
+>
 > ### 🔁 Historial de voltes
 >
 > | Volta | Data | Noves | Acumulat |
 > |---|---|---|---|
 > | **1a** | 01/08/2026 | 32 | 32 |
 > | **2a** | 10/10/2026 | +18 | 50 |
-> | **3a · ⚫** | 21/11/2026 | +5 | **55** |
+> | **3a · ⚫** | 21/11/2026 | +5 | 55 |
+> | **4a · 🔴⚫** | 01/12/2026 | +16 | **71** |
 >
 > *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
 >
@@ -114,6 +117,28 @@ Assenyala la resposta **CORRECTA** sobre l'origen del sistema de comandament i l
 - D) L'ICS es va desenvolupar a la dècada del 1970 als Estats Units, i, quan no hi ha terminologia comuna amb altres agències, cal fer servir les sigles pròpies de cada cos.
 
 *Solució:* **A)** — l'**ICS** neix a la **dècada del 1970 als Estats Units**, després dels grans incendis de la interfície urbana de Califòrnia, i el **SISCOM** n'és l'adaptació als Bombers de la Generalitat, instaurada **a partir del 2010**. Els paranys: situar l'ICS a Europa als anys 90; confondre l'any d'instauració del SISCOM amb el del **Decret 276/2016**, que recull el principi de comandament únic; i, sense terminologia comuna, cal **fugir de les sigles** i fer servir un vocabulari senzill. *(§1 · §2 · §3.1 · §4.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P22-ICS-08 · 🔴 Avançat**
+Des de quin any té instaurat l'ICS el Cos de Bombers de l'Ajuntament de Barcelona?
+- A) Des del 2015.
+- B) Des del 2010, com la Generalitat.
+- C) Des del 1997.
+- D) Des del 2016, amb el Decret 276/2016.
+
+*Solució:* **A)** — l'ICS és un dels sistemes més implantats del món; els Bombers de l'**Ajuntament de Barcelona** el tenen instaurat **des del 2015** (la Generalitat, el SISCOM, des del 2010). *(§2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P22-ICS-09 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre l'origen de l'ICS i el SISCOM:
+- A) L'ICS va néixer als EUA a la dècada del 1970.
+- B) Els danys es van atribuir a una gestió i coordinació inadequades.
+- C) Els Bombers de Barcelona hi treballen des del 2010.
+- D) El SISCOM és l'adaptació de l'ICS per a la Generalitat.
+
+*Solució:* **C)** — és falsa perquè els **Bombers de l'Ajuntament de Barcelona** tenen l'ICS **des del 2015**; és el **SISCOM** de la Generalitat el que s'instaura el **2010**. La resta és literal: **EUA, anys 70**, danys per **gestió inadequada** i el SISCOM com a **adaptació de l'ICS**. *(§1 · §2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -275,6 +300,50 @@ Quin model de comandament correspon a cadascun d'aquests casos? **(1)** Bombers,
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P22-COM-12 · 🔴 Avançat**
+Què s'ha d'evitar en la continuïtat de la figura del cap d'intervenció?
+- A) Que el cap d'intervenció delegui funcions.
+- B) Que el relleu inclogui tota la informació.
+- C) Que hi hagi un únic Pla d'Acció.
+- D) Els buits de comandament.
+
+*Solució:* **D)** — cal continuïtat de la figura del cap d'intervenció, **sense buits de comandament**, i el relleu ha d'incloure el traspàs de tota la informació rellevant. *(§4.1.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P22-COM-13 · 🔴 Avançat**
+On s'envia un alt comandament en el comandament unificat?
+- A) Al Centre de Comandament Avançat.
+- B) A la Sala Central de Bombers.
+- C) Al Centre de Comandament Unificat.
+- D) Al lloc de l'incident, com a cap de sector.
+
+*Solució:* **C)** — en el **comandament unificat** s'envia un alt comandament al **Centre de Comandament Unificat**, per a la coordinació general i la petició unificada de mitjans estatals. El **CCA** és el del comandament **integrat**. *(§4.1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P22-COM-14 · ⚫ Molt difícil**
+Quina parella de model de comandament i característica és correcta?
+- A) Unificat: les agències comparteixen l'autoritat.
+- B) Integrat: territoris limítrofs i Centre de Comandament Unificat.
+- C) Integrat: cada agència perd la seva autoritat.
+- D) Unificat: una sola agència, des del CCA.
+
+*Solució:* **A)** — en el **comandament unificat** les agències **comparteixen l'autoritat** (grans emergències amb territoris limítrofs, Centre de Comandament Unificat). En l'**integrat**, les agències treballen des del **CCA** sense perdre autoritat ni responsabilitat. *(§4.1.2 · §4.1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P22-COM-15 · ⚫ Molt difícil**
+Un sergent dirigeix un incendi i hi arriba l'inspector de guàrdia. Segons el Decret 276/2016, qui ha de ser el cap d'intervenció?
+- A) El sergent, perquè va arribar primer i ja té el PAI.
+- B) Qui designi la Sala Central de Bombers.
+- C) Tots dos, en comandament unificat.
+- D) L'inspector, amb un relleu correcte.
+
+*Solució:* **D)** — el cap d'intervenció és **el màxim comandament de la guàrdia present al lloc del sinistre**: l'**inspector**, amb un **relleu** correcte i el traspàs de tota la informació, sense buits de comandament. *(§4.1 · §4.1.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 4. Principis d'organització del comandament *(§4.2–§4.6)*
 
 **P22-PRIN-01 · 🟡 Mitjà**
@@ -420,6 +489,50 @@ Indica la resposta **INCORRECTA** sobre els principis de comandament del SISCOM:
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P22-PRIN-14 · 🔴 Avançat**
+La cadena de comandament impedeix que el personal es comuniqui directament entre si?
+- A) No, poden compartir informació.
+- B) Sí, tota informació ha de passar pel +1.
+- C) Només en incidents senzills, de nivell SISCOM 1.
+- D) Sí, excepte el cap d'intervenció.
+
+*Solució:* **A)** — **la cadena de comandament NO ha d'impedir que el personal es comuniqui directament entre si** per demanar o compartir informació. *(§4.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P22-PRIN-15 · ⚫ Molt difícil**
+En un incendi d'evolució ràpida, vuit equips informen directament el cap d'intervenció. Què cal fer?
+- A) Agrupar els equips per reduir el tram.
+- B) Res: com més línies, més control directe.
+- C) Ampliar el tram fins a deu línies.
+- D) Demanar que els equips informin la sala.
+
+*Solució:* **A)** — el **tram de control** s'ha de mantenir **entre tres i cinc línies** i, en un incident d'**evolució ràpida**, **reduir-lo al mínim**: cal agrupar els equips (grups, sectors) i delegar. *(§4.6)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P22-PRIN-16 · ⚫ Molt difícil**
+Assenyala la resposta CORRECTA sobre el PAI:
+- A) L'elabora el cap d'operacions i l'executa planificació.
+- B) Està definit al MAN.COMD.002.
+- C) Busca resoldre l'incident amb el mínim risc possible.
+- D) N'hi ha un per a cada agència que intervé.
+
+*Solució:* **C)** — el **PAI** l'elabora el **cap d'intervenció** per resoldre l'incident **assumint el mínim risc possible**; està definit al **MAN.COMD.003**, i el comandament únic suposa **un únic Pla d'Acció** per a tot l'operatiu. *(§4.1 · §4.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P22-PRIN-17 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre l'estructura modular i escalable:
+- A) El cap d'intervenció determina l'estructura a desplegar.
+- B) L'estructura s'expandeix i es contrau segons l'evolució.
+- C) Un mateix comandament pot assumir diverses funcions.
+- D) Cal desplegar totes les posicions des de l'inici.
+
+*Solució:* **D)** — és falsa perquè **només es despleguen les posicions necessàries** i el CI assumeix les no desplegades. La resta és literal: el **CI determina l'estructura**, un comandament pot tenir **diverses funcions** i l'estructura **s'expandeix i es contrau**. *(§4.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 5. Funcions i àrees funcionals *(§5)*
 
 **P22-FUNC-01 · 🟡 Mitjà**
@@ -518,6 +631,39 @@ Dins de l'estructura del SISCOM, quina àrea funcional **executa** el PAI, quina
 - D) Operacions l'executa; Planificació el prepara i documenta; Suport no s'ha implementat.
 
 *Solució:* **A)** — **Operacions** dirigeix els recursos sobre el terreny i **executa el PAI**; **Planificació** recopila la informació i **prepara i documenta el PAI** i els mapes; i de les cinc àrees de l'ICS, la de **finances i administració** és la que **no s'ha implementat** a Bombers. Els paranys: intercanviar Operacions i Planificació; atribuir la redacció del PAI al **Comandament**, que n'estableix l'estratègia, els objectius i les prioritats; i el **Suport**, que sí que existeix: és l'àrea que agrupa Planificació i Logística. *(§4.3 · §5.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P22-FUNC-10 · 🔴 Avançat**
+Quin document defineix les posicions i l'estructura del SISCOM?
+- A) El MAN.COMD.003.
+- B) La GUI.ORGO.001.
+- C) El MAN.SUPT.001.
+- D) La MAN.COMD.002.
+
+*Solució:* **D)** — les posicions i l'estructura del SISCOM estan definides a la **MAN.COMD.002**. El **MAN.COMD.003** defineix el PAI; el **MAN.SUPT.001**, les instal·lacions; i la **GUI.ORGO.001**, les pautes del relleu. *(§5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P22-FUNC-11 · ⚫ Molt difícil**
+Quina parella d'àrea funcional i responsabilitat és correcta?
+- A) Planificació: executa el PAI sobre el terreny.
+- B) Logística: combustible i comunicacions.
+- C) Operacions: prepara i documenta els mapes.
+- D) Comandament: avituallament i transport.
+
+*Solució:* **B)** — la **Logística** cobreix instal·lacions, avituallament, transport, subministraments, **combustible**, manteniment i **infraestructura de comunicacions**. **Operacions** executa el PAI, **Planificació** el prepara amb els mapes, i el **Comandament** fixa estratègia i objectius. *(§5.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P22-FUNC-12 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre les àrees funcionals del SISCOM:
+- A) Planificació i logística formen l'àrea de Suport.
+- B) Finances i administració s'ha implementat a Bombers.
+- C) En un SISCOM 1, el cap d'intervenció pot assumir-ho tot.
+- D) El Comandament fixa l'estratègia i les prioritats.
+
+*Solució:* **B)** — és falsa perquè **finances i administració**, la cinquena àrea de l'ICS, **no s'ha implementat a Bombers**. La resta és literal: **Suport** = planificació i logística, en **SISCOM 1** ho assumeix el **CI** i el **Comandament** fixa l'estratègia. *(§5.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -652,5 +798,38 @@ Quin és l'ordre correcte de les entitats organitzatives del SISCOM, **de la mé
 - D) Grup → equip → sector → zona → comandament de la intervenció → àrees funcionals.
 
 *Solució:* **C)** — l'**equip** és l'entitat més bàsica (un binomi, un vehicle); diversos equips formen un **grup**, organitzat entorn d'una **maniobra**; el **sector** subdivideix l'incident per àrees geogràfiques o funcions; la **zona** inclou **diversos sectors**; per sobre hi ha les **àrees funcionals** (operacions, planificació i logística); i a dalt de tot, el **comandament de la intervenció**. Els paranys: posar el sector per sota del grup; posar la zona per sota del sector, quan és ella la que els agrupa; i situar les àrees funcionals per sobre del comandament. *(§6)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P22-ORG-13 · 🔴 Avançat**
+Quina entitat del SISCOM inclou diversos sectors?
+- A) El grup.
+- B) La maniobra.
+- C) La zona.
+- D) L'equip.
+
+*Solució:* **C)** — la **zona** gestiona operacions dins d'una àrea funcional més àmplia i **inclou diversos sectors**. *(§6)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P22-ORG-14 · ⚫ Molt difícil**
+Un comandament gestiona els sectors 2, 4 i 6 del flanc dret d'un incendi. Quina entitat dirigeix?
+- A) Un grup.
+- B) Una zona.
+- C) Una maniobra.
+- D) Un equip.
+
+*Solució:* **B)** — la **zona** **inclou diversos sectors**: tres sectors del flanc dret formen una zona. El **grup** s'organitza entorn d'una maniobra. *(§6)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P22-ORG-15 · ⚫ Molt difícil**
+Assenyala la resposta CORRECTA sobre l'organització dels recursos:
+- A) El grup s'organitza entorn d'un sector.
+- B) Les tasques s'assignen als equips.
+- C) El sector inclou diverses zones.
+- D) La maniobra és l'entitat més bàsica.
+
+*Solució:* **B)** — l'**equip** té assignades **tasques** (accions pràctiques i concretes). El **grup** s'organitza entorn d'una **maniobra**, la **zona** inclou diversos sectors, i l'entitat més bàsica és l'**equip**. *(§6)*
 
 > **PAU** — ⬜ pendent · Feedback:

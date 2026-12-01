@@ -3,9 +3,9 @@ tema: 28
 nom: Assistència sanitària
 temari: "[[T28_Assistencia_sanitaria]]"
 estat: esborrany
-voltes: 3
-preguntes: 55
-ultima_volta: "21/11/2026"
+voltes: 4
+preguntes: 74
+ultima_volta: "01/12/2026"
 ---
 
 # P28 · Tests d'Assistència sanitària
@@ -26,13 +26,16 @@ ultima_volta: "21/11/2026"
 >
 > ⚫ **3a volta — Molt difícil (21/11/2026): +5 preguntes ⚫** (SEC-05 · CONST-07 · HEM-04 · VIA-04 · RCP-06). Nivell per sobre de 🔴, definit a `REGLES.md` §3: creuen apartats, CORRECTA/INCORRECTA amb dues dades per opció, càlculs de més d'un pas o condicions simultànies.
 >
+> 🆕 **4a volta — Ampliació de difícils (01/12/2026): +9 🔴 · +10 ⚫.** **Propòsit:** endurir els simulacres (nou repartiment de Pau: 0 % 🟢 · 10 % 🟡 · 50 % 🔴 · 40 % ⚫) sense que es repeteixin: les ⚫ passen de 5 a 15 per tema i les 🔴 arriben a un mínim de 30. A les noves, la correcta **no** és l'opció més llarga (la llargada delatava la resposta, Simulacre 3). IDs: MARC-06 · TERM-07 · TERM-08 · XABCDE-09 · XABCDE-10 · SEC-06 · CONST-08 · RCP-07 · CURES-06 · MARC-07 · CONST-09 · CONST-10 · SEC-07 · SEC-08 · HEM-05 · VIA-05 · RCP-08 · CURES-07 · MOB-04.
+>
 > ### 🔁 Historial de voltes
 >
 > | Volta | Data | Noves | Acumulat |
 > |---|---|---|---|
 > | **1a** | 01/08/2026 | 46 | 46 |
 > | **2a** | 10/10/2026 | +4 | 50 |
-> | **3a · ⚫** | 21/11/2026 | +5 | **55** |
+> | **3a · ⚫** | 21/11/2026 | +5 | 55 |
+> | **4a · 🔴⚫** | 01/12/2026 | +19 | **74** |
 >
 > *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
 >
@@ -92,6 +95,28 @@ Quins són els **principis d'actuació** en assistència sanitària?
 - D) Prioritzar el trasllat immediat per damunt de l'estabilització.
 
 *Solució:* **A)** — la **revaloració contínua** és el que impedeix que una valoració inicial correcta es converteixi en una foto fixa: l'estat de la víctima canvia. *(§1.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P28-MARC-06 · 🔴 Avançat**
+Quina llei estableix les funcions de protecció i salvament en què es basa l'assistència sanitària de Bombers?
+- A) La Llei 3/2010, de prevenció i seguretat en incendis.
+- B) La Llei 17/2015, del Sistema Nacional de Protecció Civil.
+- C) La Llei 4/1997, de protecció civil de Catalunya.
+- D) La Llei 5/1994.
+
+*Solució:* **D)** — l'assistència sanitària de Bombers s'estableix a la **Llei 5/1994** (funcions de protecció i salvament), la carta de serveis, els plans de protecció civil i els protocols SEM-Bombers. *(§1.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P28-MARC-07 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre l'assistència sanitària de Bombers:
+- A) No substitueix la del SEM, però fa detecció, estabilització i SVB.
+- B) El GROS Índia és una unitat mixta d'un bomber i un infermer.
+- C) Actuen sobretot a l'hospital, post-RCP.
+- D) Es pot fer a la zona calenta del propi incident.
+
+*Solució:* **C)** — és falsa perquè els Bombers participen principalment en les **tres primeres baules** (activació, SVB i SVA/desfibril·lació), no en l'atenció hospitalària. La resta és literal: **no substitueix el SEM**, el **GROS Índia** és mixt i es pot actuar a la **zona calenta**. *(§1.2 · §1.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -162,6 +187,28 @@ Quines actuacions pot fer el **GEM** que no pot fer una dotació ordinària?
 - D) Amb autorització: **canalització venosa, intubació, ventilació assistida, medicació, monitoratge i valoració avançada**.
 
 *Solució:* **D)** — amb autorització, el **GEM** pot fer **canalització venosa, intubació, ventilació assistida, medicació, monitoratge i valoració avançada**. És l'**assistència especialitzada**, feta per **personal sanitari del Cos**. Els altres dos tipus d'intervenció són l'**assistència sanitària bàsica** (la més freqüent: XABCDE, SVB, OVACE, immobilització bàsica) i la **de context de rescat**, combinada amb operacions tècniques en muntanya, trànsit o col·lapses. *(§2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P28-TERM-07 · 🔴 Avançat**
+Quina posició afavoreix la respiració, amb la part superior del cos aixecada entre 30 i 90°?
+- A) La de Trendelemburg.
+- B) El decúbit pron.
+- C) La de Fowler.
+- D) La posició lateral de seguretat.
+
+*Solució:* **C)** — la posició de **Fowler** és supí amb la part superior a **30-90°** i **afavoreix la respiració**. La de **Trendelemburg** (cap més avall que els peus) afavoreix la circulació. *(§2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P28-TERM-08 · 🔴 Avançat**
+Dins de quin termini una urgència pot comportar complicacions si no s'atén?
+- A) En els primers 10 minuts.
+- B) Immediatament, com una emergència.
+- C) En una setmana.
+- D) En 24-48 hores.
+
+*Solució:* **D)** — una **urgència** no suposa risc vital imminent, però **si no s'atén en 24-48 h** pot comportar complicacions; l'**emergència** implica risc real per a la vida. *(§2.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -253,6 +300,28 @@ Què indiquen l'**anisocòria**, la **midriasi** i la **miosi** en la valoració
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P28-XABCDE-09 · 🔴 Avançat**
+Quin so respiratori es produeix durant la inspiració?
+- A) L'estridor.
+- B) Les sibilàncies.
+- C) Els crepitants de l'expiració.
+- D) Els xiulets expiratoris de l'asma.
+
+*Solució:* **A)** — l'**estridor** es produeix **en la inspiració**; les **sibilàncies** són xiulets en l'**expiració**. *(§3.1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P28-XABCDE-10 · 🔴 Avançat**
+Què suggereix una pupil·la contreta (miosi) en la valoració de la disfunció?
+- A) Un TCE greu.
+- B) Una lesió intracranial unilateral.
+- C) Una intoxicació per opioides.
+- D) Una hipòxia severa per inhalació de fum.
+
+*Solució:* **C)** — la **miosi** (pupil·les contretes) suggereix intoxicació per **opioides**; la **midriasi** (dilatades), TCE greu, hipòxia o drogues; l'**anisocòria**, lesió intracranial. *(§3.1.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 4. Constants vitals *(§3.1.3 · §3.1.4 · §3.1.6)*
 
 **P28-CONST-01 · 🟢 Bàsic**
@@ -332,6 +401,39 @@ A la valoració primària, una víctima té una **freqüència respiratòria de 
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P28-CONST-08 · 🔴 Avançat**
+Quin aparell cal per mesurar la saturació en una sospita d'intoxicació per CO?
+- A) Un pulsioxímetre convencional.
+- B) Un termòmetre timpànic.
+- C) Un tensiòmetre de braç.
+- D) Un pulsicooxímetre.
+
+*Solució:* **D)** — en sospita d'**intoxicació per CO**, la SpO₂ del pulsioxímetre **no és fiable**: cal un **pulsicooxímetre**. *(§4.8)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P28-CONST-09 · ⚫ Molt difícil**
+Una víctima té 110 bpm, pell pàl·lida i suada, FR de 24 rpm i TAS de 90 mmHg. Què indiquen aquests signes?
+- A) Un xoc inicial.
+- B) Constants normals d'un adult nerviós.
+- C) Una hipertèrmia per cop de calor.
+- D) Una intoxicació per opioides, amb bradicàrdia.
+
+*Solució:* **A)** — pols ràpid (**taquicàrdia > 100**), pell **suada i pàl·lida**, **taquipnea** i **hipotensió (TAS 90 mmHg)** són **signes de xoc inicial**. *(§3.1.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P28-CONST-10 · ⚫ Molt difícil**
+Un bomber no troba el pols radial però sí el carotidi d'una víctima. Què pot deduir?
+- A) Que la pressió sistòlica és d'uns 120 mmHg.
+- B) Que està entre ~60 i ~80-90 mmHg de sistòlica.
+- C) Que la víctima està en aturada cardíaca.
+- D) Que cal palpar els dos costats del coll alhora.
+
+*Solució:* **B)** — el **radial** indica una sistòlica mínima de **~80-90 mmHg** i el **carotidi** es manté fins a **~60 mmHg**: si només hi ha carotidi, la sistòlica és **entre ~60 i ~80-90**. Cal palpar **sempre un sol costat** del coll. *(§3.1.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 5. Valoració secundària i TCE *(§3.2 · §3.3)*
 
 **P28-SEC-01 · 🟡 Mitjà**
@@ -389,6 +491,39 @@ Una víctima d'un accident **obre els ulls només amb estímuls dolorosos**, diu
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P28-SEC-06 · 🔴 Avançat**
+Quin signe suggereix una fractura de base de crani?
+- A) L'«ull de mapatxe».
+- B) La miosi bilateral reactiva.
+- C) El pols radial ràpid i dèbil.
+- D) La cianosi als llavis i als dits.
+
+*Solució:* **A)** — la sortida de sang o líquid transparent pel nas o les orelles indica **fractura de base de crani**, amb hematoma **«ull de mapatxe»** o retroauricular. *(§3.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P28-SEC-07 · ⚫ Molt difícil**
+Una víctima obre els ulls espontàniament, està confusa i localitza el dolor. Quin Glasgow té i quina gravetat de TCE?
+- A) 13: TCE lleu.
+- B) 12: TCE moderat.
+- C) 14: TCE lleu.
+- D) 11: TCE moderat.
+
+*Solució:* **A)** — ocular espontània **4** + verbal confusa **4** + motora localitza el dolor **5** = **13**, que és **TCE lleu (≥ 13)**. *(§3.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P28-SEC-08 · ⚫ Molt difícil**
+Assenyala la resposta CORRECTA sobre la regla SPUMA:
+- A) La M és «Mecanisme de la lesió».
+- B) La U és «Última ingesta».
+- C) La A és «Anisocòria».
+- D) Es fa a la valoració primària, abans de l'XABCDE.
+
+*Solució:* **B)** — la **U** és **Última ingesta**. **S** Succés, **P** Patologies prèvies, **M** Medicació habitual i **A** Al·lèrgies; és l'**anamnesi de la valoració secundària**, quan la víctima està conscient. *(§3.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 6. Control d'hemorràgies *(§4.1)*
 
 **P28-HEM-01 · 🟡 Mitjà**
@@ -435,6 +570,17 @@ Indica la resposta **INCORRECTA** sobre el control d'hemorràgies:
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P28-HEM-05 · ⚫ Molt difícil**
+Una hemorràgia a la cuixa no s'atura amb pressió directa i la ferida és just per sota del genoll. On cal col·locar el torniquet?
+- A) Damunt mateix de l'articulació del genoll.
+- B) Per sobre del genoll.
+- C) 5-7 cm per sota de la ferida.
+- D) Al canell, per comprimir l'artèria proximal.
+
+*Solució:* **B)** — el torniquet va **5-7 cm per sobre de la lesió** i **mai sobre una articulació**: si quedaria sobre el genoll, **es col·loca per sobre**. Cal **registrar l'hora**. *(§4.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 7. Via aèria i ventilació *(§4.2 · §4.3 · §4.4)*
 
 **P28-VIA-01 · 🟡 Mitjà**
@@ -478,6 +624,17 @@ Assenyala la resposta **CORRECTA** sobre l'obertura i la desobstrucció de la vi
 - D) La tracció mandibular s'aplica en víctimes inconscients no traumàtiques, i la maniobra front-mentó, en les traumàtiques.
 
 *Solució:* **C)** — en una víctima **inconscient** amb obstrucció s'inicia la **RCP 30:2**, es retiren els **cossos estranys visibles** i es col·loca la **cànula de Guedel**. Els paranys: en **lactants** les compressions són **toràciques**, no abdominals; si la víctima **pot tossir**, cal **encoratjar-la** (obstrucció parcial); i les maniobres van a l'inrevés: el **front-mentó** és per a les **no traumàtiques** i la **tracció mandibular**, per a les **traumàtiques**. *(§4.2 · §4.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P28-VIA-05 · ⚫ Molt difícil**
+Una embarassada conscient s'ennuega i no pot estossegar. Quina seqüència és correcta?
+- A) 5 cops interescapulars + 5 compressions abdominals (Heimlich).
+- B) 5 cops interescapulars + 5 compressions toràciques.
+- C) Iniciar RCP 30:2 i col·locar una cànula de Guedel.
+- D) Encoratjar-la a estossegar fins que perdi la consciència.
+
+*Solució:* **B)** — si no pot estossegar: **5 cops interescapulars** i, en **embarassades i obesitat**, compressions **toràciques** a la meitat inferior de l'estèrnum (la **Heimlich està desaconsellada**). *(§4.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -549,6 +706,28 @@ Es treu de l'aigua un adult **ofegat**, inconscient i sense respiració. Quina �
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P28-RCP-07 · 🔴 Avançat**
+Durant la RCP pediàtrica, quan ha de demanar ajuda un rescatador que està sol?
+- A) Després d'1 minut de RCP.
+- B) Abans de començar, sense fer cap maniobra.
+- C) Després de 2 minuts, en l'anàlisi del DEA.
+- D) Només quan l'infant recuperi el pols.
+
+*Solució:* **A)** — en pediatria es fan **5 ventilacions inicials** i, si el rescatador està sol, **RCP durant 1 minut abans de demanar ajuda**. *(§4.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P28-RCP-08 · ⚫ Molt difícil**
+Assenyala la resposta CORRECTA sobre la RCP amb DEA:
+- A) Cal aturar les compressions per col·locar els pegats.
+- B) Després de descarregar, 2 min de RCP.
+- C) En infants d'un any s'encercla el tòrax amb dos polzes.
+- D) Les compressions es fan a 80-100 per minut.
+
+*Solució:* **B)** — després de la descàrrega es **reprèn la RCP durant 2 minuts** abans de la nova anàlisi. **No s'aturen** les compressions per col·locar els pegats; l'encerclament amb dos polzes és per a **lactants**; i el ritme és **100-120/min**. *(§4.5 · §4.6)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 9. Cures: ferides, cremades, picades i temperatura *(§4.9–§4.12)*
 
 **P28-CURES-01 · 🟡 Mitjà**
@@ -606,6 +785,28 @@ Quina temperatura defineix un **cop de calor** i quins són els seus signes?
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P28-CURES-06 · 🔴 Avançat**
+Com s'ha d'extreure una paparra?
+- A) Girant-la amb força perquè surti el cap.
+- B) Tallant la pell del voltant i xuclant-ne el verí.
+- C) Aplicant-hi oli o alcohol perquè se'n desprengui.
+- D) Amb pinces, tracció suau i sense girar.
+
+*Solució:* **D)** — la **paparra** s'extreu **amb pinces fines, amb tracció suau i contínua i sense girar**, i se'n fa seguiment per si apareix eritema. *(§4.10)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P28-CURES-07 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre la hipotèrmia i el cop de calor:
+- A) En la hipotèrmia, s'escalfa progressivament, sense calor directa.
+- B) En la hipotèrmia, cal valorar el pols central.
+- C) Al cop de calor, aigua encara que estigui confusa.
+- D) El cop de calor és una emergència per sobre dels 40 °C.
+
+*Solució:* **C)** — és falsa perquè en el cop de calor s'ofereix aigua **només si està conscient**. La resta és literal: en la **hipotèrmia**, **escalfament progressiu** sense calor directa i **pols central**; el **cop de calor** és per **> 40 °C**. *(§4.11 · §4.12)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 10. Mobilització i immobilització *(§4.13–§4.15)*
 
 **P28-MOB-01 · 🟡 Mitjà**
@@ -638,6 +839,17 @@ Què és la **dama d'Elx** en l'àmbit de la immobilització?
 - D) L'arnès de subjecció del tronc a la fusta espinal.
 
 *Solució:* **C)** — la fusta espinal es fixa amb **arnès aranya**, corretges i **immobilitzador del cap (dama d'Elx)**. La immobilització ha de ser **ferma però confortable**, assegurant l'alineació, i cal **controlar les constants abans i després**. *(§4.13 · §4.14)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P28-MOB-04 · ⚫ Molt difícil**
+Quina parella de tècnica i característica és correcta?
+- A) Pont: quatre rescatadors, recomanat en sospita vertebral.
+- B) Llitera de cullera: cal voltejar la víctima per col·locar-la.
+- C) Pont millorat: quatre, per a sospita vertebral.
+- D) PLS: per a víctimes traumàtiques inconscients.
+
+*Solució:* **C)** — el **pont millorat** es fa amb **quatre rescatadors** (cap, espatlles, pelvis, cames) i és el **recomanat en sospita de lesió vertebral**. El **pont** és amb tres; la **cullera** aixeca sense voltejar; i la **PLS** és per a víctimes **sense** sospita de traumatisme. *(§4.7 · §4.13)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

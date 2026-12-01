@@ -3,9 +3,9 @@ tema: 21
 nom: Gestió d'emergències i sistema de protecció civil
 temari: "[[T21_Gestio_emergencies]]"
 estat: esborrany
-voltes: 3
-preguntes: 55
-ultima_volta: "21/11/2026"
+voltes: 4
+preguntes: 83
+ultima_volta: "01/12/2026"
 ---
 
 # P21 · Tests de Gestió d'emergències i protecció civil
@@ -26,13 +26,16 @@ ultima_volta: "21/11/2026"
 >
 > ⚫ **3a volta — Molt difícil (21/11/2026): +5 preguntes ⚫** (GRUP-07 · AUTOR-05 · RISC-07 · PLA-10 · EUR-04). Nivell per sobre de 🔴, definit a `REGLES.md` §3: creuen apartats, CORRECTA/INCORRECTA amb dues dades per opció, càlculs de més d'un pas o condicions simultànies.
 >
+> 🆕 **4a volta — Ampliació de difícils (01/12/2026): +18 🔴 · +10 ⚫.** **Propòsit:** endurir els simulacres (nou repartiment de Pau: 0 % 🟢 · 10 % 🟡 · 50 % 🔴 · 40 % ⚫) sense que es repeteixin: les ⚫ passen de 5 a 15 per tema i les 🔴 arriben a un mínim de 30. A les noves, la correcta **no** és l'opció més llarga (la llargada delatava la resposta, Simulacre 3). IDs: CICL-06 · CICL-07 · CICL-08 · RISC-08 · RISC-09 · PC-05 · PC-06 · AUTOR-06 · EUR-05 · PLA-11 · PLA-12 · PLA-13 · ESTR-04 · GRUP-08 · GRUP-09 · POBL-04 · COOR-05 · DIV-04 · CICL-09 · RISC-10 · PC-07 · AUTOR-07 · PLA-14 · ESTR-05 · GRUP-10 · POBL-05 · COOR-06 · COOR-07.
+>
 > ### 🔁 Historial de voltes
 >
 > | Volta | Data | Noves | Acumulat |
 > |---|---|---|---|
 > | **1a** | 01/08/2026 | 46 | 46 |
 > | **2a** | 10/10/2026 | +4 | 50 |
-> | **3a · ⚫** | 21/11/2026 | +5 | **55** |
+> | **3a · ⚫** | 21/11/2026 | +5 | 55 |
+> | **4a · 🔴⚫** | 01/12/2026 | +28 | **83** |
 >
 > *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
 >
@@ -92,6 +95,50 @@ Assenyala la resposta **CORRECTA** sobre la fase de **recuperació**:
 - D) Es limita a la reconstrucció d'infraestructures danyades.
 
 *Solució:* **C)** — comença un cop superada la situació crítica i inclou reconstrucció, assistència i suport psicosocial, gestió d'ajuts i rehabilitació del medi. La **resiliència** és la capacitat de resistir, absorbir, adaptar-se i recuperar-se **sortint-ne enfortits**. *(§1.1.4 · §1.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P21-CICL-06 · 🔴 Avançat**
+Segons la definició de l'UNDRR (2009), quan actua la gestió d'emergències?
+- A) Només durant l'emergència, per coordinar els grups actuants.
+- B) Només en les fases de preparació i de resposta immediata.
+- C) Només després, per reconstruir i avaluar el que ha passat.
+- D) Abans, durant i després de l'emergència.
+
+*Solució:* **D)** — la **gestió d'emergències** és l'organització dels recursos, responsabilitats i capacitats per afrontar una emergència **abans, durant i després** que es produeixi (**UNDRR de les Nacions Unides, 2009**). Ha de ser global, integrada i a totes les fases. *(§1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P21-CICL-07 · 🔴 Avançat**
+A quina fase del cicle corresponen les preguntes «què passa exactament?» i «quines són les prioritats immediates?»?
+- A) A la fase de resposta.
+- B) A la fase de preparació.
+- C) A la fase de reducció del risc.
+- D) A la fase de recuperació.
+
+*Solució:* **A)** — la **resposta** comença quan es produeix l'emergència i respon **què passa exactament?** i **quines són les prioritats immediates?** La reducció respon «què pot passar?», la preparació «estem preparats? qui fa què?». *(§1.1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P21-CICL-08 · 🔴 Avançat**
+Com és el cicle de les quatre fases de la gestió d'emergències segons el manual?
+- A) Seqüencial i lineal: cada fase acaba abans que comenci la següent.
+- B) Un model on la recuperació només busca tornar a l'estat anterior.
+- C) Una seqüència que comença sempre per la resposta i acaba en la reducció.
+- D) Un cicle continu de millora, amb la resiliència com a eix.
+
+*Solució:* **D)** — les quatre fases **no són seqüencials lineals**, sinó un **cicle continu de millora**, amb la **resiliència** com a eix transversal. La recuperació no busca només tornar a l'estat anterior, sinó **millorar la resiliència**. *(§1.2 · §1.1.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P21-CICL-09 · ⚫ Molt difícil**
+Quina parella d'actuació i fase del cicle és correcta?
+- A) Una campanya de simulacres d'evacuació a totes les escoles del municipi: reducció del risc.
+- B) El reforç d'un pont vulnerable a les crescudes: preparació.
+- C) El suport psicosocial als afectats i l'avaluació de l'actuació: recuperació.
+- D) L'aprovació d'una norma urbanística en zona inundable: resposta.
+
+*Solució:* **C)** — la **recuperació** inclou reconstrucció, **assistència i suport psicosocial**, gestió d'ajuts i **avaluar l'actuació** per actualitzar plans. Els **simulacres** són de **preparació**; el **reforç d'estructures** i la **regulació urbanística** són actuacions (estructurals i no estructurals) de **reducció del risc**. *(§1.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -174,6 +221,39 @@ Un ajuntament aprova una norma urbanística que **prohibeix construir habitatges
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P21-RISC-08 · 🔴 Avançat**
+Una escola està construïda en una zona inundable. Quin component del risc il·lustra el manual amb aquest exemple?
+- A) El perill, perquè el riu es pot desbordar.
+- B) La vulnerabilitat, perquè l'edifici no resisteix l'aigua.
+- C) La resiliència, perquè l'escola es pot recuperar.
+- D) L'exposició, que en aquest cas és permanent.
+
+*Solució:* **D)** — l'**exposició** és el nombre i el temps que els elements vulnerables estan en contacte amb el perill: **una escola en zona inundable té exposició permanent**. El perill és la probabilitat del fenomen, i la vulnerabilitat, la capacitat de resistir-lo. *(§2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P21-RISC-09 · 🔴 Avançat**
+Segons la classificació del manual, de quin tipus és el risc d'un accident en el transport de mercaderies perilloses?
+- A) Tecnològic.
+- B) Social o antròpic.
+- C) Natural meteorològic.
+- D) Natural biològic.
+
+*Solució:* **A)** — els **riscos tecnològics** estan associats a l'activitat industrial: accidents químics o nuclears, explosions industrials, **incendis en transport de mercaderies perilloses** i falles en infraestructures crítiques. Els socials són accidents de trànsit col·lectius, aglomeracions o conflictes. *(§2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P21-RISC-10 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre el risc:
+- A) Si un dels tres components es redueix a zero, el risc desapareix.
+- B) Sobre els fenòmens naturals se sol actuar per l'exposició o la vulnerabilitat.
+- C) La percepció del risc no depèn de la memòria col·lectiva.
+- D) El mapa de protecció civil permet superposar capes per veure l'efecte dominó.
+
+*Solució:* **C)** — és falsa perquè el risc també és una **construcció social i cultural**: la percepció depèn del nivell d'informació, la **memòria col·lectiva** de catàstrofes i la confiança en les autoritats. La resta és literal: amb un component a **zero** el risc desapareix, en fenòmens naturals s'actua sobre **exposició o vulnerabilitat**, i el mapa permet **superposar capes**. *(§2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 3. El sistema de protecció civil *(§3.1–§3.3)*
 
 **P21-PC-01 · 🟢 Bàsic**
@@ -217,6 +297,39 @@ Quin és el **centre neuràlgic** de la protecció civil de la Generalitat i on 
 - D) El **CECAT**, situat a **Barcelona** amb una sala secundària a **Tarragona**.
 
 *Solució:* **D)** — el centre neuràlgic és el **CECAT**, situat a **Barcelona** amb una sala secundària a **Tarragona**. El **Centre de Coordinació Operativa de Catalunya** el gestiona la DG de Protecció Civil. Funcions: supervisió i seguiment de riscos, activació de plans, coordinació amb serveis i administracions, i emissió d'alertes. *(§3.3.2 · §5.9.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P21-PC-05 · 🔴 Avançat**
+Segons el manual, com són les situacions de risc col·lectiu greu?
+- A) D'alta freqüència i baixa intensitat.
+- B) De baixa freqüència i baixa intensitat.
+- C) D'alta freqüència i gran intensitat.
+- D) De baixa freqüència i gran intensitat.
+
+*Solució:* **D)** — les situacions de **risc col·lectiu greu** són de **baixa freqüència i gran intensitat**; la protecció civil és el sistema que les preveu, planifica, actua i coordina. *(§3.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P21-PC-06 · 🔴 Avançat**
+Quina d'aquestes NO és una funció de la Generalitat en protecció civil, a través de la DG de Protecció Civil?
+- A) Activar la Unitat Militar d'Emergències (UME).
+- B) Gestionar el CECAT.
+- C) Elaborar i actualitzar el PROCICAT i els plans especials.
+- D) Fer formació, simulacres i suport tècnic als ajuntaments.
+
+*Solució:* **A)** — **activar la UME** i els recursos extraordinaris és una funció **estatal** (Ministeri de l'Interior). La Generalitat elabora el **PROCICAT** i els plans especials, gestiona el **CECAT** i fa formació, simulacres i suport als ajuntaments. *(§3.3.2 · §3.3.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P21-PC-07 · ⚫ Molt difícil**
+Quina parella de fita del model català i any és correcta?
+- A) Creació del Cos de Bombers de la Generalitat: 1994.
+- B) Llei 4/1997 de protecció civil; PROCICAT: 1995.
+- C) Llei 5/1994 dels SPEIS; creació del Cos de Bombers: 1997.
+- D) PROCICAT: 1986; Llei 17/2015 del Sistema Nacional: 1995.
+
+*Solució:* **B)** — les fites són: **Cos de Bombers de la Generalitat, 1986**; **Llei 5/1994** dels SPEIS; **Llei 4/1997** de protecció civil de Catalunya; i **PROCICAT, 1995**. La Llei 17/2015 és la del Sistema Nacional de Protecció Civil (estatal). *(§3.2 · §3.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -277,6 +390,28 @@ Assenyala la resposta **CORRECTA** sobre l'organització i les autoritats de pro
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P21-AUTOR-06 · 🔴 Avançat**
+Qui presideix la Comissió Municipal de Protecció Civil i dirigeix el CECOPAL?
+- A) El conseller o consellera d'Interior.
+- B) El cap de la policia local.
+- C) El responsable del Grup d'Intervenció.
+- D) L'alcalde.
+
+*Solució:* **D)** — l'**alcalde** és l'autoritat municipal de protecció civil: declara l'emergència i activa els plans municipals, mobilitza els serveis locals, **dirigeix el CECOPAL** i **presideix la Comissió Municipal de Protecció Civil**. *(§3.4.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P21-AUTOR-07 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre les emergències d'interès nacional:
+- A) Les pot declarar el Ministeri de l'Interior, d'acord amb l'article 28 de la Llei 17/2015.
+- B) N'és un supòsit que afectin diverses comunitats autònomes.
+- C) La direcció operativa l'assumeix el conseller d'Interior de la comunitat més afectada.
+- D) N'és un supòsit que requereixin la declaració de l'estat d'alarma o d'excepció.
+
+*Solució:* **C)** — és falsa perquè en una **emergència d'interès nacional** la **UME n'assumeix la direcció operativa**, sota la direcció del **Ministre de l'Interior**. Es poden declarar (art. 28 Llei 17/2015) si requereixen **estat d'alarma o excepció**, **afecten diverses autonomies** o, per la seva magnitud, requereixen coordinació superior. *(§3.4.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 5. El Mecanisme Europeu *(§3.5)*
 
 **P21-EUR-01 · 🟡 Mitjà**
@@ -320,6 +455,17 @@ Assenyala la resposta **CORRECTA** sobre els centres de coordinació:
 - D) El Mecanisme Europeu de Protecció Civil es va crear el 2001, i el seu Centre de Coordinació de Resposta a Emergències (ERCC) és a Estrasburg.
 
 *Solució:* **B)** — el **Mecanisme Europeu de Protecció Civil (UCPM)** es va crear el **2001**, i l'**ERCC** és a **Brussel·les**, actiu **24 hores**. Els paranys: el **CECAT** és a **Barcelona**, amb la sala secundària a **Tarragona**; la **Sala Central** de Bombers està **per sobre jeràrquicament** de les 6 territorials (fa la coordinació general i activa els recursos especials); i l'ERCC no és a Estrasburg. *(§3.5 · §3.5.1 · §5.9.1 · §5.9.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P21-EUR-05 · 🔴 Avançat**
+On es registren els mòduls d'intervenció europeus i en quants passos se certifiquen?
+- A) A l'ECPP, en 3 passos.
+- B) A l'ERCC de Brussel·les, en 2 passos de certificació.
+- C) Al sistema Copernicus, en 4 passos.
+- D) Al CENEM, en un únic exercici real de camp.
+
+*Solució:* **A)** — els **mòduls d'intervenció** es registren al **European Civil Protection Pool (ECPP)** i se sotmeten a certificació en **3 passos**: visita consultiva, exercici de taula (*table-top*) i exercici real de camp. *(§3.5.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -435,6 +581,50 @@ Indica la resposta **INCORRECTA** sobre els plans de protecció civil:
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P21-PLA-11 · 🔴 Avançat**
+Quin pla especial de Catalunya correspon a la contaminació del medi marí?
+- A) El CAMCAT.
+- B) El PLASEQTA.
+- C) El TRANSCAT.
+- D) L'AEROCAT.
+
+*Solució:* **A)** — el **CAMCAT** és el pla especial per a la **contaminació del medi marí**. El PLASEQTA és el químic del sector de Tarragona; el TRANSCAT, el del transport de mercaderies perilloses; i l'AEROCAT, el de les emergències aeronàutiques. *(§4.1.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P21-PLA-12 · 🔴 Avançat**
+Què determinen els plans especials respecte als municipis?
+- A) Quins municipis han de tenir un servei de bombers propi.
+- B) Quins municipis han de redactar un PAU per a cada empresa.
+- C) Quins municipis queden fora del PROCICAT.
+- D) Quins municipis han de tenir PAM per a aquell risc.
+
+*Solució:* **D)** — els plans especials (INFOCAT, INUNCAT…) **determinen quins municipis han d'elaborar el seu PAM** (Pla d'Actuació Municipal) per a aquell risc; els PAM i el Pla bàsic municipal s'integren en el **DUPROCIM**. *(§4.1.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P21-PLA-13 · 🔴 Avançat**
+Quin és el bloc de contingut bàsic d'un pla que recull els escenaris, la intensitat i la freqüència?
+- A) La identificació del risc.
+- B) L'organització operativa del pla.
+- C) L'operativitat del pla.
+- D) L'inventari de recursos i infraestructures.
+
+*Solució:* **A)** — la **identificació del risc** recull els **escenaris, la intensitat i la freqüència** i l'afectació prevista. L'organització operativa tracta els grups i el comandament; l'operativitat, els procediments i avisos; i l'inventari, els recursos. *(§4.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P21-PLA-14 · ⚫ Molt difícil**
+Quina parella de pla i tipologia és correcta?
+- A) PBEM: pla especial per a un risc concret de la Generalitat.
+- B) PAU: pla territorial que elabora la Generalitat per a tot el país.
+- C) PROCICAT: pla territorial per a riscos generals de Catalunya.
+- D) INUNCAT: pla d'autoprotecció d'una activitat privada.
+
+*Solució:* **C)** — el **PROCICAT** és el **pla territorial** de Catalunya per a riscos generals (amb plans d'actuació com el PROCICAT-ferrocarril). El **PBEM** és el pla municipal **multirisc per a riscos no especials** (territorial); el **PAU**, un pla d'**autoprotecció**; i l'**INUNCAT**, un pla **especial**. *(§4.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 7. Estructura operativa *(§5.1–§5.4)*
 
 **P21-ESTR-01 · 🟡 Mitjà**
@@ -467,6 +657,28 @@ En qui recau **per defecte** la coordinació del **Centre de Comandament Avança
 - D) En l'alcalde del municipi afectat.
 
 *Solució:* **A)** — 🔴 **excepció clau: en emergències de caràcter intencionat, la coordinació recau automàticament en el màxim responsable del Grup d'Ordre.** El CCA dirigeix totes les actuacions **in situ** sota un únic pla d'acció, s'ubica en un lloc segur però proper, i en emergències extenses **se'n poden constituir diversos**. *(§5.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P21-ESTR-04 · 🔴 Avançat**
+Qui integra el Consell assessor del Comitè d'Emergències?
+- A) Els alts càrrecs dels organismes amb responsabilitats.
+- B) Els caps de les sales de coordinació territorial de Bombers.
+- C) Els voluntaris de protecció civil dels municipis afectats.
+- D) Els periodistes acreditats que difonen la informació.
+
+*Solució:* **A)** — el **Consell assessor** està format per **alts càrrecs dels organismes amb responsabilitats**; juntament amb el **Gabinet d'informació** i el **CECAT o CECOPAL**, integra el Comitè d'Emergències que encapçala el director del pla. *(§5.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P21-ESTR-05 · ⚫ Molt difícil**
+Un atemptat amb explosiu provoca un incendi i ferits. Qui coordina per defecte el CCA?
+- A) El responsable del Grup d'Intervenció, perquè hi ha un incendi actiu.
+- B) El responsable del Grup sanitari, perquè hi ha ferits.
+- C) El màxim responsable del Grup d'Ordre.
+- D) L'alcalde del municipi, com a autoritat local.
+
+*Solució:* **C)** — per defecte la coordinació del CCA recau en el **responsable del Grup d'Intervenció**, tret que el director del pla designi un altre; però **en emergències de caràcter intencionat**, la coordinació recau **automàticament en el màxim responsable del Grup d'Ordre**. *(§5.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -549,6 +761,39 @@ En un accident químic amb **víctimes mortals** i l'**evacuació d'un barri**, 
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P21-GRUP-08 · 🔴 Avançat**
+Quin cos col·labora amb els Mossos al Grup d'Ordre quan hi ha infraestructures estatals?
+- A) La Policia Nacional.
+- B) La Guàrdia Civil.
+- C) Els agents rurals.
+- D) La UME.
+
+*Solució:* **B)** — al **Grup d'Ordre**, coordinat pels **Mossos d'Esquadra**, hi col·laboren agents rurals, policies locals, la **Guàrdia Civil (infraestructures estatals)** i la **Policia Nacional (persones estrangeres)**. *(§5.5.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P21-GRUP-09 · 🔴 Avançat**
+Qui coordina el Grup d'experts?
+- A) Sempre els Bombers de la Generalitat, com a grup tècnic.
+- B) Sempre el Servei Meteorològic de Catalunya.
+- C) Varia segons el risc.
+- D) El poder judicial, perquè avalua les responsabilitats.
+
+*Solució:* **C)** — el **Grup d'experts** (científics, meteoròlegs, enginyers, químics) aporta criteris tècnics per valorar escenaris, i **l'organisme coordinador varia segons el risc**. El poder judicial coordina el **Grup judicial**. *(§5.5.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P21-GRUP-10 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre el voluntariat de protecció civil:
+- A) Complementa, però no substitueix, els serveis d'intervenció.
+- B) Depèn funcionalment de la Generalitat i actua a tot el territori català.
+- C) Els voluntaris els nomena l'alcalde, després d'una formació bàsica obligatòria.
+- D) S'articula en associacions que han de constar al registre oficial.
+
+*Solució:* **B)** — és falsa perquè el voluntariat **depèn funcionalment del municipi**: l'àmbit d'actuació és el propi municipi i només excepcionalment fora, per acord entre ajuntaments. La resta és literal: **complementa**, el **nomena l'alcalde** després d'una formació obligatòria, i les **associacions** han de constar al registre. *(§5.7)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 9. Mesures de protecció a la població *(§5.8)*
 
 **P21-POBL-01 · 🟡 Mitjà**
@@ -581,6 +826,28 @@ Què han de garantir els **punts d'acollida** per a la població evacuada?
 - D) Allotjament permanent fins a la reconstrucció dels habitatges.
 
 *Solució:* **A)** — són espais **temporals**, gestionats per serveis municipals, Creu Roja o Protecció Civil. El **registre de persones** és el que permet després localitzar i informar les famílies. *(§5.8.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P21-POBL-04 · 🔴 Avançat**
+Quin sistema s'utilitza per enviar alertes a la població per SMS?
+- A) El sistema RESCAT.
+- B) El sistema ES-Alert.
+- C) El sistema Copernicus.
+- D) El sistema GDACS.
+
+*Solució:* **B)** — les alertes per SMS es fan amb el **sistema ES-Alert**. **RESCAT** és la xarxa de ràdio segura dels cossos d'emergència; **Copernicus** i **GDACS** són sistemes europeus i internacionals de vigilància. *(§5.8.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P21-POBL-05 · ⚫ Molt difícil**
+Un núvol tòxic arriba a un barri en pocs minuts. Quina mesura és més adequada segons el manual?
+- A) Una evacuació urgent a peu cap a un punt d'acollida.
+- B) Una evacuació preventiva amb autobusos.
+- C) El confinament de la població.
+- D) Esperar que el Grup d'experts valori l'escenari abans d'avisar.
+
+*Solució:* **C)** — el **confinament** protegeix d'un risc exterior com un **núvol tòxic**; com que la població és especialment vulnerable durant l'evacuació, **sovint és més segur el confinament si hi ha poc temps**. L'evacuació preventiva és per quan el perill encara no és imminent. *(§5.8.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -630,6 +897,39 @@ Assenyala la resposta **CORRECTA** sobre el **CECOPAL**:
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P21-COOR-05 · 🔴 Avançat**
+Quines funcions té la Sala Central de Bombers respecte a les sales territorials?
+- A) Atén directament totes les trucades del 112 de Catalunya.
+- B) La coordinació general i els recursos especials.
+- C) Només gestiona el parc de Bombers de Barcelona.
+- D) Substitueix el CECAT quan s'activa un pla especial.
+
+*Solució:* **B)** — la **Sala Central**, jeràrquicament per sobre de les **6 sales de coordinació territorial**, fa la **coordinació general**, **activa els recursos especials** (mitjans aeris, GRAE, GRAF) i **prioritza l'enviament d'ajudes entre territoris**. Bombers de Barcelona té la seva pròpia sala. *(§5.9.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P21-COOR-06 · ⚫ Molt difícil**
+Quin és l'ordre correcte del protocol de recepció i transmissió d'informació?
+- A) Validació, recepció, activació de recursos i difusió.
+- B) Recepció, difusió, validació i activació de recursos.
+- C) Recepció, activació de recursos, validació i difusió.
+- D) Recepció, validació, difusió i activació de recursos.
+
+*Solució:* **D)** — l'ordre és (1) **recepció** de la informació inicial (normalment al 112), (2) **validació i confirmació** (es genera la carta de l'actuació), (3) **difusió i tramesa** als cossos actuants i a la població, i (4) **activació de recursos** per les sales de coordinació. *(§5.9.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P21-COOR-07 · ⚫ Molt difícil**
+Assenyala la resposta CORRECTA sobre els centres de coordinació:
+- A) El CECAT és a Barcelona, amb una sala secundària a Lleida.
+- B) El CECOPAL es constitueix amb el pla activat i es coordina amb el CECAT.
+- C) Bombers té 4 sales territorials, i la de Barcelona ciutat depèn de la Sala Central.
+- D) L'ERCC europeu és a Estrasburg i treballa en horari d'oficina.
+
+*Solució:* **B)** — el **CECOPAL** es **constitueix amb l'activació del pla**, centralitza les emergències locals i **es coordina amb el CECAT**. El CECAT és a Barcelona amb sala secundària a **Tarragona**; Bombers té **6 sales** territorials i **Bombers de Barcelona té la seva pròpia sala**; l'ERCC és a **Brussel·les** i actiu **24 hores**. *(§5.9 · §3.5.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 11. Divulgació i sensibilització *(§6)*
 
 **P21-DIV-01 · 🟡 Mitjà**
@@ -662,5 +962,16 @@ Indica la resposta **INCORRECTA** sobre l'**educació en autoprotecció**:
 - D) Inclou saber què és i com utilitzar el **112**.
 
 *Solució:* **C)** — el manual afirma exactament el contrari: l'autoprotecció **no genera por, sinó confiança i capacitat de resposta**. És el fonament de tota l'estratègia divulgativa, que busca **comunitats resilients**. *(§6.1 · §6.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P21-DIV-04 · 🔴 Avançat**
+Com ha de ser la divulgació adreçada a persones amb discapacitat?
+- A) Amb activitats lúdiques, com les dels infants.
+- B) Amb comunicació accessible i pictogrames.
+- C) Amb la mateixa informació general i multicanal.
+- D) Amb formació professional específica.
+
+*Solució:* **B)** — la divulgació ha de ser universal però **segmentada**: infants i joves, activitats lúdiques; persones grans, missatges clars; **persones amb discapacitat, comunicació accessible i pictogrames**; professionals, formació específica; ciutadania general, informació clara i multicanal. *(§6.4)*
 
 > **PAU** — ⬜ pendent · Feedback:

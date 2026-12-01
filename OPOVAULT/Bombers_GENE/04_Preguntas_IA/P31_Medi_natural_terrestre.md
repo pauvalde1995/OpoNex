@@ -3,9 +3,9 @@ tema: 31
 nom: Salvaments al medi natural terrestre
 temari: "[[T31_Medi_natural_terrestre]]"
 estat: esborrany
-voltes: 3
-preguntes: 55
-ultima_volta: "21/11/2026"
+voltes: 4
+preguntes: 72
+ultima_volta: "01/12/2026"
 ---
 
 # P31 · Tests de Salvaments al medi natural terrestre
@@ -26,13 +26,16 @@ ultima_volta: "21/11/2026"
 >
 > ⚫ **3a volta — Molt difícil (21/11/2026): +5 preguntes ⚫** (REC-11 · REC-12 · UPA-05 · ORG-07 · CORD-12). Nivell per sobre de 🔴, definit a `REGLES.md` §3: creuen apartats, CORRECTA/INCORRECTA amb dues dades per opció, càlculs de més d'un pas o condicions simultànies.
 >
+> 🆕 **4a volta — Ampliació de difícils (01/12/2026): +7 🔴 · +10 ⚫.** **Propòsit:** endurir els simulacres (nou repartiment de Pau: 0 % 🟢 · 10 % 🟡 · 50 % 🔴 · 40 % ⚫) sense que es repeteixin: les ⚫ passen de 5 a 15 per tema i les 🔴 arriben a un mínim de 30. A les noves, la correcta **no** és l'opció més llarga (la llargada delatava la resposta, Simulacre 3). IDs: ORG-08 · ORG-09 · MEDI-05 · TIPUS-07 · CORD-13 · CORD-14 · REC-13 · ORG-10 · MEDI-06 · TIPUS-08 · TIPUS-09 · CORD-15 · REC-14 · REC-15 · UPA-06 · UPA-07 · SEG-07.
+>
 > ### 🔁 Historial de voltes
 >
 > | Volta | Data | Noves | Acumulat |
 > |---|---|---|---|
 > | **1a** | 01/08/2026 | 43 | 43 |
 > | **2a** | 10/10/2026 | +7 | 50 |
-> | **3a · ⚫** | 21/11/2026 | +5 | **55** |
+> | **3a · ⚫** | 21/11/2026 | +5 | 55 |
+> | **4a · 🔴⚫** | 01/12/2026 | +17 | **72** |
 >
 > *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
 >
@@ -117,6 +120,39 @@ Indica la resposta **INCORRECTA** sobre l'organització dels salvaments en el me
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P31-ORG-08 · 🔴 Avançat**
+Quins plans específics de protecció civil afecten el rescat de muntanya a Catalunya?
+- A) El NEUCAT i l'ALLAUCAT.
+- B) L'INFOCAT i el PROCICAT, de risc forestal i general.
+- C) El TRANSCAT i el PLASEQCAT, de risc químic.
+- D) El SISMICAT i l'INUNCAT, de terratrèmols i inundacions.
+
+*Solució:* **A)** — el rescat de muntanya correspon al **Cos de Bombers** (**Llei 5/1994**) i s'emmarca, entre d'altres, en els plans **NEUCAT** (nevades) i **ALLAUCAT** (allaus). *(§1.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P31-ORG-09 · 🔴 Avançat**
+A quina sala demana la SCT els recursos especials en un rescat de muntanya?
+- A) Al Centre de Coordinació del 112.
+- B) Al CECAT de Protecció Civil.
+- C) A la sala del SEM, que coordina els helicòpters.
+- D) A la Sala Central de Bombers (SCB).
+
+*Solució:* **D)** — la **SCT** rep l'avís, activa els recursos territorials i **demana els recursos especials a la Sala Central de Bombers (SCB)**. *(§1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P31-ORG-10 · ⚫ Molt difícil**
+Assenyala la resposta CORRECTA sobre el GRAE i el GRCR:
+- A) El GRAE va néixer el 2007 i es va consolidar el 2022.
+- B) El GRCR té les seus fixes a Olot i la Seu d'Urgell.
+- C) El GRAE subaquàtic té la seu a Cerdanyola.
+- D) El GRAE va sorgir de la fusió del GEM i el GRS.
+
+*Solució:* **C)** — el **GRAE subaquàtic** té la **seu a Cerdanyola**. El **GRAE** va néixer el **1997** de la fusió del **GRM i el GRS**; és el **GRCR** el que neix el **2007** i es consolida el **2022**, amb seus a **Lleida i Vic**. *(§1.4 · §1.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 2. Característiques del medi *(§2.1)*
 
 **P31-MEDI-01 · 🟡 Mitjà**
@@ -160,6 +196,28 @@ Indica la resposta **INCORRECTA** sobre l'**accés** al medi natural terrestre:
 - D) Un cop escollida la via d'accés, l'evacuació es fa sempre pel mateix itinerari, ja que és el que l'equip coneix.
 
 *Solució:* **D)** — precisament cal preveure **diverses opcions d'accés i vies d'escapament**, perquè el retorn amb víctima immobilitzada és molt més lent i les condicions poden haver canviat. *(§2.1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P31-MEDI-05 · 🔴 Avançat**
+Quins condicionants limiten l'ús de l'helicòpter per accedir al medi natural?
+- A) Meteo, orto i ocàs, visibilitat i zona segura.
+- B) Només el pes del material que s'hi transporta.
+- C) La manca de cobertura de la xarxa Tetra a la zona.
+- D) El nombre de víctimes que s'han d'evacuar.
+
+*Solució:* **A)** — l'**helicòpter** és ràpid però està **condicionat per la meteorologia, l'orto/ocàs, la visibilitat i la disponibilitat d'una zona segura**. *(§2.1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P31-MEDI-06 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre la meteorologia en el medi natural:
+- A) La boira densa limita l'ús de mitjans aeris.
+- B) El vent fort pot impedir l'ús de l'helicòpter.
+- C) Amb un canvi sobtat, es manté el pla.
+- D) La neu i el glaç poden exigir grampons i piolets.
+
+*Solució:* **C)** — és falsa perquè davant un **canvi sobtat** no es manté el pla: cal **monitoritzar la previsió**, **adaptar l'estratègia** i estar preparats per a una **retirada tàctica**. La resta és literal: la **boira** limita els mitjans aeris, el **vent** l'helicòpter i la **neu** exigeix grampons i piolets. *(§2.1.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -228,6 +286,39 @@ Assenyala la resposta **CORRECTA** sobre els rescats en **barrancs i coves**:
 - D) Tots dos es resolen amb les mateixes tècniques que un rescat en paret.
 
 *Solució:* **A)** — els rescats de **barranc** combinen dificultats orogràfiques amb **riscos hídrics** —arrossegament, hipotèrmia—, i els de **cova** hi afegeixen l'**absència de llum**, els espais estrets i les comunicacions nul·les. Els de barranc exigeixen **barranquisme i neoprens**; els de cova, **espeleorescat** i **comunicacions alternatives**, perquè la ràdio convencional no hi arriba. *(§2.2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P31-TIPUS-07 · 🔴 Avançat**
+Quin tipus de rescat combina dificultats orogràfiques amb riscos hídrics com l'arrossegament?
+- A) El de coves.
+- B) El de condicions hivernals.
+- C) El de parets i cingleres.
+- D) El de barrancs.
+
+*Solució:* **D)** — els **rescats en barrancs i rius de muntanya** combinen dificultats orogràfiques amb **riscos hídrics** (arrossegament, hipotèrmia), en zones encanyonades i relliscoses. *(§2.2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P31-TIPUS-08 · ⚫ Molt difícil**
+Quina parella de cas i tipus d'intervenció és correcta?
+- A) Dirigir per telèfon una persona perduda fins a un camí: acompanyament.
+- B) Una persona desapareguda sense comunicació: guiatge.
+- C) Una persona localitzada que no pot caminar prop d'una pista: recerca.
+- D) Anar a buscar un excursionista cansat, sense maniobres: acompanyament.
+
+*Solució:* **D)** — l'**acompanyament** activa un recurs **sense maniobres tècniques** de rescat. Dirigir remotament és **guiatge**; una persona localitzada que no es pot moure és un **rescat**; i una desapareguda sense comunicació, una **recerca**. *(§2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P31-TIPUS-09 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre els rescats en coves:
+- A) Hi ha absència de llum i temperatura baixa.
+- B) Poden tenir estretors, pous verticals i inundacions.
+- C) La ràdio convencional hi sol funcionar bé.
+- D) Requereixen tècniques d'espeleorescat.
+
+*Solució:* **C)** — és falsa perquè en coves calen **comunicacions alternatives**: la ràdio convencional no és fiable. La resta és literal: **sense llum**, **fred i humitat**, **estretors, pous i inundacions**, i **espeleorescat**. *(§2.2.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -399,6 +490,39 @@ Quina maniobra o tipus d'intervenció correspon a cadascun d'aquests casos? **(1
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P31-CORD-13 · 🔴 Avançat**
+Quins d'aquests són ancoratges artificials mòbils?
+- A) Friends i tascons.
+- B) Arbres i blocs de roca.
+- C) Pitons i parabolts fixos.
+- D) Passamans i línies de vida.
+
+*Solució:* **A)** — els ancoratges poden ser **naturals** (arbres, blocs) o **artificials** (pitons, parabolts, espits o ancoratges **mòbils** com **friends o tascons**). *(§4.2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P31-CORD-14 · 🔴 Avançat**
+Per a què serveix un passamans en una intervenció?
+- A) Per transportar la víctima sobre un riu.
+- B) Per frenar el descens en un ràpel vertical.
+- C) Per multiplicar la força i pujar una llitera.
+- D) Per moure's assegurat en zones exposades.
+
+*Solució:* **D)** — el **passamans** són cordes entre dos punts fixos perquè els equips **es desplacin amb seguretat per zones exposades**, assegurant-s'hi amb mosquetons i bagues. *(§4.2.8)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P31-CORD-15 · ⚫ Molt difícil**
+Cal treure una víctima d'un fons de barranc fins al camí de dalt, amb una llitera. Quina combinació de maniobres és la més adequada?
+- A) Ràpel i tirolina.
+- B) Ancoratges i un polispast per hissar la llitera.
+- C) Ascens tipus escalada amb la víctima a l'esquena.
+- D) Passamans i transport manual en cadira.
+
+*Solució:* **B)** — per moure càrregues **en terreny vertical pendent amunt** cal **instal·lar ancoratges** i un **sistema de politges (polispast)**, que **multiplica la força**. *(§4.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 6. Mètodes de recerca *(§5)*
 
 **P31-REC-01 · 🟡 Mitjà**
@@ -533,6 +657,39 @@ Indica la resposta **INCORRECTA** sobre les maniobres de recerca:
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P31-REC-13 · 🔴 Avançat**
+Quins elements es fan servir de nit en una recerca extensiva?
+- A) Elements visuals o acústics.
+- B) Gossos de venteig.
+- C) Batudes en línia amb cintes.
+- D) Cap: la recerca extensiva s'atura de nit.
+
+*Solució:* **A)** — la **recerca extensiva** és la primera batuda ràpida i àmplia per vies transitables; **de nit** es fan servir **elements visuals o acústics**. *(§5.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P31-REC-14 · ⚫ Molt difícil**
+Una persona amb demència fa tres hores que ha marxat d'una residència i se suposa que encara camina. Quin tipus de recerca és el més adequat per començar?
+- A) Intensiva per sectors, amb molt de personal.
+- B) Extensiva, ràpida i per vies transitables.
+- C) Per línies naturals, suposant que és estàtica.
+- D) Venteig del grup caní en una allau.
+
+*Solució:* **B)** — la **recerca extensiva** és la forma habitual d'**iniciar** una recerca (primeres hores), per a persones que **podrien estar en moviment**, ràpida i amb poc personal. Les **intensives** parteixen de la hipòtesi que la persona és **estàtica**. *(§5.1 · §5.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P31-REC-15 · ⚫ Molt difícil**
+Quina parella de mètode de recerca i característica és correcta?
+- A) Per sectors: alta velocitat i poc personal.
+- B) Per contenció: tancar l'àrea cap a dins.
+- C) Punts probables: molt personal i molt lenta.
+- D) Extensiva: minuciositat molt alta.
+
+*Solució:* **B)** — la **recerca per contenció** **tanca progressivament** l'àrea: els equips es posen al **perímetre exterior** i avancen cap a l'interior. La **per sectors** és lenta amb molt personal; la de **punts probables**, amb poc personal; i l'**extensiva**, ràpida i àmplia. *(§5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 7. Organització de la recerca *(§6)*
 
 **P31-UPA-01 · 🔴 Avançat**
@@ -587,6 +744,28 @@ Assenyala la resposta **CORRECTA** sobre l'organització d'una recerca i l'ús d
 - D) L'àrea de recerca es defineix a partir de la ubicació del Centre de Comandament, amb cercles concèntrics.
 
 *Solució:* **B)** — el **rastreig** segueix el recorregut a partir de les partícules d'olor del terra i necessita una **mostra d'olor** i **preservar l'UPA**; el **venteig** detecta l'olor **dispersa a l'aire** i necessita la zona **al més lliure possible de persones**. Els paranys: el Centre de Comandament ha de ser proper però **allunyat de l'UPA**, per no contaminar el rastre; intercanviar rastreig i venteig; i l'àrea de recerca es defineix **a partir de l'UPA**, no del Centre de Comandament. *(§5.6.1 · §5.6.2 · §6.1 · §6.2 · §6.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P31-UPA-06 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre l'organització d'una recerca:
+- A) L'UPA s'ha de senyalitzar i evitar-hi el pas d'efectius.
+- B) El Centre de Comandament s'ha de posar just a l'UPA.
+- C) L'àrea de recerca es pot dividir en cercles concèntrics.
+- D) Cal registrar els recorreguts de cada equip.
+
+*Solució:* **B)** — és falsa perquè el **Centre de Comandament** va **proper a la zona però allunyat de l'UPA**, per no contaminar el rastre. La resta és literal: **protegir l'UPA**, **cercles concèntrics** i **registre** dels recorreguts. *(§6)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P31-UPA-07 · ⚫ Molt difícil**
+Es vol fer rastreig amb el grup caní. Quines dues condicions són necessàries?
+- A) Zona lliure de persones i vent a favor.
+- B) Una mostra d'olor i l'UPA preservat.
+- C) Una allau recent i sondes.
+- D) Un dron tèrmic i visibilitat diürna.
+
+*Solució:* **B)** — el **rastreig** segueix les partícules d'olor del terra: cal una **mostra d'olor** (roba, objectes) i **preservar l'últim punt d'albirament** de contaminacions. La **zona lliure de persones** és un requisit del **venteig**. *(§5.6 · §6.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -655,5 +834,16 @@ Quines són les **mesures col·lectives** de seguretat en aquest àmbit?
 - D) Els punts de reunió i les rutes d'escapament definits pel comandament.
 
 *Solució:* **C)** — les **col·lectives** són **planificació, zonificació, protocols de comunicació, línies de vida, passamans i ancoratges redundants**, i hi va unida una condició: que **tothom conegui les maniobres i els rols abans de començar**. L'**EPI** (casc, arnès complet, guants, botes, roba, ulleres, frontal i **ràdio personal**), l'**ancoratge personal** en posició exposada i la revisió del material són les mesures **individuals**; i la gestió de torns i pauses és el **control de la fatiga**. *(§7.2 · §7.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P31-SEG-07 · ⚫ Molt difícil**
+Assenyala la resposta CORRECTA sobre la seguretat en el medi natural:
+- A) Les cordes de treball i de seguretat poden ser les mateixes sempre.
+- B) L'ancoratge personal només cal si plou.
+- C) Cal saber renunciar a una maniobra massa arriscada.
+- D) Els ancoratges no cal que siguin redundants.
+
+*Solució:* **C)** — un dels principis és la **capacitat de renunciar a una maniobra** si el risc és massa alt. Les cordes de **treball i de seguretat se separen**, l'**ancoratge personal** cal **sempre** en posició exposada, i els ancoratges han de ser **redundants**. *(§7)*
 
 > **PAU** — ⬜ pendent · Feedback:

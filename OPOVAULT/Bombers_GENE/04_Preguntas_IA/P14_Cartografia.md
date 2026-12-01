@@ -3,9 +3,9 @@ tema: 14
 nom: Cartografia i orientació
 temari: "[[T14_Cartografia]]"
 estat: esborrany
-voltes: 2
-preguntes: 65
-ultima_volta: "21/11/2026"
+voltes: 3
+preguntes: 96
+ultima_volta: "01/12/2026"
 ---
 
 # P14 · Tests de Cartografia i orientació
@@ -22,12 +22,15 @@ ultima_volta: "21/11/2026"
 >
 > ⚫ **2a volta — Molt difícil (21/11/2026): +5 preguntes ⚫** (ESC-05 · COOR-09 · ORI-10 · COE-13 · COE-14). Nivell per sobre de 🔴, definit a `REGLES.md` §3: creuen apartats, CORRECTA/INCORRECTA amb dues dades per opció, càlculs de més d'un pas o condicions simultànies.
 >
+> 🆕 **3a volta — Ampliació de difícils (01/12/2026): +21 🔴 · +10 ⚫.** **Propòsit:** endurir els simulacres (nou repartiment de Pau: 0 % 🟢 · 10 % 🟡 · 50 % 🔴 · 40 % ⚫) sense que es repeteixin: les ⚫ passen de 5 a 15 per tema i les 🔴 arriben a un mínim de 30. A les noves, la correcta **no** és l'opció més llarga (la llargada delatava la resposta, Simulacre 3). IDs: ESC-06 · ESC-07 · ESC-08 · PROJ-05 · PROJ-06 · COOR-10 · COOR-11 · COOR-12 · COOR-13 · COOR-14 · MAPA-11 · MAPA-12 · MAPA-13 · MAPA-14 · ORI-11 · ORI-12 · ORI-13 · ORI-14 · GNSS-09 · GNSS-10 · COE-15 · ESC-09 · ORI-15 · ORI-16 · ORI-17 · MAPA-15 · GNSS-11 · GNSS-12 · COE-16 · COE-17 · SIG-06.
+>
 > ### 🔁 Historial de voltes
 >
 > | Volta | Data | Noves | Acumulat |
 > |---|---|---|---|
 > | **1a** | 01/08/2026 | 60 | 60 |
-> | **2a · ⚫** | 21/11/2026 | +5 | **65** |
+> | **2a · ⚫** | 21/11/2026 | +5 | 65 |
+> | **3a · 🔴⚫** | 01/12/2026 | +31 | **96** |
 >
 > *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
 >
@@ -92,6 +95,50 @@ Dos punts estan separats **6 cm** en un mapa a escala **1:25.000**. Quina distà
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P14-ESC-06 · 🔴 Avançat**
+En un mapa a escala 1:50.000, quants centímetres ocupa una distància real de 3 km?
+- A) 6 cm.
+- B) 60 cm.
+- C) 0,6 cm.
+- D) 15 cm.
+
+*Solució:* **A)** — a 1:50.000, 1 cm del mapa són 50.000 cm = **500 m**; per tant **3 km = 3.000 m ÷ 500 m/cm = 6 cm**. Els 60 cm i els 0,6 cm surten d'equivocar-se en un zero; els 15 cm, de fer servir l'escala 1:20.000. *(§2.3.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P14-ESC-07 · 🔴 Avançat**
+Un camí fa 8 cm en un mapa a escala 1:25.000. Quina és la seva longitud real?
+- A) 20 km.
+- B) 200 m.
+- C) 3,125 km.
+- D) 2 km.
+
+*Solució:* **D)** — a 1:25.000, 1 cm = 25.000 cm = **250 m**; **8 cm × 250 m = 2.000 m = 2 km**. Els 20 km i els 200 m són errors d'un zero; els 3,125 km surten de dividir 25.000 entre 8. *(§2.3.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P14-ESC-08 · 🔴 Avançat**
+Per què l'escala numèrica té poc sentit en un mapa digital?
+- A) Perquè depèn de la mida de la pantalla; s'usa el zoom i una escala gràfica que s'ajusta.
+- B) Perquè els mapes digitals són sempre vectorials i no guarden cap proporció amb el terreny.
+- C) Perquè els mapes digitals sempre estan a escala 1:25.000, com la COE impresa.
+- D) Perquè la llei obliga a fer servir només coordenades geogràfiques a la pantalla.
+
+*Solució:* **A)** — en un mapa digital la relació depèn de la **mida de la pantalla**, per això s'usa el concepte de **zoom o capes de zoom** i solen incorporar una petita **escala gràfica que s'ajusta automàticament**. Un mapa vectorial sí que guarda la proporció amb el terreny. *(§2.3.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P14-ESC-09 · ⚫ Molt difícil**
+En un mapa de la COE (1:25.000), la cantonada inferior esquerra d'un quadrat de la quadrícula és X = 425.000, Y = 4.594.000. Un punt és 1,4 cm a la dreta i 2,2 cm amunt d'aquesta cantonada. Quines coordenades té?
+- A) X = 425.550, Y = 4.594.350.
+- B) X = 425.035, Y = 4.594.055.
+- C) X = 426.400, Y = 4.596.200.
+- D) X = 425.350, Y = 4.594.550.
+
+*Solució:* **D)** — a 1:25.000, **1 cm = 250 m**: 1,4 cm → **350 m** cap a l'est i 2,2 cm → **550 m** cap al nord, que se sumen a l'origen del quadrat: **(425.350, 4.594.550)**. Girar-les dona (425.550, 4.594.350); comptar 1 cm = 25 m o 1 cm = 1 km dona les altres dues. *(§2.3.2 · §5.2.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## Teòrics
 
 ### 2. Projeccions i datum *(§2.1 · §2.2.3)*
@@ -137,6 +184,28 @@ Assenyala la resposta **CORRECTA** sobre l'evolució dels datums a Espanya i Eur
 - D) L'ETRS89 va substituir el WGS84 a tot el món.
 
 *Solució:* **C)** — aquella diferència de fins a **200 m** és la que provocava desajustos entre mapes i GPS. L'**ETRS89** (1989) és avui l'oficial **a Europa** —no a tot el món, per això D) és fals— i encara circulen mapes antics amb altres datums. *(§2.2.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P14-PROJ-05 · 🔴 Avançat**
+Què aporta la projecció transversal de Mercator respecte de la cilíndrica normal?
+- A) Un sol cilindre vertical, tangent a l'equador, que elimina del tot la distorsió als pols.
+- B) Diversos cilindres d'eix horitzontal, girats, i cadascun projecta només una porció.
+- C) Una projecció sobre un con, pensada per a la navegació aèria de llarg recorregut.
+- D) La mateixa projecció que la normal, però amb el meridià de Greenwich al centre.
+
+*Solució:* **B)** — la **transversal** disposa **varis cilindres amb l'eix horitzontal, girats entre si**, i en cada un només s'hi projecta la porció que millor hi coincideix: així **minimitza les distorsions**. La **cilíndrica normal** de Mercator (segle XVI, navegació oceànica) té una distorsió molt gran lluny de l'equador. *(§2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P14-PROJ-06 · 🔴 Avançat**
+Qui va proposar la projecció cilíndrica normal i amb quina finalitat?
+- A) L'exèrcit dels EUA, als anys 1940, per als mapes militars.
+- B) L'ICGC, per a la cartografia topogràfica de tot el territori català.
+- C) Gerardus Mercator, al segle XVI, per a la navegació oceànica.
+- D) L'IGN, per numerar els fulls del Mapa Topogràfic Nacional.
+
+*Solució:* **C)** — la **projecció cilíndrica normal** la va proposar **Gerardus Mercator al segle XVI**, pensada per a la **navegació oceànica**. L'exèrcit dels EUA va definir als anys 1940 el sistema **UTM**, basat en la variant transversal. *(§2.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -238,6 +307,61 @@ Un punt A té coordenades UTM **(425.000, 4.594.000)** i un punt B, **(428.000, 
 - D) 25 km; B queda al nord-oest d'A.
 
 *Solució:* **C)** — la diferència en X és 428.000 − 425.000 = **3.000 m** (cap a l'**est**, perquè la X creix d'oest a est) i en Y, 4.598.000 − 4.594.000 = **4.000 m** (cap al **nord**, perquè a l'hemisferi nord la Y creix cap al nord). Per **Pitàgores**: √(3² + 4²) = **5 km**, i B queda al **nord-est**. Els paranys: sumar les dues diferències en lloc d'aplicar Pitàgores (7 km); llegir les coordenades a l'inrevés (sud-oest); o oblidar l'arrel quadrada (3² + 4² = 25). *(§2.2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P14-COOR-10 · 🔴 Avançat**
+Com s'identifiquen els 20 trossos en què es divideix cada fus UTM?
+- A) Amb números de l'1 al 20, començant des del pol Nord.
+- B) Amb lletres de la C a la X des del sud, sense la I ni la O.
+- C) Amb lletres de l'A a la T, començant des de l'equador.
+- D) Amb lletres de la C a la X des del nord, sense la N ni la S.
+
+*Solució:* **B)** — cada fus es divideix en **20 trossos** (entre −80° i 84°) identificats amb **lletres de la C a la X començant des del Sud**, i s'exclouen la **I** i la **O** per no confondre-les amb números. Els números de l'1 al 60 són els **fusos**. *(§2.2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P14-COOR-11 · 🔴 Avançat**
+Quin valor té la coordenada Y de l'equador a l'hemisferi sud en el sistema UTM?
+- A) Y = 0 m, i creix cap al sud.
+- B) Y = 500.000 m, com el meridià central.
+- C) Y = −10.000.000 m, i decreix cap al sud.
+- D) Y = 10.000.000 m, i decreix cap al sud.
+
+*Solució:* **D)** — a l'**hemisferi sud** l'equador és **Y = 10.000.000 m** i **decreix cap al sud**, per evitar valors negatius. A l'hemisferi nord l'equador és Y = 0 i creix cap al nord; els 500.000 m són la **X** del meridià central. *(§2.2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P14-COOR-12 · 🔴 Avançat**
+Quina d'aquestes coordenades UTM d'un punt de Catalunya està probablement en metres però amb la X i la Y girades?
+- A) (425, 4594).
+- B) (4594842, 425888).
+- C) (425888, 459482).
+- D) (425888, 4594842).
+
+*Solució:* **B)** — a Catalunya la **X té 6 xifres i la Y, 7**: a **(4594842, 425888)** la primera té 7 i la segona 6, o sigui que estan **girades**. (425, 4594) està en **quilòmetres**; a (425888, 459482) a la Y **li falta una xifra**; i (425888, 4594842) és correcta. *(§2.2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P14-COOR-13 · 🔴 Avançat**
+En el sistema UTM, a partir de quina lletra de zona som a l'hemisferi nord?
+- A) A partir de la C.
+- B) A partir de la T.
+- C) A partir de la M.
+- D) A partir de la N.
+
+*Solució:* **D)** — la zona indica l'hemisferi: **a partir de la lletra N** són zones de l'**hemisferi nord**. Catalunya, per exemple, és a la **31T**. La C és la primera lletra des del sud. *(§2.2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P14-COOR-14 · 🔴 Avançat**
+El Parc de Cerdanyola és a (425888, 4594842) i el de Manresa a (404540, 4621680). Quina afirmació és correcta?
+- A) Cerdanyola és 21.348 m més a l'est i Manresa, 26.838 m més al nord.
+- B) Cerdanyola és 26.838 m més a l'est i Manresa, 21.348 m més al nord.
+- C) Manresa és 21.348 m més a l'est i Cerdanyola, 26.838 m més al nord.
+- D) Manresa és 21.348 m més a l'oest i també 26.838 m més al sud.
+
+*Solució:* **A)** — la **X** creix cap a l'est: 425.888 − 404.540 = **21.348 m**, i Cerdanyola té la X més gran, per tant és **més a l'est**. La **Y** creix cap al nord: 4.621.680 − 4.594.842 = **26.838 m**, i Manresa té la Y més gran, per tant és **més al nord**. La distància en línia recta seria la hipotenusa (Pitàgores). *(§2.2.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -353,6 +477,61 @@ Indica la resposta **INCORRECTA** sobre els mapes:
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P14-MAPA-11 · 🔴 Avançat**
+Com es representen les corbes auxiliars i on s'afegeixen?
+- A) Amb traç més gruixut, cada 5 corbes, a les zones de muntanya.
+- B) Amb traç discontinu, a les zones planes.
+- C) En color blau, als marges dels cursos d'aigua.
+- D) Amb la cota escrita, al voltant dels cims.
+
+*Solució:* **B)** — les **corbes auxiliars** s'afegeixen **en zones planes** i es dibuixen amb **traç discontinu**. La de traç més gruixut cada 5 corbes és la **corba mestra**. *(§2.3.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P14-MAPA-12 · 🔴 Avançat**
+Què indica un camí que discorre paral·lel a una corba de nivell?
+- A) Que té un pendent molt fort, perquè segueix la màxima pendent.
+- B) Que és un curs d'aigua artificial, com un canal.
+- C) Que és molt horitzontal: no guanya ni perd alçada.
+- D) Que travessa una vall en forma de V.
+
+*Solució:* **C)** — un camí **paral·lel** a una corba de nivell és **molt horitzontal**: no guanya ni perd alçada. El que **creua** corbes té pendent; i qui segueix la línia de màxim pendent són els **cursos d'aigua naturals**, que creuen les corbes perpendicularment. *(§2.3.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P14-MAPA-13 · 🔴 Avançat**
+Què són les ortofotos?
+- A) Mapes vectorials que no es pixel·len en fer zoom.
+- B) Fotografies aèries o de satèl·lit georeferenciades.
+- C) Mapes de relleu amb ombrejat il·luminat des del nord-oest.
+- D) Mapes temàtics fets només amb punts, línies i polígons.
+
+*Solució:* **B)** — les **ortofotos** són **fotografies aèries o de satèl·lit georeferenciades**: un tipus de mapa **ràster**, molt útil per orientar-se. Punts, línies i polígons són la base dels mapes **vectorials**. *(§2.3.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P14-MAPA-14 · 🔴 Avançat**
+Quin avantatge i quin inconvenient tenen els mapes offline?
+- A) Són els més actualitzats, però necessiten connexió a Internet per funcionar.
+- B) No depenen de cap dispositiu, però no es poden ampliar.
+- C) Funcionen sense cobertura, però ocupen espai i cal actualitzar-los.
+- D) No es pixel·len en fer zoom, però no es poden carregar al mòbil.
+
+*Solució:* **C)** — els mapes **offline** es descarreguen abans: són útils **en zones sense cobertura**, però **ocupen espai** i **s'han d'anar actualitzant**. Els **online** són més actualitzats però demanen connexió; qui no depèn de cap dispositiu és el mapa **imprès**. *(§2.3.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P14-MAPA-15 · ⚫ Molt difícil**
+Quina combinació de trets permet identificar una vall en un mapa topogràfic?
+- A) Corbes en forma de V punxeguda, amb un curs d'aigua que les creua perpendicularment.
+- B) Corbes en forma de V punxeguda, amb un curs d'aigua que hi discorre paral·lel.
+- C) Corbes tancades sobre si mateixes, amb un curs d'aigua que les creua perpendicularment.
+- D) Corbes en forma de U ampla i separades, sense cap curs d'aigua dibuixat.
+
+*Solució:* **A)** — les línies en **«V» més punxegudes** solen ser **valls** (per l'erosió de l'aigua) i normalment hi ve dibuixat el **curs d'aigua**, que **creua les corbes perpendicularment** perquè segueix la màxima pendent. Les corbes tancades sobre si mateixes són turons o clots; un curs paral·lel a les corbes seria un canal artificial. *(§2.3.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ### 5. Orientació *(§3)*
 
 **P14-ORI-01 · 🟢 Bàsic**
@@ -465,6 +644,83 @@ El **10 d'agost** a les **11:00 hora oficial**, sense brúixola, et vols orienta
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P14-ORI-11 · 🔴 Avançat**
+Segons el manual, quina desviació hi ha entre el nord magnètic i el geogràfic?
+- A) Una desviació petita, que no arriba als 2°.
+- B) Exactament 0°: a la península coincideixen.
+- C) Uns 10°, que cal corregir sempre abans de prendre un azimut.
+- D) Uns 6°, la mateixa amplada d'un fus UTM.
+
+*Solució:* **A)** — el nord magnètic **no coincideix exactament** amb el geogràfic: la desviació varia amb el lloc i els anys (ve indicada al mapa), però és molt petita, **no arriba als 2°**, i a efectes pràctics fem coincidir el nord del mapa amb l'agulla. *(§3.1.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P14-ORI-12 · 🔴 Avançat**
+Per on surt i per on es pon el sol al solstici d'hivern?
+- A) Surt pel NE i es pon pel NO.
+- B) Surt exactament per l'est i es pon per l'oest.
+- C) Surt pel SE i es pon pel SO.
+- D) Surt pel SO i es pon pel SE.
+
+*Solució:* **C)** — al **solstici d'hivern (22 de desembre)** el recorregut és molt curt: surt pel **SE** i es pon pel **SO**. Al d'estiu surt pel NE i es pon pel NO; exactament per l'est i l'oest només als **equinoccis**. *(§3.2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P14-ORI-13 · 🔴 Avançat**
+On és aproximadament el sol a les 15:00 hores solars?
+- A) Al sud-est.
+- B) Al sud.
+- C) A l'oest.
+- D) Al sud-oest.
+
+*Solució:* **D)** — de manera aproximada, en hores solars: **6:00 a l'est**, **9:00 al SE**, **12:00 al sud**, **15:00 al SO** i **18:00 a l'oest**. *(§3.2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P14-ORI-14 · 🔴 Avançat**
+Si l'Ossa Major no és visible, com es pot trobar l'Estrella Polar?
+- A) Seguint la línia que uneix els dos extrems de la Lluna.
+- B) Per la bisectriu d'un dels dos angles de la W de Cassiopea.
+- C) Buscant l'estrella més brillant del cel del nord.
+- D) Allargant quatre vegades la línia de la cua de l'Ossa Major cap al sud.
+
+*Solució:* **B)** — si l'Ossa Major no és visible, la Polar es troba a partir de **Cassiopea**: la **bisectriu de qualsevol dels dos angles de la «W»** apunta aproximadament cap a ella. La Polar és de **segona magnitud**, no gaire brillant, i els dos extrems de la Lluna serveixen per trobar el **sud**. *(§3.2.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P14-ORI-15 · ⚫ Molt difícil**
+El 15 de juliol, a les 14:00 hora oficial, on és aproximadament el sol?
+- A) Al sud-oest, perquè són les 13:00 solars.
+- B) A l'oest, perquè l'hora solar i l'oficial coincideixen.
+- C) Al sud, perquè són les 12:00 solars.
+- D) Al sud-est, perquè són les 10:00 solars.
+
+*Solució:* **C)** — el juliol és **horari d'estiu**: cal **restar dues hores** a l'oficial, de manera que les 14:00 oficials són les **12:00 solars**, quan el sol és exactament **al sud**. Restar-ne només una (horari d'hivern) donaria les 13:00, entre el sud i el sud-oest. *(§3.2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P14-ORI-16 · ⚫ Molt difícil**
+L'1 de febrer a les 13:00 hora oficial, cap on apunta l'ombra d'una estaca clavada en un terreny pla?
+- A) Cap al nord-oest, perquè són les 11:00 solars.
+- B) Cap al nord, perquè són les 12:00 solars.
+- C) Cap al sud, perquè el sol és al nord a migdia.
+- D) Cap a l'est, perquè són les 15:00 solars.
+
+*Solució:* **B)** — el febrer és **horari d'hivern**: es **resta una hora**, i les 13:00 oficials són les **12:00 solars**; aleshores el sol és al **sud** i l'ombra de l'estaca apunta cap al **nord**. Restar-ne dues (horari d'estiu) donaria les 11:00 solars, amb el sol entre el SE i el S. *(§3.2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P14-ORI-17 · ⚫ Molt difícil**
+Assenyala la resposta CORRECTA sobre l'orientació amb la Lluna i els estels:
+- A) En fase creixent, el cantó il·luminat assenyala l'est; la Polar és de primera magnitud.
+- B) En fase minvant, el cantó il·luminat assenyala l'oest; la Polar indica el nord magnètic.
+- C) En fase minvant, el cantó il·luminat assenyala l'est; la Polar és de segona magnitud.
+- D) En fase creixent, el cantó il·luminat assenyala l'oest; la Polar és a dues vegades la distància.
+
+*Solució:* **C)** — en fase **minvant** el cantó il·luminat assenyala cap a l'**est** (en creixent, cap a l'oest), i la Polar és de **segona magnitud**. La Polar indica el **nord geogràfic**, no el magnètic, i es troba a **quatre vegades** la distància entre les dues estrelles de l'extrem de l'Ossa Major. *(§3.2.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ### 6. GNSS i navegació *(§4)*
 
 **P14-GNSS-01 · 🟢 Bàsic**
@@ -552,6 +808,50 @@ Què és la funció **RTH/RTL** d'un dron i què és un **geofence**?
 - D) RTH és la ruta programada; el geofence, la velocitat màxima.
 
 *Solució:* **B)** — el **RTH (Return To Home)** o **RTL** s'activa en cas de pèrdua de senyal, bateria baixa o ordre. Els límits geogràfics d'operació poden ser de dos tipus: **geofence o gàbia** (perquè **no surti** d'una àrea) i **àrees restringides** (perquè **no entri** on no és permès: aeroports, zones militars). *(§4.4.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P14-GNSS-09 · 🔴 Avançat**
+Per què es diu que el GNSS calcula la posició per trilateració?
+- A) Perquè fa servir distàncies als satèl·lits, a partir del temps que tarda el senyal.
+- B) Perquè necessita tres observadors a terra que mesurin l'azimut del receptor.
+- C) Perquè el sistema s'organitza en tres segments: l'espacial, el de control i el d'usuari.
+- D) Perquè mesura angles respecte a tres satèl·lits geoestacionaris fixos.
+
+*Solució:* **A)** — la **trilateració** és com la triangulació però **amb distàncies**: el receptor calcula la distància a cada satèl·lit pel **temps que tarda el senyal** a arribar, i calen com a mínim **quatre satèl·lits** per a una posició en 3D. Els tres segments són l'arquitectura del sistema, no el mètode de càlcul. *(§4.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P14-GNSS-10 · 🔴 Avançat**
+Quin sistema GNSS millora la precisió a la regió Àsia-Pacífic?
+- A) El NavIC, de l'Índia.
+- B) El GLONASS, de Rússia.
+- C) El BeiDou, de la Xina.
+- D) El QZSS, del Japó.
+
+*Solució:* **D)** — el **QZSS (Japó)** millora la precisió a l'**Àsia-Pacífic** i està previst que esdevingui global. El NavIC cobreix l'Índia i regions veïnes; GLONASS i BeiDou tenen cobertura global. *(§4.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P14-GNSS-11 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre les fonts d'error del GNSS:
+- A) Si els satèl·lits són tots al mateix costat o cap a l'horitzó, la geometria empitjora la precisió.
+- B) Fer servir un datum incorrecte al receptor és una font d'error de la posició.
+- C) La falta de cobertura de telefonia mòbil degrada el senyal dels satèl·lits.
+- D) Els rebots del senyal en superfícies properes desplacen la posició calculada.
+
+*Solució:* **C)** — és falsa perquè el senyal GNSS és **independent de la cobertura mòbil**: sense dades hi ha posició, i només deixen de funcionar els mapes que no són en local. Sí que són fonts d'error la **geometria dels satèl·lits**, el **datum incorrecte** (error del receptor) i l'**efecte multicamí** dels rebots. *(§4.2 · §4.4.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P14-GNSS-12 · ⚫ Molt difícil**
+Quina parella de sistema GNSS i origen és correcta?
+- A) GLONASS, de la Xina; NavIC, de l'Índia i les regions veïnes.
+- B) Galileo, de la Unió Europea; QZSS, de l'Índia.
+- C) BeiDou, de Rússia; GPS, dels Estats Units.
+- D) Galileo, de la Unió Europea; BeiDou, de la Xina.
+
+*Solució:* **D)** — **Galileo** és de la **Unió Europea** (principalment per a ús civil) i **BeiDou (BDS)**, de la **Xina**. El GLONASS és de **Rússia** i el QZSS, del **Japó**; el GPS sí que és dels EUA i el NavIC, de l'Índia, però cada distractor té una de les dues parelles equivocada. *(§4.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -711,6 +1011,39 @@ Assenyala la resposta **CORRECTA** sobre la COE i el codi SOC:
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P14-COE-15 · 🔴 Avançat**
+Què indica una T sobre el símbol d'un punt d'aigua de la COE?
+- A) Que hi poden accedir helicòpters.
+- B) Que és un dipòsit tancat i cobert.
+- C) Que fa temps que no s'ha revisat.
+- D) Que és un punt d'aigua d'ús públic.
+
+*Solució:* **A)** — una **T** sobre el símbol indica que el punt d'aigua és **accessible per helicòpters**; l'**ús públic** es marca amb **fons groc**. L'**aspa** és la marca dels hidrants que fa temps que no s'han revisat. *(§5.2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P14-COE-16 · ⚫ Molt difícil**
+Quina d'aquestes reserves d'aigua es pot simbolitzar a la COE com a PAIF?
+- A) Una bassa de 250 m³, accessible per mitjans aeris i terrestres i amb mecanismes de manteniment.
+- B) Una bassa de 250 m³, amb mecanismes de manteniment, però accessible només per mitjans aeris d'extinció.
+- C) Un dipòsit nou de 180 m³, accessible per mitjans aeris i terrestres i amb manteniment.
+- D) Una bassa de 300 m³, accessible per mitjans aeris i terrestres, però sense cap manteniment.
+
+*Solució:* **A)** — un **PAIF** ha de complir les tres condicions alhora: capacitat **superior a 200 m³** (o construït sota l'antic criteri de 120 m³), accessible per **mitjans aeris i terrestres** d'extinció i amb **mecanismes de manteniment**. Cada distractor en falla una: accés només aeri, 180 m³ amb criteri nou, o sense manteniment. *(§5.2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P14-COE-17 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre la llegenda de la COE:
+- A) Està formada per dues llegendes: la genèrica i l'operativa.
+- B) Els punts d'aigua d'ús públic es marquen amb el fons groc.
+- C) La xarxa de carreteres segueix la mateixa simbologia de l'ICGC.
+- D) Les autopistes i autovies es pinten en blau i les nacionals, en vermell.
+
+*Solució:* **C)** — és falsa perquè la **xarxa de carreteres** té una representació **específica de bombers que no segueix l'ICGC**: **blau** per a autopistes i autovies i **vermell** per a nacionals, comarcals i locals, una simplificació que facilita llegir pistes i camins. La llegenda és doble (**genèrica + operativa**) i el **fons groc** marca l'ús públic. *(§5.2.2 · §5.2.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ### 8. Sistemes d'informació geogràfica *(§6)*
 
 **P14-SIG-01 · 🟢 Bàsic**
@@ -765,5 +1098,16 @@ Assenyala la resposta **CORRECTA** sobre les eines d'un SIG:
 - D) Permeten editar elements gràfics sobre el mapa (maniobres, accessos, zones d'evacuació) que altres usuaris poden consultar i actualitzar de forma **simultània**.
 
 *Solució:* **D)** — les eines d'un SIG permeten **editar elements gràfics sobre el mapa** —maniobres, accessos, zones d'evacuació— que **altres usuaris poden consultar i actualitzar de forma simultània**. Aquesta dimensió **col·laborativa** és el gran avantatge en emergències. La resta d'eines: cerca d'actuacions urgents, **seguiment en temps real** d'unitats, **rastre** (registra els moviments —no calcula rutes, per això B) és fals), **conversions de coordenades**, **filtres de gestió de flotes** i **anàlisi de població**. Els **atributs** són la informació addicional associada als **elements puntuals**, no el nom de les capes. *(§6.3 · §6.4 · §6.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P14-SIG-06 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre els SIG:
+- A) Les capes temàtiques es poden activar o desactivar i mostrar-se a partir d'un cert zoom.
+- B) Els elements puntuals poden portar atributs amb informació addicional.
+- C) Els elements gràfics editats els pot actualitzar i consultar un sol usuari alhora.
+- D) La seva disponibilitat pot generar una elevada dependència del sistema.
+
+*Solució:* **C)** — és falsa perquè un dels principals avantatges dels SIG és que els **elements gràfics** editats (maniobres, accessos, zones d'evacuació) es poden actualitzar i consultar **de forma simultània per diferents usuaris**. La resta és literal: capes **activables** i visibles segons el zoom, elements puntuals amb **atributs** i el risc de **dependència del sistema**. *(§6)*
 
 > **PAU** — ⬜ pendent · Feedback:

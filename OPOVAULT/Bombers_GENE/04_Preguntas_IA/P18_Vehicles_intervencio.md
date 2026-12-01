@@ -3,9 +3,9 @@ tema: 18
 nom: Vehicles d'intervenció en emergències
 temari: "[[T18_Vehicles_intervencio]]"
 estat: esborrany
-voltes: 3
-preguntes: 55
-ultima_volta: "21/11/2026"
+voltes: 4
+preguntes: 70
+ultima_volta: "01/12/2026"
 ---
 
 # P18 · Tests de Vehicles d'intervenció
@@ -26,13 +26,16 @@ ultima_volta: "21/11/2026"
 >
 > ⚫ **3a volta — Molt difícil (21/11/2026): +5 preguntes ⚫** (AUTO-13 · LOG-04 · CMD-07 · AERI-08 · AEA-09). Nivell per sobre de 🔴, definit a `REGLES.md` §3: creuen apartats, CORRECTA/INCORRECTA amb dues dades per opció, càlculs de més d'un pas o condicions simultànies.
 >
+> 🆕 **4a volta — Ampliació de difícils (01/12/2026): +5 🔴 · +10 ⚫.** **Propòsit:** endurir els simulacres (nou repartiment de Pau: 0 % 🟢 · 10 % 🟡 · 50 % 🔴 · 40 % ⚫) sense que es repeteixin: les ⚫ passen de 5 a 15 per tema i les 🔴 arriben a un mínim de 30. A les noves, la correcta **no** és l'opció més llarga (la llargada delatava la resposta, Simulacre 3). IDs: GEN-06 · AEA-10 · LOG-05 · MANT-05 · AERI-09 · AUTO-14 · AUTO-15 · AUTO-16 · AEA-11 · AEA-12 · CMD-08 · CMD-09 · AERI-10 · MANT-06 · GEN-07.
+>
 > ### 🔁 Historial de voltes
 >
 > | Volta | Data | Noves | Acumulat |
 > |---|---|---|---|
 > | **1a** | 01–02/08/2026 | 32 | 32 |
 > | **2a** | 10/10/2026 | +18 | 50 |
-> | **3a · ⚫** | 21/11/2026 | +5 | **55** |
+> | **3a · ⚫** | 21/11/2026 | +5 | 55 |
+> | **4a · 🔴⚫** | 01/12/2026 | +15 | **70** |
 >
 > *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
 >
@@ -92,6 +95,28 @@ Quin personal habitual porten els mitjans terrestres?
 - D) Sempre 5 efectius, per procediment.
 
 *Solució:* **A)** — amb autonomia operativa de **diverses hores** i mobilitat en tot tipus de via. A les **autobombes** concretament, el personal habitual és de **3 a 6 bombers**. *(§2.1 · §3.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P18-GEN-06 · 🔴 Avançat**
+En el codi de vehicle X.YY.ZZ, què indica el bloc YY?
+- A) La Subdirecció o Regió d'adscripció.
+- B) L'any de matriculació del vehicle.
+- C) La tipologia del vehicle.
+- D) El parc, seu o grup operatiu.
+
+*Solució:* **D)** — en el format **X.YY.ZZ**: **X** és la Subdirecció/Regió, **YY el parc, seu o grup operatiu** i **ZZ** la tipologia del vehicle. *(§1.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P18-GEN-07 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre la classificació dels vehicles:
+- A) El manual classifica els vehicles segons la funció.
+- B) Els mitjans aquàtics són els més habituals del Cos.
+- C) Els terrestres porten habitualment de 2 a 6 efectius.
+- D) Els mitjans aeris són d'alt cost i especialitzats.
+
+*Solució:* **B)** — és falsa perquè els mitjans **terrestres** són els més habituals; els **aquàtics** són **menys habituals**. La resta és literal: classificació **segons la funció**, **2 a 6 efectius** i mitjans aeris **d'alt cost**. *(§1.3 · §2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -240,6 +265,39 @@ Assenyala la resposta **CORRECTA** sobre les autobombes:
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P18-AUTO-14 · ⚫ Molt difícil**
+Quina parella d'autobomba i capacitat d'aigua és correcta?
+- A) BNP: 7.000 a 10.000 litres.
+- B) BUL: 3.000 a 4.000 litres.
+- C) BRP: 1.000 a 1.650 litres.
+- D) BUP: 7.000 a 10.000 litres.
+
+*Solució:* **A)** — la **BNP** porta de **7.000 a 10.000 L**. La **BUL**, 1.000 a 1.650 L; i la **BUP** i la **BRP**, 3.000 a 4.000 L. *(§3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P18-AUTO-15 · ⚫ Molt difícil**
+Cal fer un primer atac a un incendi petit en un casc antic amb carrers molt estrets. Quina autobomba és la més adequada?
+- A) La BNP, per tenir més aigua.
+- B) La BUP, la de més capacitat urbana.
+- C) La BUL.
+- D) La BRP, per la tracció 4x4.
+
+*Solució:* **C)** — la **BUL** és **compacta i maniobrable**, amb radi de gir reduït, pensada per a **cascs antics i carrers estrets** i per a **primers atacs** de baixa intensitat. La **BUP** i la **BRP** són menys maniobrables en ciutat. *(§3.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P18-AUTO-16 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre la BNP:
+- A) La seva bomba pot donar fins a 5.000 l/min a 10 bars.
+- B) Transporta de 500 a 1.000 litres d'escumogen.
+- C) Porta habitualment de 3 a 6 bombers.
+- D) Té poc accés en terrenys difícils.
+
+*Solució:* **C)** — és falsa perquè la **BNP** porta **2 a 3 bombers**; el personal de **3 a 6** és el de les autobombes en general. La resta és literal: **5.000 l/min a 10 bars**, **500 a 1.000 L d'escumogen** i **poc accés** en terrenys difícils. *(§3.1 · §3.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 3. Autoescales *(§4.2)*
 
 **P18-AEA-01 · 🟡 Mitjà**
@@ -338,6 +396,39 @@ Indica la resposta **INCORRECTA** sobre els vehicles i les autoescales:
 - D) Amb vent fort, cal reduir els punts de recolzament de l'escala perquè pugui oscil·lar lliurement sense trencar-se.
 
 *Solució:* **D)** — la falsa és la del vent: el **vent** pot causar **oscil·lacions**, i per això cal fer servir **tensors** i el **màxim de punts de recolzament**, no reduir-los. Les altres són certes: el codi de **5 dígits X.YY.ZZ** (regió, parc o grup, tipologia); el **centre de gravetat molt alt** i el **voladís** davanter (cistella plegada) i posterior; i l'emplaçament **mai sobre tapes de clavegueram, voreres, rampes inestables ni pendents pronunciats**. *(§1.4 · §4.2.1 · §4.2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P18-AEA-10 · 🔴 Avançat**
+Què és la maniobra de «pont» amb una autoescala?
+- A) Fer de pas entre dues zones.
+- B) Elevar càrregues amb el primer tram.
+- C) Recolzar l'escala en una façana per entrar per una finestra.
+- D) Connectar el monitor d'aigua a la cistella.
+
+*Solució:* **A)** — entre les maniobres habituals de l'AEA hi ha el **pont**: fer de **pas entre dues zones**. La **grua pesada** és la que eleva càrregues amb el primer tram. *(§4.2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P18-AEA-11 · ⚫ Molt difícil**
+En una emergència, cal elevar una biga pesant amb una autoescala. Quina maniobra i configuració és la correcta?
+- A) Grua lleugera, amb tot el braç estès.
+- B) Salvament amb cistella i llitera.
+- C) Pont, amb l'escala horitzontal entre zones.
+- D) Grua pesada, només amb el primer tram.
+
+*Solució:* **D)** — la **grua pesada** utilitza el **primer tram** d'escala (els altres recollits) per elevar càrregues pesades, **només en emergències**. La **grua lleugera** es fa amb tot el braç, amb la càrrega a l'extrem de l'últim tram. *(§4.2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P18-AEA-12 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre l'emplaçament i la seguretat de l'autoescala:
+- A) Es pot emplaçar sobre una vorera si és ampla.
+- B) Mai s'ha d'emplaçar sobre una tapa de clavegueram.
+- C) Davant el vent, cal usar tensors.
+- D) Té un centre de gravetat molt alt.
+
+*Solució:* **A)** — és falsa perquè l'AEA **mai** s'ha d'emplaçar sobre **voreres**, tapes de clavegueram, rampes inestables ni pendents pronunciats. La resta és literal: **tapes**, **tensors** amb vent i **centre de gravetat molt alt**. *(§4.2.1 · §4.2.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -473,7 +564,29 @@ Quin vehicle de comandament correspon a cadascun d'aquests casos? **(1)** El cap
 - C) (1) UCM; (2) UCP.
 - D) (1) UCP; (2) UCL.
 
-*Solució:* **A)** — la **UCL** és un **tot terreny 4x4** lleuger, ràpid i maniobrable, perquè el **primer comandament** s'acosti i estableixi un **punt de comandament provisional**. La **UCM** és un **furgó** que pot fer un CCA en emergències de **mitjana complexitat** o la **funció de recepció de recursos** en grans emergències. Els paranys: la **UCP** és un **camió gran** per desplegar un **CCA complet**, no per a la recepció de recursos; i la UCM, un furgó, no és el vehicle d'aproximació ràpida per un camí forestal. *(§5.2.1 · §5.2.2 · §5.2.3)*
+*Solució:* **A)** — (1) UCL i (2) UCM: la **UCL** és un **tot terreny 4x4** lleuger, ràpid i maniobrable, perquè el **primer comandament** s'acosti i estableixi un **punt de comandament provisional**. La **UCM** és un **furgó** que pot fer un CCA en emergències de **mitjana complexitat** o la **funció de recepció de recursos** en grans emergències. Els paranys: la **UCP** és un **camió gran** per desplegar un **CCA complet**, no per a la recepció de recursos; i la UCM, un furgó, no és el vehicle d'aproximació ràpida per un camí forestal. *(§5.2.1 · §5.2.2 · §5.2.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P18-CMD-08 · ⚫ Molt difícil**
+Arriba una ambulància amb dos tècnics d'emergències sanitàries (TES) que fa suport vital bàsic. Quin tipus és?
+- A) A1.
+- B) C.
+- C) B.
+- D) VIR.
+
+*Solució:* **C)** — l'ambulància de tipus **B** fa **suport vital bàsic** amb **2 TES**. L'**A1** porta 1 TES, la **C** és de suport vital avançat amb infermeria, i el **VIR** no fa transport. *(§5.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P18-CMD-09 · ⚫ Molt difícil**
+Quina parella de vehicle de comandament i característica és correcta?
+- A) UCL: camió gran amb connexió per satèl·lit.
+- B) UCM: furgó per a la recepció de recursos.
+- C) UCP: tot terreny 4x4 lleuger, per al primer comandament.
+- D) UCM: CCA complet en grans emergències.
+
+*Solució:* **B)** — la **UCM** és un **furgó** per a un CCA en emergències de mitjana complexitat, o per a la **recepció de recursos** en grans emergències. La **UCL** és un **4x4** lleuger i la **UCP**, un **camió gran** per a un CCA complet. *(§5.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -520,6 +633,17 @@ Indica la resposta **INCORRECTA** sobre els tipus d'ambulància segons el Reial 
 - D) El VIR fa atenció sanitària in situ, sense transport, amb 1 TES i 1 metge o metgessa.
 
 *Solució:* **C)** — la falsa és la del personal de la **C**: el suport vital avançat porta **1 TES + 1 infermer o infermera** (i, si escau, **1 metge o metgessa**). Les altres són certes: l'**A1** trasllada pacients **en llitera** amb **1 TES**; la **B** és de **suport vital bàsic** amb **2 TES**; i el **VIR** atén **in situ, sense transport**, amb **1 TES i 1 metge**. *(§5.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P18-LOG-05 · 🔴 Avançat**
+Quines funcions pot fer un vehicle de transport de personal i càrrega (UPC) a banda de portar efectius?
+- A) Establir un CCA complet amb connexió per satèl·lit.
+- B) Elevar vehicles accidentats amb grua.
+- C) Evacuació preventiva de població.
+- D) Fer descàrregues d'aigua des de l'aire.
+
+*Solució:* **C)** — les **UPC** porten efectius, relleus o equips especialitzats, i també fan **evacuació preventiva de població** o el trasllat de tècnics. *(§5.3.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -613,6 +737,28 @@ Per reforçar una línia de contenció cal descarregar **12.000 litres** d'aigua
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P18-AERI-09 · 🔴 Avançat**
+Com s'anomenen els punts on els helicòpters d'extinció recullen l'aigua?
+- A) Helibases.
+- B) Hidrants forestals de columna seca.
+- C) Punts de trànsit de la intervenció.
+- D) Àrees de concentració de mitjans.
+
+*Solució:* **A)** — els **helicòpters d'extinció** (500 a 1.500 L) recullen l'aigua de basses, rius, piscines o dipòsits (**helibases**). *(§6.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P18-AERI-10 · ⚫ Molt difícil**
+Un helicòpter de 1.200 litres fa una descàrrega cada 6 minuts. Quanta aigua descarrega en una hora?
+- A) 7.200 litres.
+- B) 12.000 litres.
+- C) 6.000 litres.
+- D) 1.200 litres, una sola càrrega.
+
+*Solució:* **B)** — en una hora fa 60 / 6 = **10 descàrregues**; 10 × 1.200 = **12.000 litres**. *(§6.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 8. Assignació i manteniment *(§7)*
 
 **P18-MANT-01 · 🟡 Mitjà**
@@ -656,5 +802,27 @@ Quin recurs resol la **manca de punts d'aigua** en una zona sense hidrants?
 - D) Els vehicles de transport de material, que porten mànegues i escumogen.
 
 *Solució:* **C)** — els **recursos hídrics disponibles** són un dels cinc factors d'assignació de vehicles, i la **Bomba Nodrissa Pesada** és la resposta prevista: **7.000–10.000 litres** i una bomba de **fins a 5.000 l/min a 10 bars** per fer **reforç logístic d'aigua** en incendis industrials o forestals i en àrees amb baixa pressió de xarxa. *(§7.1 · §3.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P18-MANT-05 · 🔴 Avançat**
+Com s'han de fer les comprovacions mecàniques de la revisió diària?
+- A) Accelerant a fons per escalfar el motor.
+- B) Circulant uns quilòmetres amb la bomba engegada.
+- C) Amb el motor aturat, només a la vista.
+- D) Al ralentí uns minuts, sense accelerar en fred.
+
+*Solució:* **D)** — les comprovacions de funcionament mecànic es fan amb el vehicle en marxa **sense accelerar en fred**: deixar-lo uns minuts **al ralentí**, comprovar que no s'encén cap llum d'error i **provar la bomba d'aigua**. *(§7.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P18-MANT-06 · ⚫ Molt difícil**
+Assenyala la resposta CORRECTA sobre la revisió diària dels vehicles:
+- A) Es fa al final de la jornada, abans de plegar.
+- B) Inclou provar el sistema de bomba d'aigua.
+- C) La inspecció visual es fa amb el motor engegat.
+- D) Substitueix el pla de manteniment periòdic.
+
+*Solució:* **B)** — la revisió diària inclou **provar el sistema de bomba d'aigua**. Es fa **a l'inici de la jornada**, la inspecció visual és **abans d'engegar**, i **no substitueix** el pla de manteniment periòdic. *(§7.2)*
 
 > **PAU** — ⬜ pendent · Feedback:

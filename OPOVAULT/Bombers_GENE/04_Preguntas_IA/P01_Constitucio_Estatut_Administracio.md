@@ -3,9 +3,9 @@ tema: 1
 nom: Constitució, Estatut i Administració
 temari: "[[T01_Constitucio_Estatut_Administracio]]"
 estat: esborrany
-voltes: 3
-preguntes: 108
-ultima_volta: "21/11/2026"
+voltes: 4
+preguntes: 118
+ultima_volta: "01/12/2026"
 ---
 
 # P01 · Tests de Constitució, Estatut i Administració
@@ -24,13 +24,16 @@ ultima_volta: "21/11/2026"
 >
 > ⚫ **3a volta — Molt difícil (21/11/2026): +5 preguntes ⚫** (CE-14 · ADM-10 · INST-24 · COMP-12 · ORG-11). Nivell per sobre de 🔴, definit a `REGLES.md` §3: creuen apartats, CORRECTA/INCORRECTA amb dues dades per opció, càlculs de més d'un pas o condicions simultànies.
 >
+> 🆕 **4a volta — Ampliació de difícils (01/12/2026): +10 ⚫.** **Propòsit:** endurir els simulacres (nou repartiment de Pau: 0 % 🟢 · 10 % 🟡 · 50 % 🔴 · 40 % ⚫) sense que es repeteixin: les ⚫ passen de 5 a 15 per tema i les 🔴 arriben a un mínim de 30. A les noves, la correcta **no** és l'opció més llarga (la llargada delatava la resposta, Simulacre 3). IDs: TP-12 · ADM-11 · TI-11 · INST-25 · INST-26 · INST-27 · COMP-13 · ORG-12 · EST-08 · CE-15.
+>
 > ### 🔁 Historial de voltes
 >
 > | Volta | Data | Noves | Acumulat |
 > |---|---|---|---|
 > | **1a** | 01–02/08/2026 | 58 | 58 |
 > | **2a** | 19/09/2026 | +45 | 103 |
-> | **3a · ⚫** | 21/11/2026 | +5 | **108** |
+> | **3a · ⚫** | 21/11/2026 | +5 | 108 |
+> | **4a · 🔴⚫** | 01/12/2026 | +10 | **118** |
 >
 > *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
 >
@@ -192,6 +195,17 @@ Assenyala la resposta **CORRECTA** respecte a l'estructura de la Constitució i 
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P01-CE-15 · ⚫ Molt difícil**
+Quants articles té el títol I de la Constitució i quants el títol VIII?
+- A) 45 i 21.
+- B) 46 i 22.
+- C) 55 i 158.
+- D) 46 i 21.
+
+*Solució:* **B)** — el **títol I** va de l'art. 10 al 55: **46** articles; el **títol VIII**, del 137 al 158: **22** articles. *(§2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 2. El títol preliminar de la Constitució *(§2.1)*
 
 **P01-TP-01 · 🔴 Avançat**
@@ -315,6 +329,17 @@ Quin article de la Constitució subjecta els **ciutadans i els poders públics**
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P01-TP-12 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre les garanties de l'art. 9.3 de la Constitució:
+- A) Garanteix la publicitat de les normes i la jerarquia normativa.
+- B) Garanteix la interdicció de l'arbitrarietat dels poders públics.
+- C) La irretroactivitat de les sancions restrictives de drets col·lectius.
+- D) Garanteix la seguretat jurídica i la responsabilitat dels poders públics.
+
+*Solució:* **C)** — és falsa perquè l'art. 9.3 parla de la **irretroactivitat** de les disposicions sancionadores no favorables o restrictives de drets **individuals**, no **col·lectius**. La resta són garanties literals: **publicitat**, **jerarquia**, **interdicció de l'arbitrarietat**, **seguretat jurídica** i **responsabilitat**. *(§2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 3. El títol I de la Constitució *(§2.2)*
 
 **P01-TI-01 · 🔴 Avançat**
@@ -424,6 +449,17 @@ Quin contingut tenen els **capítols IV i V** del títol I de la Constitució?
 - D) Drets dels estrangers i garanties jurisdiccionals.
 
 *Solució:* **B)** — El **capítol IV** (arts. 53–54) són les **garanties** i el **capítol V** (art. 55) la **suspensió** de drets i llibertats. El capítol V és d'un sol article, que és el detall que el delata. *(§2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P01-TI-11 · ⚫ Molt difícil**
+Un ciutadà vol defensar el seu dret a la propietat (art. 33) amb un recurs d'empara. Ho permet l'estructura del títol I?
+- A) Sí, perquè tot el capítol II té protecció màxima.
+- B) Sí, perquè la propietat és un principi rector.
+- C) No: és de la secció 2a.
+- D) No, perquè està al títol preliminar de la CE.
+
+*Solució:* **C)** — la **protecció màxima** (recurs d'empara) correspon a la **secció 1a** del capítol II (arts. 15–29); la propietat (art. 33) és de la **secció 2a** (arts. 30–38), drets i deures dels ciutadans. *(§2.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -539,6 +575,17 @@ Quin d'aquests principis figura a l'**art. 71 de l'Estatut** com a principi d'ac
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P01-ADM-11 · ⚫ Molt difícil**
+Quina parella de principi i norma on apareix és correcta?
+- A) Eficiència: art. 103.1 de la Constitució.
+- B) Jerarquia: art. 71 de l'Estatut, no a la CE.
+- C) Legalitat: principi enumerat a l'art. 103.1 CE.
+- D) Transparència: art. 71 de l'Estatut.
+
+*Solució:* **D)** — l'**art. 71 de l'Estatut** recull la **transparència** (amb coordinació i transversalitat, desconcentració i descentralització). L'**eficiència** no és de l'art. 103.1; la **legalitat** hi apareix com a submissió plena a la llei, no enumerada; i la **jerarquia** és de l'art. 103.1 CE. *(§3 · §8)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 5. Estructura de l'Estatut d'autonomia *(§4)*
 
 **P01-EST-01 · 🟡 Mitjà**
@@ -615,6 +662,17 @@ Quin efecte va tenir la **STC 31/2010** sobre l'Estatut d'autonomia de Catalunya
 - D) En va validar el text sense cap objecció.
 
 *Solució:* **B)** — La **STC 31/2010** no va tombar l'Estatut: en va declarar **inconstitucionals diversos preceptes** i en va **reinterpretar** d'altres, i el text va continuar vigent com a **LO 6/2006**. Dir que el va derogar o suspendre és el parany. *(§4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P01-EST-08 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre l'estructura de l'Estatut d'autonomia:
+- A) Té 7 títols, a més del preliminar, i 223 articles.
+- B) El finançament és al títol V.
+- C) Les competències es regulen al títol IV.
+- D) Les institucions es regulen al títol II.
+
+*Solució:* **B)** — és falsa perquè el **finançament** és al **títol VI**; el **títol V** és el de les relacions institucionals. La resta és literal: **7 títols** i **223 articles**, competències al **IV** i institucions al **II**. *(§4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -985,6 +1043,39 @@ Quina institució compleix **alhora** aquestes condicions: forma part del capít
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P01-INST-25 · ⚫ Molt difícil**
+El Consell de Garanties Estatutàries té 9 membres. Quants en proposa el Parlament i quants el Govern?
+- A) 6 i 3.
+- B) 3 i 6, perquè el Govern en proposa la majoria.
+- C) 5 i 4, per majoria simple.
+- D) Tots 9 els proposa el Parlament per 3/5.
+
+*Solució:* **A)** — **2/3** a proposta del **Parlament** i **1/3** a proposta del **Govern**: de 9 membres, **6** i **3**. Tots els nomena el President. *(§6.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P01-INST-26 · ⚫ Molt difícil**
+La primera votació d'investidura és el 10 de març i ningú no és investit. Què passa el 10 de maig si segueix igual?
+- A) El Parlament queda dissolt.
+- B) El Rei nomena President el candidat més votat.
+- C) El President en funcions continua de manera indefinida.
+- D) Es convoca una tercera votació amb majoria simple.
+
+*Solució:* **A)** — si passats **2 mesos** des de la primera votació ningú no és investit, el **Parlament queda dissolt** automàticament i es convoquen eleccions. *(§6.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P01-INST-27 · ⚫ Molt difícil**
+El President convoca les eleccions al Parlament el 15 de juny. Quin és el primer dia en què es poden celebrar?
+- A) El 15 de juliol.
+- B) El 14 d'agost.
+- C) El 30 de juny.
+- D) El 25 de juliol.
+
+*Solució:* **D)** — les eleccions se celebren **entre 40 i 60 dies** després de la convocatòria: 15 de juny + 40 dies = **25 de juliol** (com a aviat); el **14 d'agost** seria el darrer dia. *(§6.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 8. Les competències de la Generalitat *(§7)*
 
 **P01-COMP-01 · 🔴 Avançat**
@@ -1119,6 +1210,17 @@ Indica la resposta **INCORRECTA** sobre les competències de la Generalitat sego
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P01-COMP-13 · ⚫ Molt difícil**
+Quina parella de matèria i tipus de competència de la Generalitat és correcta?
+- A) Protecció civil (art. 132): exclusiva.
+- B) Seguretat pública (art. 164): exclusiva i sense cap límit.
+- C) Llengua pròpia (art. 143): compartida amb l'Estat.
+- D) Organització de l'Administració (art. 150): executiva.
+
+*Solució:* **A)** — la **protecció civil** (art. 132) és competència **exclusiva**, respectant la seguretat pública de l'Estat. La **seguretat pública** té el límit de la legislació estatal, i la **llengua pròpia** i l'**organització de l'Administració** són **exclusives**. *(§7)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 9. L'Administració de la Generalitat *(§8)*
 
 **P01-ORG-01 · 🔴 Avançat**
@@ -1238,6 +1340,17 @@ Assenyala la resposta **CORRECTA** sobre el President, el Govern i l'estructura 
 - D) El delegat territorial del Govern té rang de subdirector general i, per tant, ha de ser funcionari de carrera.
 
 *Solució:* **C)** — el **Govern cessa quan cessa el President** (§6.3) i el **President determina per decret** el nombre, la denominació i les competències de cada departament (§8). Els paranys: el **secretari general** és un **alt càrrec polític**, tot i ser el cap superior del personal (la frontera amb els funcionaris cau entre director general i **subdirector general**); si en **2 mesos** no hi ha investidura, el **Parlament queda dissolt automàticament** (els **15 dies** són l'antelació amb què el President convoca eleccions abans d'acabar la legislatura); i el **delegat territorial** té rang de **director general**, no de subdirector. *(§6.1 · §6.2 · §6.3 · §8)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P01-ORG-12 · ⚫ Molt difícil**
+Quina naturalesa té un subdirector general de la Generalitat i quin càrrec té just per sobre?
+- A) Càrrec polític; per sobre, el secretari general.
+- B) Funcionari de carrera; per sobre, el director general.
+- C) Funcionari; per sobre, directament el conseller.
+- D) Alt càrrec; per sobre, el cap de servei del departament.
+
+*Solució:* **B)** — la frontera cau entre **director general** (polític) i **subdirector general**, que ja és **funcionari de carrera**; per sobre seu hi ha el **director general**. *(§8)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

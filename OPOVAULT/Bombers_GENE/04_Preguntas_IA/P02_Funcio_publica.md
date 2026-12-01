@@ -3,9 +3,9 @@ tema: 2
 nom: Funció pública
 temari: "[[T02_Funcio_publica]]"
 estat: esborrany
-voltes: 3
-preguntes: 105
-ultima_volta: "21/11/2026"
+voltes: 4
+preguntes: 115
+ultima_volta: "01/12/2026"
 ---
 
 # P02 · Tests de Funció pública
@@ -28,13 +28,16 @@ ultima_volta: "21/11/2026"
 >
 > ⚫ **3a volta — Molt difícil (21/11/2026): +5 preguntes ⚫** (SIT-15 · DISC-15 · DISC-16 · INC-12 · CARR-07). Nivell per sobre de 🔴, definit a `REGLES.md` §3: creuen apartats, CORRECTA/INCORRECTA amb dues dades per opció, càlculs de més d'un pas o condicions simultànies.
 >
+> 🆕 **4a volta — Ampliació de difícils (01/12/2026): +10 ⚫.** **Propòsit:** endurir els simulacres (nou repartiment de Pau: 0 % 🟢 · 10 % 🟡 · 50 % 🔴 · 40 % ⚫) sense que es repeteixin: les ⚫ passen de 5 a 15 per tema i les 🔴 arriben a un mínim de 30. A les noves, la correcta **no** és l'opció més llarga (la llargada delatava la resposta, Simulacre 3). IDs: INC-13 · JORN-12 · JORN-13 · SIT-16 · SIT-17 · PERS-16 · PERS-17 · RETR-08 · CARR-08 · PROV-11.
+>
 > ### 🔁 Historial de voltes
 >
 > | Volta | Data | Noves | Acumulat |
 > |---|---|---|---|
 > | **1a** | 01–02/08/2026 | 96 | 96 |
 > | **2a** | 19/09/2026 | +4 | 100 |
-> | **3a · ⚫** | 21/11/2026 | +5 | **105** |
+> | **3a · ⚫** | 21/11/2026 | +5 | 105 |
+> | **4a · 🔴⚫** | 01/12/2026 | +10 | **115** |
 >
 > *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
 >
@@ -204,6 +207,28 @@ Indica la resposta **INCORRECTA** sobre el personal directiu professional:
 - D) Si té condició de laboral, la seva és una relació laboral especial d'alta direcció.
 
 *Solució:* **A)** — Les condicions del directiu professional **NO són objecte de negociació col·lectiva** `[TREBEP, art. 13.4]` — és la nota que el separa de la resta del personal. ⚖️ A més, el **DL 1/97 no regula aquesta figura**: és posterior, del TREBEP de 2007. *(§1.6)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P02-PERS-16 · ⚫ Molt difícil**
+Quina parella de supòsit de nomenament d'interí i termini (TREBEP) és correcta?
+- A) Places vacants: màxim 5 anys.
+- B) Substitució transitòria: màxim 6 mesos.
+- C) Programes temporals: 1 any, no ampliable.
+- D) Excés de tasques: 9 mesos dins de 18.
+
+*Solució:* **D)** — per **excés o acumulació de tasques**, màxim **9 mesos dins de 18**. Les **places vacants** tenen un màxim de **3 anys**; els **programes temporals**, 3 anys ampliables 12 mesos; i la **substitució** dura el que duri l'absència del titular. *(§1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P02-PERS-17 · ⚫ Molt difícil**
+Un aspirant supera el procés selectiu, és nomenat i fa l'acatament, però no pren possessió dins el termini. Té la condició de funcionari?
+- A) No: hi falta la presa de possessió.
+- B) Sí, des del nomenament al Diari Oficial.
+- C) Sí, des de l'acte d'acatament.
+- D) Sí, des que supera el procés selectiu.
+
+*Solució:* **A)** — els requisits són **acumulatius i en ordre**: procés selectiu → nomenament → acatament → **presa de possessió**. Mentre **falta la presa de possessió**, no hi ha condició de funcionari. *(§1.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -465,6 +490,28 @@ Assenyala la resposta **CORRECTA** sobre permisos, llicències i vacances:
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P02-JORN-12 · ⚫ Molt difícil**
+Mor l'avi d'un funcionari en una localitat diferent de la seva. Quants dies de permís té segons el TREBEP?
+- A) 2 dies.
+- B) 3 dies.
+- C) 4 dies.
+- D) 5 dies.
+
+*Solució:* **C)** — l'avi és familiar de **2n grau**: per defunció, **2 dies** a la mateixa localitat i **4 dies** si és en una localitat diferent. Els 3/5 dies són del cònjuge, parella o 1r grau. *(§3.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P02-JORN-13 · ⚫ Molt difícil**
+Segons el DL 1/1997, quants dies addicionals per antiguitat té un funcionari que compleix el 10è trienni?
+- A) 2 dies.
+- B) 4 dies.
+- C) 5 dies.
+- D) 10 dies.
+
+*Solució:* **C)** — el DL dona **2 dies** en complir el **6è trienni** i **+1 dia per cada trienni a partir del 8è**: 8è → 3, 9è → 4, 10è → **5 dies**. *(§3.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 
 ## 5. Carrera professional *(§3.8)*
 
@@ -544,6 +591,17 @@ Assenyala la resposta **CORRECTA** sobre la carrera professional dels funcionari
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P02-CARR-08 · ⚫ Molt difícil**
+Un bomber passa a una escala d'un subgrup superior. Quina modalitat de carrera és i quin requisit mínim té?
+- A) Carrera vertical; 5 anys de servei actiu.
+- B) Promoció interna vertical; 2 anys al subgrup.
+- C) Carrera horitzontal; avaluació de l'acompliment.
+- D) Promoció interna horitzontal; 2 anys de servei.
+
+*Solució:* **B)** — accedir a un cos o escala d'un **subgrup superior** és **promoció interna vertical**, i exigeix un mínim de **2 anys** de servei actiu al **subgrup** inferior i superar proves selectives. *(§3.8)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 
 ## 6. Estructura retributiva *(§3.9)*
 
@@ -620,6 +678,17 @@ Assenyala la resposta **CORRECTA** sobre l'estructura retributiva:
 - D) El complement de productivitat retribueix els serveis extraordinaris fora de la jornada normal.
 
 *Solució:* **C)** `[art. 103.1.a]` — el **complement de destinació** retribueix el **nivell del lloc de treball**. Les altres tres afirmacions estan desplaçades: els **triennis** són **bàsics** `[art. 102]`, les **pagues extraordinàries** són **dues** (juny i desembre) i els **serveis extraordinaris fora de jornada** els retribueixen les **gratificacions** `[art. 103.1.d]`, no la productivitat (que és l'**especial rendiment i activitat extraordinària**). *(§3.9)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P02-RETR-08 · ⚫ Molt difícil**
+Quina parella de complement i allò que retribueix és correcta?
+- A) Destinació: l'especial rendiment del funcionari.
+- B) Específic: perillositat i penositat.
+- C) Productivitat: el nivell del lloc de treball.
+- D) Variable: la progressió en la carrera horitzontal.
+
+*Solució:* **B)** — el **complement específic** retribueix les condicions particulars del lloc, entre elles la **perillositat i penositat**. El de **destinació** és el nivell del lloc; el de **productivitat**, l'especial rendiment; i la progressió horitzontal és el **complement de carrera**. *(§3.9)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -791,6 +860,28 @@ Segons el DL 1/1997, quina situació administrativa compleix **alhora** aquestes
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P02-SIT-16 · ⚫ Molt difícil**
+Un funcionari en expectativa de destinació no obté cap lloc en tot un any. Què percebia i a quina situació passa?
+- A) Només les bàsiques; passa a excedència voluntària per interès particular.
+- B) Res; passa automàticament a la situació de suspensió d'ocupació.
+- C) Totes les retribucions; torna al servei actiu amb plaça reservada.
+- D) Bàsiques, destinació i 50 % de l'específic; excedència forçosa.
+
+*Solució:* **D)** — en **expectativa de destinació** es perceben les **bàsiques + complement de destinació + 50 % de l'específic**; la durada màxima és **1 any** i després es passa a **excedència forçosa**. *(§4.7)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P02-SIT-17 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre les situacions administratives del DL 1/1997:
+- A) Els serveis especials no computen per a triennis.
+- B) L'excedència per interès particular exigeix 5 anys de serveis previs.
+- C) La comissió de servei dura com a màxim 2 anys.
+- D) En serveis en altres administracions no hi ha reserva de plaça.
+
+*Solució:* **A)** — és falsa perquè en **serveis especials** el temps **sí que computa** a efectes de grau personal, **triennis** i drets passius, amb reserva de plaça. La resta és literal: **5 anys** previs, comissió de **2 anys** i **sense reserva** en altres administracions. *(§4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 8. Provisió de llocs i mobilitat *(§5)*
 
 **P02-PROV-01 · 🔴 Avançat**
@@ -899,6 +990,17 @@ Indica la resposta **INCORRECTA** sobre la provisió de llocs i la mobilitat:
 - D) La lliure designació comporta el nomenament amb informe previ i el cessament només per causes taxades.
 
 *Solució:* **D)** — la lliure designació comporta **LLIURE cessament** `[DL 1/97, art. 63]`: és precisament el que la distingeix del concurs. La **transferència de serveis**, en canvi, sí que integra els funcionaris com a **propis**, conservant **grup i grau** `[art. 72]`. *(§5.1 · §5.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P02-PROV-11 · ⚫ Molt difícil**
+Quina parella de sistema extraordinari de provisió i característica és correcta?
+- A) Comissió de serveis: sense reserva del lloc propi.
+- B) Encàrrec de funcions: comandaments, 6 mesos.
+- C) Permuta: intercanvi forçós decidit per l'Administració.
+- D) Redistribució d'efectius: canvi entre departaments.
+
+*Solució:* **B)** — l'**encàrrec de funcions** cobreix temporalment **llocs de comandament**, màxim **6 mesos** prorrogables. La **comissió de serveis** és **amb reserva**; la **permuta** és **voluntària**; i el canvi entre departaments és el **trasllat interdepartamental**. *(§5.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -1033,6 +1135,17 @@ Un funcionari del **grup C** cobra **30.000 €** per la seva activitat principa
 - D) 42.000 €.
 
 *Solució:* **D)** — la Llei 21/1987 (art. 5) limita la remuneració total a la de l'**activitat principal incrementada** segons el grup, i al **grup C** l'increment màxim és del **40 %**: 30.000 × 1,40 = **42.000 €**. Els paranys: aplicar el **+30 %** del grup A (39.000 €), el **+50 %** del grup E (45.000 €), o donar només l'**increment** (12.000 €) en comptes del total. Per superar el límit cal **acord exprés** per raons d'especial interès, i el segon lloc **no computa** per a triennis ni drets passius. *(§6.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P02-INC-13 · ⚫ Molt difícil**
+Un funcionari amb una jornada ordinària de 37,5 hores setmanals vol una activitat privada autoritzable. Quantes hores setmanals hi pot dedicar com a màxim?
+- A) 18,75 hores.
+- B) 37,5 hores, la mateixa jornada.
+- C) 56,25 hores, la jornada total.
+- D) 12,5 hores, un terç de la jornada.
+
+*Solució:* **A)** — la suma de jornada pública i privada no pot superar la **jornada ordinària incrementada d'un 50 %**: 37,5 × 1,5 = 56,25 h; per a l'activitat privada en queden 56,25 − 37,5 = **18,75 hores**. *(§6.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

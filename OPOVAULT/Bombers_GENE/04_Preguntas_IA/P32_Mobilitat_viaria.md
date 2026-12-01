@@ -3,9 +3,9 @@ tema: 32
 nom: Accidents de mobilitat viària
 temari: "[[T32_Mobilitat_viaria]]"
 estat: esborrany
-voltes: 2
-preguntes: 75
-ultima_volta: "21/11/2026"
+voltes: 3
+preguntes: 85
+ultima_volta: "01/12/2026"
 ---
 
 # P32 · Tests d'Accidents de mobilitat viària
@@ -24,12 +24,15 @@ ultima_volta: "21/11/2026"
 >
 > ⚫ **2a volta — Molt difícil (21/11/2026): +5 preguntes ⚫** (BIO-05 · ABOR-06 · EST-07 · VEH-10 · TREN-08). Nivell per sobre de 🔴, definit a `REGLES.md` §3: creuen apartats, CORRECTA/INCORRECTA amb dues dades per opció, càlculs de més d'un pas o condicions simultànies.
 >
+> 🆕 **3a volta — Ampliació de difícils (01/12/2026): +10 ⚫.** **Propòsit:** endurir els simulacres (nou repartiment de Pau: 0 % 🟢 · 10 % 🟡 · 50 % 🔴 · 40 % ⚫) sense que es repeteixin: les ⚫ passen de 5 a 15 per tema i les 🔴 arriben a un mínim de 30. A les noves, la correcta **no** és l'opció més llarga (la llargada delatava la resposta, Simulacre 3). IDs: BIO-06 · BIO-07 · VAL-10 · VAL-11 · EST-08 · EXC-07 · CAM-08 · TREN-09 · BUS-09 · ABOR-07.
+>
 > ### 🔁 Historial de voltes
 >
 > | Volta | Data | Noves | Acumulat |
 > |---|---|---|---|
 > | **1a** | 01/08/2026 | 70 | 70 |
-> | **2a · ⚫** | 21/11/2026 | +5 | **75** |
+> | **2a · ⚫** | 21/11/2026 | +5 | 75 |
+> | **3a · 🔴⚫** | 01/12/2026 | +10 | **85** |
 >
 > *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
 >
@@ -272,6 +275,17 @@ Quins elements mecànics cal localitzar en un autobús accidentat?
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P32-BUS-09 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre els autobusos i autocars:
+- A) La seva alçada màxima normativa és de 4 metres.
+- B) Els accessos són a la banda del conductor.
+- C) Un autocar de 55 places pot arribar a 18 tones de PMA.
+- D) La normativa ECE R66 és en vigor des de 1994.
+
+*Solució:* **B)** — és falsa perquè els accessos habituals són a la **banda dreta**, oposada al conductor. La resta és literal: alçada màxima de **4 m**, **18 t** de PMA i l'**ECE R66** des de **1994**. *(§2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 4. Camions i vehicles pesants *(§2.3)*
 
 **P32-CAM-01 · 🟡 Mitjà**
@@ -347,6 +361,17 @@ Assenyala la resposta **CORRECTA** sobre els riscos en la intervenció amb camio
 - D) El **pes** fa que l'impacte sigui **molt violent fins i tot a velocitats moderades**.
 
 *Solució:* **D)** — el **pes** fa que l'impacte sigui **molt violent fins i tot a velocitats moderades**: és el primer dels quatre riscos. Els altres tres riscos són la **inestabilitat en bolcades** (sobretot semiremolcs i cisternes, amb **desplaçaments perillosos durant la intervenció**), el **risc químic** (identificar pictogrames o consultar l'**ADR**) i l'**alliberament de càrrega** desplaçada, comprimida o bolcada. *(§2.3.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P32-CAM-08 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre els camions:
+- A) El tràiler té cabina i caixa en una unitat fixa.
+- B) El sistema elèctric sol ser de 24 V amb bateries dobles.
+- C) La cisterna és la més perillosa amb productes inflamables.
+- D) Porten desconnector de bateria exterior i interior.
+
+*Solució:* **A)** — és falsa perquè la **unitat fixa** de cabina i caixa és el **camió rígid**; el **tràiler** és articulat (**cap tractor + semiremolc**). La resta és literal: **24 V**, la **cisterna** amb inflamables i el **desconnector** de bateria. *(§2.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -438,6 +463,17 @@ Indica la resposta **INCORRECTA** sobre els accidents amb camions, autobusos i t
 - D) Els accessos dels autobusos solen ser a la banda dreta, l'oposada al conductor.
 
 *Solució:* **B)** — la falsa és la del tren: el **centre de control ferroviari** és **l'únic que pot garantir** que no hi circulin altres trens, i **encara que el comboi sembli aturat** cal la **confirmació oficial** que la circulació s'ha tallat i que la **tracció elèctrica està desconnectada**. Les altres són certes: l'**ECE R66** garanteix l'**espai de supervivència** en bolcada; els camions van a **24 V** amb **bateries dobles** i **desconnector**; i els accessos dels autobusos són a la **banda dreta**. *(§2.2.5 · §2.2.6 · §2.3.4 · §2.4.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P32-TREN-09 · ⚫ Molt difícil**
+Un tren descarrilat sembla aturat i la catenària sembla sense tensió. Es pot començar el rescat a la via?
+- A) Sí, si el maquinista ho confirma per ràdio.
+- B) No: cal la confirmació del centre de control.
+- C) Sí, perquè un tren descarrilat ja no es pot moure.
+- D) Sí, un cop col·locats cons a 50 m de la via.
+
+*Solució:* **B)** — el **centre de control** ferroviari és **l'únic que pot garantir** que no hi circulin altres trens: cal **confirmació oficial** que s'ha tallat la circulació i desconnectat la tracció elèctrica. *(§2.4.5)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -542,6 +578,28 @@ Quines són les **posicions** possibles d'un vehicle després d'un accident?
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P32-VAL-10 · ⚫ Molt difícil**
+Una víctima conscient i estable té les cames atrapades per la ferralla del davantal. Quin tipus d'atrapament i d'alliberament correspon?
+- A) Mecànic; alliberament immediat.
+- B) Físic 2; alliberament d'emergència.
+- C) Físic 1; alliberament d'emergència.
+- D) Físic 2; alliberament controlat.
+
+*Solució:* **D)** — hi ha atrapament **estructural** (enganxada entre la ferralla): **físic 2**. Sense perill vital imminent, l'alliberament és **controlat**, prioritzant no agreujar les lesions. *(§3.2.4 · §3.2.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P32-VAL-11 · ⚫ Molt difícil**
+Durant una extracció en Pla A, la víctima entra en aturada cardíaca davant dels bombers. Quin alliberament s'aplica?
+- A) D'emergència, amb Rautek si es pot.
+- B) El controlat, mantenint el Pla A previst.
+- C) L'immediat, amb un desmunt total del sostre.
+- D) Cap: s'atura l'extracció fins que arribi el SEM.
+
+*Solució:* **A)** — l'alliberament **d'emergència** només s'aplica en **aturada cardíaca presenciada** o incendi no controlable; si és possible, amb la maniobra de **Rautek**. *(§3.2.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 7. Biomecànica de l'accident *(§3.2.6)*
 
 **P32-BIO-01 · 🟡 Mitjà**
@@ -596,6 +654,28 @@ Dos vehicles idèntics tenen un accident: el **primer** circulava a **40 km/h** 
 - D) El doble; la massa del vehicle.
 
 *Solució:* **A)** — l'energia cinètica és **Ec = ½ · m · V²**. Amb la mateixa massa, duplicar la velocitat multiplica l'energia per 2² = **4**. Per això el factor més determinant és la **velocitat**, que s'eleva **al quadrat**. Els paranys: pensar que l'energia creix igual que la velocitat (el doble); i atribuir el pes principal a la massa, que només hi entra de manera lineal. *(§3.2.6)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P32-BIO-06 · ⚫ Molt difícil**
+Quin d'aquests indicadors, per si sol, assenyala un impacte d'alta energia?
+- A) Un impacte a 35 km/h sense cinturó.
+- B) Un impacte a 40 km/h amb el cinturó cordat.
+- C) Un desplaçament del vehicle de 5 metres.
+- D) Una precipitació de 2 metres d'alçada.
+
+*Solució:* **A)** — són d'alta energia els impactes a **> 30 km/h sense cinturó**/SRI (35 km/h ho és) o > 45 km/h amb cinturó, un desplaçament **> 7 m** i una precipitació **> 3 m**. *(§3.2.6)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P32-BIO-07 · ⚫ Molt difícil**
+Quina parella de mecanisme lesiu i lesió típica és correcta?
+- A) Flexió: fractures espiroides.
+- B) Tracció: fractures comminutes.
+- C) Compressió: fractures comminutes.
+- D) Extensió: estrips cutanis i musculars.
+
+*Solució:* **C)** — la **compressió** (forces que tendeixen a l'escurçament) produeix **fractures comminutes**. La **flexió** dona fractures transversals; la **tracció**, estrips i luxacions; i la **torsió**, les espiroides. *(§3.2.6)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -677,6 +757,17 @@ Indica la resposta **INCORRECTA** sobre l'estabilització de vehicles:
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P32-EST-08 · ⚫ Molt difícil**
+Un vehicle A en ordre de marxa té una víctima que s'extraurà per darrere. Quina estabilització primària correspon?
+- A) La mínima, de 3 punts.
+- B) La intermèdia, de 4 punts, sense cinquena falca.
+- C) Completa, 5 punts, falca als baixos.
+- D) La completa de 5 punts, amb la falca al para-xocs.
+
+*Solució:* **C)** — per a cotxes **A** amb **extracció posterior** es recomana la **completa** (**5 punts**), amb la cinquena falca als **baixos** posteriors, mai recolzada en elements tous com els **para-xocs**. *(§4.1.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 
 ## 9. Maniobres d'abordatge *(§4.2)*
 
@@ -746,6 +837,17 @@ Un turisme en ordre de marxa té una víctima **inconscient** amb **atrapament f
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P32-ABOR-07 · ⚫ Molt difícil**
+Un turisme en bolcada lateral té una víctima a dins i cal crear un gran espai superior. Quin desmunt és l'indicat?
+- A) Un desmunt total del sostre, retirant-lo pel davant.
+- B) Desmunt lateral, sostre abatut al terra.
+- C) La «llauna de sardines» amb serra de sabre.
+- D) Un desmunt lateral de muntants i portes del costat.
+
+*Solució:* **B)** — el **desmunt lateral de sostre** és per a vehicles tombats lateralment: en **bolcada lateral**, s'**abat el sostre cap al terra** amb eines hidràuliques sobre els muntants o serra de sabre sota el travesser. *(§4.2.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 10. Excarceració i maniobres complementàries *(§4.3 · §4.4)*
 
 **P32-EXC-01 · 🟡 Mitjà**
@@ -811,6 +913,17 @@ Quan s'utilitza el **desplaçament o tall del seient**?
 - D) Quan el seient impedeix l'accés del sanitari a l'habitacle.
 
 *Solució:* **B)** — la clau és el **factor temps**: és la versió ràpida de la generació d'espai davanter. *(§4.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P32-EXC-07 · ⚫ Molt difícil**
+Quina parella d'atrapament i maniobra d'excarceració és correcta?
+- A) Cames atrapades als seients davanters: desplaçament de volant.
+- B) Compromís de la zona cranial: desplaçament de muntant B.
+- C) Braços atrapats per impacte lateral: desplaçament de sostre.
+- D) Cames atrapades en un frontal: desplaçament de davantal.
+
+*Solució:* **D)** — el **desplaçament de davantal** amplia l'habitacle quan les **cames** (extremitats inferiors) queden atrapades en **frontals** d'alta energia. El de **volant** no serveix per a les cames; el de **muntant B** és per a les extremitats superiors en impactes laterals; i el de **sostre**, per a la zona cranial. *(§4.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

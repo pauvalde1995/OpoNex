@@ -3,9 +3,9 @@ tema: 23
 nom: Prevenció bàsica d'incendis
 temari: "[[T23_Prevencio_incendis]]"
 estat: esborrany
-voltes: 3
-preguntes: 55
-ultima_volta: "21/11/2026"
+voltes: 4
+preguntes: 76
+ultima_volta: "01/12/2026"
 ---
 
 # P23 · Tests de Prevenció bàsica d'incendis
@@ -26,13 +26,16 @@ ultima_volta: "21/11/2026"
 >
 > ⚫ **3a volta — Molt difícil (21/11/2026): +5 preguntes ⚫** (REAC-06 · SECT-06 · COLS-05 · HIDR-04 · PREV-07). Nivell per sobre de 🔴, definit a `REGLES.md` §3: creuen apartats, CORRECTA/INCORRECTA amb dues dades per opció, càlculs de més d'un pas o condicions simultànies.
 >
+> 🆕 **4a volta — Ampliació de difícils (01/12/2026): +11 🔴 · +10 ⚫.** **Propòsit:** endurir els simulacres (nou repartiment de Pau: 0 % 🟢 · 10 % 🟡 · 50 % 🔴 · 40 % ⚫) sense que es repeteixin: les ⚫ passen de 5 a 15 per tema i les 🔴 arriben a un mínim de 30. A les noves, la correcta **no** és l'opció més llarga (la llargada delatava la resposta, Simulacre 3). IDs: NORM-10 · NORM-11 · ACC-05 · ACC-06 · REAC-07 · SECT-07 · VENT-04 · HIDR-05 · COLS-06 · AUTO-06 · PREV-08 · NORM-12 · ACC-07 · ACC-08 · REAC-08 · SECT-08 · HIDR-06 · COLS-07 · AUTO-07 · PREV-09 · GLOS-07.
+>
 > ### 🔁 Historial de voltes
 >
 > | Volta | Data | Noves | Acumulat |
 > |---|---|---|---|
 > | **1a** | 01/08/2026 | 44 | 44 |
 > | **2a** | 10/10/2026 | +6 | 50 |
-> | **3a · ⚫** | 21/11/2026 | +5 | **55** |
+> | **3a · ⚫** | 21/11/2026 | +5 | 55 |
+> | **4a · 🔴⚫** | 01/12/2026 | +21 | **76** |
 >
 > *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
 >
@@ -139,6 +142,39 @@ Assenyala la resposta **CORRECTA** respecte al marc normatiu de la prevenció:
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P23-NORM-10 · 🔴 Avançat**
+Quin decret assigna la funció de prevenció a l'Àrea de Prevenció de la DGPEIS?
+- A) El Decret 12/2023.
+- B) El RD 314/2006, que aprova el CTE.
+- C) El RD 513/2017, que aprova el RIPCI.
+- D) La Llei 3/2010, de prevenció i seguretat.
+
+*Solució:* **A)** — segons el **Decret 12/2023** (reestructuració del Departament d'Interior), la prevenció s'assigna a l'**Àrea de Prevenció**, dins la Subdirecció General de Suport Tècnic, Avaluació i Prevenció. *(§1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P23-NORM-11 · 🔴 Avançat**
+Quines normes va derogar el Codi Tècnic de l'Edificació en matèria d'incendis?
+- A) El RSCIEI de 2004.
+- B) Les ITC de l'Àrea de Prevenció.
+- C) El RIPCI de 1993 i les seves normes UNE.
+- D) Les NBE-CPI.
+
+*Solució:* **D)** — el **CTE** (RD 314/2006), amb el DB SI, va **derogar les NBE-CPI** (1996, 1991, 1982, 1981). *(§1.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P23-NORM-12 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre la normativa de prevenció d'incendis:
+- A) El RSCIEI vigent és el RD 164/2025.
+- B) El RIPCI és retroactiu.
+- C) La Llei 3/2010 crea un règim sancionador específic.
+- D) El DB SI del CTE fixa les mesures mínimes en edificis.
+
+*Solució:* **B)** — és falsa perquè aquestes normatives **no són retroactives**. La resta és literal: **RSCIEI** pel **RD 164/2025**, la **Llei 3/2010** amb règim sancionador i el **DB SI** del CTE per als edificis. *(§1.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 2. Accessibilitat i aproximació *(§2)*
 
 **P23-ACC-01 · 🟡 Mitjà**
@@ -182,6 +218,50 @@ Assenyala la resposta **CORRECTA** sobre les **vies de penetració protegides**:
 - D) Només donen accés a la planta baixa i a la coberta.
 
 *Solució:* **A)** — són la **via prioritària d'aproximació interior**, i la distància des de l'accés exterior **no supera els 15 m**: les escales protegides i especialment protegides i els passadissos protegits són **prioritaris** pel seu alt grau de seguretat. També **donen sempre accés a zones de circulació general a cada planta** (D és fals) i disposen de **protecció contra el fum**: ventilació natural (finestres practicables a raó d'**1 m² per planta**), ventilació forçada o **pressió diferencial**. *(§2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P23-ACC-05 · 🔴 Avançat**
+Quina part del perímetre ha de ser façana accessible en un estadi?
+- A) Una sola façana, si no supera 1.500 ocupants.
+- B) Dues façanes oposades.
+- C) La totalitat del perímetre.
+- D) Només la façana principal d'accés del públic.
+
+*Solució:* **C)** — el nombre de façanes accessibles depèn de l'**ocupació**: fins a 1.500 ocupants n'hi pot haver **una sola**, però els **estadis** han de tenir la **totalitat del perímetre** com a façana accessible. *(§2.1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P23-ACC-06 · 🔴 Avançat**
+Quina via d'aproximació interior és vàlida però amb menor grau de seguretat que les vies protegides?
+- A) Un ascensor d'emergència dels bombers.
+- B) Un patinet d'instal·lacions.
+- C) La columna seca de l'escala.
+- D) Un sector diferenciat.
+
+*Solució:* **D)** — les **vies de penetració protegides** són prioritàries; una altra via vàlida, **amb menor grau de seguretat**, és l'accés per un **sector d'incendi diferenciat** del de l'origen del foc. *(§2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P23-ACC-07 · ⚫ Molt difícil**
+Assenyala la resposta CORRECTA sobre els espais de maniobra dels vehicles de bombers:
+- A) Es regulen per a edificis de més de 15 m d'alçada d'evacuació.
+- B) Es regulen per a industrials de més de 1.000 m² en planta.
+- C) Estan pensats sobretot per a les autobombes urbanes.
+- D) No en regulen la resistència del paviment.
+
+*Solució:* **B)** — es regulen per a edificis de **més de 9 m** d'alçada d'evacuació o **establiments industrials de més de 1.000 m²** en planta; estan pensats per a les **autoescales** i en regulen la resistència al **punxonament**. *(§2.1.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P23-ACC-08 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre les vies de penetració protegides:
+- A) La distància des de l'accés exterior no supera els 15 m.
+- B) Estan compartimentades amb elements EI-120.
+- C) Tenen una càrrega de foc mitjana per l'ús compartit.
+- D) Poden protegir-se del fum per pressió diferencial.
+
+*Solució:* **C)** — és falsa perquè el recinte **només s'usa per a la circulació de persones**, amb **càrrega de foc molt baixa**. La resta és literal: **15 m** com a màxim, **EI-120** i protecció del fum per **pressió diferencial**. *(§2.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -253,6 +333,28 @@ Un revestiment està classificat com a **B-s3,d1** de reacció al foc. Què indi
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P23-REAC-07 · 🔴 Avançat**
+Quina classificació de resistència al foc correspon a les portes d'ascensor entre sectors?
+- A) REI-t.
+- B) EI2-t-C5.
+- C) EI-t.
+- D) E-t.
+
+*Solució:* **D)** — les **portes d'ascensors i muntacàrregues** entre sectors només exigeixen **integritat (E-t)**. Les portes de pas són **EI2-t-C5**, les parets no portants **EI-t** i els forjats i parets portants **REI-t**. *(§3.1.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P23-REAC-08 · ⚫ Molt difícil**
+Un material classificat A2-s1,d0 es compara amb un altre de B-s1,d0. Quina afirmació és correcta?
+- A) Tots dos són no combustibles, perquè tenen s1,d0.
+- B) L'A2 és no combustible; el B, combustible.
+- C) El B no fa fum; l'A2 sí.
+- D) L'A2 deixa caure gotes inflamades durant més de 10 s.
+
+*Solució:* **B)** — **A2** és **no combustible** sense contribució (grau menor que A1); **B** és **combustible amb contribució molt limitada**. Tots dos tenen **s1** (opacitat de fum baixa) i **d0** (cap gota inflamada en 600 s). *(§3.1.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 4. Sectorització i propagació *(§3.2 · §3.3)*
 
 **P23-SECT-01 · 🟢 Bàsic**
@@ -321,6 +423,28 @@ Quina classificació de resistència al foc correspon a **(1)** un forjat que se
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P23-SECT-07 · 🔴 Avançat**
+Quina distància entre obertures de façana fixa el RSCIEI per a la propagació exterior?
+- A) 1 m EIt/2.
+- B) 3 m d'EI-120 a tota la façana.
+- C) 15 m entre establiments.
+- D) 5 m de franja de coberta.
+
+*Solució:* **A)** — en façana cal respectar distàncies mínimes entre obertures no resistents al foc; al **RSCIEI**, **1 m EIt/2** (EIt = grau requerit a l'element de sectorització). *(§3.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P23-SECT-08 · ⚫ Molt difícil**
+Un establiment industrial de risc intrínsec alt confronta amb un altre. Quina resistència ha de tenir la paret mitgera i quina solució evita la propagació per coberta?
+- A) EI-120; franja de 3 m sobre la coberta.
+- B) EI-180; cap, perquè la mitgera ja basta.
+- C) EI-240; mur tallafocs d'1 m.
+- D) REI-60; franja longitudinal de 5 m a la façana.
+
+*Solució:* **C)** — en ús industrial la mitgera és **EI-120, EI-180 o EI-240** segons el risc (**baix, mig, alt**): el risc alt exigeix **EI-240**. A coberta, el **mur tallafocs** prolonga la mitgera **1 m per sobre** (o una franja sota coberta resistent al foc). *(§3.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 5. Ventilació de fums *(§4.1)*
 
 **P23-VENT-01 · 🟡 Mitjà**
@@ -353,6 +477,17 @@ En què es basa el sistema de **ventilació natural** de fums?
 - D) En la depressió creada per l'obertura de portes.
 
 *Solució:* **A)** — la **ventilació natural** es basa en les **forces de flotació**, per **diferències de densitat** degudes a la temperatura. Es compon de **barreres de fums** (que formen dipòsits de fums en alçada), obertures a la coberta per evacuar-los, obertures d'aportació a la part baixa i un sistema de control lligat a la **detecció automàtica**. La **forçada**, en canvi, desplaça els gasos a **pressió positiva** amb conductes i ventiladors. *(§4.1.2 · §4.1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P23-VENT-04 · 🔴 Avançat**
+Quina norma regula el disseny dels sistemes de control de temperatura i evacuació de fums?
+- A) La UNE 23.585.
+- B) La UNE 23.500.
+- C) La UNE-EN 12.845.
+- D) La ITC SP-120.
+
+*Solució:* **A)** — el disseny dels SCTiEF segueix la **UNE 23.585**. La **UNE 23.500** és per a l'abastament d'aigua, la **UNE-EN 12.845** per als ruixadors i la **SP-120** per als hidrants de camions. *(§4.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -399,6 +534,28 @@ Indica la resposta **INCORRECTA** sobre els hidrants:
 - D) Els hidrants propis d'un establiment industrial han de donar un cabal mínim d'entre 1.500 i 3.000 l/min amb una autonomia de 2 hores.
 
 *Solució:* **D)** — la falsa és la de l'autonomia: el cabal sí que és d'entre **1.500 i 3.000 l/min**, però l'autonomia dels hidrants industrials és d'entre **60 i 90 minuts**, segons el risc. Les **2 hores** són les dels hidrants per a l'**omplerta de camions**. Les altres són certes: l'hidrant d'omplerta a **menys de 100 m** i **1.000 l/min a dos hidrants durant 2 h**; de **100 mm** amb **dues boques de 70 i una de 100** i **més d'1 bar**; i els industrials entre **5 i 15 m** de façana i **5 bar** mínims. *(§4.2.2 · §4.2.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P23-HIDR-05 · 🔴 Avançat**
+Quin tipus d'hidrant és adequat en llocs amb possibilitat de gelades?
+- A) El de columna humida.
+- B) El d'impulsió directa.
+- C) El de columna seca.
+- D) El d'arqueta.
+
+*Solució:* **C)** — els hidrants poden ser de **columna humida**, de **columna seca** (per a llocs amb **possibilitat de gelades**) i d'**arqueta**. *(§4.2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P23-HIDR-06 · ⚫ Molt difícil**
+Un bomber connecta un hidrant d'impulsió directa d'un polígon a l'entrada de la bomba. Quin risc hi ha?
+- A) Que no tingui prou cabal, perquè només dona 1.000 l/min.
+- B) Que la pressió de 8-12 bar malmeti la bomba.
+- C) Que l'aigua estigui gelada per la columna seca.
+- D) Cap: és la connexió prevista per a l'omplerta.
+
+*Solució:* **B)** — si es fa entrar l'aigua d'un hidrant d'**impulsió directa** al cos de la bomba, a **pressions elevades (8-12 bar) es podria malmetre la bomba**. Aquests hidrants tenen pressió mínima de **5 bars** i cabals de **1.500 a 3.000 l/min**. *(§4.2.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -459,6 +616,28 @@ Assenyala la resposta **CORRECTA** sobre la columna seca d'un edifici de **40 m 
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P23-COLS-06 · 🔴 Avançat**
+A quina pressió mínima es prova una columna seca de més de 30 m abans de posar-la en servei?
+- A) 1.470 kPa (15 kg/cm²).
+- B) 500 kPa (5 bar).
+- C) 100 kPa (1 bar).
+- D) 2.450 kPa (25 kg/cm²).
+
+*Solució:* **D)** — la prova d'estanquitat i resistència mecànica dura **2 hores** a una pressió mínima de **1.470 kPa** fins a 30 m i **2.450 kPa (25 kg/cm²)** per sobre de 30 m. *(§4.2.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P23-COLS-07 · ⚫ Molt difícil**
+Un edifici de 14 plantes té columna seca. Quina combinació de sortides és correcta?
+- A) Sortides a totes les plantes, de la 1a a la 14a.
+- B) A les parells fins a la 8a i a totes després.
+- C) Sortides només a les plantes parells, fins a la 14a.
+- D) Sortides cada 4 plantes, on hi ha les vàlvules.
+
+*Solució:* **B)** — la columna seca té **sortides a les plantes parells fins a la 8a, i en totes a partir d'aquesta**; la **vàlvula de seccionament** va **cada 4 plantes**, que no és el mateix que les sortides. *(§4.2.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 8. Abastament d'aigua i extinció automàtica *(§4.2.5 · §4.2.6)*
 
 **P23-AUTO-01 · 🟡 Mitjà**
@@ -513,6 +692,28 @@ Quin agent utilitzen les **campanes de cuina** i com actua?
 - D) Una solució aquosa d'**acetat potàssic**, que produeix una escuma que ofega el foc **saponificant els greixos**.
 
 *Solució:* **D)** — la **saponificació** és el mecanisme específic dels focs de **classe F** (olis i greixos de cuina): l'agent reacciona químicament amb el greix i forma una capa de sabó que aïlla la superfície. *(§4.2.6 · §7)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P23-AUTO-06 · 🔴 Avançat**
+Com s'atura la bomba principal d'un sistema d'abastament d'aigua contra incendis?
+- A) Manualment.
+- B) Sola, quan es recupera la pressió.
+- C) La bomba jockey l'atura.
+- D) Per temporitzador, als 60 minuts.
+
+*Solució:* **A)** — la seqüència: demanda superior a la jockey → baixa la pressió → arrenca la principal → si cal, la segona; **l'aturada sempre és manual**: s'atura **manualment**. *(§4.2.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P23-AUTO-07 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre els sistemes d'extinció automàtica:
+- A) La canonada mullada no té risc de glaçada perquè és d'interior.
+- B) L'acció prèvia omple la canonada seca abans que es disparin els ruixadors.
+- C) Els agents gasosos necessiten el senyal de dues zones de detecció.
+- D) Les campanes de cuina saponifiquen els greixos amb acetat potàssic.
+
+*Solució:* **A)** — és falsa perquè la canonada mullada no té risc de glaçada pel fet d'estar **sempre plena d'aigua**, no **perquè sigui d'interior**: la canonada **mullada** està **sempre plena d'aigua** i s'usa **sense risc de glaçada**; on hi ha risc de gel es fa servir la **canonada seca**. La resta és literal: l'**acció prèvia** omple abans, els **gasos** demanen **dues zones** i l'**acetat potàssic** saponifica. *(§4.2.6)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -595,6 +796,28 @@ Assenyala la resposta **CORRECTA** sobre el Catàleg d'elements de risc (CER) i 
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P23-PREV-08 · 🔴 Avançat**
+Qui valida una FOER abans de distribuir-la?
+- A) El cap del parc que ha fet la visita.
+- B) Un responsable de la Regió.
+- C) El titular de l'establiment visitat.
+- D) L'Àrea de Prevenció central.
+
+*Solució:* **B)** — el cicle té sis fases; la quarta és la **validació**, a càrrec d'**un responsable de la Regió d'Emergències**, abans de la distribució. *(§5.2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P23-PREV-09 · ⚫ Molt difícil**
+Quin d'aquests elements NO entra al Catàleg d'elements de risc (CER)?
+- A) Un túnel ferroviari de 450 m.
+- B) Un hotel amb 30 places d'allotjament.
+- C) Unes oficines de 35 m d'alçada.
+- D) Un establiment Seveso.
+
+*Solució:* **C)** — al **CER** entren els edificis d'alçada d'evacuació **≥ 50 m (EGA 50)**: un de **35 m** no hi entra per alçada. Sí que hi entren els **túnels de més de 400 m**, el residencial públic de **més de 20 places** i els establiments **Seveso**. *(§5.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 10. Glossari de conceptes bàsics *(§7)*
 
 **P23-GLOS-01 · 🟢 Bàsic**
@@ -660,5 +883,16 @@ Què distingeix una **escala especialment protegida** d'una **escala protegida**
 - D) Que no requereix sectorització.
 
 *Solució:* **C)** — totes dues són elements d'evacuació vertical continus i recintes prou segurs (sectorització, absència de càrrega de foc, ventilació); el que afegeix l'**especialment protegida** és el **vestíbul d'independència**. Els **locals i zones de risc especial** (cuines, magatzems, locals d'instal·lacions) es classifiquen, per la seva banda, en risc **alt, mitjà o baix**. *(§7)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P23-GLOS-07 · ⚫ Molt difícil**
+Quina parella de mecanisme d'extinció i acció és correcta?
+- A) Sufocació: reduir la temperatura.
+- B) Refredament: eliminar el comburent.
+- C) Dispersió: treure combustible.
+- D) Inhibició: eliminar l'energia d'activació.
+
+*Solució:* **C)** — la **dilució i dispersió** elimina el **combustible**. El **refredament** redueix la temperatura, la **sufocació** elimina el comburent i la **inhibició** trenca la reacció en cadena. *(§7)*
 
 > **PAU** — ⬜ pendent · Feedback:

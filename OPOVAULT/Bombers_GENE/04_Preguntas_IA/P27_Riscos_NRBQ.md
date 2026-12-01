@@ -3,9 +3,9 @@ tema: 27
 nom: Riscos NRBQ
 temari: "[[T27_Riscos_NRBQ]]"
 estat: esborrany
-voltes: 3
-preguntes: 55
-ultima_volta: "21/11/2026"
+voltes: 4
+preguntes: 76
+ultima_volta: "01/12/2026"
 ---
 
 # P27 · Tests de Riscos NRBQ
@@ -26,13 +26,16 @@ ultima_volta: "21/11/2026"
 >
 > ⚫ **3a volta — Molt difícil (21/11/2026): +5 preguntes ⚫** (IDEN-15 · MAN-11 · VAL-05 · DESC-07 · EPI-05). Nivell per sobre de 🔴, definit a `REGLES.md` §3: creuen apartats, CORRECTA/INCORRECTA amb dues dades per opció, càlculs de més d'un pas o condicions simultànies.
 >
+> 🆕 **4a volta — Ampliació de difícils (01/12/2026): +11 🔴 · +10 ⚫.** **Propòsit:** endurir els simulacres (nou repartiment de Pau: 0 % 🟢 · 10 % 🟡 · 50 % 🔴 · 40 % ⚫) sense que es repeteixin: les ⚫ passen de 5 a 15 per tema i les 🔴 arriben a un mínim de 30. A les noves, la correcta **no** és l'opció més llarga (la llargada delatava la resposta, Simulacre 3). IDs: INTR-08 · INTR-09 · INTR-10 · IDEN-16 · IDEN-17 · IDEN-18 · VAL-06 · MAN-12 · MAN-13 · DESC-08 · EPI-06 · INTR-11 · IDEN-19 · IDEN-20 · VAL-07 · MAN-14 · MAN-15 · MAN-16 · ZON-06 · DESC-09 · EPI-07.
+>
 > ### 🔁 Historial de voltes
 >
 > | Volta | Data | Noves | Acumulat |
 > |---|---|---|---|
 > | **1a** | 01/08/2026 | 40 | 40 |
 > | **2a** | 10/10/2026 | +10 | 50 |
-> | **3a · ⚫** | 21/11/2026 | +5 | **55** |
+> | **3a · ⚫** | 21/11/2026 | +5 | 55 |
+> | **4a · 🔴⚫** | 01/12/2026 | +21 | **76** |
 >
 > *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
 >
@@ -114,6 +117,50 @@ Quantes indústries **Seveso** hi ha a Catalunya i quin volum de mercaderia peri
 - D) **164** indústries i uns **9 milions de tones l'any**.
 
 *Solució:* **D)** — Catalunya té **164 indústries Seveso** i hi circulen unes **9 milions de tones** de mercaderia perillosa l'any, dades que expliquen que el **risc químic** sigui el **més freqüent i perillós** del territori. Les **234** són una xifra diferent: les **instal·lacions radioactives**, en què Catalunya és la comunitat amb més de tot l'Estat. *(§1.4.2 · §1.4.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P27-INTR-08 · 🔴 Avançat**
+Quin pla específic de Catalunya s'aplica al risc radiològic?
+- A) El PLASEQCAT, per a les instal·lacions químiques.
+- B) El PENTA, per a les centrals d'Ascó i Vandellós.
+- C) El TRANSCAT, pel transport de la classe 7.
+- D) El RADCAT.
+
+*Solució:* **D)** — Catalunya és la comunitat amb **més instal·lacions radioactives (234)** i el pla específic és el **RADCAT**. El **PENTA** és el nuclear, el **PLASEQCAT** el químic d'instal·lacions i el **TRANSCAT**, el de transport. *(§1.4.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P27-INTR-09 · 🔴 Avançat**
+Quin incident radiològic es va produir per una font de cesi-137?
+- A) Goiânia (1987).
+- B) Txernòbil, l'any 1986.
+- C) Tokaimura, l'any 1999.
+- D) IQOXE, a Tarragona el 2020.
+
+*Solució:* **A)** — l'exemple de risc radiològic és **Goiânia (Brasil, 1987)**, amb una font de **cesi-137**. **Txernòbil** i **Tokaimura** són accidents nuclears i **IQOXE**, químic. *(§1.4.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P27-INTR-10 · 🔴 Avançat**
+Per quins mecanismes es pot produir l'efecte dòmino?
+- A) Només per contaminació de les aigües subterrànies.
+- B) Únicament per la propagació del fum de l'incendi.
+- C) Per contacte directe entre les persones afectades.
+- D) Radiació tèrmica, sobrepressió i fragments.
+
+*Solució:* **D)** — l'**efecte dòmino** pot ser per **radiació tèrmica**, **ones de sobrepressió**, **projecció de fragments** o **fuites secundàries**. *(§1.8)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P27-INTR-11 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre els riscos NRBQ a Catalunya:
+- A) Hi ha tres reactors nuclears, tots a Tarragona.
+- B) Hi ha 164 indústries Seveso.
+- C) El GRIT es va crear el 2022, després de la COVID-19.
+- D) Es mouen uns 9 milions de tones l'any de mercaderia perillosa.
+
+*Solució:* **C)** — és falsa perquè el **GRIT es va crear el 2020**: previst per a l'1 de gener de 2021, la **COVID-19 en va avançar** el desplegament. La resta és literal: **tres reactors** (Vandellós II, Ascó I i II), **164 Seveso** i **9 milions de tones/any**. *(§1.3 · §1.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -284,6 +331,61 @@ Assenyala la resposta **CORRECTA** sobre la placa taronja ADR:
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P27-IDEN-16 · 🔴 Avançat**
+Què indica el codi de perill 22 a la placa taronja?
+- A) Gas refrigerat.
+- B) Gas inflamable a alta pressió.
+- C) Gas tòxic que reacciona amb l'aigua.
+- D) Matèria pirofòrica.
+
+*Solució:* **A)** — el **22** és **gas refrigerat** (la repetició del 2 n'incrementa el perill). El **333** és matèria líquida pirofòrica. *(§2.2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P27-IDEN-17 · 🔴 Avançat**
+Quin inconvenient té el rombe NFPA 704 respecte del panell taronja ADR?
+- A) Que no identifica l'estat d'agregació.
+- B) Que és poc intuïtiu i costa de llegir.
+- C) Que no indica si el producte és incompatible amb l'aigua.
+- D) Que no es pot fer servir en instal·lacions fixes.
+
+*Solució:* **A)** — el **rombe NFPA 704** és molt intuïtiu i indica si és **incompatible amb l'aigua**, però **no identifica l'estat d'agregació**, que sí que dona el panell taronja ADR. *(§2.2.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P27-IDEN-18 · 🔴 Avançat**
+Quin tipus de cisterna fa pensar en gasos liquats com el nitrogen o l'oxigen?
+- A) L'elíptica.
+- B) La circular sense aïllament.
+- C) La cuba petita d'acer inoxidable.
+- D) La criogènica.
+
+*Solució:* **D)** — la **cisterna criogènica**, amb **aïllament tèrmic**, porta **gasos liquats** (nitrogen, oxigen). L'**elíptica** porta líquids sense pressió i la **circular**, productes a pressió (GLP, amoníac, clor). *(§2.2.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P27-IDEN-19 · ⚫ Molt difícil**
+Un camió porta la placa X423. Quina actuació és coherent amb aquest codi?
+- A) Refredar-lo amb molta aigua per evitar la reacció.
+- B) Evitar l'aigua: hi reacciona violentament.
+- C) Tractar-lo com un gas refrigerat.
+- D) Tractar-lo com una matèria infecciosa.
+
+*Solució:* **B)** — la **X** indica **reacció violenta amb l'aigua**; el **423** és **sòlid inflamable que reacciona amb l'aigua desprenent gasos inflamables**. Per això **no s'hi pot aplicar aigua**. *(§2.2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P27-IDEN-20 · ⚫ Molt difícil**
+Quina parella d'aparell i finalitat és correcta?
+- A) Radiòmetre: dosi acumulada de cada bomber.
+- B) Dosímetre individual: radiació ambiental de la zona.
+- C) Detector d'isòtops: distingir cobalt-60 de cesi-137.
+- D) Tub colorimètric: detectar agents biològics.
+
+*Solució:* **C)** — el **detector d'isòtops** **discrimina el material** (cobalt-60, cesi-137). El **dosímetre** mesura l'exposició acumulada del personal; el **radiòmetre**, la radiació ambiental; i els **tubs colorimètrics** són detectors químics. *(§2.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 3. Valoració: Font – Flux – Diana *(§3)*
 
 **P27-VAL-01 · 🟢 Bàsic**
@@ -338,6 +440,28 @@ Un dipòsit té una fuita de **clor** i el núvol es desplaça cap a una **escol
 - D) Confinar l'escola; tancar la vàlvula o embridar la fuita; i abatre el núvol.
 
 *Solució:* **B)** — la intervenció segueix la **metodologia inversa**: primer es protegeixen les **dianes** (confinar l'escola), després es **conté o altera el flux** (abatre el núvol) i, finalment, s'actua sobre la **font** (tancar la vàlvula, embridar), que és la part **més tècnica i arriscada** i es fa quan la situació està controlada. Els paranys: seguir l'ordre de propagació (font → flux → diana); i barrejar els passos, actuant sobre la font abans de controlar el flux. *(§3.2 · §3.2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P27-VAL-06 · 🔴 Avançat**
+En la metodologia Font–Flux–Diana, quina acció correspon a actuar sobre la font?
+- A) L'embridament de la canonada.
+- B) L'abatiment del núvol amb cortina d'aigua.
+- C) El confinament de la població.
+- D) La col·locació de barreres al vessament.
+
+*Solució:* **A)** — actuar sobre la **FONT** és la part més tècnica: **embridament**, taponament, tancament de vàlvules, transvasament, encapsulament. El **confinament** protegeix les **dianes**; l'**abatiment** i les **barreres** actuen sobre el **flux**. *(§3.2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P27-VAL-07 · ⚫ Molt difícil**
+Assenyala la resposta CORRECTA sobre la valoració en un incident NRBQ:
+- A) La primera prioritat és actuar sobre la font.
+- B) El flux defineix a qui afecta el risc.
+- C) La valoració es fa una vegada en arribar i no es revisa.
+- D) La primera prioritat és protegir les dianes.
+
+*Solució:* **D)** — amb la **metodologia inversa**, la **primera prioritat és protegir les DIANES**; després es controla el flux i al final la font. El **flux** és com es propaga (les dianes són a qui afecta), i cal **revaluar constantment**. *(§3.2 · §3.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -464,6 +588,61 @@ Un camió cisterna de **secció circular** té una fuita d'**amoníac** gasós. 
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P27-MAN-12 · 🔴 Avançat**
+Per què la supressió de vapors d'un gas liquat pot reduir el cabal de la fuita?
+- A) Perquè les lones fan pressió sobre el recipient.
+- B) Perquè el canvi líquid→gas refreda i baixa la pressió.
+- C) Perquè l'escuma reacciona amb el gas i el neutralitza.
+- D) Perquè l'aigua dissol el gas liquat dins del recipient.
+
+*Solució:* **B)** — en els gasos liquats, el **canvi d'estat líquid→gas provoca un refredament natural** que pot **reduir la pressió interna i el cabal**. *(§4.2.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P27-MAN-13 · 🔴 Avançat**
+Quin inconvenient té absorbir un vessament amb sepiolita?
+- A) Que el material absorbent esdevé residu contaminat.
+- B) Que reacciona amb la majoria d'àcids i genera calor.
+- C) Que només funciona amb productes solubles en aigua.
+- D) Que s'ha d'aplicar sempre sense supervisió d'un expert.
+
+*Solució:* **A)** — **absorbir** amb terres o **sepiolita** facilita la recollida, però **el material absorbent és un residu contaminat**. Tota mitigació es fa **sota supervisió d'un expert**. *(§4.2.8)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P27-MAN-14 · ⚫ Molt difícil**
+Una cisterna amb un líquid a pressió atmosfèrica perd producte per una esquerda. Quina maniobra és la indicada i amb quina precaució?
+- A) Embridament amb mordasses, sense netejar la zona.
+- B) Taponament amb falques, sense engrandir l'esquerda.
+- C) Despressuritzar obrint la vàlvula de fase líquida.
+- D) Transvasament immediat, que és la maniobra de menys risc.
+
+*Solució:* **B)** — el **taponament** talla la fuita d'un líquid a **pressió atmosfèrica** que s'escapa per una esquerda, amb **falques i coixins** (per sota d'1,5 bar); la falca ha de fer la pressió justa **sense engrandir l'esquerda**. L'**embridament** és per a canonades. *(§4.2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P27-MAN-15 · ⚫ Molt difícil**
+En un soterrani amb vapors inflamables, quina ventilació és la indicada?
+- A) Forçada amb qualsevol ventilador, per treure els vapors ràpid.
+- B) Cap: la ventilació sempre agreuja una atmosfera inflamable.
+- C) Natural, obrint punts alts i baixos; o ventiladors ATEX.
+- D) Forçada per pressió positiva amb el motor de l'autobomba.
+
+*Solució:* **C)** — en **ambients potencialment explosius**, els ventiladors **no certificats ATEX** poden generar ignició: es prioritza la **ventilació natural**, obrint **punts alts i baixos**. *(§4.2.9)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P27-MAN-16 · ⚫ Molt difícil**
+Quina parella de maniobra i objectiu és correcta?
+- A) Confinament: treure la població cap a una zona segura.
+- B) Despressuritzar: obrir la fase gas.
+- C) Diluir: la maniobra més recomanable per a qualsevol producte.
+- D) Recipient de fortuna: tapar un embornal amb lona i sorra.
+
+*Solució:* **B)** — **despressuritzar** és reduir la pressió d'un dipòsit de gas liquat escalfat **obrint controladament una vàlvula de fase gas**. El **confinament** manté la població a l'interior; **diluir** és **poc recomanable**; i tapar amb lona i sorra és el **tap**, no el recipient de fortuna. *(§4.1 · §4.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 5. Zonificació *(§5.1)*
 
 **P27-ZON-01 · 🟢 Bàsic**
@@ -518,6 +697,17 @@ Assenyala la resposta **CORRECTA** respecte a les bones pràctiques del zonatge:
 - D) L'**ABD ha d'estar dins de la zona calenta**, com a **pas de sortida cap a la tèbia**.
 
 *Solució:* **D)** — l'**ABD** és la **porta de sortida de la zona calenta cap a la tèbia** i, per tant, va **dins de la calenta**; just al davant s'hi fa el **control d'accessos i ERA (CACE)**. Les altres tres contradiuen regles explícites: **no es pot passar de calenta a freda sense passar per l'ABD**, **mai es surt de la calenta sense descontaminació**, i el **zonatge s'ha de revisar** si canvien les condicions (vent, pendents, drenatge, morfologia del focus). *(§5.1.4 · §5.2.1 · §5.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P27-ZON-06 · ⚫ Molt difícil**
+Un bomber surt de la zona calenta i vol anar al CCA. Quin recorregut és correcte?
+- A) Calenta → freda directament, si no té contaminació visible.
+- B) Calenta → ABD → tèbia → freda.
+- C) Calenta → tèbia → ABD a la zona freda.
+- D) Calenta → CACE → freda, sense passar per la tèbia.
+
+*Solució:* **B)** — l'**ABD** és dins la **zona calenta**, com a **porta de sortida cap a la tèbia**; **no es pot passar de calenta a freda sense passar per l'ABD**, i el **CCA** és a la **zona freda**. *(§5.1 · §5.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -600,6 +790,28 @@ Indica la resposta **INCORRECTA** sobre la zonificació i la descontaminació en
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P27-DESC-08 · 🔴 Avançat**
+Quin tipus de descontaminació és passiu i serveix per a gasos lleugers?
+- A) L'encapsulament.
+- B) L'aigua d'alt cabal.
+- C) L'aire (venteig).
+- D) La química amb amfòters.
+
+*Solució:* **C)** — la descontaminació **a l'aire (venteig)** és **passiva** i serveix per a substàncies **molt volàtils o gasos lleugers** (airejament, ventilació). *(§5.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P27-DESC-09 · ⚫ Molt difícil**
+Assenyala la resposta CORRECTA sobre la descontaminació:
+- A) Per a agents biològics s'usa hipoclorit sòdic al 5 %.
+- B) L'encapsulament elimina el contaminant.
+- C) Els amfòters neutralitzen àcids i bases.
+- D) Les aigües van al clavegueram sense control.
+
+*Solució:* **C)** — els **agents amfòters** **neutralitzen àcids i bases**. Per a biològics s'usa **hipoclorit sòdic diluït al 0,5 %**; l'**encapsulament no elimina** el contaminant; i les aigües van a les **EDAR** sota l'Agència Catalana de Residus. *(§5.2.2 · §5.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 7. Equips de protecció específics *(§5.5)*
 
 **P27-EPI-01 · 🟡 Mitjà**
@@ -654,5 +866,27 @@ Assenyala la resposta **CORRECTA** sobre els vestits de protecció NRBQ:
 - D) El Tipus 1c és encapsulat, sense subministrament d'aire extern, i és el més limitat d'autonomia.
 
 *Solució:* **B)** — els equips d'emergència fan servir els vestits **Tipus 1 ET (EN 943-2)**, estancs a gasos i amb **pressió positiva**; en el **Tipus 1b** (no encapsulat) l'**ERA va a fora**, cosa que permet canviar-lo sense treure's el vestit. Els paranys: els **antiesquitxos** (tipus 3 o 4, EN 465) **no són estancs al gas** ni tenen **protecció tèrmica**; en el **Tipus 1a** l'ERA va **dins** (totalment encapsulat, autonomia limitada); i el **Tipus 1c** té precisament **subministrament d'aire extern**, que dona més confort per a jornades llargues. *(§5.5.1 · §5.5.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P27-EPI-06 · 🔴 Avançat**
+Quin tipus de vestit encapsulat incorpora subministrament d'aire extern?
+- A) El tipus 1a.
+- B) El tipus 1b.
+- C) El tipus 1c.
+- D) El tipus 3.
+
+*Solució:* **C)** — el **tipus 1c** és encapsulat amb **subministrament d'aire extern** i ventilació interior, amb vàlvula que passa a l'ERA si cau la pressió. El **1a** porta l'ERA dins, el **1b** a fora, i el **tipus 3** és antiesquitxos. *(§5.5.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P27-EPI-07 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre els EPI per a riscos NRBQ:
+- A) Els antiesquitxos són de tipus 3 o 4 i es posen sobre l'EPI habitual.
+- B) Els antiesquitxos són estancs al gas tòxic.
+- C) El vestit dels equips d'emergència és el Tipus 1 ET, EN 943-2.
+- D) El Tipus 1 ET treballa amb pressió positiva.
+
+*Solució:* **B)** — és falsa perquè els **antiesquitxos no són estancs al gas ni pressuritzats** i **no s'usen en atmosferes amb gasos tòxics concentrats**. La resta és literal: **tipus 3 o 4** sobre l'EPI, **Tipus 1 ET (EN 943-2)** amb **pressió positiva**. *(§5.5)*
 
 > **PAU** — ⬜ pendent · Feedback:

@@ -3,9 +3,9 @@ tema: 3
 nom: PRL i EPI
 temari: "[[T03_PRL_i_EPI]]"
 estat: esborrany
-voltes: 2
-preguntes: 106
-ultima_volta: "21/11/2026"
+voltes: 3
+preguntes: 116
+ultima_volta: "01/12/2026"
 ---
 
 # P03 · Tests de PRL i EPI
@@ -28,12 +28,15 @@ ultima_volta: "21/11/2026"
 >
 > ⚫ **2a volta — Molt difícil (21/11/2026): +5 preguntes ⚫** (DELEG-08 · RGI-06 · MARC-05 · CAT-08 · EPI-12). Nivell per sobre de 🔴, definit a `REGLES.md` §3: creuen apartats, CORRECTA/INCORRECTA amb dues dades per opció, càlculs de més d'un pas o condicions simultànies.
 >
+> 🆕 **3a volta — Ampliació de difícils (01/12/2026): +10 ⚫.** **Propòsit:** endurir els simulacres (nou repartiment de Pau: 0 % 🟢 · 10 % 🟡 · 50 % 🔴 · 40 % ⚫) sense que es repeteixin: les ⚫ passen de 5 a 15 per tema i les 🔴 arriben a un mínim de 30. A les noves, la correcta **no** és l'opció més llarga (la llargada delatava la resposta, Simulacre 3). IDs: DELEG-09 · PRIN-08 · RGI-07 · SALUT-05 · COL-08 · SERV-05 · EPI-13 · EPI-14 · CAT-09 · INFO-06.
+>
 > ### 🔁 Historial de voltes
 >
 > | Volta | Data | Noves | Acumulat |
 > |---|---|---|---|
 > | **1a** | 02/08/2026 | 101 | 101 |
-> | **2a · ⚫** | 21/11/2026 | +5 | **106** |
+> | **2a · ⚫** | 21/11/2026 | +5 | 106 |
+> | **3a · 🔴⚫** | 01/12/2026 | +10 | **116** |
 >
 > *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
 >
@@ -275,6 +278,17 @@ Assenyala la resposta **CORRECTA** sobre els principis de l'acció preventiva:
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P03-PRIN-08 · ⚫ Molt difícil**
+Quin és l'ordre correcte d'aquests principis de l'acció preventiva (art. 15.1)?
+- A) Avaluar → evitar → combatre en l'origen.
+- B) Combatre en l'origen → evitar → avaluar.
+- C) Evitar → avaluar → combatre en l'origen.
+- D) Evitar → combatre en l'origen → avaluar.
+
+*Solució:* **C)** — l'art. 15.1 comença per **a) evitar** els riscos, **b) avaluar** els que no es poden evitar i **c) combatre en l'origen**. *(§1.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 
 ## 4. Drets, pla de prevenció i documentació *(§1.4.1 · §1.4.2 · §1.4.6)*
 
@@ -480,6 +494,17 @@ Indica la resposta **INCORRECTA** sobre el risc greu i imminent i la paralitzaci
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P03-RGI-07 · ⚫ Molt difícil**
+Els representants dels treballadors acorden per majoria la paralització de l'activitat un dilluns a les 10 h. Fins quan té l'autoritat laboral per anul·lar-la o ratificar-la?
+- A) Fins dilluns a les 22 h.
+- B) Fins divendres d'aquella setmana.
+- C) Fins dimecres a les 10 h.
+- D) Fins dimarts a les 10 h.
+
+*Solució:* **D)** — l'acord es comunica a l'**autoritat laboral**, que l'ha d'**anul·lar o ratificar** en el termini de **24 hores**: fins **dimarts a les 10 h**. *(§1.4.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 7. Vigilància de la salut *(§1.4.5)*
 
 **P03-SALUT-01 · 🔴 Avançat**
@@ -523,6 +548,17 @@ Indica la resposta **INCORRECTA** sobre la vigilància de la salut:
 - D) L'empresariat pot exigir-la sempre que hi hagi qualsevol risc al lloc de treball.
 
 *Solució:* **D)** — la regla és el **consentiment del treballador**; les excepcions són **taxades** i exigeixen **informe previ dels representants**. *(§1.4.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-SALUT-05 · ⚫ Molt difícil**
+Assenyala la resposta CORRECTA sobre la vigilància de la salut (art. 22):
+- A) L'empresa en rep només l'aptitud.
+- B) És sempre obligatòria per a tots els treballadors.
+- C) S'acaba sempre en finalitzar la relació laboral.
+- D) L'empresariat pot consultar l'historial mèdic complet.
+
+*Solució:* **A)** — a l'empresariat **només se li comuniquen les conclusions d'aptitud** per al lloc: l'**empresa** no accedeix a la informació mèdica sense consentiment exprés. És **voluntària** (amb excepcions) i es pot **prolongar** després de la relació laboral. *(§1.4.5)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -605,6 +641,17 @@ Quina conseqüència té l'incompliment de les obligacions del treballador (art.
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P03-COL-08 · ⚫ Molt difícil**
+Una treballadora embarassada està exposada a un risc i no és possible adaptar-li les condicions de treball. Quin és el pas següent (art. 26)?
+- A) Suspendre el contracte immediatament, sense sou.
+- B) Mantenir-la al lloc amb un EPI addicional.
+- C) Canvi de lloc, amb les retribucions d'origen.
+- D) Extingir el contracte per inaptitud sobrevinguda.
+
+*Solució:* **C)** — l'escala és **adaptació** de condicions → **canvi de lloc o funció** compatible, **conservant les retribucions d'origen** → i només després, **suspensió del contracte** per risc durant l'embaràs. *(§1.4.7)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 9. Serveis de prevenció *(§1.5)*
 
 **P03-SERV-01 · 🔴 Avançat**
@@ -648,6 +695,17 @@ Sobre quines matèries ha d'assessorar el servei de prevenció (art. 31.3)?
 - D) La vigilància de la salut i la coordinació d'activitats empresarials.
 
 *Solució:* **A)** — són **sis lletres (a–f)**, i la que més s'oblida als distractors és la de **primers auxilis i plans d'emergència**. Els **treballadors designats** no poden **patir cap perjudici**, gaudeixen de les garanties dels representants i han de tractar com a **secret professional** la informació de l'empresa `[art. 30.4]`. *(§1.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-SERV-05 · ⚫ Molt difícil**
+Una empresa té 8 treballadors, però l'empresari treballa habitualment en una altra seu, fora del centre. Pot assumir personalment la prevenció?
+- A) Sí, perquè l'empresa no arriba a 10 treballadors.
+- B) No, perquè el límit és de 6 treballadors.
+- C) Sí, si concerta també un servei aliè.
+- D) No: no treballa habitualment al centre.
+
+*Solució:* **D)** — a les empreses de **fins a 10 treballadors** l'empresari pot assumir-ho si **desenvolupa de forma habitual la seva activitat al centre** de treball i té la capacitat necessària. Aquí **no treballa habitualment al centre**. *(§1.5)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -783,6 +841,17 @@ Un centre de treball té **42 treballadors fixos**, **2 contractes de 18 mesos**
 - D) 3 delegats de prevenció i comitè de seguretat i salut.
 
 *Solució:* **B)** — **2 delegats i comitè**. Primer cal computar la plantilla (art. 35.3): els contractes de **més d'un any** compten com a **fixos** (42 + 2 = 44), i els de **fins a un any** compten **un treballador per cada 200 dies treballats o fracció**: 1.050 / 200 = 5,25 → **6**. Total: 44 + 6 = **50**. Amb **50** s'entra al tram **de 50 a 100** (**2 delegats**) i el comitè és obligatori a partir de **50 treballadors o més**. Els paranys: arrodonir 5,25 a la baixa o oblidar els contractes de 18 mesos (49 o 48 → 1 delegat i sense comitè), llegir «50 o més» com «més de 50», o saltar al tram de 101 a 500. *(§1.6.3 · §1.6.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-DELEG-09 · ⚫ Molt difícil**
+Una empresa té 75 treballadors. Quants delegats de prevenció li corresponen i ha de tenir comitè de seguretat i salut?
+- A) 2 delegats; amb comitè.
+- B) 1 delegat; no ha de tenir comitè.
+- C) 3 delegats; ha de tenir comitè.
+- D) 2 delegats; sense comitè, que és a partir de 100.
+
+*Solució:* **A)** — el tram **de 50 a 100** treballadors dona **2 delegats**, i el **comitè** de seguretat i salut és obligatori a **totes les empreses o centres amb 50 treballadors o més**. *(§1.6.3 · §1.6.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -1034,6 +1103,28 @@ Assenyala la resposta **CORRECTA** sobre l'àmbit de la Llei 31/1995 i del conce
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P03-EPI-13 · ⚫ Molt difícil**
+Quina parella de norma i allò que regula és correcta?
+- A) RD 773/1997: la utilització dels EPI.
+- B) Reglament (UE) 2016/425: l'ús de l'EPI per l'empresariat.
+- C) Directiva 89/686/CEE: vigent per al producte EPI.
+- D) RD 1407/1992: les categories actuals per risc.
+
+*Solució:* **A)** — el **RD 773/1997** regula la **utilització** (elecció, ús, manteniment). El **Reglament (UE) 2016/425** regula el **producte** i va **derogar la Directiva 89/686/CEE**; el **RD 1407/1992** està derogat. *(§2.1.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-EPI-14 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre la utilització i el manteniment dels EPI (RD 773/1997, art. 7):
+- A) Els EPI estan destinats, en principi, a un ús personal.
+- B) Es poden fer servir per a qualsevol ús.
+- C) La durada de l'ús depèn de la gravetat del risc i del temps d'exposició.
+- D) S'han d'utilitzar segons les instruccions del fabricant.
+
+*Solució:* **B)** — és falsa perquè els EPI **només es poden fer servir per als usos previstos**, excepte casos excepcionals. La resta és literal: **ús personal**, durada segons **gravetat** i **temps d'exposició**, i **instruccions del fabricant**. *(§2.1.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 
 ## 15. Categories d'EPI *(§2.2)*
 
@@ -1121,6 +1212,17 @@ Segons el Reglament (UE) 2016/425, quin d'aquests EPI és de **categoria II**?
 - D) Un arnès anticaiguda per a treballs en altura.
 
 *Solució:* **A)** — la **categoria II** es defineix **per exclusió**: són els riscos **diferents** dels enumerats a les categories I i III. L'**impacte cranial** no és a la llista tancada de la **I** (que només arriba a les lesions mecàniques **superficials**) ni a la de la **III**, i per això el **casc** és de **categoria II**; si a més protegís de **descàrregues elèctriques**, pujaria a la III. Els distractors: les superfícies calentes **que no excedeixen els 50 °C** són **categoria I**; els ambients d'alta temperatura comparables a **100 °C o més** i les **caigudes d'altura** són **categoria III**. *(§2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-CAT-09 · ⚫ Molt difícil**
+Un casc protegeix del xoc i, a més, de descàrregues elèctriques. Quina categoria té i com és el seu marcatge CE?
+- A) Categoria II; CE sense cap número, com tots els cascos.
+- B) Categoria III; CE amb número d'organisme.
+- C) Categoria I; el fabricant s'autocertifica sense organisme.
+- D) Categoria III; CE sol, perquè els cascos no porten número.
+
+*Solució:* **B)** — el risc **elèctric** és de la llista tancada de la **categoria III**, i la categoria la marca **el risc**, no la peça. A la III, el **CE** va seguit del **número** d'identificació de l'**organisme** notificat. *(§2.2 · §2.3.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -1236,5 +1338,16 @@ Assenyala la resposta **CORRECTA** sobre les instruccions del fabricant:
 - D) Han de ser validades per l'organisme notificat abans de la comercialització.
 
 *Solució:* **C)** — les referències al Reglament, a l'organisme notificat, a les normes harmonitzades i a l'adreça de la declaració de conformitat **no calen si l'EPI és de categoria I**: són les **lletres i), j), k) i l)** del punt 1.4 de l'annex II. Les instruccions han d'estar en una **llengua fàcilment comprensible** per als usuaris finals i ser **clares, comprensibles, intel·ligibles i llegibles**. *(§2.4.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-INFO-06 · ⚫ Molt difícil**
+Un EPI va acompanyat de la declaració UE de conformitat. Quina informació pot deixar de constar a les instruccions del fabricant?
+- A) El mes i any o el termini de caducitat de l'EPI.
+- B) Les referències a les normes harmonitzades.
+- C) Les instruccions de neteja, manteniment i desinfecció.
+- D) El significat dels marcatges que porta l'equip.
+
+*Solució:* **B)** — les lletres **i), j), k) i l)** —entre elles les **referències a les normes harmonitzades**— no calen si l'EPI ja va acompanyat de la **declaració UE de conformitat**. La **caducitat**, la **neteja** i el **significat dels marcatges** sí que hi han de constar. *(§2.4.1)*
 
 > **PAU** — ⬜ pendent · Feedback:

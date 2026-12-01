@@ -3,9 +3,9 @@ tema: 25
 nom: Incendis forestals
 temari: "[[T25_Incendis_forestals]]"
 estat: esborrany
-voltes: 3
-preguntes: 55
-ultima_volta: "21/11/2026"
+voltes: 4
+preguntes: 83
+ultima_volta: "01/12/2026"
 ---
 
 # P25 · Tests d'Incendis forestals
@@ -26,13 +26,16 @@ ultima_volta: "21/11/2026"
 >
 > ⚫ **3a volta — Molt difícil (21/11/2026): +5 preguntes ⚫** (CPS-07 · PARTS-07 · TIPUS-08 · SEG-08 · HIST-05). Nivell per sobre de 🔴, definit a `REGLES.md` §3: creuen apartats, CORRECTA/INCORRECTA amb dues dades per opció, càlculs de més d'un pas o condicions simultànies.
 >
+> 🆕 **4a volta — Ampliació de difícils (01/12/2026): +18 🔴 · +10 ⚫.** **Propòsit:** endurir els simulacres (nou repartiment de Pau: 0 % 🟢 · 10 % 🟡 · 50 % 🔴 · 40 % ⚫) sense que es repeteixin: les ⚫ passen de 5 a 15 per tema i les 🔴 arriben a un mínim de 30. A les noves, la correcta **no** és l'opció més llarga (la llargada delatava la resposta, Simulacre 3). IDs: HIST-06 · HIST-07 · HIST-08 · PARTS-08 · PARTS-09 · TIPUS-09 · TIPUS-10 · TIPUS-11 · PATR-09 · PATR-10 · PATR-11 · CPS-08 · CPS-09 · EXT-09 · EXT-10 · EXT-11 · SEG-09 · SEG-10 · HIST-09 · PARTS-10 · PARTS-11 · TIPUS-12 · CPS-10 · CPS-11 · EXT-12 · ETAP-05 · SEG-11 · SEG-12.
+>
 > ### 🔁 Historial de voltes
 >
 > | Volta | Data | Noves | Acumulat |
 > |---|---|---|---|
 > | **1a** | 01/08/2026 | 48 | 48 |
 > | **2a** | 10/10/2026 | +2 | 50 |
-> | **3a · ⚫** | 21/11/2026 | +5 | **55** |
+> | **3a · ⚫** | 21/11/2026 | +5 | 55 |
+> | **4a · 🔴⚫** | 01/12/2026 | +28 | **83** |
 >
 > *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
 >
@@ -92,6 +95,50 @@ Assenyala la resposta **CORRECTA** sobre l'evolució dels incendis forestals a C
 - D) El 99 % dels incendis afecten menys de 10 ha, i els grans incendis són responsables d'una mica més de la meitat de la superfície cremada.
 
 *Solució:* **A)** — el **1986** (més de **65.000 ha**) va portar les **ADF**, i el **1994** (més de **76.000 ha**), el programa **Foc Verd**. Els paranys: el **GRAF** es va crear l'**1 de març de 1999**, arran de l'incendi de la Catalunya Central del **1998**; l'etapa més crítica és la d'**atac**, on es fixen els punts d'ancoratge (la **rereguarda** és la vigilància final); i els grans incendis són responsables de **més del 90 %** de la superfície cremada: és la **paradoxa de l'extinció**. *(§1.1 · §1.3 · §1.5 · §4.4.1 · §4.4.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P25-HIST-06 · 🔴 Avançat**
+Quin fet de 1994 va donar lloc al programa Foc Verd, i què hi incorporava?
+- A) Més de 65.000 ha cremades; va crear les ADF de voluntariat local.
+- B) Més de 76.000 ha cremades; incorporava la prevenció.
+- C) El gran incendi de la Catalunya Central; va crear el GRAF.
+- D) La regulació de l'ús del foc; va introduir les cremes prescrites.
+
+*Solució:* **B)** — el **1994** es van cremar **més de 76.000 ha** i es va crear el programa **Foc Verd**, que incorpora la **prevenció** (gestió forestal, tallafocs, franges). Les **ADF** neixen el **1986** (65.000 ha), el **GRAF** el **1999** i la regulació de l'ús del foc és del **2006**. *(§1.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P25-HIST-07 · 🔴 Avançat**
+Quina generació d'incendis es caracteritza per la simultaneïtat de diversos grans incendis?
+- A) La tercera.
+- B) La quarta.
+- C) La sisena, del 2016 ençà.
+- D) La cinquena.
+
+*Solució:* **D)** — la **cinquena generació (2010)** es caracteritza per la **simultaneïtat** de diversos grans incendis, amb resposta de coordinació interterritorial. La **tercera** és intensitat i focus secundaris; la **quarta**, la interfície urbana-forestal; la **sisena**, la dinàmica pròpia extrema. *(§1.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P25-HIST-08 · 🔴 Avançat**
+On té la seu la Unitat Tècnica central del GRAF?
+- A) A Bellaterra.
+- B) A Sant Joan Despí.
+- C) A Tarragona.
+- D) A Lleida.
+
+*Solució:* **A)** — el **GRAF** s'estructura amb una **Unitat Tècnica central a Bellaterra** (el cervell analític) i unitats territorials. *(§1.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P25-HIST-09 · ⚫ Molt difícil**
+Quina parella de generació d'incendis i resposta és correcta?
+- A) Primera: continuïtat del combustible; resposta amb foc tècnic.
+- B) Segona: gran velocitat; resposta amb tallafocs i sectorització.
+- C) Tercera: focus a distància; resposta amb anàlisi i foc tècnic.
+- D) Quarta: simultaneïtat; resposta amb coordinació interterritorial.
+
+*Solució:* **C)** — la **tercera generació (1980-2000)** es caracteritza per la **intensitat i els focus secundaris a distància**, i la resposta és l'**anàlisi tècnic i el foc tècnic**. A la **primera** la solució són els **tallafocs i la sectorització**; a la **segona**, més recursos i desplegament immediat; la **simultaneïtat** és de la **cinquena**. *(§1.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -171,6 +218,50 @@ Un bomber és a la **cua** d'un incendi forestal, **mirant cap al cap**. Com s'a
 - D) Flanc dret; números parells; a la cua.
 
 *Solució:* **D)** — els flancs es diferencien **mirant des del darrere cap al cap**, de manera que el que queda a la mà dreta és el **flanc dret**, i els seus sectors es numeren amb **parells (2, 4, 6...)**; els del flanc esquerre, amb **imparells**. La **cua** és la part menys activa i l'únic lloc on, en focs de baixa intensitat, es pot plantejar un **atac directe segur**. Els paranys: mirar des del cap (que inverteix els flancs); intercanviar parells i imparells; i el **cap**, que és la part **més perillosa** i on l'atac directe és molt arriscat. *(§2.1.1 · §2.1.2 · §2.1.3 · §2.2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P25-PARTS-08 · 🔴 Avançat**
+Per què la cua és l'únic lloc on es pot plantejar un atac directe segur en incendis de baixa intensitat?
+- A) Perquè és la part menys activa.
+- B) Perquè hi ha els focus secundaris més petits.
+- C) Perquè és on hi ha més radiació i el foc s'apaga sol.
+- D) Perquè és la part més propera a l'eix de propagació.
+
+*Solució:* **A)** — la **cua** és la part **posterior i generalment la menys activa**, perquè es propaga **en direcció oposada al vent i el pendent**; per això, en incendis de baixa intensitat, és l'únic lloc on es pot plantejar un **atac directe segur**. Cal controlar-la per si augmenta d'intensitat. *(§2.1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P25-PARTS-09 · 🔴 Avançat**
+Com divideixen els Estats Units un incendi en sectors?
+- A) En «Divisions» amb lletres A, B, C en sentit horari.
+- B) En sectors parells al flanc esquerre i senars al dret.
+- C) En «Zonage» segons la topografia.
+- D) En números correlatius des de la cua cap al cap.
+
+*Solució:* **A)** — als **EUA** es divideix en **«Divisions» amb lletres A, B, C en sentit horari**; **França** fa «Zonage» segons la topografia; i el model de Bombers de la Generalitat numera **senars al flanc esquerre i parells al dret**. *(§2.2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P25-PARTS-10 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre les parts d'un incendi forestal:
+- A) El cap concentra el màxim de radiació, convecció i velocitat.
+- B) Els flancs avancen a velocitat moderada i sovint s'hi fa l'atac directe.
+- C) L'eix de propagació uneix la cua amb el flanc dret.
+- D) Els focus secundaris poden aparèixer a centenars de metres del front.
+
+*Solució:* **C)** — és falsa perquè l'**eix de propagació** és la línia imaginària que uneix el **punt d'inici amb el cap**, i indica la direcció principal de propagació. La resta és literal: el **cap** concentra radiació, convecció i velocitat; els **flancs** avancen a velocitat moderada; i els **focus secundaris** poden aparèixer a centenars de metres. *(§2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P25-PARTS-11 · ⚫ Molt difícil**
+En un incendi sectoritzat segons el model de Bombers de la Generalitat, un equip treballa al tercer sector del flanc dret. Quin número té aquest sector?
+- A) El 3.
+- B) El 5.
+- C) El 6.
+- D) El 4.
+
+*Solució:* **C)** — el **flanc dret** es numera amb **parells (2, 4, 6…)**: el tercer sector és el **6**. Els senars (1, 3, 5…) són del flanc esquerre, on el tercer seria el 5. *(§2.2.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -264,6 +355,50 @@ Indica la resposta **INCORRECTA** sobre la classificació dels incendis forestal
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P25-TIPUS-09 · 🔴 Avançat**
+Quina intensitat té un foc de superfície amb flames de fins a tres metres, capaç de saltar pistes?
+- A) Baixa.
+- B) Mitjana.
+- C) Alta.
+- D) Extrema.
+
+*Solució:* **B)** — en focs de superfície: **baixa**, flames de menys d'un metre; **mitjana**, **fins a tres metres** (poden saltar pistes i afectar puntualment capçades); **alta**, més de cinc metres, fora de la capacitat d'extinció. *(§2.4.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P25-TIPUS-10 · 🔴 Avançat**
+Quina diferència hi ha entre un foc de capçades passiu i un d'actiu?
+- A) El passiu crema arrels sota terra; l'actiu, la superfície.
+- B) El passiu va alhora per superfície i capçades; l'actiu, per capçades.
+- C) El passiu és un antorxeig esporàdic; l'actiu, un foc de subsòl.
+- D) El passiu es propaga cap avall pel vessant; l'actiu, cap amunt pel pendent.
+
+*Solució:* **B)** — el **foc de capçades passiu** propaga **per la superfície i per les capçades simultàniament**; l'**actiu**, el més perillós, es propaga **de forma sostinguda per la capçada**, sovint independentment del de superfície. L'**antorxeig** arriba només esporàdicament a les capçades. *(§2.4.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P25-TIPUS-11 · 🔴 Avançat**
+Quina superfície màxima té un conat d'incendi?
+- A) Una hectàrea.
+- B) Deu hectàrees.
+- C) Cent hectàrees.
+- D) Cinc-centes hectàrees.
+
+*Solució:* **A)** — un **conat d'incendi** **no supera una hectàrea**. Un gran incendi forestal (GIF) afecta, entre altres criteris, **més de 500 ha**. *(§2.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P25-TIPUS-12 · ⚫ Molt difícil**
+Un incendi afecta 300 ha, però durant hores supera la capacitat dels mitjans d'extinció per la intensitat i la longitud de flama. Com es classifica?
+- A) Com a incendi forestal, perquè no arriba a 500 ha.
+- B) Com a conat, perquè és controlable amb mitjans locals.
+- C) Com a gran incendi forestal (GIF).
+- D) Com a incendi de vegetació urbana.
+
+*Solució:* **C)** — es classifica com a **gran incendi forestal (GIF)**: és el que manté de forma sostinguda una velocitat, intensitat i longitud de flama que **supera la capacitat dels sistemes d'extinció**, **o** afecta la població de forma important, **o** afecta **més de 500 ha**: n'hi ha prou amb un dels criteris. *(§2.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 4. Patrons de propagació i columna de fum *(§3.1 · §3.2)*
 
 **P25-PATR-01 · 🟢 Bàsic**
@@ -354,6 +489,39 @@ Què indica una columna de fum **negra**?
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P25-PATR-09 · 🔴 Avançat**
+Què pot passar en un pirocumulonimbus amb el «desplom de columna» (downdraft)?
+- A) Que el foc s'apagui sol per la pluja que genera la columna.
+- B) Que vents descendents ampliïn el perímetre de cop.
+- C) Que el foc s'acceleri només cap a la cua de l'incendi.
+- D) Que la columna es parteixi en dues i el foc es divideixi en dos caps.
+
+*Solució:* **B)** — en el **pirocumulonimbus** es pot donar el **«desplom de columna» (downdraft)**, amb **forts vents descendents que amplien el perímetre de forma sobtada en qualsevol direcció**. L'**indraft** és el vent d'aspiració cap al pirocúmul que accelera el front. *(§3.1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P25-PATR-10 · 🔴 Avançat**
+Quin patró de propagació té com a risc principal els focus secundaris i fa incendis molt allargats?
+- A) El topogràfic.
+- B) El convectiu.
+- C) El de tempesta.
+- D) El de vent.
+
+*Solució:* **D)** — el **foc de vent** té com a motor el **vent general**: velocitat elevada, incendis **molt allargats** (flancs estesos, cua lenta) i gran capacitat de generar **focus secundaris**, el seu risc principal. *(§3.1.2 · §3.1.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P25-PATR-11 · 🔴 Avançat**
+Què indica una columna de fum compacta i ben definida?
+- A) Un foc feble, amb poca energia.
+- B) Combustió de matèria verda o humida.
+- C) Vents canviants o una tempesta propera.
+- D) Molta energia: un foc intens.
+
+*Solució:* **D)** — la **concentració** de la columna: **compacta i definida** = **molta energia, foc intens**; **difusa** = foc feble. El blanc indica matèria verda o humida, i la columna **partida**, vents canviants o tempesta. *(§3.2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 5. El sistema CPS *(§3.3)*
 
 **P25-CPS-01 · 🟢 Bàsic**
@@ -430,6 +598,50 @@ Segons el sistema CPS, un foc **puja per un vessant orientat al nord** (orientac
 - D) 2/3, mitja alineació; i passa a 0/3, fora d'alineació.
 
 *Solució:* **A)** — cada factor suma **1** quan afavoreix el foc. El **pendent** el fa pujar (**+1**), el **vent** bufa a favor (**+1**) i l'**orientació** nord és **freda** (**0**): **2/3, mitja alineació**. Si el vent gira en contra, deixa de sumar i només queda el pendent: **1/3, poca alineació**. Els paranys: comptar l'orientació nord com a favorable (3/3); no comptar el pendent (1/3); o creure que, en perdre el vent, el foc queda fora d'alineació, quan el pendent continua afavorint-lo. *(§3.3.1 · §3.3.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P25-CPS-08 · 🔴 Avançat**
+Qui va proposar el sistema CPS i on?
+- A) Doug Campbell, als EUA.
+- B) El GRAF, a Bellaterra, l'any 1999.
+- C) Un equip francès, a partir del sistema de «Zonage».
+- D) L'ISPC, com a part del projecte europeu Fire Paradox.
+
+*Solució:* **A)** — el **Campbell Prediction System (CPS)** va néixer als **EUA a finals dels anys 80**, proposat pel bomber i instructor **Doug Campbell** (U.S. Forest Service). *(§3.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P25-CPS-09 · 🔴 Avançat**
+Quin és el tercer pas del procés de valoració del CPS?
+- A) Identificar la tipologia d'incendi.
+- B) Determinar l'alineació de forces actual.
+- C) Planificar l'actuació segons el comportament previst.
+- D) Localitzar els punts de canvi d'alineació.
+
+*Solució:* **D)** — els 5 passos: (1) **identificar la tipologia**, (2) **determinar l'alineació actual**, (3) **localitzar els punts de canvi d'alineació** (a millor o a pitjor), (4) interpretar l'efecte del canvi i (5) planificar l'actuació. *(§3.3.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P25-CPS-10 · ⚫ Molt difícil**
+Un foc baixa per un vessant orientat al sud a les 13 h, amb el vent general bufant a favor del front. Quina alineació de forces té?
+- A) 3/3.
+- B) 1/3.
+- C) 0/3.
+- D) 2/3.
+
+*Solució:* **D)** — el foc **baixa** pel pendent (**0**), l'orientació és **calenta** (solell a migdia, **+1**) i el vent és **a favor del front** (**+1**): **2/3**, mitja alineació. *(§3.3.1 · §3.3.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P25-CPS-11 · ⚫ Molt difícil**
+Un foc avança amb alineació 3/3 i arriba a una carena on el vessant de darrere està obac i protegit del vent. Com s'ha d'interpretar segons el CPS?
+- A) És un punt de canvi a pitjor: risc de salt i flameig sobtat.
+- B) No hi ha canvi, perquè l'alineació només depèn del vent general.
+- C) Un canvi a millor: el foc s'afeblirà, és una oportunitat.
+- D) És un punt crític on cal replegar-se, perquè hi haurà plena alineació.
+
+*Solució:* **C)** — en passar a un vessant amb **menys pendent a favor, més ombra i protegit del vent**, les forces deixen d'alinear-se: és un **punt de canvi a millor**, on el foc **s'afebleix** i hi ha una **oportunitat** d'actuació. A pitjor seria més sol, pendent positiu i vent frontal. *(§3.3.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -523,6 +735,50 @@ Quina diferència hi ha entre **retardants** i **escumògens**?
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P25-EXT-09 · 🔴 Avançat**
+Què és l'obertura de caixa?
+- A) Una obertura lineal fins a sòl mineral, en cadena.
+- B) Una obertura lineal que treu matollar i part de l'arbrat.
+- C) Una crema controlada entre un ancoratge i el front.
+- D) Un clar obert al bosc per a l'aterratge dels helicòpters del GRAF.
+
+*Solució:* **B)** — l'**obertura de caixa** és una obertura lineal **dins la massa forestal** eliminant el **matollar i part de l'estrat arbori** (motoserra, pulaski, podall, desbrossadora). La que arriba **fins a sòl mineral** és la **línia de defensa**. *(§4.1.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P25-EXT-10 · 🔴 Avançat**
+Quina maniobra de foc tècnic converteix un perímetre irregular en una línia recta i defensable?
+- A) El contrafoc contra el front.
+- B) La crema d'eixamplament.
+- C) La definició de perímetre.
+- D) L'obertura de caixa amb eines.
+
+*Solució:* **C)** — la **definició de perímetre** elimina amb foc tècnic el combustible entre el front actiu i ancoratges sòlids, per **transformar un perímetre irregular en una línia recta i defensable**. La crema d'eixamplament confina el foc dins un perímetre; el contrafoc encén un front contra el principal. *(§4.2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P25-EXT-11 · 🔴 Avançat**
+En quins incendis s'utilitza preferentment l'helitransport de personal?
+- A) En els incendis de vegetació urbana.
+- B) En els incendis agrícoles de cereal.
+- C) En els d'interfície urbà-forestal.
+- D) En els incendis de llamp.
+
+*Solució:* **D)** — l'**helitransport** porta equips reduïts especialitzats en **atac directe** fins a zones de difícil accés; s'usa preferentment en **incendis de llamp** o punts crítics d'accés difícil, decisius en les primeres fases. *(§4.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P25-EXT-12 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre el foc tècnic i els additius:
+- A) Només l'executa personal format en foc tècnic, amb validació del cap d'intervenció.
+- B) El contrafoc sacrifica el terreny entre fronts i té finestres d'actuació molt petites.
+- C) Els escumògens mantenen l'eficàcia fins i tot després que l'aigua s'evapori.
+- D) Els retardants són sobretot fosfats amònics i s'usen des de mitjans aeris.
+
+*Solució:* **C)** — és falsa perquè qui manté part de l'eficàcia **fins i tot després de l'evaporació** són els **retardants**; els **escumògens** tenen un **efecte de curta durada**. La resta és literal: el **foc tècnic** el fa personal format amb validació del cap, el **contrafoc** és de risc i els retardants són **fosfats amònics**. *(§4.2.2 · §4.2.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 7. Etapes de l'extinció *(§4.4 · §4.5)*
 
 **P25-ETAP-01 · 🟢 Bàsic**
@@ -566,6 +822,17 @@ Què diferencia les **etapes d'extinció** de les **fases** d'un incendi foresta
 - D) Les fases només s'apliquen als grans incendis forestals.
 
 *Solució:* **C)** — les tres **etapes** són atac, remat i rereguarda; les **fases** del Pla **INFOCAT** són quatre i reflecteixen el grau de perillositat i la situació operativa. Dir que les **etapes** descriuen l'estat del foc i les **fases** el que fan els equips és exactament a l'inrevés. *(§4.4 · §4.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P25-ETAP-05 · ⚫ Molt difícil**
+Assenyala la resposta CORRECTA sobre les etapes d'extinció:
+- A) A l'etapa d'atac es busca eliminar tots els focus calents dins del perímetre.
+- B) La rereguarda acaba quan s'estabilitza el front i es tenen punts d'ancoratge.
+- C) Les fases de l'INFOCAT descriuen què fan els equips a cada moment.
+- D) Una rematada deficient és la causa més habitual de les represes.
+
+*Solució:* **D)** — **una rematada deficient és la causa més habitual de represes**. Eliminar tots els focus calents és l'objectiu del **remat**; estabilitzar i aconseguir ancoratges, el de l'**atac**; la **rereguarda** acaba quan l'incendi es dona per extingit; i les **fases de l'INFOCAT** descriuen com està el foc, no què fan els equips. *(§4.4 · §4.5)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -656,5 +923,49 @@ En una maniobra forestal s'esperen flames de **8 m** d'alçada. Quin radi mínim
 - D) 80 m; amb la cabina a l'ombra del foc, a 45°–60° respecte al front i una línia de 25 mm pressuritzada.
 
 *Solució:* **B)** — la zona de seguretat ha de tenir un radi de **4 vegades l'alçada de flama esperada**: 4 · 8 = **32 m**. En la fase en què el vehicle fa d'eina de protecció, s'emplaça amb la **cabina a l'ombra del foc**, amb una orientació de **45° a 60°** respecte al front i una **línia de 25 mm pressuritzada**, amb la llança a la zona d'ombra. Els paranys: multiplicar per 2 (16 m) o per 10 (80 m); encarar la cabina al foc; i posar el vehicle perpendicular amb una línia de 45 mm. *(§5.4 · §5.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P25-SEG-09 · 🔴 Avançat**
+Quin document publica diàriament la guàrdia durant la campanya per construir la consciència de situació?
+- A) El RAF.
+- B) El PAU (Pla d'Autoprotecció).
+- C) El LACES.
+- D) El PAG (Pla d'Actuació de Grup).
+
+*Solució:* **A)** — la consciència de situació es construeix amb la informació de la guàrdia de suport i es concreta en el **RAF (Recomanació d'Actuacions Forestals)**, **publicat diàriament durant la campanya**. *(§5.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P25-SEG-10 · 🔴 Avançat**
+Com s'ha d'orientar l'autobomba respecte al front en la maniobra d'autoprotecció?
+- A) De cara al front, perquè la bomba quedi més a prop del foc.
+- B) A 45°–60° del front, amb la cabina a l'ombra del foc.
+- C) D'esquena al front, amb la cabina en direcció de la ruta d'escapament.
+- D) Perpendicular al front, a 90°, per oferir la mínima superfície.
+
+*Solució:* **B)** — el vehicle s'emplaça amb la **cabina a l'ombra del foc** i una **orientació de 45° a 60°** respecte al front, amb la línia de 25 mm pressuritzada i la llança a la zona d'ombra. *(§5.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P25-SEG-11 · ⚫ Molt difícil**
+Assenyala la resposta CORRECTA sobre el protocol LACES:
+- A) La zona de seguretat ha de tenir un radi de 2 vegades l'alçada de flama esperada.
+- B) El punt d'ancoratge ha de ser un lloc que el foc no pugui superar.
+- C) En castellà es coneix com a OACEL, i la L vol dir «Línia de defensa».
+- D) Les rutes d'escapament es decideixen en el moment d'iniciar la retirada.
+
+*Solució:* **B)** — tota maniobra comença des d'un **punt d'ancoratge** que **el foc no pugui superar** (carreteres, tallafocs, rius, zones cremades). La zona de seguretat té un radi de **4 vegades l'alçada de flama**; la **L** és **Lookout** (guaita); i les rutes d'escapament s'han de conèixer **per endavant**. *(§5.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P25-SEG-12 · ⚫ Molt difícil**
+En la fase crítica d'un atrapament, la dotació ha de sortir del vehicle. Quina actuació és correcta?
+- A) Línies a l'ombra del vehicle i, sense aigua, a terra amb EPI i aïllants.
+- B) Sortir corrent per la ruta d'escapament, en sentit contrari al front, sense material.
+- C) Mantenir-se dins la cabina amb els ruixadors fins que passi el front.
+- D) Moure el vehicle cap a la zona més densa de vegetació, on hi ha més ombra.
+
+*Solució:* **A)** — a la **fase crítica (situació 3)**, el vehicle s'atura al lloc més ampli i lliure de vegetació; els bombers **despleguen línies a l'ombra del vehicle i cobreixen els baixos**, i **si l'aigua s'esgota es col·loquen a terra amb els EPI i els aïllants**. Quedar-se a la cabina amb els ruixadors és la **situació 2**. *(§5.5)*
 
 > **PAU** — ⬜ pendent · Feedback:

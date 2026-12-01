@@ -3,9 +3,9 @@ tema: 8
 nom: Teoria del foc i agents extintors
 temari: "[[T08_Teoria_del_foc]]"
 estat: esborrany
-voltes: 3
-preguntes: 55
-ultima_volta: "21/11/2026"
+voltes: 4
+preguntes: 74
+ultima_volta: "01/12/2026"
 ---
 
 # P08 · Tests de Teoria del foc i agents extintors
@@ -25,13 +25,16 @@ ultima_volta: "21/11/2026"
 >
 > ⚫ **3a volta — pilot Molt difícil (21/11/2026): +5 preguntes ⚫.** Un simulacre amb un 37 % de 🔴 va donar un 7,21 i un 69 % d'encert a les 🔴: calia un nivell per sobre. Són CAL-10 · COMB-09 · COND-07 · AGE-07 · AGE-08. ✅ **Nivell validat per Pau (21/11/2026)**: es pot estendre als 34 temes.
 >
+> 🆕 **4a volta — Ampliació de difícils (01/12/2026): +9 🔴 · +10 ⚫.** **Propòsit:** endurir els simulacres (nou repartiment de Pau: 0 % 🟢 · 10 % 🟡 · 50 % 🔴 · 40 % ⚫) sense que es repeteixin: les ⚫ passen de 5 a 15 per tema i les 🔴 arriben a un mínim de 30. A les noves, la correcta **no** és l'opció més llarga (la llargada delatava la resposta, Simulacre 3). IDs: OXI-06 · COMB-10 · COMB-11 · COND-08 · COND-09 · PROP-05 · PROP-06 · AGE-09 · AGE-10 · CAL-11 · CAL-12 · CAL-13 · CAL-14 · CAL-15 · COMB-12 · COND-10 · EXTR-04 · AGE-11 · AGE-12.
+>
 > ### 🔁 Historial de voltes
 >
 > | Volta | Data | Noves | Acumulat |
 > |---|---|---|---|
 > | **1a** | 02/08/2026 | 37 | 37 |
 > | **2a** | 10/10/2026 | +13 | 50 |
-> | **3a · pilot ⚫** | 21/11/2026 | +5 | **55** |
+> | **3a · pilot ⚫** | 21/11/2026 | +5 | 55 |
+> | **4a · 🔴⚫** | 01/12/2026 | +19 | **74** |
 >
 > *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
 >
@@ -159,6 +162,61 @@ Una bombera rep la radiació d'un objecte calent des de 4 metres. Si la temperat
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P08-CAL-11 · ⚫ Molt difícil**
+Una fuita de metà (LII 5 %, LSI 15 %) ha arribat al 18 % en un local tancat. Quina afirmació és correcta?
+- A) En ventilar, passarà pel rang inflamable.
+- B) No hi ha risc: la barreja és massa rica i no cremarà mai.
+- C) Explotarà en qualsevol moment, perquè supera l'LII.
+- D) El metà baixarà al terra i deixarà lliure la part alta.
+
+*Solució:* **A)** — al **18 %** la barreja és **massa rica** (per sobre de l'LSI del 15 %) i no crema, però **en ventilar** la concentració baixarà i **travessarà el rang inflamable** (15 % → 5 %). El metà, amb densitat ≈ 0,55, puja al sostre. *(§5.3.2 · §5.3.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P08-CAL-12 · ⚫ Molt difícil**
+Un bomber rep la radiació d'un front de flames des de 6 m i s'allunya fins a 18 m. Quina intensitat rep ara?
+- A) Un terç de la inicial.
+- B) La meitat de la inicial.
+- C) Una novena part.
+- D) Una sisena part de la inicial.
+
+*Solució:* **C)** — la intensitat és **inversament proporcional al quadrat de la distància**: triplicar-la (6 → 18 m) la divideix per **3² = 9**, una **novena part**. *(§9.1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P08-CAL-13 · ⚫ Molt difícil**
+Es vaporitzen completament 5 litres d'aigua sobre un incendi. Quin volum de vapor es genera aproximadament?
+- A) 850 litres.
+- B) 8,5 m³.
+- C) 1.700 litres.
+- D) 17 m³ de vapor d'aigua.
+
+*Solució:* **B)** — cada litre genera **≈ 1.700 litres** de vapor: 5 × 1.700 = **8.500 L = 8,5 m³**. *(§13.2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P08-CAL-14 · ⚫ Molt difícil**
+Amb 60 litres d'escumogen dosificat al 6 % i un coeficient d'expansió de 10:1, quanta escuma es pot generar?
+- A) 600 litres.
+- B) 1.000 litres.
+- C) 10 m³.
+- D) 3,6 m³ d'escuma de baixa expansió.
+
+*Solució:* **C)** — 60 L al **6 %** donen 60 / 0,06 = **1.000 L de solució escumant**; amb expansió **10:1**, 1.000 × 10 = **10.000 L = 10 m³** d'escuma. *(§13.2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P08-CAL-15 · ⚫ Molt difícil**
+Un magatzem conté 400 kg de fusta de pi seca (18,5 MJ/kg) i 100 kg de polietilè (43 MJ/kg). Quina energia total podrien alliberar?
+- A) 7.400 MJ.
+- B) 11.700 MJ.
+- C) 30.700 MJ.
+- D) 4.300 MJ, només pel polietilè.
+
+*Solució:* **B)** — fusta: 400 × 18,5 = **7.400 MJ**; polietilè: 100 × 43 = **4.300 MJ**; total **11.700 MJ** (càrrega de foc). *(§5.3.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## Teòrics
 
 ### 2. Reaccions d'oxidació i combustió *(§2 · §3)*
@@ -217,6 +275,17 @@ En quina atmosfera poden cremar l'**alumini** o el **magnesi**, segons el manual
 - D) En atmosfera de **nitrogen (N₂)**.
 
 *Solució:* **D)** — tot i que és poc habitual, hi ha gasos que actuen de **comburent** amb certs materials: l'**alumini** i el **magnesi** poden cremar en atmosfera de **nitrogen (N₂)**. En **clor (Cl₂)** hi poden cremar els **hidrocarburs** i també l'**hidrogen**. És la raó per la qual una atmosfera «inert» no ho és per a tots els combustibles. *(§6)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P08-OXI-06 · 🔴 Avançat**
+Quina temperatura supera la reacció termita?
+- A) Uns 600 °C, com un incendi d'interior.
+- B) Uns 1.000 °C.
+- C) Uns 300 °C, per sota de l'autoignició de la fusta.
+- D) Més de 2.500 °C.
+
+*Solució:* **D)** — la **reacció termita** és una oxidació extremadament ràpida i exotèrmica que **supera els 2.500 °C**, amb llum intensa i metalls fosos (soldadura de vies de tren). *(§2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -345,6 +414,39 @@ Indica la resposta **INCORRECTA** segons les taules de propietats dels combustib
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P08-COMB-10 · 🔴 Avançat**
+Quina relació hi ha entre el punt de combustió i el punt d'inflamació d'un líquid?
+- A) Són sempre idèntics.
+- B) El de combustió coincideix amb el d'autoignició.
+- C) El de combustió és molt més baix que el d'inflamació.
+- D) El de combustió és uns pocs graus més alt.
+
+*Solució:* **D)** — el **punt de combustió** és **sempre lleugerament superior** al d'inflamació (**uns pocs graus més alt**): és on la flama ja es manté. L'**autoignició** és molt més elevada. *(§5.3.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P08-COMB-11 · 🔴 Avançat**
+On tendeix a quedar el monòxid de carboni en un espai tancat, amb una densitat relativa de 0,97?
+- A) Barrejat per tot l'espai.
+- B) Acumulat al terra i als soterranis.
+- C) Concentrat només al sostre.
+- D) Dissolt en l'aigua de l'extinció.
+
+*Solució:* **A)** — amb **densitat ≈ 1** (CO ≈ **0,97**) es barreja fàcilment amb l'aire per difusió i convecció i es pot **estendre per tot l'espai**. *(§5.3.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P08-COMB-12 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre la densitat relativa dels vapors:
+- A) L'hidrogen, amb 0,07, tendeix a pujar al sostre.
+- B) El propà, amb 1,55, s'acumula a fosses i soterranis.
+- C) El monòxid de carboni, amb 0,97, s'acumula sobretot al terra.
+- D) Els vapors de gasolina poden viatjar arran de terra fins a una ignició.
+
+*Solució:* **C)** — és falsa perquè el **CO (0,97)**, amb densitat ≈ 1, **es barreja per tot l'espai**, no s'acumula al terra. La resta és literal: l'**hidrogen** puja, el **propà** s'acumula a soterranis i els vapors de **gasolina** (3–4) viatgen arran de terra. *(§5.3.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 **P08-IGN-01 · 🔴 Avançat**
 Quines **quatre famílies** de fonts d'ignició distingeix el manual?
 - A) Tèrmiques, elèctriques, radioactives i biològiques.
@@ -446,6 +548,39 @@ Assenyala la resposta **CORRECTA** respecte a les concentracions d'oxigen que do
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P08-COND-08 · 🔴 Avançat**
+Fins a quina concentració d'oxigen pot continuar un foc latent sense flama?
+- A) Fins al 16 %.
+- B) Fins al 14 %.
+- C) Fins al 21 %, el de l'aire.
+- D) Fins al 5–8 %.
+
+*Solució:* **D)** — per sota del **14 %** la flama s'extingeix, però els materials poden continuar cremant **sense flama (foc latent)** fins i tot amb un **5–8 %** d'oxigen; per això una entrada sobtada d'aire pot provocar un backdraft. *(§8.1.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P08-COND-09 · 🔴 Avançat**
+Què governa un incendi limitat pel combustible (ILC)?
+- A) La disponibilitat d'oxigen.
+- B) La temperatura de la capa de fums del sostre.
+- C) El combustible disponible.
+- D) La humitat ambiental.
+
+*Solució:* **C)** — en l'**ILC**, amb ventilació adequada, el foc està governat per la **disponibilitat de combustible**; en l'**ILV**, per la d'**oxigen**. *(§8.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P08-COND-10 · ⚫ Molt difícil**
+Assenyala la resposta CORRECTA sobre una atmosfera enriquida en oxigen:
+- A) Al 40 % d'O₂, la combustió és 4 cops més ràpida.
+- B) Redueix el rang d'inflamabilitat.
+- C) Fa baixar sobretot l'LII i deixa l'LSI igual.
+- D) La llana d'acer continua sense cremar, com a l'aire.
+
+*Solució:* **A)** — al **24 %** la velocitat es **duplica** i al **40 % es multiplica per 4**. A més, **amplia el rang d'inflamabilitat**, sobretot l'**LSI**, i materials com la **llana d'acer** s'encenen vivament. *(§8.1.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 **P08-PROP-01 · 🟢 Bàsic**
 Quin mecanisme de transmissió de la calor NO requereix medi físic i pot viatjar pel buit?
 - A) La radiació.
@@ -490,6 +625,28 @@ A partir de quina temperatura l'acer comença a perdre ràpidament la capacitat 
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P08-PROP-05 · 🔴 Avançat**
+De quina variable depèn sobretot la potència de radiació d'un objecte calent?
+- A) De la seva temperatura elevada a la quarta.
+- B) De la seva massa.
+- C) De la seva conductivitat tèrmica.
+- D) De la seva densitat relativa respecte de l'aire.
+
+*Solució:* **A)** — la potència radiada depèn de la superfície i, sobretot, de la **temperatura elevada a la quarta potència (T⁴)**. *(§9.1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P08-PROP-06 · 🔴 Avançat**
+Què és l'spalling del formigó en un incendi?
+- A) El despreniment de la capa superficial.
+- B) La capa carbonitzada que protegeix l'interior.
+- C) La dilatació de les bigues d'acer per la calor.
+- D) La pèrdua de capacitat de càrrega a partir de 300 °C.
+
+*Solució:* **A)** — les altes temperatures evaporen l'aigua interna del formigó i generen tensions que en provoquen el **despreniment de la capa superficial (spalling)**, deixant el ferro al descobert. *(§10.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ### 7. Fenòmens extrems *(§11)*
 
 **P08-EXTR-01 · 🟢 Bàsic**
@@ -522,6 +679,17 @@ Quina és la diferència essencial entre el flashover i el backdraft?
 - D) El flashover és una explosió i el backdraft una deflagració lenta.
 
 *Solució:* **A)** — el **flashover** és la transició a incendi totalment desenvolupat per acumulació de calor i radiació; pot donar-se **tant amb bona ventilació com amb ventilació limitada**. El **backdraft** és una reignició explosiva per entrada d'aire en atmosfera saturada de gasos. *(§11.1 · §11.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P08-EXTR-04 · ⚫ Molt difícil**
+Quina parella de senyal i fenomen és correcta?
+- A) Fum marronós o groguenc i pulsant: flashover.
+- B) Fum pulsant a les escletxes: backdraft.
+- C) Fenomen principalment tèrmic per radiació: backdraft.
+- D) Transició de foc localitzat a generalitzat: backdraft.
+
+*Solució:* **B)** — el **fum espès, marronós o groguenc, sense moviment i pulsant** a les escletxes d'un recinte tancat és senyal de **backdraft**. El **flashover** és un fenomen **principalment tèrmic**: la transició d'un foc localitzat a un de totalment desenvolupat. *(§11)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -671,5 +839,49 @@ Indica la resposta **INCORRECTA** sobre la classificació dels focs segons la no
 - D) Un foc de titani és de classe D.
 
 *Solució:* **C)** — un foc d'**olis i greixos d'origen animal o vegetal en aparells de cuina** no és de classe B sinó de **classe F** (abans classe K en altres normes): té un punt d'autoignició molt alt i requereix agents que actuen per **saponificació**, que transformen el greix en un sabó que no crema. La resta són correctes: les **ceres** són sòlids liquables i van a la **classe B**; l'**acetilè** és un gas inflamable (**classe C**); i el **titani** és un metall combustible (**classe D**). El parany és que l'oli de cuina també és un líquid inflamable, però la norma li dona classe pròpia. *(§13.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P08-AGE-09 · 🔴 Avançat**
+Quin component fa servir la pols química BC convencional?
+- A) Fosfat monoamònic, com la ABC.
+- B) Acetat potàssic de les campanes.
+- C) Bicarbonat.
+- D) Nitrat d'amoni oxidant.
+
+*Solució:* **C)** — la **pols BC (convencional)** és de **bicarbonat de sodi o potassi**; la **ABC (polivalent)** és de **fosfat monoamònic**. *(§13.2.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P08-AGE-10 · 🔴 Avançat**
+Quin coeficient d'expansió té una escuma de mitjana expansió?
+- A) Fins a 20:1.
+- B) Exactament 1.700:1.
+- C) Més de 200:1.
+- D) De 20:1 a 200:1.
+
+*Solució:* **D)** — **baixa** fins a 20:1, **mitjana de 20:1 a 200:1** (volums mitjans i vessaments) i **alta** de més de 200:1. El 1.700 és el volum de vapor per litre d'aigua. *(§13.2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P08-AGE-11 · ⚫ Molt difícil**
+Quina parella de tipus d'escuma i característica és correcta?
+- A) AFFF: la nova generació prioritària, sense PFAS.
+- B) Lliures de fluor (3F): sense PFAS, opció prioritària.
+- C) Proteíniques: prohibides des del 4 de juliol de 2025.
+- D) AR: pensades sobretot per a focs de metalls.
+
+*Solució:* **B)** — les **lliures de fluor (3F o FFF)** no tenen PFAS i són la **nova generació prioritària**. Les **AFFF** (i les FFFP) són les **prohibides des del 4 de juliol de 2025**; les **AR** són per a combustibles **polars**; i l'escuma **no és apta per a metalls**. *(§13.2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P08-AGE-12 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre l'aigua com a agent extintor:
+- A) El seu mecanisme principal és el refredament.
+- B) El vapor absorbeix el doble de calor que el líquid.
+- C) Amb el magnesi pot alliberar hidrogen.
+- D) En un dipòsit de líquid inflamable pot provocar boil-over.
+
+*Solució:* **B)** — és falsa perquè en fase vapor l'aigua absorbeix **aproximadament la meitat** que en fase líquida, no el doble. La resta és literal: **refredament** com a mecanisme principal, **hidrogen** amb el magnesi i **boil-over** en recipients de líquids inflamables. *(§13.2.1)*
 
 > **PAU** — ⬜ pendent · Feedback:

@@ -3,9 +3,9 @@ tema: 29
 nom: Incidents de múltiples víctimes
 temari: "[[T29_Multiples_victimes]]"
 estat: esborrany
-voltes: 3
-preguntes: 55
-ultima_volta: "21/11/2026"
+voltes: 4
+preguntes: 65
+ultima_volta: "01/12/2026"
 ---
 
 # P29 · Tests d'Incidents de múltiples víctimes
@@ -26,13 +26,16 @@ ultima_volta: "21/11/2026"
 >
 > ⚫ **3a volta — Molt difícil (21/11/2026): +5 preguntes ⚫** (START-17 · IMV-10 · ORG-09 · ZONA-04 · MET-06). Nivell per sobre de 🔴, definit a `REGLES.md` §3: creuen apartats, CORRECTA/INCORRECTA amb dues dades per opció, càlculs de més d'un pas o condicions simultànies.
 >
+> 🆕 **4a volta — Ampliació de difícils (01/12/2026): +10 ⚫.** **Propòsit:** endurir els simulacres (nou repartiment de Pau: 0 % 🟢 · 10 % 🟡 · 50 % 🔴 · 40 % ⚫) sense que es repeteixin: les ⚫ passen de 5 a 15 per tema i les 🔴 arriben a un mínim de 30. A les noves, la correcta **no** és l'opció més llarga (la llargada delatava la resposta, Simulacre 3). IDs: START-18 · START-19 · START-20 · START-21 · ORG-10 · ORG-11 · IMV-11 · MET-07 · SEG-07 · IMV-12.
+>
 > ### 🔁 Historial de voltes
 >
 > | Volta | Data | Noves | Acumulat |
 > |---|---|---|---|
 > | **1a** | 01/08/2026 | 33 | 33 |
 > | **2a** | 10/10/2026 | +17 | 50 |
-> | **3a · ⚫** | 21/11/2026 | +5 | **55** |
+> | **3a · ⚫** | 21/11/2026 | +5 | 55 |
+> | **4a · 🔴⚫** | 01/12/2026 | +10 | **65** |
 >
 > *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
 >
@@ -147,6 +150,28 @@ Segons el protocol APCAT, quina d'aquestes situacions compleix per si sola el cr
 - D) Un incendi amb 3 víctimes greus i 3 de mortals.
 
 *Solució:* **D)** — el criteri és **6 o més víctimes greus o mortals**, o **10 o més víctimes que requereixen trasllat hospitalari**. Tres greus més tres mortals fan **6 greus o mortals**. Els paranys: 5 greus i 9 trasllats **no arriben a cap dels dos llindars**; 9 trasllats es queden a un del llindar de 10; i 20 lleus ateses in situ no compleixen cap criteri. Tot i així, l'activació del protocol és un **criteri operatiu, no matemàtic**: el primer operatiu l'activa si veu una **desproporció clara** entre víctimes i mitjans. *(§1.1 · §3.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P29-IMV-11 · ⚫ Molt difícil**
+Un accident deixa 4 morts, 1 ferit greu i 8 ferits lleus que requereixen trasllat hospitalari. Compleix per si sol el criteri quantitatiu d'IMV de l'APCAT?
+- A) No: 5 greus o mortals i 9 trasllats.
+- B) Sí, pel criteri de víctimes greus o mortals.
+- C) Sí, perquè hi ha 13 víctimes en total.
+- D) Sí, pel criteri de trasllat hospitalari.
+
+*Solució:* **A)** — cal **6 o més víctimes greus o mortals** (aquí 4 + 1 = 5) o **10 o més** que requereixin **trasllat** hospitalari (aquí 1 + 8 = 9). **No** arriba a cap dels dos llindars, tot i que l'activació és per criteri operatiu. *(§1.1 · §3.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P29-IMV-12 · ⚫ Molt difícil**
+Un despreniment cau sobre un càmping i hi ha risc de nous despreniments. Quin tipus d'IMV és i quina pauta s'aplica?
+- A) Emergència tecnològica; entrar sense esperar.
+- B) Catàstrofe natural; rapidesa amb precaució.
+- C) Il·lícit penal; el lideratge és policial.
+- D) Pública concurrència; risc d'allau humana.
+
+*Solució:* **B)** — és una **catàstrofe natural** amb afectació humana directa: cal actuar amb **rapidesa** però amb **precaució**, perquè el risc no està estabilitzat (rèpliques, nous despreniments). *(§1.6)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -374,6 +399,50 @@ Fent el triatge START trobes dues víctimes que **no poden caminar**. La **1** r
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P29-START-18 · ⚫ Molt difícil**
+Una víctima no respira; li obres la via aèria i comença a respirar a 12 rpm. Quin color li correspon en el START?
+- A) Vermell.
+- B) Negre.
+- C) Groc, perquè la freqüència és normal.
+- D) Verd.
+
+*Solució:* **A)** — si no respira i **respira després d'obrir la via aèria**, és **VERMELL (prioritat 1)**, sigui quina sigui la freqüència; si continués sense respirar seria negre. *(§2.2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P29-START-19 · ⚫ Molt difícil**
+Fas el START a cinc víctimes que no caminen: A no respira ni després d'obrir la via aèria; B, 34 rpm; C, 20 rpm, pols radial i segueix ordres; D, 18 rpm i sense pols radial; E, 24 rpm, pols radial i confosa. Quants vermells hi ha?
+- A) 2.
+- B) 4.
+- C) 3.
+- D) 1.
+
+*Solució:* **C)** — A és **negre**; B és vermell (**> 30 rpm**); C és **groc**; D és vermell (**sense pols radial**); E és vermell (**estat mental alterat**). En total, **3** vermells. *(§2.2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P29-START-20 · ⚫ Molt difícil**
+Durant el START trobes una víctima amb una hemorràgia externa greu a la cuixa i una altra amb una fractura oberta al braç. Què pots fer?
+- A) Immobilitzar la fractura i controlar l'hemorràgia.
+- B) Cap maniobra: el triatge no en permet.
+- C) Només immobilitzar la fractura oberta.
+- D) Només controlar l'hemorràgia.
+
+*Solució:* **D)** — el START només admet **dues maniobres salvadores**: **obrir la via aèria** i **controlar una hemorràgia externa greu**. Immobilitzar fractures no en forma part. *(§2.2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P29-START-21 · ⚫ Molt difícil**
+Si es dedica el temps màxim recomanat a cada víctima, quants bombers calen com a mínim per fer el START a 24 víctimes en 6 minuts?
+- A) 4 bombers.
+- B) 6 bombers.
+- C) 24 bombers.
+- D) 2 bombers.
+
+*Solució:* **A)** — el temps màxim és **1 minut per víctima**: cada bomber en tria 6 en 6 minuts; 24 / 6 = **4 bombers**. *(§2.2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 4. Altres mètodes de triatge *(§2.3 · §2.5)*
 
 **P29-MET-01 · 🟡 Mitjà**
@@ -439,6 +508,17 @@ Indica la resposta **INCORRECTA** sobre els mètodes de triatge:
 - D) El SALT és un mètode mixt, que combina les funcions vitals i les lesions.
 
 *Solució:* **A)** — la falsa és la del dubte: el START diu que, **en cas de dubte**, es classifica amb el color de **prioritat superior**, per **evitar infravaloracions**. Les altres són certes: **1 minut** per víctima i **dues maniobres salvadores** (via aèria i hemorràgia externa greu); el **CareFlight** és funcional i **no valora l'estat mental**; i el **SALT** és **mixt**. *(§2.2.1 · §2.5.1 · §2.5.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P29-MET-07 · ⚫ Molt difícil**
+Quina parella de mètode de triatge i característica és correcta?
+- A) SALT: funcional i el més ràpid de tots els mètodes.
+- B) CareFlight: no valora l'estat mental.
+- C) TSI: mixt i d'ús extrahospitalari, sobre el terreny.
+- D) START: basat en el tipus de lesions.
+
+*Solució:* **B)** — el **CareFlight** és funcional i molt ràpid per mobilitat, però **no valora l'estat mental**. El **SALT** és **mixt** i més lent; el **TSI** és **per lesions** i hospitalari; i el **START** és **funcional**. *(§2.5)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -540,6 +620,28 @@ Indica la resposta **INCORRECTA** sobre l'organització d'un incident de múltip
 - D) El triatge avançat amb el sistema META es fa a l'Àrea Sanitària i és responsabilitat del personal mèdic.
 
 *Solució:* **C)** — la falsa és la de l'Àrea Sanitària: s'ubica **dins la zona freda** i la **gestiona el SEM**, tot i que els bombers sovint en donen suport logístic al muntatge i la protecció. Les altres són certes: la **cèl·lula d'avaluació** la formen **SEM, Bombers i Mossos**; amb **il·lícit penal**, el comandament és dels **Mossos** i els bombers entren **només amb autorització expressa**; i el **META** el fa el **personal mèdic** a l'Àrea Sanitària. *(§2.3 · §3.2 · §3.3 · §3.5 · §4.2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P29-ORG-10 · ⚫ Molt difícil**
+Quina parella de situació i comandament operatiu (APCAT) és correcta?
+- A) Tiroteig amb agressor actiu: Bombers, pels ferits.
+- B) Accident d'autocar sense delicte: el SEM.
+- C) Explosió a una fàbrica, sense delicte: Bombers.
+- D) Atemptat amb explosius: el SEM, per l'atenció a les víctimes.
+
+*Solució:* **C)** — els **Bombers** tenen el comandament operatiu en les situacions amb risc **sense indicis d'il·lícit penal** (accidents, incendis, **explosions** tecnològiques). Amb presumpte il·lícit penal (tiroteig, atemptat) el té **Mossos**; el SEM lidera l'atenció sanitària. *(§3.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P29-ORG-11 · ⚫ Molt difícil**
+Quin és l'ordre d'evacuació de les víctimes i qui decideix la distribució hospitalària?
+- A) Grocs → vermells → verds; ho decideixen els Bombers.
+- B) Verds → grocs → vermells; ho decideixen els Mossos.
+- C) Vermells → verds → grocs; ho decideix el CCA.
+- D) Vermells → grocs → verds; el SEM.
+
+*Solució:* **D)** — s'evacuen per gravetat: **1r vermells, 2n grocs, 3r verds**; la distribució entre hospitals la decideix el **SEM**, amb suport logístic de Bombers si cal. *(§3.7)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -654,5 +756,16 @@ Quin caràcter té l'**avaluació inicial del risc** en un IMV?
 - D) Es repeteix únicament si apareixen noves víctimes o un segon escenari actiu.
 
 *Solució:* **C)** — l'avaluació inicial és **visual, ràpida però rigorosa** —hi ha riscos actius o potencials?, és accessible i estable?, hi ha indicis d'il·lícit penal?, és segur entrar o cal esperar reforços?—, i el manual insisteix que **no és estàtica**: s'ha de fer **seguiment constant** mentre duri la intervenció, perquè els IMV solen ser **inestables i amb múltiples riscos simultanis**. *(§4 · §4.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P29-SEG-07 · ⚫ Molt difícil**
+En un atemptat, un bomber autoritzat a entrar veu una motxilla abandonada al costat d'una víctima. Què ha de fer?
+- A) Retirar-la per poder accedir a la víctima.
+- B) No tocar-la i avisar la policia.
+- C) Obrir-la per comprovar què conté.
+- D) Endur-se-la a la zona freda.
+
+*Solució:* **B)** — amb **il·lícit penal**, els bombers **no** han de **tocar** objectes que puguin ser proves o **explosius** secundaris: la **policia** controla la causa i preserva les proves. *(§4.2.1)*
 
 > **PAU** — ⬜ pendent · Feedback:

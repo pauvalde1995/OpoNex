@@ -3,9 +3,9 @@ tema: 7
 nom: Guàrdia i reestructuració d'Interior
 temari: "[[T07_Guardia_i_Interior]]"
 estat: esborrany
-voltes: 3
-preguntes: 71
-ultima_volta: "21/11/2026"
+voltes: 4
+preguntes: 81
+ultima_volta: "01/12/2026"
 ---
 
 # P07 · Tests de Guàrdia i reestructuració d'Interior
@@ -26,13 +26,16 @@ ultima_volta: "21/11/2026"
 >
 > ⚫ **3a volta — Molt difícil (21/11/2026): +5 preguntes ⚫** (OPER-14 · NIV-12 · COOR-11 · DGPEIS-04 · SGO-09). Nivell per sobre de 🔴, definit a `REGLES.md` §3: creuen apartats, CORRECTA/INCORRECTA amb dues dades per opció, càlculs de més d'un pas o condicions simultànies.
 >
+> 🆕 **4a volta — Ampliació de difícils (01/12/2026): +10 ⚫.** **Propòsit:** endurir els simulacres (nou repartiment de Pau: 0 % 🟢 · 10 % 🟡 · 50 % 🔴 · 40 % ⚫) sense que es repeteixin: les ⚫ passen de 5 a 15 per tema i les 🔴 arriben a un mínim de 30. A les noves, la correcta **no** és l'opció més llarga (la llargada delatava la resposta, Simulacre 3). IDs: NIV-13 · COOR-12 · GUAR-09 · NIV-14 · SORT-05 · ESTR-07 · ESTR-08 · DEPT-04 · SGO-10 · OPER-15.
+>
 > ### 🔁 Historial de voltes
 >
 > | Volta | Data | Noves | Acumulat |
 > |---|---|---|---|
 > | **1a** | 01–02/08/2026 | 50 | 50 |
 > | **2a** | 19/09/2026 | +16 | 66 |
-> | **3a · ⚫** | 21/11/2026 | +5 | **71** |
+> | **3a · ⚫** | 21/11/2026 | +5 | 71 |
+> | **4a · 🔴⚫** | 01/12/2026 | +10 | **81** |
 >
 > *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
 >
@@ -125,6 +128,17 @@ Quina d'aquestes afirmacions sobre el **relleu** (art. 5) és **INCORRECTA**?
 - D) S'ha d'efectuar sense interrompre el funcionament normal del servei.
 
 *Solució:* **A)** — Els criteris del relleu els fixa una **instrucció del director o directora general**, no una resolució del subdirector. La resta de l'enunciat és literal de l'art. 5. *(§1.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P07-GUAR-09 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre les modalitats de guàrdia i el relleu (Decret 276/2016):
+- A) Hi ha dues modalitats: presència física i localització.
+- B) Els criteris del relleu els fixa una instrucció del director general.
+- C) En localització cal incorporar-se presencialment quan es requereixi.
+- D) El relleu interromp el servei un moment.
+
+*Solució:* **D)** — és falsa perquè el relleu s'ha d'efectuar **sense interrompre el funcionament normal** del servei. La resta és literal: **dues modalitats**, obligació d'**incorporar-se presencialment** en la localització i criteris per **instrucció del director general**. *(§1.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -284,6 +298,17 @@ Assenyala la resposta **CORRECTA** sobre les posicions de l'àmbit operatiu de l
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P07-OPER-15 · ⚫ Molt difícil**
+Un sotsinspector ocupava el lloc de cap de regió d'emergències quan va entrar en vigor el Decret 276/2016. Pot fer guàrdia de cap operatiu?
+- A) No: el cap operatiu només el poden fer inspectors.
+- B) Sí, transitòriament (DT primera).
+- C) Sí, de manera indefinida i sense condicions.
+- D) Només si ho autoritza expressament el conseller.
+
+*Solució:* **B)** — la **DT primera** permet als sotsinspectors que feien de cap operatiu o eren **cap de regió** **continuar** exercint de cap operatiu mentre ocupin el lloc i, en tot cas, fins a l'habilitació dels inspectors del primer procés selectiu: és un règim **transitori**. *(§1.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 3. Les funcions del cap de sortida *(§1.3.1)*
 
 **P07-SORT-01 · 🔴 Avançat**
@@ -327,6 +352,17 @@ En quines activitats planificades ha de participar el cap de sortida (art. 11.4.
 - D) En les de formació i manteniment, per ser les úniques compatibles amb la guàrdia.
 
 *Solució:* **C)** — ha de participar en **avaluació, simulacres, formació i pràctiques, prevenció, manteniment i divulgació**. Completen la llista de set funcions **col·laborar en la investigació** dels sinistres en què hagi participat (e) i **qualsevol altra que se li encomani** en el seu àmbit competencial (g). *(§1.3.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P07-SORT-05 · ⚫ Molt difícil**
+Durant i després d'un servei, qui recull les dades per al comunicat d'actuació i a qui reporta en temps real la informació rellevant?
+- A) El cap de torn; directament a la Sala Central.
+- B) El cap territorial; al subdirector general.
+- C) El cap de sortida; a l'àmbit de coordinació.
+- D) El cap de sortida; al cap operatiu de guàrdia.
+
+*Solució:* **C)** — el **cap de sortida** ha de **recollir les dades** per al **comunicat d'actuació** (art. 11.4.c) i **reportar la informació rellevant en temps real** a l'**àmbit de coordinació** (art. 11.4.b). *(§1.3.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -450,6 +486,17 @@ Quina posició de la guàrdia compleix **alhora** aquestes condicions: és el **
 - D) El cap de coordinació territorial.
 
 *Solució:* **C)** — el **cap de torn** (art. 18) és el **màxim responsable de la guàrdia al parc** (la unitat territorial bàsica), **gestiona els recursos assignats**, **depèn funcionalment del cap de coordinació territorial** i el fa un **sergent**, si no n'hi ha un **caporal** i, **excepcionalment**, un **bomber**. Cada distractor en falla una: el **cap de sortida** és el **comandament operatiu bàsic sobre el territori** i assumeix el torn de sortida que li encarrega precisament el cap de torn; el **sotscap territorial** és un comandament **intermedi** de l'àmbit operatiu, fet per sotsinspectors, oficials o sergents; i el **cap de coordinació territorial** és a la **sala de control territorial** i el fan inspectors o sotsinspectors. *(§1.3.1 · §1.3.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P07-COOR-12 · ⚫ Molt difícil**
+En un parc no hi ha cap sergent de guàrdia. Qui fa de cap de torn (art. 18)?
+- A) Un bomber de primera, en tots els casos.
+- B) El cap de coordinació territorial de la sala.
+- C) Un caporal.
+- D) Un sotsinspector d'un parc proper.
+
+*Solució:* **C)** — el **cap de torn** és un **sergent** i, si no n'hi ha, un **caporal**; només **excepcionalment** un bomber. *(§1.3.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -587,6 +634,28 @@ Segons el Decret 276/2016, qui **determina** el nivell de comandament d'un serve
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P07-NIV-13 · ⚫ Molt difícil**
+El cap de coordinació territorial assigna nivell 3 a un servei. Qui n'és el cap d'intervenció i quines categories poden fer aquesta guàrdia?
+- A) Cap territorial; inspector o sotsinspector.
+- B) Sotscap territorial; oficials o sergents habilitats.
+- C) Cap operatiu; només inspectors habilitats.
+- D) Cap territorial; sergents o caporals habilitats.
+
+*Solució:* **A)** — al **nivell 3** el cap d'intervenció és el **cap territorial**, alt comandament operatiu, la guàrdia del qual fan l'**inspector** de l'escala superior o el **sotsinspector** de l'executiva, habilitats. *(§1.3.1 · §1.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P07-NIV-14 · ⚫ Molt difícil**
+Quin és l'ordre correcte dels caps d'intervenció del nivell 2 al nivell 4?
+- A) Sotscap territorial → cap territorial → cap operatiu.
+- B) Cap territorial → sotscap territorial → cap operatiu.
+- C) Cap de sortida → cap territorial → cap operatiu.
+- D) Sotscap territorial → cap operatiu → cap territorial.
+
+*Solució:* **A)** — nivell 1 **cap de sortida**, nivell 2 **sotscap territorial**, nivell 3 **cap territorial**, nivell 4 **cap operatiu** i nivell 5 el subdirector general operatiu. *(§1.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 6. L'estructura del Departament d'Interior *(§2 · §2.1)*
 
 **P07-DEPT-01 · 🔴 Avançat**
@@ -619,6 +688,17 @@ Quina vigència té el text consolidat del Decret 12/2023 que recull el temari?
 - D) La de **06/02/2026**, que incorpora el **Decret 16/2026** de reforma de l'estructura operativa.
 
 *Solució:* **D)** — el Decret es titula avui de reestructuració del **Departament d'Interior i Seguretat Pública**. ⚠️ El **Decret 243/2007** està **derogat**: no s'ha de barrejar amb l'estructura vigent. *(§2 · §2.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P07-DEPT-04 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre el Departament d'Interior (Decret 12/2023):
+- A) L'ISPC és un dels tres òrgans adscrits al Departament.
+- B) Trànsit és una de les set direccions generals.
+- C) De la DGPEIS en depenen cinc subdireccions i una àrea.
+- D) Al director general li correspon el comandament del Cos.
+
+*Solució:* **B)** — és falsa perquè el **Servei Català de Trànsit** és un òrgan **adscrit** al Departament (amb l'ISPC i el 112), no una de les **set direccions generals**. La resta és literal: **ISPC** adscrit, **cinc subdireccions i una àrea**, i **comandament del Cos** al director general. *(§2.1 · §2.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -735,6 +815,28 @@ Assenyala la resposta **CORRECTA** sobre l'estructura organitzativa del Cos (art
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P07-ESTR-07 · ⚫ Molt difícil**
+Quina parella de nivell central i el seu equivalent territorial (art. 37.1) és correcta?
+- A) Divisió ↔ Parc.
+- B) Unitat Central ↔ Àrea Regional.
+- C) Grup ↔ Regió.
+- D) Àrea Central ↔ Àrea Regional.
+
+*Solució:* **D)** — els nivells en ordre descendent són **Divisió ↔ Regió**, **Àrea Central ↔ Àrea Regional**, **Unitat Central ↔ Unitat Regional** i **Grup ↔ Parc**. *(§2.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P07-ESTR-08 · ⚫ Molt difícil**
+Quina parella de nivell estructural i tipus de direcció (art. 37) és correcta?
+- A) Àrees: direcció tàctica.
+- B) Divisions: direcció operativa.
+- C) Unitats: direcció estratègica.
+- D) Grups: direcció tàctica.
+
+*Solució:* **A)** — les **àrees** fan **direcció tàctica**; les **divisions** i **regions**, **estratègica**; les **unitats**, **operativa**; i els **grups**, **supervisió i execució directa**. *(§2.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 
 ## 9. La Subdirecció General Operativa *(§2.4)*
 
@@ -834,5 +936,16 @@ Assenyala la resposta **CORRECTA** sobre l'organigrama de la Subdirecció Genera
 - D) La Unitat del Grup d'Emergències Mèdiques (GEM) depèn de l'Àrea del Grup d'Actuacions Especials (GRAE).
 
 *Solució:* **C)** — la **Unitat de Col·lapses Estructurals** (art. 49) depèn de l'**Àrea Tècnica d'Emergències**, juntament amb la de Riscos Tecnològics i la d'Incendis Estructurals, dins la **Divisió d'Operacions**. Els paranys: l'**Àrea de Mitjans Aeris** és de la **Divisió de Coordinació d'Emergències**; l'**Àrea de Bombers Voluntaris** és de la **Divisió de Planificació i Gestió**; i la **Unitat del GEM** depèn directament de la **Divisió d'Emergències Climàtiques i Grups Operatius Especials**, no del GRAE, del qual pengen la Unitat de Recerques i Rescat de Muntanya i la Unitat Aquàtica i d'Incidents Marítims. *(§2.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P07-SGO-10 · ⚫ Molt difícil**
+De quina divisió de la Subdirecció General Operativa depèn la Unitat del Grup d'Emergències Mèdiques (GEM)?
+- A) De la Divisió d'Operacions i especialitats.
+- B) Emergències Climàtiques i GOE.
+- C) De la Divisió de Coordinació d'Emergències.
+- D) De la Divisió de Planificació i Gestió.
+
+*Solució:* **B)** — la **Unitat del GEM** depèn de la **Divisió d'Emergències Climàtiques** i Grups Operatius Especials (**GOE**), amb el GRAF i el GRAE. *(§2.4)*
 
 > **PAU** — ⬜ pendent · Feedback:

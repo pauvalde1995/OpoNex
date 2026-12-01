@@ -3,9 +3,9 @@ tema: 9
 nom: Física
 temari: "[[T09_Fisica]]"
 estat: esborrany
-voltes: 2
-preguntes: 89
-ultima_volta: "21/11/2026"
+voltes: 3
+preguntes: 106
+ultima_volta: "01/12/2026"
 ---
 
 # P09 · Tests de Física
@@ -22,12 +22,15 @@ ultima_volta: "21/11/2026"
 >
 > ⚫ **2a volta — Molt difícil (21/11/2026): +5 preguntes ⚫** (CIN-06 · ENE-08 · MAQ-07 · DIN-04 · GEO-18). Nivell per sobre de 🔴, definit a `REGLES.md` §3: creuen apartats, CORRECTA/INCORRECTA amb dues dades per opció, càlculs de més d'un pas o condicions simultànies.
 >
+> 🆕 **3a volta — Ampliació de difícils (01/12/2026): +7 🔴 · +10 ⚫.** **Propòsit:** endurir els simulacres (nou repartiment de Pau: 0 % 🟢 · 10 % 🟡 · 50 % 🔴 · 40 % ⚫) sense que es repeteixin: les ⚫ passen de 5 a 15 per tema i les 🔴 arriben a un mínim de 30. A les noves, la correcta **no** és l'opció més llarga (la llargada delatava la resposta, Simulacre 3). IDs: CONV-22 · GEO-19 · VEC-10 · CIN-07 · DIN-05 · EST-03 · ENE-09 · CONV-23 · GEO-20 · GEO-21 · VEC-11 · CIN-08 · DIN-06 · ENE-10 · ENE-11 · MAQ-08 · MAQ-09.
+>
 > ### 🔁 Historial de voltes
 >
 > | Volta | Data | Noves | Acumulat |
 > |---|---|---|---|
 > | **1a** | 02/08/2026 | 84 | 84 |
-> | **2a · ⚫** | 21/11/2026 | +5 | **89** |
+> | **2a · ⚫** | 21/11/2026 | +5 | 89 |
+> | **3a · 🔴⚫** | 01/12/2026 | +17 | **106** |
 >
 > *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
 >
@@ -270,6 +273,28 @@ Cal buidar un soterrani de 6 m × 5 m inundat amb **30 cm** d'aigua, amb una bom
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P09-CONV-22 · 🔴 Avançat**
+Una bomba dona un cabal de 1.800 L/min. A quants m³/h equival?
+- A) 108 m³/h.
+- B) 30 m³/h.
+- C) 1,8 m³/h.
+- D) 10,8 m³/h.
+
+*Solució:* **A)** — 1.800 L/min = **1,8 m³/min**; × 60 min = **108 m³/h**. *(§2.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P09-CONV-23 · ⚫ Molt difícil**
+Un soterrani de 8 m × 6 m està inundat amb 50 cm d'aigua. Es fan servir dues bombes de 400 L/min cadascuna. Quant triguen a buidar-lo?
+- A) 60 minuts.
+- B) 15 minuts.
+- C) 30 minuts.
+- D) 2 hores.
+
+*Solució:* **C)** — V = 8 × 6 × 0,5 = **24 m³ = 24.000 L**; cabal total 2 × 400 = **800 L/min**; t = 24.000 / 800 = **30 minuts**. *(§2.5 · §3.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ### 2. Geometria i trigonometria *(§3)*
 
 **P09-GEO-01 · 🟢 Bàsic**
@@ -470,6 +495,39 @@ El braç d'una autoescala fa **40 m** i forma un angle de **60°** amb el terra 
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P09-GEO-19 · 🔴 Avançat**
+Un dipòsit rectangular fa 3 m × 2 m × 1,5 m. Quants litres hi caben?
+- A) 6.500 litres.
+- B) 900 litres.
+- C) 9.000 litres.
+- D) 90.000 litres.
+
+*Solució:* **C)** — V = 3 × 2 × 1,5 = **9 m³**, i 1 m³ = 1.000 L: **9.000 litres**. *(§3.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P09-GEO-20 · ⚫ Molt difícil**
+Un dipòsit cilíndric té 1,5 m de radi i 4 m d'alçada. Quantes càrregues completes d'una autobomba de 3.500 L calen per omplir-lo? (π ≈ 3,14)
+- A) 8 càrregues.
+- B) 28 càrregues.
+- C) 7 càrregues.
+- D) 9 càrregues.
+
+*Solució:* **D)** — V = π·r²·h = 3,14 × 2,25 × 4 = **28,26 m³ = 28.260 L**; 28.260 / 3.500 ≈ 8,07, per tant calen **9 càrregues** (amb 8 no n'hi ha prou). *(§3.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P09-GEO-21 · ⚫ Molt difícil**
+Una escala de 12 m es recolza contra una paret amb la base a 4 m. A quina alçada arriba la punta?
+- A) 11,3 m.
+- B) 8 m.
+- C) 12,6 m.
+- D) 16 m.
+
+*Solució:* **A)** — per Pitàgores, h = √(12² − 4²) = √(144 − 16) = √128 ≈ **11,3 m**. *(§3.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 
 ### 3. Vectors *(§2.6)*
 
@@ -572,6 +630,28 @@ Un bomber és al punt A = (10, 5) i la víctima al punt B = (2, 20), en metres. 
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P09-VEC-10 · 🔴 Avançat**
+Quin és el mòdul del vector (5, 12)?
+- A) 17.
+- B) 60.
+- C) 7.
+- D) 13.
+
+*Solució:* **D)** — |v| = √(5² + 12²) = √(25 + 144) = √169 = **13**. *(§2.6 · §3.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P09-VEC-11 · ⚫ Molt difícil**
+Tres bombers estiren una argolla amb 50 N cadascun: un cap a l'est, un cap al nord i un cap a l'oest. Quina és la força resultant?
+- A) 150 N.
+- B) 70,7 N cap al nord-est.
+- C) 50 N cap al nord.
+- D) 0 N.
+
+*Solució:* **C)** — les forces **est i oest** s'anul·len (50 − 50 = 0) i només queda la del **nord**: resultant **50 N cap al nord**. *(§2.6)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ### 4. Cinemàtica *(§4.1)*
 
 **P09-CIN-01 · 🟢 Bàsic**
@@ -640,6 +720,28 @@ Un vehicle de bombers circula a **90 km/h** i frena amb una desacceleració cons
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P09-CIN-07 · 🔴 Avançat**
+Una eina cau lliurement des de 45 m. A quina velocitat arriba a terra? (g = 9,8 m/s²)
+- A) 29,7 m/s.
+- B) 21 m/s.
+- C) 44,1 m/s.
+- D) 9,9 m/s.
+
+*Solució:* **A)** — v = √(2·g·h) = √(2 × 9,8 × 45) = √882 ≈ **29,7 m/s**. *(§4.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P09-CIN-08 · ⚫ Molt difícil**
+Un vehicle va a 108 km/h. El conductor triga 1 s a reaccionar i després frena a 6 m/s². Quina distància total recorre fins a aturar-se?
+- A) 75 m.
+- B) 90 m.
+- C) 135 m.
+- D) 105 m.
+
+*Solució:* **D)** — 108 km/h = **30 m/s**. Reacció: 30 × 1 = **30 m**; frenada: v²/(2a) = 900 / 12 = **75 m**; total **105 m**. *(§2.5 · §4.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ### 5. Dinàmica *(§4.2)*
 
 **P09-DIN-01 · 🟢 Bàsic**
@@ -686,6 +788,28 @@ Un camió de **8.000 kg** que avança a **15 m/s** xoca frontalment amb un cotxe
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P09-DIN-05 · 🔴 Avançat**
+Quina força neta cal per frenar un camió de 12.000 kg amb una desacceleració de 3 m/s²?
+- A) 4.000 N.
+- B) 3.600 N.
+- C) 36.000 N.
+- D) 120.000 N.
+
+*Solució:* **C)** — F = m·a = 12.000 × 3 = **36.000 N**. *(§4.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P09-DIN-06 · ⚫ Molt difícil**
+Un camió de 6.000 kg a 10 m/s xoca amb un cotxe aturat de 1.500 kg i continuen enganxats. A quina velocitat surten?
+- A) 10 m/s.
+- B) 8 m/s.
+- C) 12,5 m/s.
+- D) 6 m/s.
+
+*Solució:* **B)** — es conserva la quantitat de moviment: 6.000 × 10 = **60.000 kg·m/s**; v = 60.000 / (6.000 + 1.500) = **8 m/s**. *(§4.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ### 6. Estàtica *(§4.3)*
 
 **P09-EST-01 · 🟢 Bàsic**
@@ -707,6 +831,17 @@ Una força de 200 N s'aplica perpendicularment a 0,5 m del punt de gir. Quin mom
 - D) 40 N·m.
 
 *Solució:* **A)** — moment d'una força: M = F·d = 200 · 0,5 = 100 N·m. *(§4.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P09-EST-03 · 🔴 Avançat**
+Una força de 150 N s'aplica perpendicularment a 0,8 m del punt de gir. Quin moment genera?
+- A) 187,5 N·m.
+- B) 12 N·m.
+- C) 150,8 N·m.
+- D) 120 N·m.
+
+*Solució:* **D)** — M = F·d = 150 × 0,8 = **120 N·m**. *(§4.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -800,6 +935,39 @@ Una eina de **2 kg** cau des de la cistella d'una autoescala, a **40 m** d'alça
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P09-ENE-09 · 🔴 Avançat**
+Un bomber de 80 kg puja 10 m per una escala en 4 s. Quina potència desenvolupa? (g = 9,8 m/s²)
+- A) 1.960 W.
+- B) 7.840 W.
+- C) 200 W.
+- D) 3.136 W.
+
+*Solució:* **A)** — W = m·g·h = 80 × 9,8 × 10 = **7.840 J**; P = W/t = 7.840 / 4 = **1.960 W**. *(§4.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P09-ENE-10 · ⚫ Molt difícil**
+Una eina d'1 kg cau des de 20 m sense fregament. Quina energia potencial tenia i a quina velocitat arriba a terra? (g = 9,8 m/s²)
+- A) 20 J i 9,8 m/s.
+- B) 196 J i 19,8 m/s.
+- C) 196 J i 392 m/s de velocitat.
+- D) 98 J i 14 m/s.
+
+*Solució:* **B)** — Ep = m·g·h = 1 × 9,8 × 20 = **196 J**; tota es converteix en cinètica: v = √(2·g·h) = √392 ≈ **19,8 m/s**. *(§4.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P09-ENE-11 · ⚫ Molt difícil**
+Una motobomba dona 3 kW útils amb un rendiment del 75 %. Quina potència consumeix?
+- A) 2,25 kW.
+- B) 4 kW.
+- C) 3,75 kW.
+- D) 5,25 kW.
+
+*Solució:* **B)** — η = P útil / P consumida → P consumida = 3 / 0,75 = **4 kW**. *(§4.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ### 8. Màquines simples *(§5)*
 
 **P09-MAQ-01 · 🟢 Bàsic**
@@ -876,6 +1044,28 @@ Cal pujar una càrrega de **400 kg** per una rampa sense fregament de **10 m de 
 - D) 980 N i 20 m de corda.
 
 *Solució:* **B)** — primer el pla inclinat: P = 400 · 9,8 = 3.920 N, i `F = P·(h/L)` = 3.920 · 5/10 = **1.960 N**. Després el polispast divideix aquesta força per l'AM: 1.960 / 4 = **490 N**. Però el que es guanya en força es perd en recorregut: la càrrega puja els **10 m** de la rampa i a l'entrada cal recollir **4 vegades més corda: 40 m**. Els paranys: oblidar que la corda s'ha de multiplicar per l'AM (10 m), no aplicar el polispast (1.960 N) o aplicar-lo com si l'AM fos 2 (980 N). *(§5 · §5.2 · §5.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P09-MAQ-08 · ⚫ Molt difícil**
+Cal aixecar una pedra de 900 N situada a 0,3 m del fulcre aplicant només 150 N. A quina distància mínima del fulcre cal fer la força?
+- A) 1,2 m.
+- B) 1,8 m.
+- C) 0,5 m.
+- D) 4,5 m.
+
+*Solució:* **B)** — llei de la palanca: F·bF = R·bR → 150 × bF = 900 × 0,3 = 270 → bF = 270 / 150 = **1,8 m**. *(§5.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P09-MAQ-09 · ⚫ Molt difícil**
+Un torn té la manovella de 0,5 m i el tambor de 0,1 m. Quina força cal per aixecar 1.000 N i quin avantatge mecànic té?
+- A) 500 N; AM = 2.
+- B) 200 N; AM = 5.
+- C) 100 N; AM = 10.
+- D) 5.000 N; AM = 0,2.
+
+*Solució:* **B)** — AM = R manovella / r tambor = 0,5 / 0,1 = **5**; F = 1.000 / 5 = **200 N**. *(§5.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

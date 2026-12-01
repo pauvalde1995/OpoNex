@@ -3,9 +3,9 @@ tema: 34
 nom: Inundacions
 temari: "[[T34_Inundacions]]"
 estat: esborrany
-voltes: 2
-preguntes: 72
-ultima_volta: "21/11/2026"
+voltes: 3
+preguntes: 82
+ultima_volta: "01/12/2026"
 ---
 
 # P34 · Tests d'Inundacions
@@ -26,12 +26,15 @@ ultima_volta: "21/11/2026"
 >
 > ⚫ **2a volta — Molt difícil (21/11/2026): +5 preguntes ⚫** (ZONA-06 · RESC-08 · SEG-12 · TIPUS-04 · VAL-09). Nivell per sobre de 🔴, definit a `REGLES.md` §3: creuen apartats, CORRECTA/INCORRECTA amb dues dades per opció, càlculs de més d'un pas o condicions simultànies.
 >
+> 🆕 **3a volta — Ampliació de difícils (01/12/2026): +10 ⚫.** **Propòsit:** endurir els simulacres (nou repartiment de Pau: 0 % 🟢 · 10 % 🟡 · 50 % 🔴 · 40 % ⚫) sense que es repeteixin: les ⚫ passen de 5 a 15 per tema i les 🔴 arriben a un mínim de 30. A les noves, la correcta **no** és l'opció més llarga (la llargada delatava la resposta, Simulacre 3). IDs: ZONA-07 · RESC-09 · SEG-13 · SEG-14 · SEG-15 · MAN-06 · VAL-10 · VAL-11 · REC-10 · REC-11.
+>
 > ### 🔁 Historial de voltes
 >
 > | Volta | Data | Noves | Acumulat |
 > |---|---|---|---|
 > | **1a** | 01/08/2026 | 67 | 67 |
-> | **2a · ⚫** | 21/11/2026 | +5 | **72** |
+> | **2a · ⚫** | 21/11/2026 | +5 | 72 |
+> | **3a · 🔴⚫** | 01/12/2026 | +10 | **82** |
 >
 > *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
 >
@@ -330,6 +333,17 @@ Una zona té un **període de retorn de 50 anys**. Quina probabilitat anual d'in
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P34-ZONA-07 · ⚫ Molt difícil**
+En un any qualsevol, quantes vegades més probable és una inundació de període de retorn de 10 anys que una de 500 anys?
+- A) 50 vegades.
+- B) 5 vegades.
+- C) 490 vegades.
+- D) 500 vegades.
+
+*Solució:* **A)** — la de **10 anys** té un **10 %** de probabilitat anual i la de **500 anys**, un **0,2 %**: 10 / 0,2 = **50 vegades**. *(§2.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 
 ## 5. Valoració del risc *(§3)*
 
@@ -431,6 +445,28 @@ Assenyala la resposta **CORRECTA** sobre la valoració del risc en inundacions:
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P34-VAL-10 · ⚫ Molt difícil**
+Quina parella d'eina i ús en la valoració del risc és correcta?
+- A) Aforadors de l'ACA: cabal en temps real.
+- B) SAIH Ebro: cabals de les conques internes.
+- C) Avisos del SMC: escala de perill de 0 a 4.
+- D) Mapa de Protecció Civil: radar meteorològic.
+
+*Solució:* **A)** — el mapa d'**aforadors de l'ACA** dona el **cabal en temps real** dels rius de les conques internes, els embassaments i el radar. El **SAIH Ebro** és de la conca de l'Ebre; el **SMC** usa una escala de **0 a 6**; i el **mapa de PC** mostra capes de risc. *(§3.1 · §3.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P34-VAL-11 · ⚫ Molt difícil**
+Una pluja intensa al delta coincideix amb una marea alta. Quin efecte agreuja la inundació?
+- A) Més escorrentia per la pèrdua de vegetació a la conca.
+- B) El desguàs al mar es bloqueja.
+- C) Una avinguda flash al tram alt del riu.
+- D) El col·lapse del clavegueram per la saturació.
+
+*Solució:* **B)** — amb **marea alta** el **desguàs** cap al mar queda **bloquejat**: efecte de represa i acumulació al tram baix, amb inundacions extenses al litoral. *(§3.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 
 ## 6. Buidatge, contenció i potabilització *(§4.1 · §4.2 · §4.3)*
 
@@ -486,6 +522,17 @@ Quins dos tractaments fan els mòduls de **potabilització d'emergència**?
 - D) Sedimentació i mineralització.
 
 *Solució:* **C)** — els mòduls fan **clarificació** —eliminen partícules en suspensió per **filtració o decantació**— i **desinfecció** —eliminen **microorganismes patògens**. S'utilitzen quan l'aigua s'ha **contaminat** o el **subministrament s'ha interromput**; els mòduls **analitzen la qualitat** i tracten d'emergència. *(§4.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P34-MAN-06 · ⚫ Molt difícil**
+Quina parella d'equip de buidatge i ús és correcta?
+- A) Electrobomba: aigües amb llots i greixos.
+- B) Bomba especial: interiors amb corrent elèctric.
+- C) Autobomba: aigües greixoses i amb llots.
+- D) Motobomba: llocs de difícil accés.
+
+*Solució:* **D)** — la **motobomba** s'usa en **llocs de difícil accés**. L'**autobomba** és per a aigües clares o poc brutes; l'**electrobomba**, per a interiors amb accés elèctric; i les **bombes especials**, per a llots i aigües greixoses. *(§4.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -575,6 +622,17 @@ Una persona **conscient i col·laboradora** ha quedat atrapada en una riera urba
 - D) Una maniobra indirecta, com llançar una bossa de rescat; si cal entrar, una maniobra combinada amb armilla i bossa amb corda lligada al sistema desembragable.
 
 *Solució:* **D)** — les **maniobres indirectes** (sense que el rescatador entri a l'aigua) són les **preferents en primera instància** si la víctima està **conscient i col·laboradora**. Si cal entrar amb **risc d'arrossegament**, la combinada **amb armilla i bossa amb corda de rescat**, lligada al **sistema desembragable**, és la indicada per a **rieres urbanes, torrents o canals amb pendent**. Els paranys: les **directes** són d'**alt risc** i només si la víctima no pot col·laborar; la **línia de rescat** de llarga distància és per a **platges i làmines d'aigua extenses**; i la **subaquàtica** és només amb indicis clars de víctima **submergida**. *(§4.4.1 · §4.4.2 · §4.4.3 · §4.9)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P34-RESC-09 · ⚫ Molt difícil**
+Una persona esgotada, que ja no pot col·laborar, és en una làmina d'aigua extensa a prop de la platja. Quina maniobra és la més indicada?
+- A) Indirecta: llançar-li la bossa de rescat.
+- B) Combinada amb armilla i bossa al desembragable.
+- C) Combinada amb línia de rescat.
+- D) Directa, nedant sense cap assegurament.
+
+*Solució:* **C)** — si la víctima **no pot col·laborar**, la indirecta és inefectiva; en **làmines d'aigua extenses** o platges s'usa la combinada amb **línia de rescat** (cap flotant de llarga distància). L'armilla amb bossa és per a rieres i canals amb pendent. *(§4.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -676,6 +734,28 @@ Assenyala la resposta **CORRECTA** sobre els mètodes de recerca en inundacions:
 - D) La recerca subaquàtica s'activa sempre que la víctima no aparegui en la recerca visual.
 
 *Solució:* **B)** — les **embarcacions sense motor** s'usen en zones **pantanoses, costaneres, de poc calat o amb vegetació densa**, per a rescats de **curta distància**, i són **més lentes i exigents físicament**. El **rastreig extensiu** és de recorreguts **llargs i ràpids** (el detallat és l'**intensiu**); qui pot **intervenir activament** és l'**helicòpter**, no el dron; i la **recerca subaquàtica** només s'activa amb **indicis clars de presència d'una víctima**. *(§4.5 · §4.6 · §4.8 · §4.9)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P34-REC-10 · ⚫ Molt difícil**
+Hi ha indicis clars que una víctima és submergida en una bassa i una embarcació amb motor és a prop. Què cal fer?
+- A) Fer passades amb motor per localitzar-la.
+- B) Aturar el motor i fer recerca subaquàtica.
+- C) Esperar que el dron la localitzi des de l'aire.
+- D) Fer un rastreig extensiu a peu per la riba.
+
+*Solució:* **B)** — **mai** s'ha d'operar **amb motor** amb víctimes submergides properes; amb **indicis clars** que la víctima és submergida, es fa **recerca subaquàtica** amb bussejadors formats. *(§4.6 · §4.9)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P34-REC-11 · ⚫ Molt difícil**
+Quina parella de tipus de rastreig per la riba i característica és correcta?
+- A) Intensiu: ràpid i ampli, per a les fases inicials.
+- B) Extensiu: ràpid; depèn que la víctima respongui.
+- C) Extensiu: lent, amb sondes i documentació fotogràfica.
+- D) Intensiu: per a víctimes que criden i es mouen.
+
+*Solució:* **B)** — el rastreig **extensiu** és **ràpid** i ampli i es basa en la **resposta** de la víctima (veu, moviment). L'**intensiu** és lent i detallat, amb sondes, per a víctimes que potser no poden respondre. *(§4.5)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -846,5 +926,38 @@ Indica la resposta **INCORRECTA** sobre la seguretat en intervencions en medi aq
 - D) S'ha d'evitar l'entrada de rescatadors no especialitzats amb onatge de més de 2,5 m al mar o graus superiors a 3 en rius i aigües braves.
 
 *Solució:* **C)** — la falsa és la de la zona humida: la de **contacte directe i voluntari** amb l'aigua, on operen els rescatadors aquàtics, és la **zona d'aigua (o crítica)**. La **zona humida** són els **marges, espigons, rampes o riberes**, amb risc de caiguda o **contacte involuntari**. Les altres són certes: la regla **"un dins / un fora"**; el **guaita aigües amunt** i els **recursos aigües avall**; i els límits d'**onatge >2,5 m** i **graus >3**. *(§5.1 · §5.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P34-SEG-13 · ⚫ Molt difícil**
+Un bomber entra a un riu per fer un rescat. Quin dispositiu mínim de seguretat cal muntar segons les pautes?
+- A) Un company que l'espera al vehicle amb la ràdio.
+- B) Només un guaita situat aigües avall.
+- C) Tots dos bombers a l'aigua, per ajudar-se.
+- D) Un fora amb línia, guaita amunt i recurs avall.
+
+*Solució:* **D)** — cal la regla «**un dins / un fora**» (un altre a l'exterior amb equip complet i **línia** de recuperació), un **guaita aigües amunt** i recursos **aigües avall** per si algú és arrossegat. *(§5.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P34-SEG-14 · ⚫ Molt difícil**
+Un riu baixa amb aigües braves de grau 4. Hi pot entrar un rescatador no especialitzat?
+- A) No: el grau supera el 3.
+- B) Sí, si porta armilla i casc.
+- C) Sí, si s'aplica la regla «un dins / un fora».
+- D) Només de dia i amb bona visibilitat.
+
+*Solució:* **A)** — s'ha d'**evitar l'entrada de rescatadors no especialitzats** en rius i aigües braves de **grau superior a 3**, amb onatge > 2,5 m i durant desembossaments. *(§5.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P34-SEG-15 · ⚫ Molt difícil**
+Un bomber treballa en un espigó, a tocar de l'aigua però sense entrar-hi. En quina zona és?
+- A) A la zona d'aigua o crítica.
+- B) A la zona tèbia, la de suport.
+- C) Zona humida, dins la calenta.
+- D) A la zona freda, fora de risc.
+
+*Solució:* **C)** — la **zona calenta** es divideix en **zona d'aigua** (contacte directe i voluntari) i **zona humida** (marges, **espigons**, rampes: risc de caiguda o contacte involuntari). *(§5.2)*
 
 > **PAU** — ⬜ pendent · Feedback:

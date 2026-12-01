@@ -3,9 +3,9 @@ tema: 16
 nom: Assistències tècniques
 temari: "[[T16_Assistencies_tecniques]]"
 estat: esborrany
-voltes: 3
-preguntes: 55
-ultima_volta: "21/11/2026"
+voltes: 4
+preguntes: 68
+ultima_volta: "01/12/2026"
 ---
 
 # P16 · Tests d'Assistències tècniques
@@ -28,13 +28,16 @@ ultima_volta: "21/11/2026"
 >
 > ⚫ **3a volta — Molt difícil (21/11/2026): +5 preguntes ⚫** (FAUNA-14 · HIM-07 · MOTO-07 · TALL-07 · PORT-08). Nivell per sobre de 🔴, definit a `REGLES.md` §3: creuen apartats, CORRECTA/INCORRECTA amb dues dades per opció, càlculs de més d'un pas o condicions simultànies.
 >
+> 🆕 **4a volta — Ampliació de difícils (01/12/2026): +3 🔴 · +10 ⚫.** **Propòsit:** endurir els simulacres (nou repartiment de Pau: 0 % 🟢 · 10 % 🟡 · 50 % 🔴 · 40 % ⚫) sense que es repeteixin: les ⚫ passen de 5 a 15 per tema i les 🔴 arriben a un mínim de 30. A les noves, la correcta **no** és l'opció més llarga (la llargada delatava la resposta, Simulacre 3). IDs: FAUNA-15 · FAUNA-16 · TALL-08 · FAUNA-17 · FAUNA-18 · FAUNA-19 · HIM-08 · MOTO-08 · MOTO-09 · TALL-09 · TALL-10 · PORT-09 · ALT-08.
+>
 > ### 🔁 Historial de voltes
 >
 > | Volta | Data | Noves | Acumulat |
 > |---|---|---|---|
 > | **1a** | 01/08/2026 | 35 | 35 |
 > | **2a** | 10/10/2026 | +15 | 50 |
-> | **3a · ⚫** | 21/11/2026 | +5 | **55** |
+> | **3a · ⚫** | 21/11/2026 | +5 | 55 |
+> | **4a · 🔴⚫** | 01/12/2026 | +13 | **68** |
 >
 > *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
 >
@@ -253,6 +256,61 @@ Assenyala la resposta **CORRECTA** sobre la intervenció amb animals domèstics 
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P16-FAUNA-15 · 🔴 Avançat**
+Quant de temps ha de portar un gat dalt d'un arbre abans que s'hi intervingui?
+- A) Almenys 2 hores.
+- B) Almenys 72 hores.
+- C) Almenys 24 hores.
+- D) Cap temps mínim: s'intervé de seguida.
+
+*Solució:* **C)** — el gat sol poder baixar sol; abans d'intervenir cal **confirmar que porta almenys 24 hores** a l'arbre, perquè la seguretat del bomber preval. *(§2.4.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P16-FAUNA-16 · 🔴 Avançat**
+Què és l'autotomia en els sauris?
+- A) Perdre la cua com a defensa.
+- B) Inflar el cos per semblar més gran.
+- C) Injectar verí en mossegar.
+- D) Canviar de color per camuflar-se.
+
+*Solució:* **A)** — molts **sauris** (llangardaixos) **perden la cua com a defensa (autotomia)**; per això se subjecten per darrere de les extremitats anteriors controlant la cua. *(§2.4.7)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P16-FAUNA-17 · ⚫ Molt difícil**
+Quina parella de tipus de lladruc i actuació és correcta?
+- A) Agut i repetitiu: no acorralar-lo i deixar-li via d'escapament.
+- B) Greu i mantingut: no acorralar-lo i deixar-li via d'escapament.
+- C) Feble i espaiat: captura química immediata.
+- D) Agut i repetitiu: fermesa i captura més segura.
+
+*Solució:* **A)** — el lladruc **agut i repetitiu** indica **inseguretat i nerviosisme**: **no acorralar-lo** i **deixar-li via d'escapament**. El **greu i mantingut** demana **fermesa** i captura més segura; el **feble i espaiat**, actuar amb calma. *(§2.4.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P16-FAUNA-18 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre els èquids i els bòvids:
+- A) Els cavalls donen coces principalment cap enrere.
+- B) Cal aproximar-s'hi pel lateral, fora de l'angle cec.
+- C) Els bovins només donen coces cap enrere.
+- D) No s'han d'arrossegar mai per les extremitats posteriors.
+
+*Solució:* **C)** — és falsa perquè els **bovins** també donen coces **de forma lateral**. La resta és literal: cavalls **cap enrere**, aproximació **pel lateral** i **mai arrossegar** per les extremitats posteriors. *(§2.4.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P16-FAUNA-19 · ⚫ Molt difícil**
+Cal capturar un senglar gran i agressiu. Quina actuació és correcta?
+- A) Una sola persona amb un llaç, per no estressar-lo.
+- B) Agafar-lo amb guants gruixuts i una tovallola.
+- C) Acorralar-lo en un racó amb xarxes de niló.
+- D) Teleanestèsia amb supervisió veterinària.
+
+*Solució:* **D)** — en mamífers salvatges **grans o perillosos**, només **captura química amb teleanestèsia sota supervisió veterinària**, amb un **mínim de dues persones**, sense donar-li l'esquena i evitant l'acorralament. *(§2.3 · §2.4.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 3. Himenòpters *(§2.4.8)*
 
 **P16-HIM-01 · 🟡 Mitjà**
@@ -329,6 +387,17 @@ Indica la resposta **INCORRECTA** sobre la intervenció amb himenòpters:
 - D) S'intervé davant qualsevol colònia detectada, encara que no hi hagi risc immediat, i en les intervencions apícoles de risc elevat s'hi afegeix l'ERA.
 
 *Solució:* **D)** — la falsa és el criteri d'intervenció: només s'intervé **quan hi ha risc immediat per a persones o béns** en espais amb afectació a tercers, prioritzant la **preservació de les colònies d'abelles**. El que sí que és cert és que, en risc elevat, s'afegeix l'**ERA**. Les altres són certes: les **abelles** fan **ruscs de cera** de cel·les **hexagonals** i normalment **no són agressives**; les **vespes** fan nius de **cel·lulosa** i són **més agressives**; i la **vespa asiàtica** és **invasora**, amb nius **grans i esfèrics en zones altes** i un comportament **molt defensiu**. *(§2.4.8 · §2.6.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P16-HIM-08 · ⚫ Molt difícil**
+Hi ha un eixam d'abelles en un jardí privat, sense afectació a la via pública ni a tercers. Com s'actua?
+- A) Es deriva a serveis apícoles especialitzats.
+- B) S'elimina l'eixam amb insecticida.
+- C) S'intervé amb ERA perquè les abelles són molt agressives.
+- D) Es crema el rusc per evitar riscos.
+
+*Solució:* **A)** — el criteri és intervenir **només amb risc immediat** per a persones o béns amb afectació a tercers; als **eixams en propietats privades sense afectació greu** es **deriva a serveis apícoles especialitzats**, preservant les colònies. *(§2.4.8)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -411,6 +480,28 @@ S'ha de tallar un arbre de **12 m d'alçada** amb motoserra. Quin perímetre de 
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P16-MOTO-08 · ⚫ Molt difícil**
+En una motoserra, la distància entre tres reblons de la cadena és de 19 mm. Quin pas de cadena té?
+- A) 19 mm.
+- B) 6,3 mm.
+- C) 9,5 mm.
+- D) 38 mm.
+
+*Solució:* **C)** — el **pas de cadena** és la **distància entre tres reblons dividida per 2**: 19 / 2 = **9,5 mm**. *(§3.2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P16-MOTO-09 · ⚫ Molt difícil**
+S'ha de tallar un arbre de 16 m. Quins perímetres de les zones de risc A i B cal respectar?
+- A) A: 16 m; B: 1 m.
+- B) A: 2 m; B: 40 m.
+- C) A: 32 m; B: 5 m.
+- D) A: 40 m; B: 2 m.
+
+*Solució:* **D)** — la **zona A** és **dues vegades i mitja l'alçada** de l'arbre: 2,5 × 16 = **40 m**; la **zona B**, l'espai immediat de l'operador, té un **radi mínim de 2 m**. *(§3.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 5. Maniobres de tall *(§3.4 · §3.5)*
 
 **P16-TALL-01 · 🔴 Avançat**
@@ -487,6 +578,39 @@ Cal trossejar una branca gruixuda caiguda, plena de branques secundàries. Quin 
 - D) Retallar primer les branques secundàries que no estan recolzades a terra; si la branca té dos punts de recolzament, tallar primer per sobre i després per sota.
 
 *Solució:* **D)** — primer es retallen les branques secundàries que **no estan recolzades** a terra. Amb **dos punts de recolzament**, el primer tall és el **superior** i el segon, l'**inferior**; amb **un sol punt**, a l'inrevés: primer l'**inferior** i després el **superior**. L'objectiu és que el moviment de la branca no pressioni l'eina. Els paranys combinen l'ordre de les branques secundàries a l'inrevés amb l'ordre dels talls intercanviat entre un i dos recolzaments. *(§3.4.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P16-TALL-08 · 🔴 Avançat**
+Quina alçada de tronc cal deixar en tallar un arbre?
+- A) Arran de terra.
+- B) Mig metre.
+- C) Dues vegades i mitja l'alçada.
+- D) Un metre.
+
+*Solució:* **D)** — per facilitar la retirada pels serveis municipals, cal deixar una **alçada de tronc d'un metre** per sobre del terra. *(§3.4.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P16-TALL-09 · ⚫ Molt difícil**
+Assenyala la resposta CORRECTA sobre el tall d'un arbre sencer:
+- A) Es comença pel tall de la frontissa i després la falca.
+- B) La falca marca cap on caurà.
+- C) Es talla tot el tronc d'una vegada, sense deixar frontissa.
+- D) El tall de falca es fa al costat contrari a la caiguda.
+
+*Solució:* **B)** — primer es fa el **tall en falca** (talls 1 i 2), que **marca la direcció de caiguda**; després, des del costat oposat (tall 3), es talla **deixant uns centímetres** que fan de **frontissa**. *(§3.4.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P16-TALL-10 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre la seguretat amb motoserra:
+- A) Contra la pols de fusta cal màscara FFP3.
+- B) L'escala colissa serveix de plataforma per tallar.
+- C) El carburant es posa amb la motoserra aturada i freda.
+- D) A prop de línies elèctriques, cal confirmar el tall de subministrament.
+
+*Solució:* **B)** — és falsa perquè l'**escala colissa** només serveix **com a accés, mai per treballar-hi**; cal prioritzar l'autoescala. La resta és literal: **FFP3**, carburant amb la motoserra **aturada i freda** i **tall de subministrament** abans de treballar prop de línies. *(§3.5)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -580,6 +704,17 @@ Una persona **conscient**, però amb **símptomes mèdics**, no pot obrir la **p
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P16-PORT-09 · ⚫ Molt difícil**
+Una persona inconscient és darrere una porta cuirassada i hi ha un balcó accessible. Què és el més indicat?
+- A) Atacar la porta amb palanca i mall.
+- B) Valorar l'accés pel balcó.
+- C) Esperar una ordre judicial.
+- D) Fer servir la radiografia.
+
+*Solució:* **B)** — amb una porta **cuirassada** (alta resistència) cal **evitar la porta com a via primària si és possible** i valorar un **accés alternatiu**; si no, serra o talladora. Al ser un salvament urgent, no cal ordre judicial (hi ha **perill per a persones**). *(§4.1 · §4.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 7. Altres assistències *(§5)*
 
 **P16-ALT-01 · 🔴 Avançat**
@@ -656,5 +791,16 @@ Indica la resposta **INCORRECTA** pel que fa a la neteja de calçada i la gesti�
 - D) Els dos riscos principals d'un vessament són la seguretat viària i la contaminació ambiental.
 
 *Solució:* **C)** — en una **alarma d'incendi** sense risc real **no es manipula** el sistema: es contacta amb la **central o la propietat**. Anul·lar el fusible és una de les actuacions previstes **només** per a l'alarma **antirobatori** accidental, i a petició de la policia. La resta és correcte: el paviment esdevé **extremadament lliscant**, la pluja o el drenatge pot arrossegar el producte i contaminar aigua i sòl, i els **grans vessaments** passen a l'àmbit **NRBQ**. *(§5.1 · §5.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P16-ALT-08 · ⚫ Molt difícil**
+Quina parella d'alarma i actuació és correcta?
+- A) Antirobatori: es desconnecta sempre, sense la policia.
+- B) Incendi sense risc: trucar a la central.
+- C) Incendi sense risc: es talla el cable de l'altaveu.
+- D) Antirobatori: no s'hi pot fer mai res.
+
+*Solució:* **B)** — en una **alarma d'incendi sense risc real** **no es manipula** el sistema: es contacta amb la central o la propietat. Les **antirobatori** només es desconnecten **a requeriment i sota la responsabilitat de la policia**, amb la seva presència. *(§5.1)*
 
 > **PAU** — ⬜ pendent · Feedback:

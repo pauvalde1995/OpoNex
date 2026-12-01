@@ -3,9 +3,9 @@ tema: 11
 nom: Electricitat
 temari: "[[T11_Electricitat]]"
 estat: esborrany
-voltes: 3
-preguntes: 55
-ultima_volta: "21/11/2026"
+voltes: 4
+preguntes: 84
+ultima_volta: "01/12/2026"
 ---
 
 # P11 · Tests d'Electricitat
@@ -24,13 +24,16 @@ ultima_volta: "21/11/2026"
 >
 > ⚫ **3a volta — Molt difícil (21/11/2026): +5 preguntes ⚫** (CIR-09 · POT-06 · AC-10 · RIS-08 · AC-11). Nivell per sobre de 🔴, definit a `REGLES.md` §3: creuen apartats, CORRECTA/INCORRECTA amb dues dades per opció, càlculs de més d'un pas o condicions simultànies.
 >
+> 🆕 **4a volta — Ampliació de difícils (01/12/2026): +19 🔴 · +10 ⚫.** **Propòsit:** endurir els simulacres (nou repartiment de Pau: 0 % 🟢 · 10 % 🟡 · 50 % 🔴 · 40 % ⚫) sense que es repeteixin: les ⚫ passen de 5 a 15 per tema i les 🔴 arriben a un mínim de 30. A les noves, la correcta **no** és l'opció més llarga (la llargada delatava la resposta, Simulacre 3). IDs: OHM-05 · OHM-06 · POT-07 · POT-08 · POT-09 · CIR-10 · CIR-11 · CIR-12 · FON-07 · FON-08 · MAG-07 · MAG-08 · AC-12 · AC-13 · AC-14 · AC-15 · EM-06 · RIS-09 · RIS-10 · OHM-07 · POT-10 · CIR-13 · CIR-14 · AC-16 · AC-17 · AC-18 · EM-07 · RIS-11 · RIS-12.
+>
 > ### 🔁 Historial de voltes
 >
 > | Volta | Data | Noves | Acumulat |
 > |---|---|---|---|
 > | **1a** | 02/08/2026 | 42 | 42 |
 > | **2a** | 10/10/2026 | +8 | 50 |
-> | **3a · ⚫** | 21/11/2026 | +5 | **55** |
+> | **3a · ⚫** | 21/11/2026 | +5 | 55 |
+> | **4a · 🔴⚫** | 01/12/2026 | +29 | **84** |
 >
 > *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
 >
@@ -83,6 +86,39 @@ Segons l'efecte Joule, si la intensitat que circula per un conductor **es duplic
 - D) Es redueix a la meitat.
 
 *Solució:* **C)** — la calor dissipada **es multiplica per 4**: `Q = I² · R · t`: la calor creix amb el **quadrat** de la intensitat, així que doblar el corrent la **quadruplica**. Amb la resistència i el temps, en canvi, la relació és directa (el doble de temps, el doble de calor). *(§4.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P11-OHM-05 · 🔴 Avançat**
+Una persona té una resistència corporal de 1.000 Ω i toca una fase i el neutre d'una xarxa de 230 V sense cap protecció. Quina intensitat la travessa?
+- A) 23 mA.
+- B) 230 mA.
+- C) 2,3 A.
+- D) 4,3 mA.
+
+*Solució:* **B)** — per la **llei d'Ohm**, **I = V/R = 230/1.000 = 0,23 A = 230 mA**, molt per sobre del llindar de fibril·lació (30 mA). 23 mA i 2,3 A són errors d'un zero; 4,3 mA és dividir R entre V. *(§4.1 · §9.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P11-OHM-06 · 🔴 Avançat**
+Per què una connexió defectuosa (mal contacte) pot provocar un incendi?
+- A) Perquè augmenta la resistència i, per efecte Joule, s'escalfa.
+- B) Perquè baixa la tensió i l'aparell deixa de funcionar del tot.
+- C) Perquè el mal contacte talla el corrent i no deixa passar res.
+- D) Perquè converteix el corrent altern en continu en aquell punt.
+
+*Solució:* **A)** — per **efecte Joule**, un excés de corrent o **un mal contacte (augment de resistència)** pot **sobreescalfar** els conductors fins a fondre l'aïllament i incendiar materials propers; és una causa freqüent d'incendis. *(§9.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P11-OHM-07 · ⚫ Molt difícil**
+Per un cable de 0,5 Ω hi circulen 20 A durant 1 minut. Si la intensitat passa a 40 A, quanta calor més genera en el mateix temps?
+- A) 12.000 J més.
+- B) 36.000 J més.
+- C) 24.000 J més.
+- D) 48.000 J més.
+
+*Solució:* **B)** — amb **Q = I² × R × t**: a 20 A, 400 × 0,5 × 60 = **12.000 J**; a 40 A, 1.600 × 0,5 × 60 = **48.000 J**. La diferència és **36.000 J** (la calor es quadruplica en doblar la intensitat). 12.000 J de més seria suposar que només es dobla; 48.000 J és el total, no la diferència. *(§4.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -151,6 +187,50 @@ En una connexió defectuosa d'un quadre elèctric, la **intensitat es duplica** 
 - D) Es multiplica per 12.
 
 *Solució:* **D)** — la calor de l'efecte Joule és `Q = I² × R × t`. Doblar la intensitat la multiplica per **2² = 4**, i triplicar la resistència, per **3**: 4 × 3 = **12**. Els paranys: tractar la intensitat com a lineal (2 × 3 = 6), elevar al quadrat també la resistència (4 × 9 = 36) o sumar els factors (2 + 3 = 5). És per això que un **mal contacte** (més resistència) en un circuit amb molta càrrega (més intensitat) és una causa freqüent d'incendi. *(§4.2 · §9.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P11-POT-07 · 🔴 Avançat**
+Per què les línies de transport elèctric treballen a tensions molt altes, fins a 400 kV?
+- A) Perquè així la intensitat també puja i el corrent arriba més lluny.
+- B) Perquè les tensions altes no generen camps magnètics al voltant.
+- C) Per transportar la mateixa potència amb menys intensitat i pèrdues.
+- D) Perquè els transformadors només funcionen per sobre dels 400 kV.
+
+*Solució:* **C)** — amb **P = V × I**, a més tensió cal **menys intensitat** per a la mateixa potència; com que les pèrdues per efecte Joule depenen d'**I²**, es redueixen dràsticament i els cables poden ser més prims. *(§4.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P11-POT-08 · 🔴 Avançat**
+Per què els camions utilitzen sistemes de 24 V en lloc de 12 V?
+- A) Per obtenir més potència amb el mateix cablejat.
+- B) Perquè 24 V és la tensió segura en ambients humits.
+- C) Perquè les bateries de 24 V són de corrent altern.
+- D) Perquè els motors de camió són trifàsics.
+
+*Solució:* **A)** — els camions fan servir **24 V per obtenir més potència amb el mateix cablejat**: a més tensió, menys intensitat per a la mateixa potència i menys pèrdues. Les tensions segures en ambient humit són 25 V AC i 60 V DC. *(§4.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P11-POT-09 · 🔴 Avançat**
+Un termo elèctric de 1.500 W funciona 3 hores al dia durant 10 dies. Quanta energia consumeix en total?
+- A) 4,5 kWh.
+- B) 450 kWh.
+- C) 15 kWh.
+- D) 45 kWh.
+
+*Solució:* **D)** — **E = P × t = 1,5 kW × 3 h = 4,5 kWh** cada dia; en **10 dies**, **45 kWh**. 4,5 kWh és el consum d'un sol dia, i 15 kWh, multiplicar la potència pels 10 dies sense comptar les hores. *(§3.6)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P11-POT-10 · ⚫ Molt difícil**
+Una estufa és de 2.300 W a 230 V. Quina resistència té i quina intensitat consumeix?
+- A) 10 A i 23 Ω.
+- B) 10 A i 2,3 Ω.
+- C) 0,1 A i 2.300 Ω.
+- D) 100 A i 2,3 Ω.
+
+*Solució:* **A)** — **I = P/V = 2.300/230 = 10 A**, i **R = V/I = 230/10 = 23 Ω** (o R = P/I² = 2.300/100). 2,3 Ω surt de dividir la tensió entre 100; 0,1 A, de dividir V entre P. *(§4.1 · §4.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -255,6 +335,61 @@ Un circuit alimentat a **24 V** té dues resistències de **6 Ω** connectades *
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P11-CIR-10 · 🔴 Avançat**
+Què passa amb la intensitat total d'un circuit en paral·lel si un dels receptors es desconnecta?
+- A) Augmenta, perquè el corrent es reparteix entre menys branques.
+- B) Es manté igual, perquè la tensió de la font no canvia.
+- C) Cau a zero, perquè el circuit queda obert.
+- D) Disminueix, perquè hi ha una branca menys.
+
+*Solució:* **D)** — en paral·lel, si un receptor falla **els altres continuen funcionant** i **la intensitat total disminueix, perquè hi ha una branca menys** per on circula corrent. Qui s'atura del tot és el circuit en **sèrie**. *(§5.2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P11-CIR-11 · 🔴 Avançat**
+En un circuit en sèrie de 60 V amb resistències de 10 Ω i 20 Ω, quina caiguda de tensió hi ha a la de 20 Ω?
+- A) 20 V.
+- B) 40 V.
+- C) 60 V.
+- D) 30 V.
+
+*Solució:* **B)** — **R_total = 10 + 20 = 30 Ω**; **I = 60/30 = 2 A**; la caiguda a la de 20 Ω és **V = I × R = 2 × 20 = 40 V** (i 20 V a la de 10 Ω). En sèrie la tensió es reparteix; tota la tensió (60 V) només hi seria en paral·lel. *(§5.2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P11-CIR-12 · 🔴 Avançat**
+Per què els guants, les botes i la banqueta dielèctrica protegeixen el bomber?
+- A) Perquè es connecten en paral·lel amb el cos i desvien el corrent a terra.
+- B) Perquè es posen en sèrie amb el cos i n'augmenten molt la resistència.
+- C) Perquè converteixen el corrent altern en continu, que no fibril·la.
+- D) Perquè redueixen la tensió de la font per sota de 50 V.
+
+*Solució:* **B)** — els equips dielèctrics (guants i botes —EPI—, perxa i banqueta —EPC—) es posen **en sèrie amb el nostre cos** per **augmentar moltíssim la resistència total**, de manera que el corrent que passi sigui insignificant. *(§5.2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P11-CIR-13 · ⚫ Molt difícil**
+Tres resistències de 30 Ω en paral·lel s'alimenten a 90 V. Quina és la resistència equivalent i la intensitat total?
+- A) 90 Ω i 1 A.
+- B) 30 Ω i 3 A.
+- C) 10 Ω i 3 A.
+- D) 10 Ω i 9 A.
+
+*Solució:* **D)** — en paral·lel, **1/R = 1/30 + 1/30 + 1/30 = 3/30** → **R = 10 Ω**, i **I = 90/10 = 9 A** (3 A per branca). 90 Ω i 1 A és tractar-les en sèrie; 3 A és la intensitat d'una sola branca. *(§5.2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P11-CIR-14 · ⚫ Molt difícil**
+Un circuit de 30 V té una resistència de 5 Ω en sèrie amb un conjunt de dues de 20 Ω en paral·lel. Quina intensitat circula per cada branca del paral·lel?
+- A) 1 A.
+- B) 0,5 A.
+- C) 2 A.
+- D) 1,2 A.
+
+*Solució:* **A)** — el paral·lel de 20 Ω i 20 Ω equival a **10 Ω**; amb la de 5 Ω en sèrie, **R_total = 15 Ω** i **I = 30/15 = 2 A**. Aquests 2 A es reparteixen a parts iguals entre les dues branques: **1 A per branca**. 2 A és el total; 1,2 A, sumar 5 + 20. *(§5.2.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## Teòrics
 
 ### 4. Fonaments *(§2)*
@@ -327,6 +462,28 @@ En el **símil hidràulic**, a què equival un **circuit elèctric tancat**?
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P11-FON-07 · 🔴 Avançat**
+Quina diferència hi ha entre un curtcircuit i una electrocució segons el manual?
+- A) En el curtcircuit el cos humà és la càrrega; en l'electrocució, el cable.
+- B) El curtcircuit és en corrent continu; l'electrocució, en altern.
+- C) En el curtcircuit el cable fa de càrrega; en l'electrocució, el cos.
+- D) No hi ha diferència: tots dos són contactes directes amb una fase.
+
+*Solució:* **C)** — en un **curtcircuit**, sense càrrega prevista, **el propi conductor dissipa l'energia com a calor intensa**; en una **electrocució**, **el cos humà actua com a conductor i receptor alhora**. *(§5.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P11-FON-08 · 🔴 Avançat**
+Amb quin component hidràulic es correspon un circuit elèctric obert?
+- A) Amb una vàlvula oberta.
+- B) Amb una bomba aturada.
+- C) Amb una canonada sense escanyaments.
+- D) Amb una vàlvula tancada.
+
+*Solució:* **D)** — **circuit obert = vàlvula tancada** (no hi ha circulació) i **circuit tancat = vàlvula oberta**. El manual avisa que aquest funcionament contraposat és contraintuïtiu. *(§6)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 **P11-MAG-01 · 🟢 Bàsic**
 A quants electrons equival 1 coulomb?
 - A) 6,022 × 10²³.
@@ -392,6 +549,28 @@ Assenyala la resposta **CORRECTA** respecte a les magnituds elèctriques:
 - D) Un coulomb equival aproximadament a 6,242·10¹⁵ electrons.
 
 *Solució:* **B)** — la relació és `Wh = Ah × V`: els **Ah** mesuren **càrrega** i no diuen res de l'energia fins que no s'hi incorpora la tensió. Les altres tres estan invertides o canviades: la **potència** va en **W** (és **instantània**) i l'**energia** en **Wh** (és **acumulada**); a **més temperatura**, **MÉS** resistència en la majoria de materials; i un coulomb són **6,242·10¹⁸** electrons, no 10¹⁵. *(§3.1 · §3.4 · §3.5 · §3.6)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P11-MAG-07 · 🔴 Avançat**
+En el símil hidràulic, a què equival la potència elèctrica?
+- A) Al volum total d'aigua que ha circulat en un temps.
+- B) A la reacció del raig: pressió per cabal.
+- C) A l'escanyament de la canonada.
+- D) A la pèrdua de càrrega de la mànega.
+
+*Solució:* **B)** — al símil hidràulic, la **potència** equival a la **reacció del raig d'aigua (pressió × cabal)**. El volum total circulat és l'**energia**, l'escanyament és la **resistència** i la pèrdua de càrrega, la **caiguda de tensió**. *(§6)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P11-MAG-08 · 🔴 Avançat**
+Quanta energia té, aproximadament, una bateria de 48 V i 100 Ah?
+- A) 4,8 kWh.
+- B) 148 Wh.
+- C) 2,08 kWh.
+- D) 480 Wh.
+
+*Solució:* **A)** — per passar de **capacitat (Ah)** a **energia (Wh)** cal multiplicar per la tensió: **Wh = Ah × V = 100 × 48 = 4.800 Wh = 4,8 kWh**. 148 Wh és sumar; 2,08, dividir; 480 Wh, un zero de menys. *(§3.6)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -518,6 +697,83 @@ Indica la resposta **INCORRECTA** sobre el corrent altern i l'electromagnetisme:
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P11-AC-12 · 🔴 Avançat**
+Quin tipus de càrrega fa que la intensitat vagi avançada respecte de la tensió?
+- A) Una càrrega resistiva, com una estufa.
+- B) Una càrrega inductiva, com un motor o un transformador.
+- C) Una càrrega capacitiva, com un condensador.
+- D) Qualsevol càrrega connectada en trifàsic.
+
+*Solució:* **C)** — a les **càrregues capacitives** (condensadors, fonts d'alimentació, LED) **la intensitat va avançada** respecte de la tensió. A les **inductives** va endarrerida, i a les **resistives** van en fase. *(§7.2.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P11-AC-13 · 🔴 Avançat**
+Un generador de 10 kVA alimenta electrobombes amb un factor de potència baix. Què pot passar?
+- A) Que doni més de 10 kW, perquè els motors retornen energia reactiva.
+- B) Que doni només 8 o 9 kW de potència activa.
+- C) Que doni exactament 10 kW, perquè kVA i kW són el mateix.
+- D) Que s'aturi, perquè els generadors no admeten càrregues inductives.
+
+*Solució:* **B)** — la capacitat dels generadors es dona en **kVA** (potència aparent); amb càrregues molt **inductives** i factor de potència baix, un equip de **10 kVA podria subministrar només 8 o 9 kW** de potència activa. Només coincideixen si la càrrega és resistiva (FP ≈ 1). *(§7.2.6)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P11-AC-14 · 🔴 Avançat**
+Quin avantatge té el trifàsic respecte del monofàsic?
+- A) Que el corrent pel neutre és màxim, i així protegeix millor.
+- B) Que funciona en corrent continu, sense desfasaments.
+- C) Que només necessita un conductor per transportar la potència.
+- D) Que dona una potència uniforme i camps magnètics rotatoris.
+
+*Solució:* **D)** — el **trifàsic** dona **potència uniforme** (menys vibracions), **més potència amb menys secció de cable** i **camps magnètics rotatoris** (motors més robustos). En condicions equilibrades, el corrent pel neutre és **pràcticament zero**. *(§7.2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P11-AC-15 · 🔴 Avançat**
+Quina conversió fa un variador de velocitat de motors?
+- A) AC/AC, sovint passant per AC → DC → AC.
+- B) DC/DC, per elevar la tensió de la bateria.
+- C) Només rectificació, de AC a DC.
+- D) Només inversió, de DC a AC.
+
+*Solució:* **A)** — els **variadors de velocitat** fan una conversió **AC/AC** per modificar voltatge i/o freqüència, **sovint mitjançant un procés AC → DC → AC**. La DC/DC és la dels convertidors step-up o step-down. *(§7.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P11-AC-16 · ⚫ Molt difícil**
+Assenyala la resposta CORRECTA sobre el corrent altern a Europa:
+- A) El cicle dura 20 ms i el sentit s'inverteix 50 vegades per segon.
+- B) La tensió de línia és de 400 V, amb un pic de 566 V.
+- C) La tensió fase-neutre és de 325 V eficaços i 230 V de pic.
+- D) Les fases d'un trifàsic estan desfasades 90° entre si.
+
+*Solució:* **B)** — la **tensió de línia** (entre dues fases) és de **400 V**, amb **566 V de pic**. El cicle dura 20 ms però el sentit s'inverteix **100 vegades per segon**; la fase-neutre és de **230 V eficaços i ~325 V de pic**; i el desfasament és de **120°**. *(§7.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P11-AC-17 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre el factor de potència:
+- A) És la relació entre la potència activa i l'aparent, i es representa amb el cos φ.
+- B) Un FP baix obliga a més intensitat per a la mateixa potència útil.
+- C) Es corregeix amb bobines, que generen reactiva oposada a la dels motors.
+- D) Les càrregues resistives donen un FP proper a 1.
+
+*Solució:* **C)** — és falsa perquè el factor de potència es corregeix amb **condensadors** (càrregues capacitives), que generen potència reactiva oposada a la que consumeixen les càrregues **inductives** com els motors; d'aquí les **bateries de condensadors** de les indústries. La resta és literal: **FP = P/S = cos φ**, un FP baix exigeix **més intensitat**, i les resistives donen **FP ≈ 1**. *(§7.2.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P11-AC-18 · ⚫ Molt difícil**
+Una instal·lació trifàsica equilibrada consumeix 3 kW per fase en una càrrega resistiva. Quina potència total consumeix i quina potència aparent necessita aproximadament?
+- A) 3 kW i 3 kVA.
+- B) 9 kW i 12 kVA.
+- C) 9 kW i 9 kVA.
+- D) 3 kW i 9 kVA.
+
+*Solució:* **C)** — en un sistema equilibrat, **P_total = 3 × P_fase = 9 kW**; i com que la càrrega és **resistiva** (FP ≈ 1), la potència aparent pràcticament coincideix amb l'activa: **≈ 9 kVA**. 12 kVA suposaria un FP de 0,75, propi d'una càrrega inductiva. *(§7.2.2 · §7.2.6)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 **P11-EM-01 · 🟢 Bàsic**
 Què passa quan un corrent elèctric circula per un conductor?
 - A) No passa res si el conductor és de coure.
@@ -572,6 +828,28 @@ Per què una **bobina** genera més força magnètica que un conductor recte?
 - D) Perquè en enrotllar el conductor en **espires**, **se suma la intensitat del camp** de cada espira.
 
 *Solució:* **D)** — en enrotllar el mateix conductor formant **espires**, **se suma la intensitat del camp magnètic** de cada una, i això dona més força magnètica: és la base de les **màquines elèctriques**. El camp **sí que disminueix** amb la distància —de manera **inversament proporcional**— i la seva força és **proporcional a la intensitat** del corrent. I el camp el genera qualsevol corrent, continu o altern; el que passa és que si el corrent és **variable**, el camp també ho és, i és aquesta variació la que **indueix** corrent en una altra bobina: el principi del **transformador**, que per això **només funciona amb corrent altern**. *(§8.1 · §8.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P11-EM-06 · 🔴 Avançat**
+Com aconsegueix un transformador pujar o baixar la tensió?
+- A) Variant el nombre d'espires de cada bobina.
+- B) Convertint el corrent altern en continu amb díodes.
+- C) Fent girar un imant permanent dins de la bobina primària.
+- D) Variant la freqüència de la xarxa de 50 a 60 Hz.
+
+*Solució:* **A)** — el transformador són **dues bobines que comparteixen un camp magnètic**; **variant el nombre d'espires** de cada bobina es puja o es baixa la tensió (relació de transformació). Només funciona amb **corrent altern**. *(§8.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P11-EM-07 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre l'electromagnetisme:
+- A) La força del camp magnètic d'un conductor és proporcional a la intensitat.
+- B) El camp disminueix ràpidament en allunyar-se: és inversament proporcional a la distància.
+- C) Els transformadors funcionen igual amb corrent continu que amb altern.
+- D) Un generador converteix energia mecànica en elèctrica induint corrent.
+
+*Solució:* **C)** — és falsa perquè els **transformadors només funcionen amb corrent altern**: necessiten un camp magnètic **variable** per induir corrent a la bobina secundària. La resta és literal: el camp és **proporcional a la intensitat**, **inversament proporcional a la distància**, i el **generador** converteix moviment en electricitat. *(§8)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -660,5 +938,49 @@ Assenyala la resposta **CORRECTA** sobre els riscos de l'electricitat per a les 
 - D) Els guants i les botes dielèctrics es col·loquen en paral·lel amb el cos, per desviar-hi el corrent.
 
 *Solució:* **A)** — les tensions segures són **50 V AC i 120 V DC** en ambient sec, i en ambient **humit** o amb la pell mullada es redueixen a la **meitat: 25 V AC i 60 V DC**. Els paranys: el **llindar de 30 mA** és per al **corrent altern de 50 Hz**, i amb **corrent continu no es produeix fibril·lació ventricular** (tot i que intensitats altes poden aturar el cor); davant la tensió de pas cal fer **passos petits amb els peus junts**, perquè com més llarga és la passa, més diferència de potencial hi ha entre els peus; i els EPI dielèctrics es posen **en sèrie** amb el cos, per augmentar la resistència total. *(§5.2.1 · §9.1 · §9.1.1 · §9.1.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P11-RIS-09 · 🔴 Avançat**
+Quines tensions es consideren segures en un ambient humit o amb la pell mullada?
+- A) 50 V AC i 120 V DC.
+- B) 230 V AC i 400 V DC.
+- C) 12 V AC i 24 V DC.
+- D) 25 V AC i 60 V DC.
+
+*Solució:* **D)** — en condicions normals (ambient sec) són segures per sota de **50 V AC i 120 V DC**; si l'ambient és humit o la pell pot estar mullada, es redueixen a la meitat: **25 V AC i 60 V DC**. *(§9.1.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P11-RIS-10 · 🔴 Avançat**
+Per què el terra dels centres de transformació està fortament mallat amb barres d'acer?
+- A) Per aïllar el terra i evitar que el corrent hi arribi.
+- B) Per reduir-ne la resistència i la tensió de pas.
+- C) Per suportar el pes dels transformadors.
+- D) Per generar un camp magnètic que desviï els llamps que hi caiguin.
+
+*Solució:* **B)** — als **centres de transformació** el terra està mallat i connectat a tots els elements metàl·lics per crear el millor circuit per als corrents de fuita: **la resistència del terra és molt baixa** i es **minimitza la tensió de pas**. *(§9.1.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P11-RIS-11 · ⚫ Molt difícil**
+Un camió grua toca una línia elèctrica. Quina afirmació sobre el risc per a una persona que toqui el camió des de terra és correcta?
+- A) No hi ha risc: els pneumàtics aïllen el camió i el corrent no circula.
+- B) Hi ha risc: el cos fa de camí en paral·lel, més fàcil que els pneumàtics.
+- C) Hi ha risc només si toca alhora la línia elèctrica i el camió.
+- D) No hi ha risc si porta l'EPI d'intervenció complet i els guants de cuir secs.
+
+*Solució:* **B)** — és el cas de **«som part del circuit» (paral·lel)**: l'elevada resistència dels **pneumàtics** fa que el corrent cap a terra sigui petit, però si una persona toca el camió, el seu cos **ofereix un camí més fàcil**, amb **menys resistència que els pneumàtics**. La protecció és **afegir resistència** (equips dielèctrics), no el cuir. *(§9.1.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P11-RIS-12 · ⚫ Molt difícil**
+Assenyala la resposta CORRECTA sobre la tensió de pas:
+- A) És més gran com més lluny del cable i com més curtes siguin les passes.
+- B) Disminueix si ens estirem a terra, perquè repartim el contacte.
+- C) És més gran a prop del cable i amb passes llargues.
+- D) Només apareix en corrent continu, perquè l'altern no es dispersa pel terra.
+
+*Solució:* **C)** — la diferència de potencial és **més gran a prop del cable** i creix com **més separats estiguin els punts de contacte** amb el terra: per això cal fer **passos petits amb els peus junts** i **mai estirar-se a terra ni caure**. *(§9.1.2)*
 
 > **PAU** — ⬜ pendent · Feedback:

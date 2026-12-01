@@ -3,9 +3,9 @@ tema: 4
 nom: Igualtat
 temari: "[[T04_Igualtat]]"
 estat: esborrany
-voltes: 3
-preguntes: 107
-ultima_volta: "21/11/2026"
+voltes: 4
+preguntes: 117
+ultima_volta: "01/12/2026"
 ---
 
 # P04 · Tests d'Igualtat
@@ -26,13 +26,16 @@ ultima_volta: "21/11/2026"
 >
 > ⚫ **3a volta — Molt difícil (21/11/2026): +5 preguntes ⚫** (CIRC-19 · PROT-15 · DEF-11 · DEFB-10 · MEC-11). Nivell per sobre de 🔴, definit a `REGLES.md` §3: creuen apartats, CORRECTA/INCORRECTA amb dues dades per opció, càlculs de més d'un pas o condicions simultànies.
 >
+> 🆕 **4a volta — Ampliació de difícils (01/12/2026): +10 ⚫.** **Propòsit:** endurir els simulacres (nou repartiment de Pau: 0 % 🟢 · 10 % 🟡 · 50 % 🔴 · 40 % ⚫) sense que es repeteixin: les ⚫ passen de 5 a 15 per tema i les 🔴 arriben a un mínim de 30. A les noves, la correcta **no** és l'opció més llarga (la llargada delatava la resposta, Simulacre 3). IDs: DEF-12 · DEF-13 · DEF-14 · DEF-15 · ABAST-04 · DEFB-11 · PROT-16 · PROT-17 · CIRC-20 · POL-07.
+>
 > ### 🔁 Historial de voltes
 >
 > | Volta | Data | Noves | Acumulat |
 > |---|---|---|---|
 > | **1a** | 01–02/08/2026 | 81 | 81 |
 > | **2a** | 19/09/2026 | +21 | 102 |
-> | **3a · ⚫** | 21/11/2026 | +5 | **107** |
+> | **3a · ⚫** | 21/11/2026 | +5 | 107 |
+> | **4a · 🔴⚫** | 01/12/2026 | +10 | **117** |
 >
 > *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
 >
@@ -239,6 +242,50 @@ Assenyala la resposta **CORRECTA** sobre la discriminació múltiple:
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P04-DEF-12 · ⚫ Molt difícil**
+Uns companys fan comentaris vexatoris a un bomber perquè creuen, equivocadament, que és d'origen magrebí. Quin tipus de discriminació és (Llei 19/2020)?
+- A) Discriminació per error.
+- B) Discriminació per associació.
+- C) Discriminació indirecta.
+- D) Discriminació de segon ordre.
+
+*Solució:* **A)** — és **discriminació per error**: la persona n'és objecte **pel fet d'haver-li atribuït erròniament** una característica o condició (l'origen). La **per associació** és per la relació amb una persona o grup discriminat. *(§1.1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P04-DEF-13 · ⚫ Molt difícil**
+A una bombera li deneguen sistemàticament els canvis de torn perquè té un fill amb discapacitat. Quin tipus de discriminació és (Llei 19/2020)?
+- A) Per error.
+- B) Múltiple.
+- C) Per associació.
+- D) Victimització secundària.
+
+*Solució:* **C)** — és discriminació **per associació**: es produeix per la **relació** amb una persona o grup discriminat (el fill amb discapacitat), no per una característica pròpia. *(§1.1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P04-DEF-14 · ⚫ Molt difícil**
+Un criteri de promoció pretesament neutre, sense cap justificació objectiva, perjudica molt més les persones d'un origen ètnic concret. Quin tipus de discriminació és?
+- A) Directa, perquè hi ha tracte menys favorable.
+- B) Acció positiva, perquè és temporal.
+- C) Per estigmatització d'un grup amb poder.
+- D) Indirecta.
+
+*Solució:* **D)** — la discriminació **indirecta** és una disposició, criteri o pràctica **pretesament neutres** que causa un **perjudici major** a un grup. La **directa** és un tracte menys favorable que una altra persona en situació anàloga. *(§1.1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P04-DEF-15 · ⚫ Molt difícil**
+Uns companys fan el buit a un bomber perquè va defensar una companya víctima de comentaris racistes. Quin concepte de la Llei 19/2020 hi encaixa?
+- A) Discriminació de segon ordre.
+- B) Represàlia discriminatòria de l'Administració.
+- C) Victimització secundària de la víctima.
+- D) Discriminació per associació amb la víctima.
+
+*Solució:* **A)** — la **discriminació de segon ordre** és el maltractament contra qui **defensa** persones o grups discriminats. La **represàlia discriminatòria** és un tracte advers **de l'Administració** per haver presentat queixa; la **victimització secundària** ve dels dèficits de les intervencions. *(§1.1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 
 ## 3. Abast del dret i accions positives *(§1.1.4)*
 
@@ -272,6 +319,17 @@ Què implica el **dret a la igualtat de tracte** (art. 5.1)?
 - D) L'**absència de tota discriminació directa o indirecta** fonamentada en algun dels motius de la llei.
 
 *Solució:* **D)** — el dret a la igualtat de tracte implica l'**absència de tota discriminació, directa o indirecta**, fonamentada en algun dels motius de la llei. ⚠️ la igualtat **de tracte** no vol dir tracte **idèntic**: per això la mateixa llei admet les **diferències de tracte** de l'art. 5.2 i 5.3. *(§1.1.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P04-ABAST-04 · ⚫ Molt difícil**
+En un cas de discriminació múltiple, com s'ha de justificar una diferència de tracte perquè no es consideri discriminació (art. 5.2)?
+- A) Només respecte del motiu principal del cas.
+- B) N'hi ha prou que un dels motius estigui justificat.
+- C) Respecte de cadascun dels motius.
+- D) No es pot justificar mai en la discriminació múltiple.
+
+*Solució:* **C)** — l'art. 5.2 diu que, en cas de **discriminació múltiple**, la justificació s'ha d'acomplir **respecte de cadascun** dels motius. *(§1.1.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -633,6 +691,28 @@ Indica la resposta **INCORRECTA** sobre el Protocol d'assetjament sexual i per r
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P04-PROT-16 · ⚫ Molt difícil**
+Un cap fa un únic comentari sexual greu a una bombera, que el viu com a no desitjat. Pot constituir assetjament segons el Protocol?
+- A) Sí: un sol fet greu pot ser-ho.
+- B) No, perquè sempre cal que la conducta es repeteixi.
+- C) No, si el cap no tenia intenció d'ofendre-la.
+- D) Només si hi ha testimonis que ho confirmin.
+
+*Solució:* **A)** — **un sol fet aïllat pot constituir assetjament** si és prou greu (no cal reiteració), i qui decideix que una conducta és **no desitjada** és sempre la persona afectada. Seria assetjament **vertical descendent**. *(§2.2 · §2.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P04-PROT-17 · ⚫ Molt difícil**
+Una bombera de la Generalitat pateix assetjament sexual d'un treballador d'una empresa externa. S'aplica el Protocol de la Generalitat?
+- A) No, perquè l'agressor no és personal de la Generalitat.
+- B) Sí: la víctima hi és inclosa.
+- C) Només s'aplica el protocol de l'empresa externa.
+- D) Només si l'empresa externa ho accepta per escrit.
+
+*Solució:* **B)** — el protocol s'aplica **sempre que la presumpta víctima hi estigui inclosa**, encara que la part assetjadora no ho estigui. La institució de l'agressor activa el **seu** protocol i hi ha **comunicació recíproca**. *(§2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 7. Protocol: competències i circuit *(§2.5–§2.8)*
 
 **P04-CIRC-01 · 🔴 Avançat**
@@ -844,6 +924,17 @@ Assenyala la resposta **CORRECTA** sobre els terminis del circuit d'intervenció
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P04-CIRC-20 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre la investigació del circuit d'intervenció del Protocol:
+- A) Les parts i els testimonis es convoquen en dies o franges diferents.
+- B) S'atura si la part denunciada no compareix.
+- C) La víctima pot aportar proves noves fins a l'informe.
+- D) Si no ho demana l'afectada, cal el seu consentiment exprés.
+
+*Solució:* **B)** — és falsa perquè la investigació **continua encara que la part denunciada no comparegui** sense causa justificada. La resta és literal: convocatòries en **franges diferents**, **proves noves** fins a l'informe i **consentiment exprés** de l'afectada. *(§2.7)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 8. Llei 17/2015: objecte i finalitats *(§3.1.1)*
 
 **P04-LIG-01 · 🔴 Avançat**
@@ -998,6 +1089,17 @@ Un òrgan col·legiat de l'Administració té **15 membres**. Segons la definici
 - D) 9.
 
 *Solució:* **A)** — la **representació paritària** és la situació en què **cap sexe no supera el 60 % ni és inferior al 40 %**, i que ha de tendir al 50 %. El 40 % de 15 és **6**, de manera que el mínim són **6 dones** (i, simètricament, un màxim de 9). Els paranys: 5 dones serien un 33 %, per sota del 40 %; 7 és l'arrodoniment del 50 % al qual cal **tendir**, però no és el mínim exigit; i 9 és el **màxim** del 60 %. Recorda que la representació **equilibrada** no dona xifres («proporció adequada»), i que l'art. 12 **no s'aplica** als òrgans constituïts per promoure els drets d'un dels dos sexes. *(§3.1.2 · §3.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P04-DEFB-11 · ⚫ Molt difícil**
+Quina parella de concepte i definició és correcta segons la Llei 17/2015?
+- A) Representació equilibrada: cap sexe per sobre del 60 %.
+- B) Coeducació: presència de dones en una proporció adequada.
+- C) Igualtat de gènere: presa en consideració de les diferències.
+- D) Equitat de gènere: distribució justa de drets i recursos.
+
+*Solució:* **D)** — l'**equitat de gènere** és la **distribució justa dels drets**, beneficis, obligacions, oportunitats i **recursos** sobre la base del respecte a la diferència. El 40–60 % és la **paritària**; la consideració de diferències és la **perspectiva de gènere**; i la proporció adequada, la **equilibrada**. *(§3.1.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -1235,6 +1337,17 @@ En quina secció del capítol IV de la Llei 17/2015 hi ha el **distintiu català
 - D) A la sisena, de justícia i seguretat.
 
 *Solució:* **A)** — Secció **tercera** (arts. 32–45): promoció de la igualtat a l'empresa, **distintiu català d'excel·lència**, plans d'igualtat a les empreses, convenis col·lectius, **responsable sindical d'igualtat**, Inspecció de Treball i PRL. *(§3.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P04-POL-07 · ⚫ Molt difícil**
+Per fer efectius quins principis de la Llei 17/2015 actua el departament de seguretat segons l'art. 55?
+- A) Tercer i quart: violència masclista i apoderament de les dones.
+- B) Primer i sisè: transversalitat i perspectiva de les dones.
+- C) Primer i vuitè: transversalitat i llenguatge no sexista.
+- D) Cinquè i setè: democràcia paritària i justícia social.
+
+*Solució:* **B)** — l'art. 55 desplega el principi **primer (transversalitat)** i el **sisè (perspectiva de les dones)**: diferent percepció de la seguretat, enquestes de victimització i diagnosis dels espais públics. *(§3.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

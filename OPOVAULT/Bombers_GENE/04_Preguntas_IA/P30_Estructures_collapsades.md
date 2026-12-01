@@ -3,9 +3,9 @@ tema: 30
 nom: Estructures col·lapsades
 temari: "[[T30_Estructures_collapsades]]"
 estat: esborrany
-voltes: 3
-preguntes: 55
-ultima_volta: "21/11/2026"
+voltes: 4
+preguntes: 66
+ultima_volta: "01/12/2026"
 ---
 
 # P30 · Tests d'Estructures col·lapsades
@@ -28,13 +28,16 @@ ultima_volta: "21/11/2026"
 >
 > ⚫ **3a volta — Molt difícil (21/11/2026): +5 preguntes ⚫** (APUN-09 · SENY-06 · SEG-14 · REC-10 · COL-08). Nivell per sobre de 🔴, definit a `REGLES.md` §3: creuen apartats, CORRECTA/INCORRECTA amb dues dades per opció, càlculs de més d'un pas o condicions simultànies.
 >
+> 🆕 **4a volta — Ampliació de difícils (01/12/2026): +1 🔴 · +10 ⚫.** **Propòsit:** endurir els simulacres (nou repartiment de Pau: 0 % 🟢 · 10 % 🟡 · 50 % 🔴 · 40 % ⚫) sense que es repeteixin: les ⚫ passen de 5 a 15 per tema i les 🔴 arriben a un mínim de 30. A les noves, la correcta **no** és l'opció més llarga (la llargada delatava la resposta, Simulacre 3). IDs: SENY-07 · ORG-09 · ORG-10 · APUN-10 · APUN-11 · APUN-12 · SENY-08 · SEG-15 · SEG-16 · SEG-17 · REC-11.
+>
 > ### 🔁 Historial de voltes
 >
 > | Volta | Data | Noves | Acumulat |
 > |---|---|---|---|
 > | **1a** | 01/08/2026 | 32 | 32 |
 > | **2a** | 10/10/2026 | +18 | 50 |
-> | **3a · ⚫** | 21/11/2026 | +5 | **55** |
+> | **3a · ⚫** | 21/11/2026 | +5 | 55 |
+> | **4a · 🔴⚫** | 01/12/2026 | +11 | **66** |
 >
 > *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
 >
@@ -127,6 +130,28 @@ Assenyala la resposta **CORRECTA** respecte als objectius de l'**INSARAG**:
 - D) **Validar els equips USAR** amb processos de classificació i promoure un sistema **modular, escalable i autosuficient**.
 
 *Solució:* **D)** — l'INSARAG estableix protocols per als equips **USAR**, millora la **interoperabilitat** entre països, **valida els equips** amb processos de classificació i promou un sistema **modular, escalable i autosuficient**. És una xarxa de coordinació, no una agència operativa: els equips certificats actuen de forma **autònoma** i es coordinen pel sistema **OSOCC** de l'ONU. I els seus principis **també s'apliquen** a escala nacional i regional. *(§1.2 · §1.3.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P30-ORG-09 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre el GREC:
+- A) Es va constituir oficialment el 2021.
+- B) Va actuar a la nau col·lapsada de Badalona (2020).
+- C) El formen bombers amb titulacions tècniques.
+- D) Ja és un USAR pesat certificat.
+
+*Solució:* **D)** — és falsa perquè el GREC va **començar el 2025 la certificació com a equip STRAC** per al Mecanisme Europeu de Protecció Civil; no és un USAR pesat certificat. La resta és literal: **2021**, bombers amb **titulacions tècniques** i **Badalona (2020)**. *(§1.3.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P30-ORG-10 · ⚫ Molt difícil**
+Quina parella de concepte i descripció és correcta?
+- A) OSOCC: coordinació dels equips USAR sobre el terreny.
+- B) INSARAG: sistema de coordinació de l'ONU sobre el terreny.
+- C) USAR: grup de la UE per a terratrèmols.
+- D) STRAC: classificació de cinc categories d'equips.
+
+*Solució:* **A)** — l'**OSOCC** (On-Site Operations Coordination Centre) és el sistema de l'ONU que **coordina sobre el terreny** els equips USAR. L'**INSARAG** és el grup assessor que fixa guies i estàndards; els **USAR** es classifiquen en **tres categories**. *(§1.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -332,6 +357,17 @@ Indica la resposta **INCORRECTA** sobre les tècniques de recerca en estructures
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P30-REC-11 · ⚫ Molt difícil**
+Quin és l'ordre correcte de les fases de localització de víctimes?
+- A) Instrumentalitzada → física → valoració.
+- B) Valoració → física → instrumentalitzada.
+- C) Física → valoració → instrumentalitzada.
+- D) Canina → valoració → física.
+
+*Solució:* **B)** — primer la **valoració tècnica inicial**; després la **recerca física** (primera fase operativa, amb crida i escolta) i, un cop completada, la **instrumentalitzada** amb geòfons i càmeres. *(§3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 4. Apuntalaments *(§4)*
 
 **P30-APUN-01 · 🔴 Avançat**
@@ -433,6 +469,39 @@ Cal apuntalar verticalment un forjat danyat que suporta una càrrega estimada de
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P30-APUN-10 · ⚫ Molt difícil**
+Un forjat s'ha baixat 5 cm i un company proposa pujar-lo fins a la seva posició original amb els puntals. És correcte?
+- A) Sí, perquè així es recupera la funció portant.
+- B) Sí, si es fa a poc a poc i amb falques.
+- C) No: no s'ha d'intentar restituir l'element.
+- D) Només si el GREC ho valida per telèfon.
+
+*Solució:* **C)** — un dels criteris bàsics és **no intentar restituir la posició de l'element danyat**: l'apuntalament ha d'entrar en càrrega de manera **uniforme** i generar un **pla de descàrrega estable**, sense forçar l'estructura. *(§4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P30-APUN-11 · ⚫ Molt difícil**
+Quina parella d'element d'apuntalament i funció és correcta?
+- A) Sotapont: distribueix el pes al terra.
+- B) Puntal: element oblic que treballa a tracció.
+- C) Tornapunta: element vertical regulable.
+- D) Jaç de taulons: distribueix el pes al terra.
+
+*Solució:* **D)** — el **jaç de taulons** va a la base i **distribueix el pes al terra**. El **sotapont** recull i reparteix la càrrega de l'element danyat; els **puntals** transfereixen la càrrega cap avall; i les **tornapuntes** són els elements oblics dels inclinats. *(§4.1 · §4.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P30-APUN-12 · ⚫ Molt difícil**
+Cal apuntalar un sotapont de 3 m respectant la separació màxima entre puntals. Quants puntals calen com a mínim i quina càrrega màxima suporten junts?
+- A) 4 puntals i 4.000 kg.
+- B) 3 puntals i 3.000 kg.
+- C) 2 puntals i 2.000 kg.
+- D) 6 puntals i 3.000 kg.
+
+*Solució:* **A)** — la separació **no pot superar el metre**: en 3 m calen puntals a 0, 1, 2 i 3 m, és a dir **4 puntals**; cada un resisteix com a màxim **1.000 kg**, per tant **4.000 kg** en total. *(§4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 5. Senyalització *(§5)*
 
 **P30-SENY-01 · 🟡 Mitjà**
@@ -498,6 +567,28 @@ Sobre la runa hi ha una **"V"** gran i, a sota, les anotacions **"L-2"** i **"D-
 - D) Que hi ha 2 víctimes vives i 1 de morta confirmades; quan es rescata una de les vives, s'actualitza a "L-1".
 
 *Solució:* **D)** — la **"V"** d'uns 50 cm marca una víctima potencial; a sota, **"L - n"** és el nombre de víctimes **vives** confirmades i **"D - n"**, el de **mortes** confirmades. La marca s'**actualitza** a mesura que avança el rescat: en treure'n una de viva, "L-2" passa a **"L-1"**. Quan totes les línies L i D estan ratllades, la zona queda **"Clear"**. Els paranys: llegir les anotacions com a no confirmades; sumar en lloc de restar; i intercanviar la L (vives) i la D (mortes). *(§5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P30-SENY-07 · 🔴 Avançat**
+De quina mida és la «V» que marca una víctima potencial sobre la runa?
+- A) D'uns 50 cm.
+- B) D'uns 10 cm.
+- C) D'uns 2 m, visible des de l'aire.
+- D) D'1 m, la de les zones «Clear».
+
+*Solució:* **A)** — en detectar una víctima es marca el punt amb una **gran «V» d'uns 50 cm** sobre la runa (víctima potencial, viva o morta, sense confirmar). *(§5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P30-SENY-08 · ⚫ Molt difícil**
+Quina parella de senyal i significat és correcta?
+- A) Verd: perill.
+- B) Vermell: rutes transitables.
+- C) X: prohibit el pas.
+- D) D-2: dues víctimes vives.
+
+*Solució:* **C)** — la **X** indica **prohibit el pas**; el **vermell**, **perill**; el **verd**, **rutes transitables**; i **D-n** és el nombre de víctimes **mortes** (les vives són **L-n**). *(§5)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -654,5 +745,38 @@ Durant una recerca en una estructura col·lapsada cal **aturar totes les operaci
 - D) 1 toc llarg per aturar les operacions; tocs curts repetitius per a l'evacuació immediata.
 
 *Solució:* **A)** — **1 toc llarg** vol dir **aturada de totes les operacions, mantenint les posicions**, i **3 tocs curts**, **evacuació immediata per perill imminent**. Els paranys: intercanviar els dos senyals; **1 toc llarg + 1 toc curt**, que vol dir **reprendre** les operacions; i els **tocs curts repetitius**, que són el senyal de **socors**. *(§6.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P30-SEG-15 · ⚫ Molt difícil**
+Un edifici s'ha ensorrat en un carrer amb pendent. On s'han d'emplaçar els vehicles?
+- A) Just davant de l'edifici, per tenir el material a mà.
+- B) Per sota, perquè la runa no hi arribi.
+- C) Per sobre, a dues edificacions no afectades.
+- D) Al costat mateix de la façana afectada.
+
+*Solució:* **C)** — els vehicles van a una **distància mínima de dues edificacions no afectades** i, en carrers amb pendent, **per sobre** de l'edificació afectada. *(§6.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P30-SEG-16 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre l'organització de la seguretat en un col·lapse:
+- A) La guaita vigila contínuament l'estructura i els moviments de runa.
+- B) L'equip SOS pot desenrunar mentre no hi hagi cap atrapat.
+- C) A la zona calenta només hi entren els equips estrictament necessaris.
+- D) Cal desallotjar preventivament els edificis adjacents.
+
+*Solució:* **B)** — és falsa perquè l'**equip SOS** ha d'estar preparat per intervenir si algú queda atrapat, **sense cap altra funció operativa**. La resta és literal: **guaita** contínua, **control d'accessos** i **desallotjament preventiu** dels adjacents. *(§6.1 · §6.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P30-SEG-17 · ⚫ Molt difícil**
+En un col·lapse d'un edifici antic hi ha sospita d'amiant. Quina protecció respiratòria cal?
+- A) Una mascareta quirúrgica.
+- B) Una FFP3 reforçada amb l'ERA.
+- C) Cap: l'amiant només és perillós si es crema.
+- D) Una FFP1, per poder parlar.
+
+*Solució:* **B)** — per la pols cal **mascareta FFP3**; amb risc d'**amiant** o partícules tòxiques s'ha de **reforçar amb l'ERA**. *(§6.3)*
 
 > **PAU** — ⬜ pendent · Feedback:

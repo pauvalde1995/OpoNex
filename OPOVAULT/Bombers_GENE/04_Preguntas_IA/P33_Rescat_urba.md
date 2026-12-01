@@ -3,9 +3,9 @@ tema: 33
 nom: Rescat urbà
 temari: "[[T33_Rescat_urba]]"
 estat: esborrany
-voltes: 2
-preguntes: 59
-ultima_volta: "21/11/2026"
+voltes: 3
+preguntes: 75
+ultima_volta: "01/12/2026"
 ---
 
 # P33 · Tests de Rescat urbà
@@ -24,12 +24,15 @@ ultima_volta: "21/11/2026"
 >
 > ⚫ **2a volta — Molt difícil (21/11/2026): +5 preguntes ⚫** (ASC-10 · SEGA-07 · NORM-05 · TEC-10 · MAN-12). Nivell per sobre de 🔴, definit a `REGLES.md` §3: creuen apartats, CORRECTA/INCORRECTA amb dues dades per opció, càlculs de més d'un pas o condicions simultànies.
 >
+> 🆕 **3a volta — Ampliació de difícils (01/12/2026): +6 🔴 · +10 ⚫.** **Propòsit:** endurir els simulacres (nou repartiment de Pau: 0 % 🟢 · 10 % 🟡 · 50 % 🔴 · 40 % ⚫) sense que es repeteixin: les ⚫ passen de 5 a 15 per tema i les 🔴 arriben a un mínim de 30. A les noves, la correcta **no** és l'opció més llarga (la llargada delatava la resposta, Simulacre 3). IDs: NORM-06 · TEC-11 · TEC-12 · SEGA-08 · ASC-11 · ASC-12 · NORM-07 · TEC-13 · TEC-14 · MAN-13 · SEGA-09 · SEGA-10 · ASC-13 · ASC-14 · SEGB-08 · SEGB-09.
+>
 > ### 🔁 Historial de voltes
 >
 > | Volta | Data | Noves | Acumulat |
 > |---|---|---|---|
 > | **1a** | 01/08/2026 | 54 | 54 |
-> | **2a · ⚫** | 21/11/2026 | +5 | **59** |
+> | **2a · ⚫** | 21/11/2026 | +5 | 59 |
+> | **3a · 🔴⚫** | 01/12/2026 | +16 | **75** |
 >
 > *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
 >
@@ -135,6 +138,28 @@ Assenyala la resposta **CORRECTA** sobre el marc normatiu del treball en alçada
 - D) El Reial decret 2177/2004 regula les condicions mínimes de seguretat i salut als llocs de treball.
 
 *Solució:* **C)** — el procediment específic de Bombers per a treballs en alçada parteix del **RD 2177/2004** (que modifica el RD 1215/1997), que defineix el **treball temporal en alçada** com el que es fa a **més de 2 metres** amb risc de caiguda. Els paranys: la **Llei 31/1995** sí que s'aplica als serveis d'emergència, **excepte en catàstrofe o risc vital imminent**; el **RD 486/1997** fixa la protecció a partir de **més de 2 metres**; i les condicions mínimes dels llocs de treball són les del **RD 486/1997**, mentre que el **2177/2004** regula els **equips de treball** en alçada. *(§2 · §2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P33-NORM-06 · 🔴 Avançat**
+Quina norma defineix el «treball temporal en alçada» com el que es fa a més de 2 m amb risc de caiguda?
+- A) La Llei 31/1995, de Prevenció de Riscos Laborals.
+- B) El Decret 276/2016, de guàrdia i comandament.
+- C) El RD 486/1997, de llocs de treball.
+- D) El RD 1215/1997, modificat pel RD 2177/2004.
+
+*Solució:* **D)** — el **RD 1215/1997, modificat pel RD 2177/2004** (equips de treball en alçada), defineix el **«treball temporal en alçada»** com el que es fa **a més de 2 m** amb risc de caiguda. *(§2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P33-NORM-07 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre el marc normatiu del rescat en alçada:
+- A) El RD 486/1997 obliga a protegir zones amb risc de caiguda de més de 2 m.
+- B) El procediment de Bombers es basa en el RD 2177/2004.
+- C) La Llei 31/1995 no s'aplica mai als serveis d'emergència.
+- D) La seguretat no ha d'anar en contra de l'eficàcia.
+
+*Solució:* **C)** — és falsa perquè la **Llei 31/1995** **sí que s'aplica** als serveis d'emergència, **excepte en catàstrofe o risc vital imminent**; sense risc vital imminent, s'han d'aplicar tots els aspectes de seguretat. La resta és literal. *(§2 · §2.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -246,6 +271,50 @@ Quin nus o element correspon a cada funció? **(1)** Evitar que la corda s'escap
 - D) (1) Nus de vuit simple; (2) nus de vuit resseguit o per sinus; (3) Machard.
 
 *Solució:* **D)** — el **nus de vuit simple** és un **nus de topall** que evita que la corda s'escapi d'un dispositiu; el **nus de vuit resseguit o per sinus** assegura l'ancoratge de la corda a l'**arnès o a un punt fix**; i el **Prusik** i el **Machard** són **nusos autoblocants** que fan de sistema de seguretat en descensos o ascensos. Els paranys: la **ballestrinca** serveix per a connexions **ràpides i ajustables** a ancoratges provisionals; la **politja autoblocant** és un element mecànic, no un nus; i el Machard no és un nus de topall. *(§2.2.2 · §2.2.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P33-TEC-11 · 🔴 Avançat**
+Quines dues homologacions compleixen les cordes de Bombers?
+- A) Semiestàtica i dinàmica.
+- B) Estàtica i auxiliar de treball.
+- C) Dinàmica doble i bessona.
+- D) Principal i secundària de seguretat.
+
+*Solució:* **A)** — Bombers disposa de cordes que compleixen les homologacions **semiestàtica** i **dinàmica simple** (absorbeix la caiguda d'una persona). **Principal i secundària** és la classificació per funció, no l'homologació. *(§2.2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P33-TEC-12 · 🔴 Avançat**
+Per a què s'utilitza el nus de ballestrinca?
+- A) Com a nus de topall al final de la corda.
+- B) Com a autoblocant en un ascens per corda fixa.
+- C) Per a connexions ràpides i ajustables.
+- D) Per unir dues cordes de diàmetres diferents.
+
+*Solució:* **C)** — la **ballestrinca o pardal** serveix per a **connexions ràpides i ajustables a punts d'ancoratge provisionals**. El **vuit simple** és el topall i el **Prusik/Machard**, els autoblocants. *(§2.2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P33-TEC-13 · ⚫ Molt difícil**
+Quina parella d'element i funció és correcta?
+- A) Politja simple: multiplica la força per quatre.
+- B) Machard: connexió ràpida a un ancoratge provisional.
+- C) Vuit resseguit: nus de topall.
+- D) Politja autoblocant: evita el retrocés.
+
+*Solució:* **D)** — la **politja amb bloqueig o autoblocant** **evita el retrocés de la càrrega**. La **politja simple** només redirigeix; el **vuit resseguit** ancora la corda a l'arnès o a un punt fix; i el **Machard** és un autoblocant. *(§2.2.2 · §2.2.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P33-TEC-14 · ⚫ Molt difícil**
+Un bomber vol muntar un SAS amb un únic pilar de formigó molt sòlid. És correcte?
+- A) No: un SAS exigeix dos punts.
+- B) Sí, si el pilar és prou resistent.
+- C) Sí, si és un SAS en línia.
+- D) Només si s'hi afegeix un nus de topall.
+
+*Solució:* **A)** — el **SAS** és un sistema format per un **mínim de dos punts d'ancoratge**, per assegurar la **redundància** i la fiabilitat; un sol punt, per sòlid que sigui, no és un SAS. *(§2.2.5)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -383,6 +452,17 @@ Assenyala la resposta **CORRECTA** sobre les maniobres de rescat en alçada:
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P33-MAN-13 · ⚫ Molt difícil**
+Quina parella de situació i maniobra és correcta?
+- A) No es pot instal·lar corda des de dalt: ràpel del bomber.
+- B) Sortir d'un pou per una corda instal·lada: progressió MGO.
+- C) Sense ancoratge fiable i risc vital: ràpel del bomber.
+- D) Pujar per una bastida metàl·lica: ascens per corda fixa instal·lada.
+
+*Solució:* **C)** — el **ràpel del bomber** fa servir un altre bomber com a **punt fix** quan **no hi ha ancoratge fix fiable** i hi ha **risc vital imminent**. Si no es pot instal·lar corda des de dalt, **escalada**; per sortir d'un pou, **ascens per corda fixa**; per estructures metàl·liques, **MGO**. *(§2.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 
 ## 5. Seguretat en el rescat en alçada *(§2.4)*
 
@@ -460,6 +540,39 @@ Indica la resposta **INCORRECTA** sobre els sistemes de protecció individual co
 - D) Sempre que hi hagi risc de caiguda, el personal ha d'estar ancorat a dos punts: el de progressió o suspensió i el sistema anticaigudes.
 
 *Solució:* **B)** — la falsa és la de l'anticaigudes: **no impedeix** la caiguda lliure, sinó que la **para** limitant la força de xoc, i per això cal preveure l'**"alçada lliure"**. Va connectat a l'**anella 'A'** de l'arnès integral. Les altres són certes: la **retenció** impedeix entrar a la zona de risc; la **suspensió** s'ha de complementar **sempre** amb un anticaigudes; i amb risc de caiguda cal estar ancorat a **dos punts**. *(§2.4.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P33-SEGA-08 · 🔴 Avançat**
+Quina pauta cal aplicar sempre en el treball amb cordes?
+- A) Fer un nus abans del final de la corda.
+- B) Fer servir una sola corda per guanyar temps.
+- C) Treure el casc per tenir més visibilitat.
+- D) Desconnectar l'anticaigudes en baixar de la cistella.
+
+*Solució:* **A)** — en el treball amb cordes cal **fer un nus abans del final de la corda**, i amb cordes es treballa sempre amb **dos sistemes independents** (sosteniment + anticaigudes). *(§2.4.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P33-SEGA-09 · ⚫ Molt difícil**
+Un bomber treballa en suspensió a una façana. Quina combinació de seguretat és correcta?
+- A) Només el sistema de suspensió, ben ajustat.
+- B) Anticaigudes sense preveure l'alçada lliure.
+- C) Un sistema de retenció a l'anella ventral.
+- D) Suspensió i anticaigudes a l'anella A.
+
+*Solució:* **D)** — el **sistema de suspensió s'ha de complementar sempre amb un anticaigudes**, connectat a l'**anella A** de l'arnès: el personal ha d'estar ancorat a **dos punts**. La **retenció** no sosté en suspensió i l'anticaigudes exigeix preveure l'**alçada lliure**. *(§2.4.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P33-SEGA-10 · ⚫ Molt difícil**
+Assenyala la resposta CORRECTA sobre les intervencions amb autoescala (AEA):
+- A) Es puja pels trams amb el motor en marxa.
+- B) Les eines es porten a la mà.
+- C) Pels trams, motor aturat i MGO.
+- D) No cal confirmar les ordres per emissora.
+
+*Solució:* **C)** — cal **moure's pels trams amb el motor aturat** i **assegurat amb l'MGO**, amb les mans lliures (eines en bosses o a la cistella) i amb **confirmació de recepció** abans d'executar. *(§2.4.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -571,6 +684,50 @@ Un ascensor **hidràulic** s'ha aturat entre dues plantes amb persones a dins. C
 - D) Es fa servir el desbloqueig automàtic des de l'armari de control electrònic; el motor i la bomba són a la planta superior.
 
 *Solució:* **A)** — en l'ascensor **hidràulic** es comprova que és fora de servei, es **talla la tensió** des del quadre i s'activa la **vàlvula de descàrrega manual**, de manera que la cabina **descendeix lentament** fins a la **planta inferior**. El grup hidràulic és en una **cambra de màquines o armari tècnic**, sovint a les **plantes inferiors**. Els paranys: el **fre motor** i el **volant** són de l'**electromecànic d'adherència**; sense la bomba la cabina **no es pot elevar**; i el **desbloqueig automàtic** des de l'**armari de control electrònic** és del **sense cambra de màquines**. *(§3.1.2 · §3.2.1 · §3.2.2 · §3.2.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P33-ASC-11 · 🔴 Avançat**
+Quina funció té el limitador de velocitat d'un ascensor?
+- A) Regular la pressió de l'oli del pistó.
+- B) Governar les trucades i les parades.
+- C) Equilibrar el pes de la cabina.
+- D) Frenar si la velocitat és excessiva.
+
+*Solució:* **D)** — el **limitador de velocitat** **actua sobre el fre** en cas de **velocitat excessiva** o caiguda. El **contrapès** equilibra el pes i el **quadre de maniobres** governa trucades i parades. *(§3.1.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P33-ASC-12 · 🔴 Avançat**
+On sol estar la cambra de màquines d'un ascensor hidràulic?
+- A) Prop del buit, a les plantes inferiors.
+- B) A la part superior del forat.
+- C) Dins de la mateixa cabina.
+- D) A la coberta, amb la politja d'adherència.
+
+*Solució:* **A)** — en els **hidràulics**, el grup hidràulic i els equips de control són a la cambra de màquines o armari tècnic, **proper al buit**, sovint a les **plantes inferiors**. *(§3.1.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P33-ASC-13 · ⚫ Molt difícil**
+Quina parella de tipus d'ascensor i característica és correcta?
+- A) Hidràulic: sempre amb contrapès i politja d'adherència.
+- B) Sense cambra: motor gearless dins del forat.
+- C) Electromecànic: pistó impulsat per oli a pressió.
+- D) Hidràulic: es pot elevar la cabina sense la bomba.
+
+*Solució:* **B)** — l'ascensor **sense cambra de màquines** té el motor d'adherència **gearless dins del mateix forat**. L'**hidràulic** funciona amb **pistó i oli**, generalment **sense contrapès**, i **no** es pot elevar sense la bomba. *(§3.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P33-ASC-14 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre els ascensors electromecànics d'adherència:
+- A) Necessiten cambra de màquines.
+- B) Els cables transmeten el moviment per tracció directa.
+- C) El contrapès es mou en sentit oposat a la cabina.
+- D) Amb tall elèctric, el fre del motor bloqueja la cabina.
+
+*Solució:* **B)** — és falsa perquè els cables transmeten el moviment **per adherència a la politja, no per tracció directa**. La resta és literal: **cambra de màquines**, **contrapès** en sentit oposat i **fre del motor** que bloqueja la cabina. *(§3.1.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -697,5 +854,27 @@ Assenyala la resposta **CORRECTA** sobre les pautes de seguretat en intervencion
 - D) Un cop evacuades les persones, l'ascensor es pot deixar en servei si les portes tanquen correctament.
 
 *Solució:* **B)** — el **bloqueig i la senyalització** de l'armari de comandament serveixen per **evitar intervencions externes** durant el rescat. Les altres pautes també hi són, però amb el dato desplaçat: el **tall de subministrament** és **essencial** per evitar posades en marxa inesperades; la **posició de la cabina** es **verifica** per inspecció visual des de les portes o pels indicadors; i l'aparell queda **fora de servei** fins a la revisió de l'empresa de manteniment. *(§3.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P33-SEGB-08 · ⚫ Molt difícil**
+Un bomber ha obert la porta d'una planta per tallar la sèrie de seguretat. Què més cal com a mínim abans del rescat?
+- A) Res: amb una sèrie n'hi ha prou.
+- B) L'aturada del fossat o de la cabina.
+- C) Obrir també la porta d'una altra planta.
+- D) Desbloquejar el fre del motor.
+
+*Solució:* **B)** — cal activar **com a mínim 2** de les sèries de seguretat: obrir la porta d'una planta, el **polsador d'emergència del fossat** o el **polsador d'aturada sobre la cabina**. Amb la porta oberta, en falta una de les altres dues. *(§3.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P33-SEGB-09 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre la seguretat en ascensors:
+- A) Cal identificar el tipus d'ascensor abans de començar.
+- B) Les claus obren la porta encara que no hi hagi cabina.
+- C) L'armari de comandament s'ha de bloquejar i senyalitzar.
+- D) En acabar, l'ascensor queda fora de servei fins a la revisió.
+
+*Solució:* **B)** — és falsa perquè les **claus de desbloqueig** **només actuen si la cabina és a la planta corresponent o molt propera**. La resta és literal: **identificar el tipus**, **bloquejar i senyalitzar** l'armari i deixar-lo **fora de servei**. *(§3.3)*
 
 > **PAU** — ⬜ pendent · Feedback:

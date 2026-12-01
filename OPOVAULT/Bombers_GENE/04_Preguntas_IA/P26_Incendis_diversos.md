@@ -3,9 +3,9 @@ tema: 26
 nom: Incendis diversos
 temari: "[[T26_Incendis_diversos]]"
 estat: esborrany
-voltes: 3
-preguntes: 55
-ultima_volta: "21/11/2026"
+voltes: 4
+preguntes: 70
+ultima_volta: "01/12/2026"
 ---
 
 # P26 · Tests d'Incendis diversos
@@ -26,13 +26,16 @@ ultima_volta: "21/11/2026"
 >
 > ⚫ **3a volta — Molt difícil (21/11/2026): +5 preguntes ⚫** (VEH-13 · PROP-07 · MAN-10 · CONT-12 · URB-07). Nivell per sobre de 🔴, definit a `REGLES.md` §3: creuen apartats, CORRECTA/INCORRECTA amb dues dades per opció, càlculs de més d'un pas o condicions simultànies.
 >
+> 🆕 **4a volta — Ampliació de difícils (01/12/2026): +5 🔴 · +10 ⚫.** **Propòsit:** endurir els simulacres (nou repartiment de Pau: 0 % 🟢 · 10 % 🟡 · 50 % 🔴 · 40 % ⚫) sense que es repeteixin: les ⚫ passen de 5 a 15 per tema i les 🔴 arriben a un mínim de 30. A les noves, la correcta **no** és l'opció més llarga (la llargada delatava la resposta, Simulacre 3). IDs: VEH-14 · VEH-15 · PROP-08 · CONT-13 · URB-08 · VEH-16 · VEH-17 · MAN-11 · MAN-12 · MAN-13 · PROP-09 · CONT-14 · CONT-15 · CONT-16 · URB-09.
+>
 > ### 🔁 Historial de voltes
 >
 > | Volta | Data | Noves | Acumulat |
 > |---|---|---|---|
 > | **1a** | 01/08/2026 | 32 | 32 |
 > | **2a** | 10/10/2026 | +18 | 50 |
-> | **3a · ⚫** | 21/11/2026 | +5 | **55** |
+> | **3a · ⚫** | 21/11/2026 | +5 | 55 |
+> | **4a · 🔴⚫** | 01/12/2026 | +15 | **70** |
 >
 > *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
 >
@@ -251,6 +254,50 @@ Crema un turisme amb **doble boca de càrrega** i un adhesiu **CNG** a la part p
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P26-VEH-14 · 🔴 Avançat**
+Quin gas tòxic desprenen les escumes dels seients d'un vehicle en flames?
+- A) El cianur d'hidrogen.
+- B) El clorur d'hidrogen, propi de les escumes.
+- C) El diòxid de sofre del combustible.
+- D) L'amoníac dels sistemes de climatització.
+
+*Solució:* **A)** — en un incendi de vehicle destaquen el **monòxid de carboni**, el **cianur d'hidrogen** (de les **escumes dels seients**) i el **clorur d'hidrogen** (dels **plàstics**). *(§2.4.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P26-VEH-15 · 🔴 Avançat**
+Quin risc específic té un vehicle propulsat amb GNL?
+- A) El thermal runaway de la bateria.
+- B) Un gas pesant que s'acumula a les zones baixes.
+- C) El risc criogènic i l'evaporació sobtada.
+- D) La combustió persistent amb fum dens.
+
+*Solució:* **C)** — el **GNL** comporta **risc criogènic** i **evaporació sobtada** amb núvol inflamable. El gas **pesant** és el **GLP**; el thermal runaway, dels elèctrics; i la combustió persistent, del dièsel. *(§2.4.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P26-VEH-16 · ⚫ Molt difícil**
+Quina parella de propulsió i risc principal és correcta?
+- A) GLP: gas lleuger que s'acumula al sostre.
+- B) Hidrogen: rang d'inflamabilitat molt estret.
+- C) Dièsel: vapors molt volàtils i incendis violents.
+- D) GNL: risc criogènic.
+
+*Solució:* **D)** — el **GNL** comporta **risc criogènic** i evaporació sobtada. El **GLP** és un **gas pesant** que s'acumula a les zones baixes; els vapors molt inflamables són de la **gasolina**; i l'**hidrogen** té un rang d'inflamabilitat **ampli**. *(§2.4.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P26-VEH-17 · ⚫ Molt difícil**
+Quin és l'ordre correcte dels primers passos davant un incendi de vehicle modern?
+- A) Aproximació → reconeixement → propulsió → perímetre.
+- B) Perímetre → aproximació → reconeixement → propulsió.
+- C) Reconeixement → perímetre → aproximació → víctimes.
+- D) Víctimes → propulsió → aproximació → perímetre.
+
+*Solució:* **A)** — la sistemàtica: (1) **aproximació segura**, (2) **reconeixement inicial**, (3) **valorar els riscos segons la propulsió**, (4) **establir perímetre** i protegir del trànsit, (5) verificar víctimes, (6) EPI i ERA, (7) tàctiques adaptades i vigilància. *(§2.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 3. Zonatge i aproximació *(§2.5 · §2.6.1)*
 
 **P26-PROP-01 · 🟢 Bàsic**
@@ -327,6 +374,28 @@ Assenyala la resposta **CORRECTA** sobre la identificació del combustible d'un 
 - D) Una doble boca de càrrega amb l'etiqueta LPG indica un vehicle híbrid endollable.
 
 *Solució:* **B)** — el **dièsel** té la **boca ampla** i etiquetes **B7, B10, XTL** o "diesel"; l'**absència de tub d'escapament** és un indicador de vehicle **elèctric**. Els paranys: la **boca estreta** i les etiquetes **E5, E10, E85** són de la **gasolina**; l'etiqueta **XTL** és de dièsel, no de gasolina; i la **doble boca** amb **LPG** és d'un vehicle de **GLP**, mentre que els híbrids porten la inscripció "Hybrid", "EV" o "Plug-in". *(§2.6)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P26-PROP-08 · 🔴 Avançat**
+Quin combustible indica una etiqueta E10 a la boca de càrrega?
+- A) Dièsel.
+- B) Elèctric.
+- C) GNC.
+- D) Gasolina.
+
+*Solució:* **D)** — la **gasolina** té boca de càrrega **estreta** i etiqueta **E5, E10, E85** o «unleaded»; el **dièsel**, boca **ampla** i **B7, B10, XTL**. *(§2.6)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P26-PROP-09 · ⚫ Molt difícil**
+Un autobús crema dins d'un túnel. Quin zonatge cal establir?
+- A) Només una zona d'autoprotecció.
+- B) Cap: n'hi ha prou amb el con d'atac.
+- C) Un AGO complet de tres zones.
+- D) Una zona freda a 5 m del vehicle.
+
+*Solució:* **C)** — en la majoria d'intervencions n'hi ha prou amb la **zona d'autoprotecció**, però en situacions complexes (**túnels**, zones denses, **vehicles pesants**) cal un **AGO complet** amb les tres zones: **calenta, tèbia i freda**. *(§2.5.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -439,6 +508,39 @@ Indica la resposta **INCORRECTA** sobre les maniobres en incendis de vehicles:
 - D) En un vehicle elèctric, n'hi ha prou amb refredar la bateria fins que deixi de fumejar, sense necessitat de controlar-ne la temperatura després.
 
 *Solució:* **D)** — la falsa és la del vehicle elèctric: el **thermal runaway** de les bateries d'ions de liti pot provocar **reignició hores o dies després**, i per això cal un **refredament sostingut** i **monitorar la temperatura almenys una hora**, i després traslladar el vehicle a una zona segura. Les altres són certes: aproximació **en diagonal i des de sobrevent**; línia de **25 mm en alta pressió** amb **raig directe** a distància i **con d'atac** per a l'autoprotecció; i, en pendent, els vehicles de bombers **a la part superior**. *(§2.4.2 · §2.6.1 · §2.7.1 · §2.7.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P26-MAN-11 · ⚫ Molt difícil**
+La bateria d'un cotxe elèctric aparcat en un descampat crema sense afectar res del voltant. Quina opció preveu el manual?
+- A) Atacar la bateria amb escuma de baixa expansió fins a apagar-la.
+- B) Obrir el capó de cop per ventilar la bateria.
+- C) Valorar deixar-lo cremar i protegir les exposicions amb aigua.
+- D) Retirar-lo immediatament amb grua, sense refredar-lo.
+
+*Solució:* **C)** — si la bateria crema **sense afectar l'entorn**, es pot valorar **deixar cremar** el vehicle, fent servir l'aigua **només per protegir exposicions**. Si s'intervé, cal **refredament sostingut** i monitoratge. *(§2.7.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P26-MAN-12 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre les maniobres específiques per propulsió:
+- A) Amb GLP en torxa, no s'apaga la torxa: es refreda el dipòsit.
+- B) Amb pila d'hidrogen, perímetre ampli i no atacar la flama.
+- C) Amb GNC, l'aigua directa als cilindres pot causar trencaments.
+- D) Amb GNL es recomana aigua directa sobre el núvol.
+
+*Solució:* **D)** — és falsa perquè amb **GNL** l'**aigua directa està desaconsellada** (només per protegir exposicions). La resta és literal: **torxa de GLP** sense apagar-la, **cilindres de GNC** sense aigua directa i **hidrogen** amb perímetre ampli. *(§2.7.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P26-MAN-13 · ⚫ Molt difícil**
+Assenyala la resposta CORRECTA sobre l'atac a un vehicle elèctric en flames:
+- A) Refredar i vigilar-la almenys una hora.
+- B) Un cop apagat, es dona per acabat.
+- C) L'aigua és perillosa i no s'hi ha de fer servir mai.
+- D) La reignició només és possible els primers 5 minuts.
+
+*Solució:* **A)** — en híbrids o elèctrics cal **refredament sostingut de les bateries** i **monitoratge de la temperatura almenys una hora**, perquè hi pot haver **reignició hores o dies després**. *(§2.4.2 · §2.7.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -576,6 +678,50 @@ Assenyala la resposta **CORRECTA** sobre els incendis de contenidors:
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P26-CONT-13 · 🔴 Avançat**
+Quin risc té un contenidor de vidre en un incendi?
+- A) Pot rebentar i projectar fragments.
+- B) Crema amb molta intensitat i propaga ràpid.
+- C) Fa molt fum per la matèria orgànica.
+- D) Genera degoteig incandescent de polietilè.
+
+*Solució:* **A)** — el **vidre** **no és combustible**, però **pot trencar-se per xoc tèrmic i projectar fragments**. *(§3.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P26-CONT-14 · ⚫ Molt difícil**
+Crema un contenidor soterrat i l'aigua per la bústia no l'acaba d'apagar. Què cal fer?
+- A) Seguir tirant aigua per la bústia fins que s'apagui.
+- B) Elevar-lo amb la plataforma hidràulica.
+- C) Tapar la bústia perquè s'ofegui sol.
+- D) Deixar-lo cremar sota vigilància.
+
+*Solució:* **B)** — en els **soterrats i semisoterrats** l'extinció per la bústia és **poc eficaç** i sovint cal **elevar el contenidor amb la plataforma hidràulica** per completar l'extinció (vigilant els riscos hidràulics i elèctrics). *(§3.2 · §3.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P26-CONT-15 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre l'extinció de contenidors:
+- A) S'ataca amb una línia de 25 mm en alta pressió.
+- B) S'ataca a curta distància amb raig directe.
+- C) Un cop controlat, cal remoure el contingut.
+- D) Pot caldre una línia secundària de protecció.
+
+*Solució:* **B)** — és falsa perquè s'ataca **a distància prudent i amb raig difós**. La resta és literal: **Ø25 en alta pressió**, **remoure el contingut** i, si cal, **línia secundària** per protegir contenidors o vehicles. *(§3.6)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P26-CONT-16 · ⚫ Molt difícil**
+Un contenidor amb restes d'olis i dissolvents crema. Quin agent és l'indicat?
+- A) Aigua a raig compacte.
+- B) Escuma de baixa o mitjana.
+- C) Pols química seca BC.
+- D) Escuma d'alta expansió, per inundar.
+
+*Solució:* **B)** — amb sospita de **líquids inflamables** (olis, dissolvents, hidrocarburs) cal **escuma de baixa o mitjana expansió**. *(§3.6)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 6. Altres incendis urbans *(§4)*
 
 **P26-URB-01 · 🟡 Mitjà**
@@ -652,5 +798,27 @@ Indica la resposta **INCORRECTA** sobre altres incendis urbans:
 - D) En els incendis de plàstics i gomes cal l'ERA, i s'ataquen amb aigua polvoritzada i agents escumògens o humectants.
 
 *Solució:* **C)** — la falsa és la del material sòlid: en piles de fusta, mobles o runa, la maniobra és **aigua polvoritzada o con d'atac** per reduir la intensitat i, en grans acumulacions, **humectants o escuma**; no es tracta de dispersar-lo amb raig tens. Les altres són certes: en **pneumàtics** sovint no es pot apagar del tot i cal **controlar la propagació** i fer **tallafocs**; als **abocadors**, **remoure el material** i aplicar aigua als punts calents, amb risc d'**enfonsament**; i en **plàstics i gomes**, **ERA**, aigua **polvoritzada** i **escumògens o humectants**. *(§4.1 · §4.2 · §4.3 · §4.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P26-URB-08 · 🔴 Avançat**
+Quin risc afegeix el degoteig del plàstic fos en un incendi de plàstics i gomes?
+- A) Que s'apagui el foc sol.
+- B) Que faci baixar la toxicitat del fum.
+- C) Que generi focus secundaris.
+- D) Que impedeixi l'ús de l'ERA.
+
+*Solució:* **C)** — el plàstic fos genera **degoteig en flames**, que pot crear **focus secundaris**; el fum és molt dens i irritant i cal **ERA**. *(§4.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P26-URB-09 · ⚫ Molt difícil**
+Quina parella d'incendi i tàctica és correcta?
+- A) Pneumàtics: apagar-los sempre del tot amb aigua.
+- B) Abocador: remoure i refredar punts calents.
+- C) Plàstics: no usar mai escumògens.
+- D) Pila de fusta: aigua a raig compacte a curta distància.
+
+*Solució:* **B)** — a l'**abocador** la tècnica més efectiva és la **remoció del material** mentre s'aplica aigua als **punts calents**. Als **pneumàtics** sovint no és viable apagar-los: tallafocs i escuma; als **plàstics**, aigua polvoritzada amb **escumògens o humectants**; i a les piles, **aigua polvoritzada o con d'atac**. *(§4)*
 
 > **PAU** — ⬜ pendent · Feedback:

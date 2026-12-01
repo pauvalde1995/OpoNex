@@ -3,9 +3,9 @@ tema: 20
 nom: Equips de protecció individual d'intervenció
 temari: "[[T20_EPI]]"
 estat: esborrany
-voltes: 3
-preguntes: 55
-ultima_volta: "21/11/2026"
+voltes: 4
+preguntes: 67
+ultima_volta: "01/12/2026"
 ---
 
 # P20 · Tests d'Equips de protecció individual
@@ -26,13 +26,16 @@ ultima_volta: "21/11/2026"
 >
 > ⚫ **3a volta — Molt difícil (21/11/2026): +5 preguntes ⚫** (CONS-08 · ERA-09 · NORM-06 · CAT-07 · CONT-07). Nivell per sobre de 🔴, definit a `REGLES.md` §3: creuen apartats, CORRECTA/INCORRECTA amb dues dades per opció, càlculs de més d'un pas o condicions simultànies.
 >
+> 🆕 **4a volta — Ampliació de difícils (01/12/2026): +2 🔴 · +10 ⚫.** **Propòsit:** endurir els simulacres (nou repartiment de Pau: 0 % 🟢 · 10 % 🟡 · 50 % 🔴 · 40 % ⚫) sense que es repeteixin: les ⚫ passen de 5 a 15 per tema i les 🔴 arriben a un mínim de 30. A les noves, la correcta **no** és l'opció més llarga (la llargada delatava la resposta, Simulacre 3). IDs: CAT-08 · NORM-07 · CONS-09 · CONS-10 · ERA-10 · ERA-11 · PECES-08 · NORM-08 · NIV-08 · CAT-09 · MANT-05 · CONT-08.
+>
 > ### 🔁 Historial de voltes
 >
 > | Volta | Data | Noves | Acumulat |
 > |---|---|---|---|
 > | **1a** | 01/08/2026 | 33 | 33 |
 > | **2a** | 10/10/2026 | +17 | 50 |
-> | **3a · ⚫** | 21/11/2026 | +5 | **55** |
+> | **3a · ⚫** | 21/11/2026 | +5 | 55 |
+> | **4a · 🔴⚫** | 01/12/2026 | +12 | **67** |
 >
 > *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
 >
@@ -117,6 +120,28 @@ Indica la resposta **INCORRECTA** sobre les categories dels EPI:
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P20-CAT-08 · 🔴 Avançat**
+A partir de quines temperatures extremes un EPI entra a la categoria III?
+- A) Més de 100 °C o menys de −50 °C.
+- B) Per sobre de 60 °C o per sota de −10 °C.
+- C) Per sobre de 200 °C o per sota de 0 °C.
+- D) Per sobre de 50 °C o per sota de −20 °C.
+
+*Solució:* **A)** — la **categoria III** inclou les **temperatures extremes superiors a 100 °C o inferiors a −50 °C** (jaquetó i sobrepantalons d'intervenció, guants criogènics). *(§2.1.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P20-CAT-09 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre la classificació dels EPI:
+- A) La categoria III cobreix riscos greus o mortals.
+- B) El pictograma defineix la gravetat del risc.
+- C) La majoria d'EPI dels bombers són de categoria III.
+- D) La protecció auditiva és de categoria II.
+
+*Solució:* **B)** — és falsa perquè la gravetat la defineix la **categoria**; el **pictograma** especifica la **funció concreta** (tèrmica, química, impactes...). La resta és literal: **categoria III** per a riscos greus, la majoria d'EPI de bombers en aquesta categoria, i la **protecció auditiva** a la **II**. *(§2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 2. Normes de vestuari *(§2.2)*
 
 **P20-NORM-01 · 🟡 Mitjà**
@@ -182,6 +207,28 @@ Assenyala la resposta **CORRECTA** sobre les normes dels equips de protecció de
 - D) L'EN 15090 regula els guants de protecció, i l'EN 659, el calçat.
 
 *Solució:* **B)** — l'**EN 16473** és la dels cascos per a **rescat tècnic** i l'**EN 659**, la dels **guants**. Els paranys: l'**EN ISO 15384** sí que és la del vestuari **forestal**, però normalment d'**una sola capa** (el **multicapa** és de l'**EN 469**, per a incendis estructurals); l'**EN 443** és la dels cascos **estructurals** i l'**EN 16471**, la dels **forestals**, i no a l'inrevés; i l'**EN 15090** és la del **calçat**. *(§2.2.1 · §2.2.2 · §2.2.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P20-NORM-07 · 🔴 Avançat**
+Quina norma regula els guants de protecció dels bombers?
+- A) L'EN 15090.
+- B) L'EN 443.
+- C) L'EN 659.
+- D) L'EN ISO 15384.
+
+*Solució:* **C)** — l'**EN 659** regula els **guants** de protecció (flama, calor, tall i perforació). L'**EN 15090** és del calçat, l'**EN 443** dels cascos estructurals i l'**EN ISO 15384**, del vestuari forestal. *(§2.2.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P20-NORM-08 · ⚫ Molt difícil**
+Un bomber es prepara per a un incendi forestal. Quina norma ha de complir el seu casc?
+- A) L'EN 443.
+- B) L'EN 16473.
+- C) L'EN 16471.
+- D) L'EN 469.
+
+*Solució:* **C)** — l'**EN 16471** és la dels cascos per a **incendis forestals** (casc lleuger i ventilat). L'**EN 443** és la del casc **estructural**, l'**EN 16473** la del **rescat tècnic**, i l'**EN 469** és de vestuari. *(§2.2.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -264,6 +311,17 @@ Com es componen el **vestit pesant** i el **vestit lleuger** d'intervenció?
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P20-PECES-08 · ⚫ Molt difícil**
+Quina parella de peça d'EPI i categoria és correcta?
+- A) Vestit lleuger: categoria II.
+- B) Vestit pesant: categoria II.
+- C) Guant pesant de cuir: categoria II.
+- D) Guant per a vegetació: categoria III.
+
+*Solució:* **A)** — el **vestit lleuger** és **EPI categoria II**. El **vestit pesant** i el **guant pesant** són de **categoria III**; el **guant per a incendis de vegetació**, de **categoria II**. *(§2.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 4. Nivells d'EPI i complements *(§2.4)*
 
 **P20-NIV-01 · 🟢 Bàsic**
@@ -340,6 +398,17 @@ Assenyala la resposta **CORRECTA** respecte als nivells d'EPI i els seus complem
 - D) L'EPI aquàtic protegeix de l'ofegament, però no de la hipotèrmia.
 
 *Solució:* **B)** — els tres nivells són **lleuger**, **pesant** i **aquàtic**, i el manual remarca que **no són equips tancats**: s'hi afegeixen **complements** específics segons els riscos de la intervenció. Els **rescats en entorns urbans** són àmbit de l'EPI **lleuger**, on predomina la **mobilitat i la rapidesa**, i l'**aquàtic** protegeix de l'**ofegament, la hipotèrmia** i els cops del moviment de l'aigua o d'obstacles submergits. *(§2.4 · §2.4.1–§2.4.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P20-NIV-08 · ⚫ Molt difícil**
+Cal retirar un animal mort d'un col·lector d'aigües residuals. Quins complements calen?
+- A) Guants dielèctrics i catifa aïllant.
+- B) Elements de flotabilitat i retenció.
+- C) Jaqueta, pantaló i botxí ignífugs, com a risc tèrmic.
+- D) Guants d'un sol ús, pantalla i granota.
+
+*Solució:* **D)** — animals morts i **aigües residuals** són **risc biològic**: **guants d'un sol ús**, ulleres o **pantalles facials**, **màscares filtrants** i **granotes** o bates impermeables. *(§2.4.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -444,6 +513,28 @@ Assenyala la resposta **CORRECTA** sobre els avisos i les alarmes de l'ERA:
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P20-ERA-10 · ⚫ Molt difícil**
+Un bomber està immòbil, salta el primer avís de l'alarma d'immobilitat i es mou 5 segons després. Què passa?
+- A) L'alarma queda fixada i cal desactivar-la manualment.
+- B) L'ERA tanca el subministrament d'aire.
+- C) No queda fixada: s'ha mogut a temps.
+- D) Salta l'alarma de reserva dels 60 bars.
+
+*Solució:* **C)** — l'alarma d'immobilitat s'activa si **no detecta moviment durant 30 s**; si en els **10 s següents** tampoc en detecta, **queda fixada** i només es desactiva manualment. Si es mou als 5 s, no queda fixada. *(§3.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P20-ERA-11 · ⚫ Molt difícil**
+Un bomber connecta una caputxa de rescat al seu ERA per evacuar una víctima. Quina conseqüència té?
+- A) L'autonomia es manté perquè la caputxa porta aire propi.
+- B) S'activa automàticament l'alarma de reserva.
+- C) La víctima pot quedar-se a l'interior el temps que calgui.
+- D) Es redueix el temps disponible: cal sortir de seguida.
+
+*Solució:* **D)** — la **caputxa de rescat** dona aire **connectada a l'ERA d'un bomber**; com que el subministrament **es comparteix**, **el temps disponible es redueix** i cal planificar la **sortida immediata**. No és per a ús prolongat. *(§3.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 6. Càlcul de consums *(§3.4)*
 
 **P20-CONS-01 · 🟡 Mitjà**
@@ -534,6 +625,28 @@ Un bomber porta un ERA amb una ampolla de **6,8 litres a 300 bar** i té un cons
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P20-CONS-09 · ⚫ Molt difícil**
+Un bomber consumeix 40 L/min i porta una ampolla de 6 L a 300 bars. Quina autonomia operativa té, descomptant la reserva del 25 %?
+- A) 45 minuts.
+- B) 60 minuts.
+- C) Uns 11 minuts.
+- D) Uns 33 minuts.
+
+*Solució:* **D)** — capacitat total 6 × 300 = **1.800 L**; reserva 25 % = 450 L; útil **1.350 L**; autonomia 1.350 / 40 ≈ **33,75 min**, uns **33 minuts**. *(§3.4.2 · §3.4.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P20-CONS-10 · ⚫ Molt difícil**
+En una prova, un ERA amb ampolla de 6 L baixa de 300 a 220 bars en 8 minuts. Quin és el consum personal?
+- A) 60 L/min.
+- B) 80 L/min.
+- C) 10 L/min.
+- D) 480 L/min.
+
+*Solució:* **A)** — s'han consumit 300 − 220 = **80 bars**; 80 × 6 = **480 L** en 8 minuts; consum = 480 / 8 = **60 L/min**. *(§3.4.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 7. Manteniment *(§4.1)*
 
 **P20-MANT-01 · 🟡 Mitjà**
@@ -579,6 +692,17 @@ Indica la resposta **INCORRECTA** sobre la revisió diària de l'EPI:
 - D) És bàsicament una **rutina administrativa** de registre, sense efecte pràctic real.
 
 *Solució:* **D)** — el manual ho nega expressament: **no és una rutina administrativa, sinó una mesura clau de prevenció**. Un EPI pot fallar en el moment crític per una corretja fluixa, una bateria descarregada o una fissura a la màscara. *(§4.1 · §4.1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P20-MANT-05 · ⚫ Molt difícil**
+Assenyala la resposta CORRECTA sobre la revisió diària de l'EPI:
+- A) És una rutina administrativa que fa el cap de torn.
+- B) Cada bomber respon del seu equip.
+- C) Només cal revisar els equips actius.
+- D) No cal registrar-la si no hi ha incidències.
+
+*Solució:* **B)** — la **responsabilitat és compartida**: la **supervisió correspon al cap de torn**, però **cada bomber és responsable del seu equip** i de comunicar incidències. No és una rutina administrativa, es revisa tot l'EPI i s'ha de **registrar**. *(§4.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -656,5 +780,16 @@ Indica la resposta **INCORRECTA** sobre la gestió dels contaminants dels EPI:
 - D) La gestió a parc s'ha de fer en un lloc adequat de la zona bruta del parc.
 
 *Solució:* **A)** — la falsa és la de la gestió in situ: el tipus de gestió depèn de l'estat aparent (**indicadors sensorials**) **i també** del perfil toxicològic i l'escenari d'exposició (**indicadors tècnics**). Els contaminants poden ser **invisibles** i actius durant dies. Les altres són certes: les partícules es **tornen a alliberar** hores després; cal revisar l'EPI **en acabar cada actuació**, encara que hagi estat poc exigent; i la gestió a parc es fa a la **zona bruta**. *(§4.2.1 · §4.2.2 · §4.2.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P20-CONT-08 · ⚫ Molt difícil**
+Després d'un incendi industrial, una jaqueta estructural queda molt contaminada i el parc no té mitjans per netejar-la. Què cal fer?
+- A) Rentar-la a la rentadora del parc amb la resta de roba.
+- B) Encapsular-la i fer gestió avançada.
+- C) Deixar-la airejar al vestidor uns dies.
+- D) Continuar fent-la servir si no fa olor.
+
+*Solució:* **B)** — la **gestió avançada o fora de parc** és per als equips que necessiten mitjans que no hi ha al parc (p. ex. **jaqueta i sobrepantalons estructurals** molt contaminats). Cal **encapsular i transportar l'equip separat**. *(§4.2.2 · §4.2.4)*
 
 > **PAU** — ⬜ pendent · Feedback:

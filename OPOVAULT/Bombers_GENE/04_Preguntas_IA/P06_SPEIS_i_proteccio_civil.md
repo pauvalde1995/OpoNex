@@ -3,9 +3,9 @@ tema: 6
 nom: SPEIS i protecció civil
 temari: "[[T06_SPEIS_i_proteccio_civil]]"
 estat: esborrany
-voltes: 3
-preguntes: 105
-ultima_volta: "21/11/2026"
+voltes: 4
+preguntes: 115
+ultima_volta: "01/12/2026"
 ---
 
 # P06 · Tests de SPEIS i protecció civil
@@ -26,13 +26,16 @@ ultima_volta: "21/11/2026"
 >
 > ⚫ **3a volta — Molt difícil (21/11/2026): +5 preguntes ⚫** (ALC-05 · DISC-09 · ACC-09 · PLANS-11 · PERS-09). Nivell per sobre de 🔴, definit a `REGLES.md` §3: creuen apartats, CORRECTA/INCORRECTA amb dues dades per opció, càlculs de més d'un pas o condicions simultànies.
 >
+> 🆕 **4a volta — Ampliació de difícils (01/12/2026): +10 ⚫.** **Propòsit:** endurir els simulacres (nou repartiment de Pau: 0 % 🟢 · 10 % 🟡 · 50 % 🔴 · 40 % ⚫) sense que es repeteixin: les ⚫ passen de 5 a 15 per tema i les 🔴 arriben a un mínim de 30. A les noves, la correcta **no** és l'opció més llarga (la llargada delatava la resposta, Simulacre 3). IDs: PERS-10 · DISC-10 · DISC-11 · DISC-12 · ACC-10 · ESC-07 · TERR-07 · MUNI-09 · SANC-08 · ORG-14.
+>
 > ### 🔁 Historial de voltes
 >
 > | Volta | Data | Noves | Acumulat |
 > |---|---|---|---|
 > | **1a** | 01–02/08/2026 | 84 | 84 |
 > | **2a** | 19/09/2026 | +16 | 100 |
-> | **3a · ⚫** | 21/11/2026 | +5 | **105** |
+> | **3a · ⚫** | 21/11/2026 | +5 | 105 |
+> | **4a · 🔴⚫** | 01/12/2026 | +10 | **115** |
 >
 > *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
 >
@@ -136,6 +139,17 @@ Quin col·lectiu dels serveis de prevenció i extinció d'incendis compleix **al
 - D) El personal tècnic especialitzat de la disposició addicional tercera.
 
 *Solució:* **A)** — l'**art. 52** reconeix als **bombers voluntaris** una **assegurança** d'accidents en acte de servei, **defensa jurídica**, **compensacions** que indemnitzin la dedicació i, si pateixen **seqüeles permanents**, una **aportació dinerària de caràcter exclusivament indemnitzador**. No són funcionaris ni laborals, i els de la Generalitat estan sota el comandament superior del titular del Departament. Els distractors: els **bombers d'empresa** depenen de la seva empresa i tenen l'**habilitació de l'ISPC**; els membres del **Cos** tenen defensa jurídica (art. 32), però com a **funcionaris** amb retribució, no amb compensacions de voluntari; i el personal de la **DA tercera** és **laboral**. *(§1.1 · §1.6 · §1.8)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P06-PERS-10 · ⚫ Molt difícil**
+Un bomber de la Generalitat, lliure de servei, veu un incendi, acredita la seva condició i hi intervé. Quina consideració té (art. 10)?
+- A) Agent de l'autoritat en acte de servei.
+- B) La d'un particular, perquè està lliure de servei.
+- C) La de bomber voluntari, sense condició d'agent.
+- D) La de testimoni, fins que arribi el Cos.
+
+*Solució:* **A)** — l'art. 10.2 considera que estan **també en acte de servei** si, tot i estar lliures, **intervenen en qualsevol sinistre havent acreditat prèviament la seva condició**; en acte de servei tenen la condició d'**agent de l'autoritat**. *(§1.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -275,6 +289,17 @@ Quina diferència hi ha entre **escala/categoria** i **posició de guàrdia**?
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P06-ESC-07 · ⚫ Molt difícil**
+Quina parella d'escala i funció (art. 16.1) és correcta?
+- A) Superior: funcions operatives i tècniques d'execució.
+- B) De suport: direcció com a cap de guàrdia.
+- C) Tècnica: direcció d'unitats de nivell superior.
+- D) Executiva: comandament de nivell intermedi.
+
+*Solució:* **D)** — l'escala **executiva** fa la coordinació i el **comandament** d'unitats de **nivell intermedi**. La **superior** dirigeix el nivell superior (i pot ser cap de guàrdia); la **tècnica** fa les funcions d'**execució**; la **de suport**, les de la seva especialitat. *(§1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 4. Accés i reserva de places *(§1.4)*
 
 **P06-ACC-01 · 🟡 Mitjà**
@@ -375,6 +400,17 @@ Una convocatòria de **120 places** de bomber/a de primera fa ús de la reserva 
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P06-ACC-10 · ⚫ Molt difícil**
+Es convoquen 20 places de sotsinspector. Quantes se'n poden reservar com a màxim a promoció interna i quina antiguitat cal?
+- A) 8 places; 2 anys a la categoria inferior.
+- B) 20 places; 3 anys a la categoria inferior.
+- C) 13 places; 3 anys.
+- D) 13 places; 2 anys a la categoria inferior.
+
+*Solució:* **C)** — es pot reservar **fins al 65 %** a promoció interna: 0,65 × 20 = **13 places**, amb un mínim de **3 anys** a la categoria inferior. *(§1.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 
 ## 5. Organització territorial *(§1.5)*
 
@@ -441,6 +477,17 @@ Com s'anomena operativament la **zona** segons el Decret 12/2023?
 - D) Sector operatiu.
 
 *Solució:* **A)** — La correspondència completa: **parc → parc**, **zona → àrea regional** (art. 37.3) i **brigada → regió d'emergències** (art. 37.9). La llei i el decret d'estructura fan servir noms diferents per a les mateixes figures, i creuar-los és pregunta d'examen documentada. *(§1.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P06-TERR-07 · ⚫ Molt difícil**
+Quina parella de figura de la Llei 5/1994 i denominació operativa actual és correcta?
+- A) Zona: àrea regional.
+- B) Brigada: àrea regional.
+- C) Parc: regió d'emergències.
+- D) Zona: regió d'emergències.
+
+*Solució:* **A)** — la **zona** (conjunt de parcs d'àmbit comarcal) s'anomena avui **àrea regional**; la **brigada** (agrupa diverses zones) és la **regió d'emergències**; i el **parc** manté el nom. *(§1.5)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -601,6 +648,39 @@ Indica la resposta **INCORRECTA** sobre el règim disciplinari de la Llei 5/1994
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P06-DISC-10 · ⚫ Molt difícil**
+Quina parella de conducta i gravetat de falta (Llei 5/1994) és correcta?
+- A) Usar l'uniforme en situacions alienes al servei: lleu.
+- B) Consumir alcohol estant de servei: molt greu.
+- C) No acudir a crides de sinistres de servei: molt greu.
+- D) Descurança en la presentació personal: greu.
+
+*Solució:* **C)** — **no acudir a les crides de sinistres estant de servei** és falta **molt greu** (art. 42.c). L'ús de l'**uniforme** en situacions alienes i el **consum d'alcohol** de servei són **greus**; la **descurança** en la presentació, **lleu**. *(§1.7)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P06-DISC-11 · ⚫ Molt difícil**
+Un bomber comet una falta molt greu. Qui incoa l'expedient i qui imposa la sanció (art. 45)?
+- A) El conseller incoa l'expedient i també el sanciona.
+- B) El cap de regió incoa; el Govern imposa la sanció.
+- C) El director general incoa i també imposa la sanció.
+- D) El director general incoa; el conseller sanciona.
+
+*Solució:* **D)** — la persona titular de la **direcció general** fa la **incoació** de tots els expedients i sanciona les lleus i greus; les **molt greus** les sanciona la persona titular del Departament (**conseller**). *(§1.7)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P06-DISC-12 · ⚫ Molt difícil**
+Un bomber lliure de servei rep l'ordre de comparèixer per un incendi i no hi va. Com es qualifica?
+- A) Greu.
+- B) Lleu.
+- C) Molt greu.
+- D) No és falta, perquè era lliure de servei.
+
+*Solució:* **A)** — **no comparèixer per prestar auxili, estant lliure de servei**, en cas d'incendi o sinistre, **si n'ha rebut l'ordre**, és falta **greu** (art. 43.f). La molt greu és no acudir **estant de servei**. *(§1.7)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 
 ## 8. Serveis municipals, voluntaris i bombers d'empresa *(§1.8)*
 
@@ -689,6 +769,17 @@ Què ha de fer el Cos respecte dels **alcaldes** dels municipis afectats (art. 4
 - D) **Informar-los** del desplegament del Cos de la Generalitat i de les seves actuacions al terme municipal.
 
 *Solució:* **D)** — el Cos ha d'**informar els alcaldes** del desplegament del Cos de la Generalitat i de les seves actuacions al terme municipal, i l'article 50 hi afegeix que el Departament ha d'**assessorar els municipis** que ho demanin sobre les funcions, activitats i mitjans dels serveis municipals. *(§1.8)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P06-MUNI-09 · ⚫ Molt difícil**
+Un municipi de 25.000 habitants vol saber quina obligació té sobre la prevenció i extinció d'incendis. Quina és?
+- A) Cap: l'ha d'establir automàticament la Generalitat.
+- B) És servei mínim municipal; pot demanar dispensa.
+- C) És un servei voluntari per a l'ajuntament.
+- D) Correspon prestar-lo al consell comarcal.
+
+*Solució:* **B)** — als municipis de **més de 20.000 habitants** és un **servei mínim municipal** (art. 47), i en poden **sol·licitar la dispensa** en els supòsits de la llei local. La Generalitat l'estableix als de **menys de 20.000** que no el presten. *(§1.8)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -1085,6 +1176,17 @@ Segons l'article 43, el conseller o consellera d'Interior és:
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P06-ORG-14 · ⚫ Molt difícil**
+Indica la resposta INCORRECTA sobre l'estructura de la protecció civil (Llei 4/1997):
+- A) El Cecat és un òrgan sense personalitat jurídica pròpia.
+- B) Les autoritats de PC són tres.
+- C) Els municipis són les entitats bàsiques de la PC.
+- D) Els Cecopal actuen en coordinació amb el Cecat.
+
+*Solució:* **B)** — és falsa perquè les **autoritats** de PC són **dues**: l'**alcalde** (àmbit municipal) i el **conseller** (Catalunya), no **tres**. La resta és literal: **Cecat** sense personalitat jurídica, **municipis** entitats bàsiques i **Cecopal** coordinats amb el Cecat. *(§2.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 13. Les competències de l'alcalde *(§2.4)*
 
 **P06-ALC-01 · 🔴 Avançat**
@@ -1218,5 +1320,16 @@ Assenyala la resposta **CORRECTA** sobre la potestat sancionadora en protecció 
 - D) El procediment sancionador es regula íntegrament als articles 72 a 76 de la Llei 4/1997.
 
 *Solució:* **C)** — l'alcalde de **<20.000 hab.** arriba a **2.000.000** i el de **>20.000 hab.**, a **10.000.000**; el **conseller/a**, a **25.000.000**; i el **Govern**, a **100.000.000**. El **procediment** es desplega **per reglament** `[art. 77]`. *(§2.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P06-SANC-08 · ⚫ Molt difícil**
+Una empresa obligada no adopta el pla d'autoprotecció. Quina gravetat té la infracció i qui pot imposar la sanció màxima (Llei 4/1997)?
+- A) Greu; el conseller d'Interior, fins al màxim.
+- B) Molt greu; el Govern.
+- C) Lleu; l'alcalde del municipi.
+- D) Molt greu; l'alcalde, sigui quin sigui el municipi.
+
+*Solució:* **B)** — **no adoptar els plans d'autoprotecció** preceptius és infracció **molt greu** (art. 72.a), i el sostre de sanció (les molt greus) el pot imposar **el Govern**. *(§2.5)*
 
 > **PAU** — ⬜ pendent · Feedback:
