@@ -231,7 +231,7 @@ app/
 │   │   ├── test.tsx           "CREA EL TEU..." — 5 propósitos en acordeón — ?mode=entreno|simulacre &bloc=<id>
 │   │   ├── stats.tsx          Estadísticas de NOTAS: personal (tus notas) / oficial (qué cae en el examen)
 │   │   ├── hours.tsx          Estadísticas de TIEMPO: objectiu · volum (dies/setmanes/mesos) · registre
-│   │   └── temari.tsx         Lanzamiento rápido por bloc/tema (back "Estudi" + leyenda discreta candy+mitjana) — ?bloc=<id>
+│   │   └── bloc.tsx           Fitxa d'un bloc: nota, temes dominats, % de l'examen i, per tema, nota · tests · encerts · repàs · «cau un X %» — ?bloc=<id>
 ├── stopwatch.tsx          Cronòmetre de prova física (root Stack — sin tab bar) — ?ex=vegetacio|estructural|aquatic
 ├── test-run.tsx           HACER un test (root Stack — sin tab bar) — ?n=<nº preguntes>
 │                          Corrección inmediata · valoración 👎😐👍 + comentario · resultado
@@ -297,7 +297,7 @@ src/
     │                          EinesCard (caja partida por línea vertical: 1/3 "POSA'T A PROVA" + 2/3 tiempo de estudio) ·
     │                          TiempoEstudioCard → TiempoEstudioContent (1 botón: `Temps` → TimerModal; el alta manual vive en PROGRÉS) ·
     │                          TimerModal (SOLO configura: crono/timer/pomodoro → router.push('/focus')) ·
-    │                          TemarioCard (matriz de BlocTile + peu d'accions: Estadístiques | Test ràpid) ·
+    │                          TemarioCard (matriz de BlocTile → fitxa del bloc + peu «Estadístiques») ·
     │                          BlocTile · SectionCard (label opcional + accesorio `right` en la misma línea) · Dropdown · SegmentedControl ·
     │                          PurposeRow (fila-acordeón de /study/test; ROW_HEIGHT fija = 80) ·
     │                          FormatFields (nº preguntes + temps — compartido por los 5 propósitos) ·
@@ -305,8 +305,7 @@ src/
     │                          StatBar (fila-barra de /study/stats: sirve a personal/oficial × bloc/tema) ·
     │                          ConvocatoriaPicker (chips multi-selección 19.1…25) ·
     │                          HoursChart (barras de volumen de /study/hours; escala contra el pico, no contra el objetivo) ·
-    │                          TestConfigurator · SucreToggle ("Ets de sucre"; solo el test clàssic da nota) · SimulacreOptions · QuickLaunchList ·
-    │                          BlocLaunchRow · TemaLaunchRow (cada fila lleva candy toggle per-row) · QuestionCountBadge ·
+    │                          TestConfigurator · SucreToggle ("Ets de sucre"; solo el test clàssic da nota) · SimulacreOptions ·
     │                          AddHoursModal (Modal: stepper + chips rápidos para alta manual de horas; haptic + check animado) ·
     │                          SubjectSelectorModal (Modal: búsqueda + blocs expansibles, draft local de temes) ·
     │                          SessionPill (cronómetro minimizado, flota sobre el tab bar en TODAS las tabs) ·
@@ -428,7 +427,7 @@ SIMULACRE_SPECS = { complet:{preguntes:100,minuts:120}, mig:{preguntes:50,minuts
   - `POSA'T A PROVA` (caja EINES) → `/study/test?mode=entreno` — **abre SIN ningún acordeón desplegado**: la pantalla pregunta qué tipo de prueba quieres, no asume el test clásico.
   - `Temps` (caja EINES) → `TimerModal` (solo configura) → `/focus` (la sesión real).
   - `Estadístiques` (peu de TEMARIO) → `/study/stats`.
-  - `Test ràpid` (peu de TEMARIO) → `/study/temari`; un `BlocTile` → `/study/temari?bloc=<id>` (mismo verbo, acotado a ese bloc).
+  - Un `BlocTile` → **`/study/bloc?bloc=<id>`** (fitxa del bloc). 🔄 01/12/2026 (Pau): **fora el «Test ràpid»** (botó del peu + pantalla `/study/temari` + `QuickLaunchList`/`BlocLaunchRow`/`TemaLaunchRow`/`QuestionCountBadge`): repetia la pestanya Test. La fitxa porta només una drecera «Fer un test d'aquest bloc» → `/study/test?bloc=<id>`, i tocar un tema obre el lector (`/tema?tema=N`, sense cita).
   - `?mode=simulacre` y `?bloc=<id>` SÍ abren su acordeón (la intención es explícita). Nadie enlaza hoy `?mode=simulacre`: se quitó el botón "+ Simulacro" de PROGRESO, pero la lógica sigue viva por si vuelve.
 - Acciones de lanzar test / simulacre / ràpid son **stubs** (`console.log`); sin backend aún. **No existe pantalla para HACER un test** — todo el flujo acaba en `console.log`. El selector detallado de temes ya existe (`SubjectSelectorModal`, Modal con búsqueda + check tri-estado on/off/partial por bloc); la selección se confirma con `onApply` (draft local hasta aplicar).
 
@@ -533,7 +532,7 @@ la cita (`T9 · Física · §2.5`) deja de ser una referencia muerta: abre el te
   tablas scrollean en horizontal dentro de su caja, con columnas de ancho fijo
   — en RN no hay `table-layout`, y repartir a ojo parte los textos letra a letra.
 - **Frase clau marcada** (01/12/2026, Pau): `test-run` passa `clau` (resposta correcta) i `expl`; `findKeySpot` (`src/features/study/keyPhrase.ts`) tria dins la secció citada la frase / ítem / fila de taula que comparteix més paraules amb la resposta (pes 3) i l'explicació (pes 1), mínim 4 — si no, no es marca res. Es pinta amb fons de retolador **ÀMBAR** (la secció ja és teal) i s'hi fa scroll. Calibrat amb les 2.247 preguntes amb cita: marca el 92 %. El parser és pur a `markdownBlocks.ts` (també arregla els punts de llista partits en 2 línies, 205 al temari).
-- NO sustituye a `/study/temari`, que sigue siendo el lanzador de tests.
+- També s'obre sense cita des de la fitxa del bloc (`/study/bloc`): pel principi del tema.
 
 ### Simulacre — el MISMO `test-run.tsx` con `?mode=simulacre`
 
@@ -564,7 +563,7 @@ en el `Repàs`, porque no haber contestado no es haber resuelto. El param es
 
 ### Study — Estadísticas (`app/(tabs)/study/stats.tsx`)
 Dos vistas conmutadas arriba, ambas con granularidad **Blocs / Temes**:
-- **Les meves notes** — KPI generales + nota por bloc/tema. Filtro `Última nota` / `Mitjana` (estilo discreto, como el de orden) + orden `Millor/Pitjor nota`. En modo "última" cada fila lleva **flecha de tendencia** (última − media): verde sube, rojo baja.
+- **Les meves notes** — 🆕 **TESTS I SIMULACRES** (01/12/2026, Pau): dues columnes, mitjana dels últims 3 + nº fets + barres de les últimes 10 notes (escala fixa 0–10, ratlla al 5; `recentNotes` / `recentSimulacreNotes`). Després KPI (encerts · temes vistos · temes dominats) + nota por bloc/tema (tocar un tema → fitxa del bloc). Filtro `Última nota` / `Mitjana` (estilo discreto, como el de orden) + orden `Millor/Pitjor nota`. En modo "última" cada fila lleva **flecha de tendencia** (última − media): verde sube, rojo baja.
 - **Examen oficial** — cuánto pesa cada bloc/tema en las convocatorias elegidas. `ConvocatoriaPicker` multi-selección: con varias, los counts se suman y el % se recalcula sobre la muestra agregada (eso ES la media ponderada).
 - **Escalas distintas a propósito**: las barras personales se llenan sobre 10 (un 5,0 siempre es media barra); las oficiales se normalizan contra el bloc más preguntado (los % reales van de 3% a 16% y en escala absoluta serían invisibles). Los números mostrados son siempre los reales.
 - Sin nota → `—` y **al final en ambos sentidos de orden**: un bloc sin test no es un 0.
@@ -747,12 +746,12 @@ Cargadas en `app/_layout.tsx`. Solo 4 variantes: `BarlowCondensed-Bold`, `Barlow
   - **EINES** (`EinesCard`) — caja partida por línea vertical en dos columnas (regla de tercios):
     - *1/3 "POSA'T A PROVA"* — botón verde alto → `/study/test?mode=entreno` (sin acordeón abierto). Dentro, **graella 2×2**: 3 iconos reales de `testPurposes.ts` (test · simulacre · fórmules) + un **`+2` derivado de `TEST_PURPOSES.length - 3`** (añadir un 6º propósito lo actualiza solo). El portapapeles a secas era la icona del **Test** —uno de los cinco— y el botón promete más que eso.
     - *2/3 "TEMPS D'ESTUDI"* (`TiempoEstudioContent`) — **un solo botón: `Temps`** (abre `TimerModal` → `/focus`); divider; pie `Avui: Xh`. ⚠️ **El alta manual ya NO vive aquí**: su `+` está en la cabecera de PROGRÉS, junto al número que modifica (mismo sitio que en la card de marcas de Fit). Tenerlo en los dos lados era decir lo mismo dos veces. **Sin selector "Método"** (ver modelo de datos)
-  - **TEMARIO** (`TemarioCard`) — filtro de orden (azul) **fuera de la card**, en la línea del label; dentro, matriz 4-col de `BlocTile` (8 visibles + "+N blocs més", muy atenuado). Al pie, **barra de acciones partida por línea vertical** (mismo idioma que EINES): `Estadístiques` | `Test ràpid`, **las dos en el mismo teal** (son acciones del mismo rango; el verde `#1D9E75` queda reservado a lo que ARRANCA un test). Se quitó el chevron mudo: duplicaba el destino de los tiles
+  - **TEMARIO** (`TemarioCard`) — filtro de orden (azul) **fuera de la card**, en la línea del label; dentro, matriz 4-col de `BlocTile` (8 visibles + "+N blocs més", muy atenuado). Al pie, **`Estadístiques ›`** en teal (el «Test ràpid» es va treure el 01/12/2026). Tocar un bloc → fitxa del bloc
 - **Study Test** (`app/(tabs)/study/test.tsx`) — "CREA EL TEU..." con 5 propósitos en acordeón. Ver "Study — Test"
 - **Study Estadísticas** (`app/(tabs)/study/stats.tsx`) — personal / oficial. Ver "Study — Estadísticas"
 - **Study Foco** (`app/focus.tsx`) — sesión a pantalla completa. Ver "Study — Sesión de foco"
 - **Study Temps d'estudi** (`app/(tabs)/study/hours.tsx`) — objectiu editable · volum (dies/setmanes/mesos, scroll lateral) · mitjanes · registre amb esborrat. Ver "Study — Tiempo de estudio"
-- **Study Temari** (`app/(tabs)/study/temari.tsx`) — lanzamiento rápido (`QuickLaunchList` por bloc/tema con candy toggle per-row); `?bloc=<id>` pre-expande. Arriba: back solo chevron `<` (`router.back()`, sin texto) + **leyenda** poco prominente (texto muy atenuado: caramel verd = no compta · la mitjana solo cuenta los últimos 3 tests, icono `IconChartBar`). Se separó del configurador para no saturar la pantalla. Todo mock + stubs
+- **Study Fitxa del bloc** (`app/(tabs)/study/bloc.tsx`, 01/12/2026, Pau) — substitueix el llançador de Test ràpid. KPI: nota del bloc (mitjana de les últimes notes dels temes amb test) · temes dominats · % de l'examen. Per tema: última nota + fletxa vs mitjana (teal puja, gris baixa: res de vermell) · barra 0–10 · «N tests · X % encerts · N al repàs · cau un X %» (`temaTotals`, `pendingByTema`, `buildExamStats`).
 
 ### Constantes locales en `app/(tabs)/index.tsx`
 ```ts
@@ -807,7 +806,7 @@ darkAccentColor entreno: '#B84E14'
 ## Responsive (20/11/2026)
 - **Columna màxima de 520 px** a `app/_layout.tsx`: en tauleta/ordinador l'app no s'estira, queda centrada.
 - **Inici amb scroll i espai repartit**: ja no hi ha caixa que s'ho mengi tot. L'espai sobrant va 2 parts a Estudi/Entrenament i 1 a Planificació (`flexGrow`); els anells creixen amb l'alçada (84→124 px). En un mòbil petit, scroll.
-- **Test ràpid (Temari)** < 380 px: els controls del bloc baixen a una 2a línia perquè el nom no quedi "LEGISLACI Ó…". Noms de bloc/tema i resum de proves de Fit fins a 2 línies.
+- Noms de bloc/tema i resum de proves de Fit fins a 2 línies.
 - Auditoria: Playwright al scratchpad, 320/375/390/430 px + 1280 px, buscant desbordaments horitzontals (cap) i text tallat.
 - **Planificació al dia (20/11/2026)**: Entrenament = les 3 proves (Vegetació · Estructural · Aquàtic, desades com `Prova · X`) + Cardio (general, sense sub-opcions) + Força; fora Circuit i fora el Simulacre de dins d'Entrenament (el simulacre és la categoria de primer nivell). Els temes d'Estudi surten de `TEMA_INDEX` (34 oficials), no de la llista antiga de 32.
 

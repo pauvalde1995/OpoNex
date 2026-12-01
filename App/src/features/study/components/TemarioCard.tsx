@@ -1,7 +1,7 @@
 import { useState, useMemo } from 'react';
 import { View, Text, StyleSheet, TouchableOpacity } from 'react-native';
 import { useRouter } from 'expo-router';
-import { IconChevronDown, IconChevronRight, IconCheck, IconArrowsSort, IconChartLine, IconBolt, IconChartHistogram } from '@tabler/icons-react-native';
+import { IconChevronDown, IconChevronRight, IconCheck, IconArrowsSort, IconChartLine, IconChartHistogram } from '@tabler/icons-react-native';
 import { Colors } from '@/core/theme/colors';
 import { SectionCard } from './SectionCard';
 import { BlocTile } from './BlocTile';
@@ -109,18 +109,13 @@ export function TemarioCard({ blocs }: Props) {
           </TouchableOpacity>
         </View>
 
-        {/* El peu se queda: "Estadístiques" y "Test ràpid" siguen valiendo, y
-            quitarlos escondería dos caminos que ya funcionan. */}
+        {/* El peu es queda: «Estadístiques» segueix valent sense tests (hi ha «Què cau més»).
+            «Test ràpid» tret el 01/12/2026 (Pau): repetia la pestanya Test. */}
         <View style={s.actionsSep} />
         <View style={s.actions}>
           <TouchableOpacity style={s.action} onPress={() => router.push('/study/stats')} activeOpacity={0.7}>
             <IconChartLine size={15} color={Colors.teal} />
             <Text style={s.actionText}>Estadístiques</Text>
-          </TouchableOpacity>
-          <View style={s.vsep} />
-          <TouchableOpacity style={s.action} onPress={() => router.push('/study/temari')} activeOpacity={0.7}>
-            <IconBolt size={15} color={Colors.teal} />
-            <Text style={s.actionText}>Test ràpid</Text>
             <IconChevronRight size={14} color={Colors.teal} />
           </TouchableOpacity>
         </View>
@@ -130,14 +125,14 @@ export function TemarioCard({ blocs }: Props) {
 
   return (
     <SectionCard label="TEMARI" right={sortControl}>
-      {/* matriz de blocs 4 columnas — tocar un tile = test ràpid d'aquest bloc
-          (l'acció "Test ràpid" del peu ho explica amb paraules) */}
+      {/* matriz de blocs 4 columnas — tocar un tile = fitxa del bloc (/study/bloc):
+          com vas a cada tema. Abans obria el «Test ràpid» (Pau, 01/12/2026) */}
       <View style={s.grid}>
         {rows.map((row, i) => (
           <View key={i} style={s.gridRow}>
             {row.map((bloc, j) =>
               bloc
-                ? <BlocTile key={bloc.id} bloc={bloc} onPress={() => router.push(`/study/temari?bloc=${bloc.id}`)} />
+                ? <BlocTile key={bloc.id} bloc={bloc} onPress={() => router.push({ pathname: '/study/bloc', params: { bloc: bloc.id } })} />
                 : <View key={`gap-${j}`} style={s.gap} />
             )}
           </View>
@@ -151,20 +146,12 @@ export function TemarioCard({ blocs }: Props) {
         </TouchableOpacity>
       )}
 
-      {/* Peu d'accions: les dues funcions de la caixa, amb nom. Partit per una
-          línia vertical, com la caixa EINES — mateix idioma visual. */}
+      {/* Peu: les estadístiques generals (tests, simulacres, tots els temes) */}
       <View style={s.actionsSep} />
       <View style={s.actions}>
         <TouchableOpacity style={s.action} onPress={() => router.push('/study/stats')} activeOpacity={0.7}>
           <IconChartLine size={15} color={Colors.teal} />
           <Text style={s.actionText}>Estadístiques</Text>
-        </TouchableOpacity>
-
-        <View style={s.vsep} />
-
-        <TouchableOpacity style={s.action} onPress={() => router.push('/study/temari')} activeOpacity={0.7}>
-          <IconBolt size={15} color={Colors.teal} />
-          <Text style={s.actionText}>Test ràpid</Text>
           <IconChevronRight size={14} color={Colors.teal} />
         </TouchableOpacity>
       </View>
@@ -203,5 +190,4 @@ const s = StyleSheet.create({
   actions:    { flexDirection: 'row', alignItems: 'stretch', marginBottom: -4 },
   action:     { flex: 1, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6, paddingVertical: 9 },
   actionText: { fontFamily: 'Barlow-SemiBold', fontSize: 12.5, color: Colors.teal },
-  vsep:       { width: 1, alignSelf: 'stretch', backgroundColor: Colors.border },
 });

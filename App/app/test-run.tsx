@@ -60,8 +60,7 @@ export default function TestRunScreen() {
   // Mòbil petit: el full de correcció no pot menjar-se la pregunta
   const { height: winH } = useWindowDimensions();
   const router = useRouter();
-  // Configuración que llega del configurador (`/study/test`) o del lanzamiento
-  // rápido (`/study/temari`). `temes` viaja como CSV porque los params de
+  // Configuración que llega del configurador (`/study/test`), del Repàs o d'AVUI. `temes` viaja como CSV porque los params de
   // expo-router son cadenas; vacío o ausente = todos.
   // `plan`: id de la tasca d'AVUI que ha llançat el test → en acabar es marca feta
   const { n, temes, temps, sucre, only, mode, plan, examen } = useLocalSearchParams<{

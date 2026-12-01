@@ -20,8 +20,8 @@ import { findKeySpot } from '@/features/study/keyPhrase';
 // Vive en la raíz (sin tab bar), como `/test-run`: se entra desde un test y se
 // vuelve a él, no es un destino de navegación permanente.
 //
-// ⚠️ NO sustituye a `/study/temari`, que sigue siendo el lanzador de tests
-// (decisión de Pau): esta pantalla solo se abre desde una cita.
+// Entrades: una cita (test) o, des del 01/12/2026, un tema de la fitxa del bloc
+// (`/study/bloc`), sense cita: s'obre pel principi.
 export default function TemaScreen() {
   const router = useRouter();
   const { tema: temaParam, cita, clau, expl } =

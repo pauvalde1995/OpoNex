@@ -270,6 +270,34 @@ export function pendingByTema(log: TestResult[], resetAt?: string | null): Map<n
   return out;
 }
 
+/**
+ * Volum per tema (fitxa del bloc, 01/12/2026): quants tests en tenen preguntes i
+ * quantes n'has respost i encertat. Mateix criteri que les notes (sense sucre ni
+ * tests a mitges), perquè el % d'encerts quadri amb la nota del costat.
+ */
+export function temaTotals(log: TestResult[]): Record<number, { tests: number; total: number; encerts: number }> {
+  const out: Record<number, { tests: number; total: number; encerts: number }> = {};
+  for (const r of scoring(log)) {
+    for (const [k, t] of Object.entries(r.perTema)) {
+      if (!t.total) continue;
+      const a = (out[Number(k)] ??= { tests: 0, total: 0, encerts: 0 });
+      a.tests += 1; a.total += t.total; a.encerts += t.encerts;
+    }
+  }
+  return out;
+}
+
+/** Quants tests i simulacres compten per a la nota (Estadístiques). */
+export function scoringCounts(log: TestResult[]): { tests: number; simulacres: number } {
+  const sc = scoring(log);
+  return { tests: sc.filter(r => !r.simulacre).length, simulacres: sc.filter(r => r.simulacre).length };
+}
+
+/** Notes dels últims `n` simulacres, del més vell al més nou (gràfica d'Estadístiques). */
+export function recentSimulacreNotes(log: TestResult[], n = 10): number[] {
+  return scoring(log).filter(r => r.simulacre).slice(-n).map(notaOf);
+}
+
 /** Notas por bloc y por tema — lo que pinta `/study/stats`. */
 export function buildPersonalStats(
   blocs: StudyBloc[],

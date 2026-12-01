@@ -10,7 +10,10 @@ import { Dropdown } from '@/features/study/components/Dropdown';
 import { StatBar } from '@/features/study/components/StatBar';
 import { ConvocatoriaPicker } from '@/features/study/components/ConvocatoriaPicker';
 import { buildExamStats, convocatoriaSize } from '@/features/study/examStats';
-import { buildPersonalStats, buildUserTestStats } from '@/features/study/resultsLog';
+import {
+  buildPersonalStats, buildUserTestStats, recentNotes, recentSimulacreNotes,
+  testAverage, simulacreAverage, scoringCounts, dominatedTemes,
+} from '@/features/study/resultsLog';
 import { useTestResults } from '@/features/study/hooks/useTestResults';
 import { MOCK_BLOCS, MOCK_TEMES } from '@/features/study/mock';
 import { CONVOCATORIES } from '@/features/study/types';
@@ -51,6 +54,15 @@ export default function StudyStatsScreen() {
   const personal = useMemo(() => buildPersonalStats(MOCK_BLOCS, results, temaName), [results]);
   const userStats = useMemo(() => buildUserTestStats(results), [results]);
   const exam     = useMemo(() => buildExamStats(MOCK_BLOCS, convos), [convos]);
+  // Tests i simulacres per separat (Pau, 01/12/2026): són dues proves diferents
+  // i barrejar-les amagava com vas en cadascuna.
+  const kinds = useMemo(() => {
+    const c = scoringCounts(results);
+    return [
+      { key: 'test', label: 'TESTS', avg: testAverage(results), notes: recentNotes(results), count: c.tests },
+      { key: 'sim', label: 'SIMULACRES', avg: simulacreAverage(results), notes: recentSimulacreNotes(results), count: c.simulacres },
+    ];
+  }, [results]);
 
   const groupControl = (
     <SegmentedControl<StatGroupBy>
@@ -98,7 +110,7 @@ export default function StudyStatsScreen() {
         fillPct={score === null ? 0 : score * 10}
         trend={trendOf(tema)}
         compact={compact}
-        onPress={() => router.push({ pathname: '/study/temari', params: { bloc: tema.blocId } })}
+        onPress={() => router.push({ pathname: '/study/bloc', params: { bloc: tema.blocId } })}
       />
     );
   }
@@ -142,13 +154,48 @@ export default function StudyStatsScreen() {
 
         {view === 'personal' ? (
           <>
+            {/* Tests i simulacres: mitjana (últims 3) + les últimes 10 notes */}
+            <SectionCard label="TESTS I SIMULACRES">
+              <View style={s.kindRow}>
+                {kinds.map((k, i) => (
+                  <View key={k.key} style={s.kindCell}>
+                    {i > 0 && <View style={s.kpiDivider} />}
+                    <View style={s.kind}>
+                      <Text style={s.kindLabel}>{k.label}</Text>
+                      <View style={s.kpiValueRow}>
+                        <Text style={s.kpiValue}>{fmt(k.avg)}</Text>
+                        <Text style={s.kpiUnit}>/10</Text>
+                      </View>
+                      <Text style={s.kpiLabel}>
+                        {k.count ? `mitjana dels últims 3 · ${k.count} fets` : 'encara cap'}
+                      </Text>
+                      {/* Escala fixa 0–10 amb la ratlla del 5: aquí importa si aproves */}
+                      <View style={s.bars}>
+                        <View style={s.barsPass} />
+                        {k.notes.map((n, j) => (
+                          <View key={j} style={[s.bar, {
+                            height: `${Math.max(4, n * 10)}%`,
+                            backgroundColor: j === k.notes.length - 1 ? TEAL : Colors.surfaceRaised,
+                          }]} />
+                        ))}
+                      </View>
+                      <Text style={s.barsCaption}>
+                        {k.notes.length ? `Últims ${k.notes.length} · el més nou a la dreta` : ' '}
+                      </Text>
+                    </View>
+                  </View>
+                ))}
+              </View>
+            </SectionCard>
+
             {/* KPI generales */}
             <SectionCard label="EL TEU RENDIMENT">
               <View style={s.kpiRow}>
                 {([
                   { value: `${userStats.accuracy}`, unit: '%',   label: 'Encerts' },
-                  { value: fmt(userStats.simulacroAvg), unit: '/10', label: 'Mitjana simulacres' },
                   { value: `${userStats.temesSeen}`, unit: `/${userStats.temesTotal}`, label: 'Temes vistos' },
+                  // la mitjana de simulacres ja és a TESTS I SIMULACRES
+                  { value: `${dominatedTemes(results).length}`, unit: `/${userStats.temesTotal}`, label: 'Temes dominats' },
                 ]).map((kpi, i) => (
                   <View key={kpi.label} style={s.kpiCell}>
                     {i > 0 && <View style={s.kpiDivider} />}
@@ -263,7 +310,7 @@ export default function StudyStatsScreen() {
                             note={tema.hasHistory ? undefined : 'sense històric'}
                             fillPct={freqFill(tema.pct, maxTemaPct, tema.hasHistory)}
                             compact
-                            onPress={() => router.push({ pathname: '/study/temari', params: { bloc: freq.blocId } })}
+                            onPress={() => router.push({ pathname: '/study/bloc', params: { bloc: freq.blocId } })}
                           />
                         ))}
                       </StatBar>
@@ -280,7 +327,7 @@ export default function StudyStatsScreen() {
                         value={freqValue(tema)}
                         note={freqNote(tema)}
                         fillPct={freqFill(tema.pct, maxTemaPct, tema.hasHistory)}
-                        onPress={() => router.push({ pathname: '/study/temari', params: { bloc: tema.blocId } })}
+                        onPress={() => router.push({ pathname: '/study/bloc', params: { bloc: tema.blocId } })}
                       />
                     );
                   })}
@@ -324,4 +371,13 @@ const s = StyleSheet.create({
   controlsMain: { flex: 1 },
 
   list:     { gap: 2 },
+
+  kindRow:     { flexDirection: 'row', alignItems: 'stretch' },
+  kindCell:    { flex: 1, flexDirection: 'row', alignItems: 'center' },
+  kind:        { flex: 1, alignItems: 'center', gap: 3, paddingHorizontal: 8 },
+  kindLabel:   { fontFamily: 'Barlow-SemiBold', fontSize: 10.5, letterSpacing: 0.6, color: Colors.textMuted },
+  bars:        { alignSelf: 'stretch', height: 54, marginTop: 6, flexDirection: 'row', alignItems: 'flex-end', gap: 3 },
+  barsPass:    { position: 'absolute', left: 0, right: 0, bottom: '50%', borderTopWidth: 1, borderStyle: 'dashed', borderColor: Colors.border },
+  bar:         { flex: 1, maxWidth: 14, borderRadius: 2 },
+  barsCaption: { fontFamily: 'Barlow-Regular', fontSize: 9.5, color: Colors.textVeryMuted },
 });
