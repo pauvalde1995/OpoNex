@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { shuffle } from '@/shared/utils/shuffle';
+import { pickSimulacre } from '@/features/study/simulacreMix';
 import { View, Text, StyleSheet, ScrollView, TouchableOpacity, Modal, ActivityIndicator, useWindowDimensions } from 'react-native';
 import Animated, { useSharedValue, useAnimatedStyle, withTiming } from 'react-native-reanimated';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -141,8 +142,11 @@ export default function TestRunScreen() {
     // El cupo se resuelve DESPUÉS de filtrar: "totes" significa todas las que
     // quedan tras el filtro de temes, no todas las del banco.
     const take = wantsAll || isOfi ? shuffled.length : (Number(n) || 10);
-    return { questions: shuffled.slice(0, take), wanted: take };
-  }, [shuffledPool, wantsAll, n, onlyFailed, pendingSet, isOfi]);
+    // Simulacre (no l'oficial ni el repàs): repartiment de dificultat fix
+    const pick = mode === 'simulacre' && !onlyFailed && !wantsAll
+      ? pickSimulacre(shuffled, take) : shuffled.slice(0, take);
+    return { questions: pick, wanted: take };
+  }, [shuffledPool, wantsAll, n, onlyFailed, pendingSet, isOfi, mode]);
 
   // ⚠️ Puede haber MENOS preguntas de las pedidas: un tema que no dé para
   // tantas, o preguntas descartadas durante la validación. El caso existe igual con Supabase, así que se

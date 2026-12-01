@@ -39,6 +39,8 @@ SIMS = {
 DIF_DEFAULT = {"🟡": 0.30, "🔴": 0.70}
 # Des del 22/11/2026 hi ha ⚫ Molt difícil (5 per tema): repartiment 20 % 🟡 · 50 % 🔴 · 30 % ⚫
 DIF_MOLT = {"🟡": 0.20, "🔴": 0.50, "⚫": 0.30}
+# S4 en endavant (01/12/2026, Pau): més dur — el S3 encara va sortir per sobre del 5.
+DIF_DUR = {"🟡": 0.10, "🔴": 0.50, "⚫": 0.40}
 
 # S3 (25/11/2026): mateix repartiment de temes que el S1, dificultat DIF_MOLT i sense
 # cap pregunta ja sortida al S1 ni al S2 (llista a usades_S1_S2.txt, treta dels PDF de solucions)
