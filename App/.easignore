@@ -1,0 +1,10 @@
+# Què NO es puja a EAS Build. El projecte no és un repo git (EAS_NO_VCS=1),
+# així que sense aquest fitxer pujaria node_modules (~600 MB).
+# ⚠️ `.env` SÍ es puja a propòsit: porta EXPO_PUBLIC_SUPABASE_URL / ANON_KEY,
+# que són públiques (van dins l'app igualment). Mai hi posis la service_role.
+node_modules/
+.expo/
+dist/
+web-build/
+*.log
+.DS_Store

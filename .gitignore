@@ -1,0 +1,21 @@
+# Secretos — nunca al repo (los .env.example SÍ suben)
+.env
+.env.*
+!.env.example
+**/.claude/settings.local.json
+
+# Dependencias y builds regenerables
+node_modules/
+App/dist/
+App/.expo/
+__pycache__/
+*.pyc
+
+# Fuentes originales (129 MB de PDFs que no cambian): fuera del repo
+OPOVAULT/Bombers_GENE/00_Raw/
+
+# Obsidian: el workspace cambia cada vez que se abre el vault
+OPOVAULT/.obsidian/workspace*.json
+
+# macOS
+.DS_Store

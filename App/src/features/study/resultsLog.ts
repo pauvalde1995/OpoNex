@@ -1,0 +1,307 @@
+import AsyncStorage from '@react-native-async-storage/async-storage';
+import { uuid } from '@/core/utils/uuid';
+import type { BlocScore, PersonalStats, StudyBloc, TemaScore, UserTestStats } from './types';
+import { TEMES_TOTAL, WRONG_PENALTY } from './types';
+
+// Registro local de RESULTADOS de test — el gemelo de `hoursLog` para las notas.
+//
+// Mismo principio: se guarda solo lo que pasó (qué test, cuántas acertó y de qué
+// temas) y **todo lo demás se DERIVA**. Medias, KPIs, notas por bloc y progreso
+// del temario salen de aquí, así que no pueden contradecirse entre pantallas.
+// Antes eran cuatro constantes mock independientes y cada una decía una cosa.
+//
+// ⚠️ Es LOCAL a propósito. Las respuestas también viajan a Supabase, pero eso es
+// telemetría para Pau: leerlas de vuelta exigiría dar SELECT a `anon`, y sin
+// login eso deja a cualquiera leer los datos de los demás. El usuario ve sus
+// notas desde su dispositivo, al instante y sin red.
+
+const KEY = 'study:resultsLog';
+
+// Cuántos tests entran en la media que se enseña. Tres es lo que dice la UI
+// ("sobre els últims 3") y lo que tiene sentido: una media de por vida tarda
+// meses en moverse y deja de ser un incentivo.
+export const AVG_WINDOW = 3;
+
+export type TestResult = {
+  id: string;
+  date: string;                  // ISO
+  isSucre: boolean;              // true = no cuenta para medias ni KPIs
+  total: number;                 // preguntas del test
+  encerts: number;
+  msTotal: number;
+  // Desglose por tema: sin él no se pueden dar notas por tema ni por bloc, que
+  // es justo lo que pide la pantalla de estadísticas.
+  perTema: Record<number, { total: number; encerts: number }>;
+  // Códigos de las preguntas ACERTADAS y FALLADAS en este test. Con los dos se
+  // puede saber cuáles siguen pendientes: basta con mirar la ÚLTIMA vez que
+  // contestaste cada una.
+  encertades?: string[];
+  fallades?: string[];
+  // 🔴 Las que dejó EN BLANCO. Solo existen en el simulacre, que es el único
+  // modo donde se puede pasar de pregunta sin contestar. Van aparte de las
+  // falladas porque para la NOTA no son lo mismo (un blanco no penaliza), pero
+  // para el REPÀS sí: una en blanco está igual de pendiente que una fallada.
+  blanques?: string[];
+  // Simulacre (des del 23/11/2026). Té mitjana pròpia: barrejar-la amb la dels
+  // tests faria pujar o baixar «Mitjana tests» per una prova d'un altre format.
+  // Les notes per tema sí que les compten tots dos.
+  simulacre?: boolean;
+  // Test DEIXAT A MITGES (Pau, 29/11/2026): les preguntes contestades sumen al comptador
+  // i al repàs (pendents), però NO a cap nota ni mitjana (`scoring` el deixa fora)
+  partial?: boolean;
+};
+
+// ── Persistencia ────────────────────────────────────────────────────────────
+
+export async function readResults(): Promise<TestResult[]> {
+  try {
+    const raw = await AsyncStorage.getItem(KEY);
+    return raw ? (JSON.parse(raw) as TestResult[]) : [];
+  } catch {
+    return [];
+  }
+}
+
+export async function appendResult(r: Omit<TestResult, 'id' | 'date'>): Promise<TestResult[]> {
+  const log = await readResults();
+  const next = [...log, { ...r, id: uuid(), date: new Date().toISOString() }];
+  try { await AsyncStorage.setItem(KEY, JSON.stringify(next)); } catch { /* noop */ }
+  return next;
+}
+
+/** Borra un resultado. Misma razón que en el registro de horas: si el usuario
+ *  no puede corregir un test fantasma, deja de fiarse de sus propios números. */
+export async function removeResult(id: string): Promise<TestResult[]> {
+  const next = (await readResults()).filter(r => r.id !== id);
+  try { await AsyncStorage.setItem(KEY, JSON.stringify(next)); } catch { /* noop */ }
+  return next;
+}
+
+// ── Derivados ───────────────────────────────────────────────────────────────
+
+const round1 = (n: number) => Math.round(n * 10) / 10;
+const mean = (xs: number[]) => xs.reduce((a, b) => a + b, 0) / xs.length;
+
+/** Los que cuentan: sin los "de sucre" y sin los vacíos. */
+const scoring = (log: TestResult[]) => log.filter(r => !r.isSucre && !r.partial && r.total > 0);
+
+/**
+ * Nota de un test sobre 10, **con la penalización oficial**.
+ *
+ * Las EN BLANCO no puntúan ni penalizan (bases 81/26), así que salen de la
+ * cuenta de errores: `errors = total - encerts - blanques`.
+ *
+ * Bases 81/26: `Q = (A - E/4) x P / N`. Aquí P = 10 en vez de los 8 del
+ * tribunal porque la app muestra la nota sobre 10 (decisión de Pau); el corte
+ * es el mismo, porque 5/10 y 4/8 son los dos la mitad de los puntos.
+ *
+ * 
+ * Se recorta a 0: la fórmula da negativo por debajo del 20 % de aciertos, y
+ * una nota de -1,2 no significa nada para quien la lee.
+ */
+// Preguntes RESPOSTES d'un test (Pau, 23/11/2026: KPI que motiva). Les en blanc
+// no compten. Resultats vells sense llistes → el `total`.
+export function answeredOf(r: TestResult): number {
+  const n = (r.encertades?.length ?? 0) + (r.fallades?.length ?? 0);
+  return n > 0 ? n : Math.max(0, r.total - (r.blanques?.length ?? 0));
+}
+
+// Totes compten, també les de test amb sucre: és volum de feina, no nota.
+export function questionsStats(log: TestResult[], today: Date = new Date()): { week: number; total: number } {
+  const mon = new Date(today); mon.setHours(0, 0, 0, 0);
+  mon.setDate(mon.getDate() - ((mon.getDay() + 6) % 7));
+  let week = 0, total = 0;
+  for (const r of log) {
+    const n = answeredOf(r);
+    total += n;
+    if (new Date(r.date) >= mon) week += n;
+  }
+  return { week, total };
+}
+
+export const notaOf = (r: { encerts: number; total: number; blanks?: number; blanques?: string[] }) => {
+  if (!r.total) return 0;
+  const blanks = r.blanques?.length ?? r.blanks ?? 0;
+  const errors = Math.max(0, r.total - r.encerts - blanks);
+  return Math.max(0, ((r.encerts - errors * WRONG_PENALTY) * 10) / r.total);
+};
+
+/** Media de los últimos N tests. null = todavía ninguno que cuente. */
+export function testAverage(log: TestResult[], window = AVG_WINDOW): number | null {
+  const s = scoring(log).filter(r => !r.simulacre).slice(-window);
+  return s.length ? round1(mean(s.map(notaOf))) : null;
+}
+
+/** Mitjana dels últims simulacres (mateixa finestra que els tests). */
+export function simulacreAverage(log: TestResult[], window = AVG_WINDOW): number | null {
+  const s = scoring(log).filter(r => r.simulacre).slice(-window);
+  return s.length ? round1(mean(s.map(notaOf))) : null;
+}
+
+/**
+ * Historial de notas por tema, en orden cronológico. Un test de varios temas
+ * aporta una nota A CADA UNO, calculada solo con sus preguntas: si no, un tema
+ * en el que fuiste mal quedaría tapado por otro en el que fuiste bien.
+ */
+export function historyByTema(log: TestResult[]): Record<number, number[]> {
+  const out: Record<number, number[]> = {};
+  for (const r of scoring(log)) {
+    for (const [tema, t] of Object.entries(r.perTema)) {
+      if (!t.total) continue;
+      (out[Number(tema)] ??= []).push(notaOf(t));
+    }
+  }
+  return out;
+}
+
+// ── Temes DOMINATS (Pau, 23/11/2026) ─────────────────────────────────────────
+// Substitueix el «% temari» (un tema comptava com a vist amb UNA pregunta). Un
+// tema està dominat si, sobre les seves preguntes MÉS RECENTS, la nota amb
+// penalització és ≥ 6 — amb el ¼ de penalització, aprovar vol un 60 % d'encerts.
+//   · Finestra: les últimes ~20 preguntes del tema (tests sencers, del més nou
+//     enrere): reflecteix com estàs ARA, no fa tres mesos
+//   · Mínim 10 preguntes: amb 2 encerts de 2 no se sap si el domines
+//   · Sucre fora (com a totes les notes)
+export const DOMINI_NOTA  = 6;
+export const DOMINI_MIN_Q = 10;
+const DOMINI_WINDOW = 20;
+
+export function dominatedTemes(log: TestResult[]): number[] {
+  const acc: Record<number, { total: number; encerts: number }> = {};
+  const recent = [...scoring(log)].sort((a, b) => (a.date < b.date ? 1 : -1));
+  for (const r of recent) {
+    for (const [k, t] of Object.entries(r.perTema)) {
+      const a = (acc[Number(k)] ??= { total: 0, encerts: 0 });
+      if (a.total >= DOMINI_WINDOW || !t.total) continue;
+      a.total += t.total; a.encerts += t.encerts;
+    }
+  }
+  return Object.entries(acc)
+    .filter(([, a]) => a.total >= DOMINI_MIN_Q && notaOf(a) >= DOMINI_NOTA)
+    .map(([k]) => Number(k));
+}
+
+/** Notes dels últims `n` tests (sense sucre ni simulacres), del més vell al més nou. Minigràfica de l'Inici */
+export function recentNotes(log: TestResult[], n = 10): number[] {
+  return scoring(log).filter(r => !r.simulacre).slice(-n).map(notaOf);
+}
+
+/**
+ * El tema MÉS FLUIX ara (Inici, 29/11/2026): la nota sobre les preguntes més recents de
+ * cada tema (mateixa finestra que «dominats»), entre els que en tenen prou per saber-ho.
+ * null = encara cap tema amb prou preguntes.
+ */
+export function weakestTema(log: TestResult[]): { tema: number; nota: number } | null {
+  const acc: Record<number, { total: number; encerts: number }> = {};
+  const recent = [...scoring(log)].sort((a, b) => (a.date < b.date ? 1 : -1));
+  for (const r of recent) {
+    for (const [k, t] of Object.entries(r.perTema)) {
+      const a = (acc[Number(k)] ??= { total: 0, encerts: 0 });
+      if (a.total >= DOMINI_WINDOW || !t.total) continue;
+      a.total += t.total; a.encerts += t.encerts;
+    }
+  }
+  let best: { tema: number; nota: number } | null = null;
+  for (const [k, a] of Object.entries(acc)) {
+    if (a.total < DOMINI_MIN_Q) continue;
+    const nota = round1(notaOf(a));
+    if (!best || nota < best.nota) best = { tema: Number(k), nota };
+  }
+  return best;
+}
+
+/**
+ * Preguntas que tienes pendientes: aquellas cuya ÚLTIMA respuesta fue un fallo.
+ *
+ * ⚠️ La clave es "última", no "alguna vez". Si guardara todos los fallos
+ * históricos, la lista solo crecería y acabarías repitiendo cosas que ya te
+ * sabes — que es justo lo contrario de para qué sirve. Acertarla la saca del
+ * saco; volver a fallarla la devuelve.
+ *
+ * Los tests "de sucre" TAMBIÉN cuentan aquí: no dan nota, pero fallar es fallar
+ * y lo que quieres repasar es lo que no sabes.
+ */
+export function pendingCodis(log: TestResult[]): string[] {
+  // Cronológico: la última mención de cada código manda.
+  //
+  // 🔴 Una pregunta EN BLANCO cuenta como pendiente igual que una fallada
+  // (decisión de Pau): no haberla contestado no es haberla resuelto. Y como se
+  // recorre en orden, acertarla después la saca del saco igual de bien.
+  const last = new Map<string, boolean>();   // codi → pendent
+  for (const r of log) {
+    for (const c of r.encertades ?? []) last.set(c, false);
+    for (const c of r.fallades ?? []) last.set(c, true);
+    for (const c of r.blanques ?? []) last.set(c, true);
+  }
+  return [...last.entries()].filter(([, pending]) => pending).map(([c]) => c);
+}
+
+/** Notas por bloc y por tema — lo que pinta `/study/stats`. */
+export function buildPersonalStats(
+  blocs: StudyBloc[],
+  log: TestResult[],
+  nameOf: (bloc: StudyBloc, tema: number) => string,
+): PersonalStats {
+  const hist = historyByTema(log);
+
+  const blocStats: BlocScore[] = blocs.map(bloc => {
+    const temes: TemaScore[] = bloc.temes.map(numero => {
+      const h = hist[numero] ?? [];
+      return {
+        numero,
+        name: nameOf(bloc, numero),
+        blocId: bloc.id,
+        last: h.length ? round1(h[h.length - 1]) : null,
+        avg: h.length ? round1(mean(h)) : null,
+        tests: h.length,
+      };
+    });
+
+    // La nota del bloc es la media de los temes que SÍ tienen nota: un tema sin
+    // test no es un cero, es una ausencia.
+    const withLast = temes.filter(t => t.last !== null);
+    const withAvg = temes.filter(t => t.avg !== null);
+    return {
+      blocId: bloc.id,
+      last: withLast.length ? round1(mean(withLast.map(t => t.last!))) : null,
+      avg: withAvg.length ? round1(mean(withAvg.map(t => t.avg!))) : null,
+      tests: temes.reduce((sum, t) => sum + t.tests, 0),
+      temes,
+    };
+  });
+
+  return { blocs: blocStats, temes: blocStats.flatMap(b => b.temes) };
+}
+
+/** KPIs de la caja superior de estadísticas. */
+export function buildUserTestStats(log: TestResult[]): UserTestStats {
+  const s = scoring(log);
+  const questions = s.reduce((n, r) => n + r.total, 0);
+  const encerts = s.reduce((n, r) => n + r.encerts, 0);
+  return {
+    testsDone: s.length,
+    questionsAnswered: questions,
+    accuracy: questions ? Math.round((encerts / questions) * 100) : 0,
+    simulacroAvg: simulacreAverage(log),
+    temesSeen: Object.keys(historyByTema(log)).length,
+    temesTotal: TEMES_TOTAL,
+  };
+}
+
+/**
+ * Los blocs con su nota y sus temes vistos, para los tiles del Temari.
+ * Devuelve una copia: `MOCK_BLOCS` describe la ESTRUCTURA del temari (oficial),
+ * y el progreso es del usuario — mezclarlos haría que la estructura pareciera
+ * variable.
+ */
+export function blocsWithProgress(blocs: StudyBloc[], log: TestResult[]): StudyBloc[] {
+  const hist = historyByTema(log);
+  return blocs.map(b => {
+    const notes = b.temes.map(t => hist[t]).filter(Boolean).map(h => mean(h!));
+    return {
+      ...b,
+      seenTemes: b.temes.filter(t => hist[t]?.length).length,
+      mark: notes.length ? round1(mean(notes)) : null,
+    };
+  });
+}

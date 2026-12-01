@@ -1,0 +1,532 @@
+{
+  "convocatoria": "81/25",
+  "anio": 2025,
+  "nota": "PLANTILLA OCULTA. Solo para comparar tras validación a ciegas.",
+  "plantilla": [
+    {
+      "num": 1,
+      "anulada": false,
+      "correcta": "B"
+    },
+    {
+      "num": 2,
+      "anulada": false,
+      "correcta": "A"
+    },
+    {
+      "num": 3,
+      "anulada": false,
+      "correcta": "B"
+    },
+    {
+      "num": 4,
+      "anulada": false,
+      "correcta": "A"
+    },
+    {
+      "num": 5,
+      "anulada": false,
+      "correcta": "B"
+    },
+    {
+      "num": 6,
+      "anulada": false,
+      "correcta": "A"
+    },
+    {
+      "num": 7,
+      "anulada": false,
+      "correcta": "A"
+    },
+    {
+      "num": 8,
+      "anulada": false,
+      "correcta": "A"
+    },
+    {
+      "num": 9,
+      "anulada": false,
+      "correcta": "B"
+    },
+    {
+      "num": 10,
+      "anulada": false,
+      "correcta": "D"
+    },
+    {
+      "num": 11,
+      "anulada": false,
+      "correcta": "A"
+    },
+    {
+      "num": 12,
+      "anulada": false,
+      "correcta": "B"
+    },
+    {
+      "num": 13,
+      "anulada": false,
+      "correcta": "C"
+    },
+    {
+      "num": 14,
+      "anulada": false,
+      "correcta": "B"
+    },
+    {
+      "num": 15,
+      "anulada": false,
+      "correcta": "C"
+    },
+    {
+      "num": 16,
+      "anulada": false,
+      "correcta": "B"
+    },
+    {
+      "num": 17,
+      "anulada": false,
+      "correcta": "B"
+    },
+    {
+      "num": 18,
+      "anulada": false,
+      "correcta": "C"
+    },
+    {
+      "num": 19,
+      "anulada": false,
+      "correcta": "C"
+    },
+    {
+      "num": 20,
+      "anulada": false,
+      "correcta": "B"
+    },
+    {
+      "num": 21,
+      "anulada": false,
+      "correcta": "A"
+    },
+    {
+      "num": 22,
+      "anulada": false,
+      "correcta": "A"
+    },
+    {
+      "num": 23,
+      "anulada": false,
+      "correcta": "C"
+    },
+    {
+      "num": 24,
+      "anulada": false,
+      "correcta": "B"
+    },
+    {
+      "num": 25,
+      "anulada": true,
+      "correcta": null
+    },
+    {
+      "num": 26,
+      "anulada": false,
+      "correcta": "B"
+    },
+    {
+      "num": 27,
+      "anulada": false,
+      "correcta": "B"
+    },
+    {
+      "num": 28,
+      "anulada": false,
+      "correcta": "A"
+    },
+    {
+      "num": 29,
+      "anulada": false,
+      "correcta": "D"
+    },
+    {
+      "num": 30,
+      "anulada": false,
+      "correcta": "C"
+    },
+    {
+      "num": 31,
+      "anulada": false,
+      "correcta": "A"
+    },
+    {
+      "num": 32,
+      "anulada": false,
+      "correcta": "B"
+    },
+    {
+      "num": 33,
+      "anulada": false,
+      "correcta": "C"
+    },
+    {
+      "num": 34,
+      "anulada": false,
+      "correcta": "A"
+    },
+    {
+      "num": 35,
+      "anulada": false,
+      "correcta": "B"
+    },
+    {
+      "num": 36,
+      "anulada": false,
+      "correcta": "B"
+    },
+    {
+      "num": 37,
+      "anulada": false,
+      "correcta": "A"
+    },
+    {
+      "num": 38,
+      "anulada": false,
+      "correcta": "A"
+    },
+    {
+      "num": 39,
+      "anulada": false,
+      "correcta": "B"
+    },
+    {
+      "num": 40,
+      "anulada": false,
+      "correcta": "B"
+    },
+    {
+      "num": 41,
+      "anulada": false,
+      "correcta": "B"
+    },
+    {
+      "num": 42,
+      "anulada": false,
+      "correcta": "D"
+    },
+    {
+      "num": 43,
+      "anulada": false,
+      "correcta": "A"
+    },
+    {
+      "num": 44,
+      "anulada": true,
+      "correcta": null
+    },
+    {
+      "num": 45,
+      "anulada": false,
+      "correcta": "C"
+    },
+    {
+      "num": 46,
+      "anulada": true,
+      "correcta": null
+    },
+    {
+      "num": 47,
+      "anulada": false,
+      "correcta": "C"
+    },
+    {
+      "num": 48,
+      "anulada": false,
+      "correcta": "D"
+    },
+    {
+      "num": 49,
+      "anulada": false,
+      "correcta": "C"
+    },
+    {
+      "num": 50,
+      "anulada": false,
+      "correcta": "C"
+    },
+    {
+      "num": 51,
+      "anulada": false,
+      "correcta": "A"
+    },
+    {
+      "num": 52,
+      "anulada": false,
+      "correcta": "A"
+    },
+    {
+      "num": 53,
+      "anulada": false,
+      "correcta": "B"
+    },
+    {
+      "num": 54,
+      "anulada": false,
+      "correcta": "C"
+    },
+    {
+      "num": 55,
+      "anulada": false,
+      "correcta": "A"
+    },
+    {
+      "num": 56,
+      "anulada": false,
+      "correcta": "A"
+    },
+    {
+      "num": 57,
+      "anulada": false,
+      "correcta": "A"
+    },
+    {
+      "num": 58,
+      "anulada": false,
+      "correcta": "A"
+    },
+    {
+      "num": 59,
+      "anulada": false,
+      "correcta": "C"
+    },
+    {
+      "num": 60,
+      "anulada": false,
+      "correcta": "B"
+    },
+    {
+      "num": 61,
+      "anulada": false,
+      "correcta": "A"
+    },
+    {
+      "num": 62,
+      "anulada": false,
+      "correcta": "B"
+    },
+    {
+      "num": 63,
+      "anulada": false,
+      "correcta": "A"
+    },
+    {
+      "num": 64,
+      "anulada": false,
+      "correcta": "A"
+    },
+    {
+      "num": 65,
+      "anulada": false,
+      "correcta": "C"
+    },
+    {
+      "num": 66,
+      "anulada": false,
+      "correcta": "A"
+    },
+    {
+      "num": 67,
+      "anulada": false,
+      "correcta": "D"
+    },
+    {
+      "num": 68,
+      "anulada": false,
+      "correcta": "A"
+    },
+    {
+      "num": 69,
+      "anulada": false,
+      "correcta": "C"
+    },
+    {
+      "num": 70,
+      "anulada": false,
+      "correcta": "C"
+    },
+    {
+      "num": 71,
+      "anulada": false,
+      "correcta": "C"
+    },
+    {
+      "num": 72,
+      "anulada": false,
+      "correcta": "C"
+    },
+    {
+      "num": 73,
+      "anulada": false,
+      "correcta": "D"
+    },
+    {
+      "num": 74,
+      "anulada": false,
+      "correcta": "A"
+    },
+    {
+      "num": 75,
+      "anulada": false,
+      "correcta": "B"
+    },
+    {
+      "num": 76,
+      "anulada": false,
+      "correcta": "D"
+    },
+    {
+      "num": 77,
+      "anulada": false,
+      "correcta": "B"
+    },
+    {
+      "num": 78,
+      "anulada": false,
+      "correcta": "B"
+    },
+    {
+      "num": 79,
+      "anulada": false,
+      "correcta": "B"
+    },
+    {
+      "num": 80,
+      "anulada": false,
+      "correcta": "B"
+    },
+    {
+      "num": 81,
+      "anulada": false,
+      "correcta": "A"
+    },
+    {
+      "num": 82,
+      "anulada": false,
+      "correcta": "C"
+    },
+    {
+      "num": 83,
+      "anulada": false,
+      "correcta": "C"
+    },
+    {
+      "num": 84,
+      "anulada": false,
+      "correcta": "C"
+    },
+    {
+      "num": 85,
+      "anulada": false,
+      "correcta": "C"
+    },
+    {
+      "num": 86,
+      "anulada": false,
+      "correcta": "C"
+    },
+    {
+      "num": 87,
+      "anulada": false,
+      "correcta": "D"
+    },
+    {
+      "num": 88,
+      "anulada": false,
+      "correcta": "D"
+    },
+    {
+      "num": 89,
+      "anulada": false,
+      "correcta": "A"
+    },
+    {
+      "num": 90,
+      "anulada": false,
+      "correcta": "A"
+    },
+    {
+      "num": 91,
+      "anulada": false,
+      "correcta": "C"
+    },
+    {
+      "num": 92,
+      "anulada": false,
+      "correcta": "C"
+    },
+    {
+      "num": 93,
+      "anulada": false,
+      "correcta": "A"
+    },
+    {
+      "num": 94,
+      "anulada": false,
+      "correcta": "C"
+    },
+    {
+      "num": 95,
+      "anulada": false,
+      "correcta": "D"
+    },
+    {
+      "num": 96,
+      "anulada": false,
+      "correcta": "D"
+    },
+    {
+      "num": 97,
+      "anulada": false,
+      "correcta": "D"
+    },
+    {
+      "num": 98,
+      "anulada": false,
+      "correcta": "B"
+    },
+    {
+      "num": 99,
+      "anulada": false,
+      "correcta": "A"
+    },
+    {
+      "num": 100,
+      "anulada": false,
+      "correcta": "A"
+    },
+    {
+      "num": 101,
+      "anulada": false,
+      "correcta": "A"
+    },
+    {
+      "num": 102,
+      "anulada": false,
+      "correcta": "B"
+    },
+    {
+      "num": 103,
+      "anulada": false,
+      "correcta": "D"
+    },
+    {
+      "num": 104,
+      "anulada": false,
+      "correcta": "B"
+    },
+    {
+      "num": 105,
+      "anulada": false,
+      "correcta": "B"
+    }
+  ]
+}

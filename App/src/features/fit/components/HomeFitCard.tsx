@@ -1,0 +1,117 @@
+import { useCallback, useState } from 'react';
+import { View, Text, StyleSheet, TouchableOpacity } from 'react-native';
+import { useRouter, useFocusEffect } from 'expo-router';
+import AsyncStorage from '@react-native-async-storage/async-storage';
+import { IconChevronRight, IconTrophy } from '@tabler/icons-react-native';
+import { Colors } from '@/core/theme';
+import { FitIcon } from '@/features/onboarding/components/ServiceIcons';
+import { OponexMark } from '@/features/onboarding/components/OpoNexLogo';
+import { homeCardStyles } from '@/features/study/components/HomeStudyCard';
+import { EXERCISE_KEYS, BAREM_KEY, fmtMark, type Barem, type ExerciseKey } from '../types';
+import { EXERCISE_ICON, EXERCISE_COLOR } from '../icons';
+import { markColor } from '../markColor';
+import { myRankSpots, type RankSpot } from '../services/guardia';
+
+// Caixa d'ENTRENAMENT de l'Inici (Pau, 29/11/2026). Les sessions ja surten al hero: aquí,
+// la NOTA física (global + cada prova) i la teva POSICIÓ al Torn i a la Comunitat.
+// 🔜 Sistema de punts: el casc de la categoria anirà al costat de la nota
+const tint = Colors.orange;
+
+// Ordinals en català: 1r, 2n, 3r, 4t, 5è…
+const ord = (n: number) => `${n}${n === 1 || n === 3 ? 'r' : n === 2 ? 'n' : n === 4 ? 't' : 'è'}`;
+
+export function HomeFitCard({ mark, marks }: { mark: number | null; marks: Record<ExerciseKey, number | null> }) {
+  const router = useRouter();
+  const [spots, setSpots] = useState<{ torn: RankSpot | null; comunitat: RankSpot | null; inTorn: boolean } | null>(null);
+  useFocusEffect(useCallback(() => {
+    let live = true;
+    void AsyncStorage.getItem(BAREM_KEY)
+      .then(b => myRankSpots(b ? (JSON.parse(b) as Barem) : null))
+      .then(r => { if (live) setSpots(r); })
+      .catch(() => {});
+    return () => { live = false; };
+  }, []));
+
+  return (
+    <TouchableOpacity style={s.card} activeOpacity={0.85} onPress={() => router.push('/fit')}>
+      <View style={s.head}>
+        <View style={s.titleRow}>
+          <FitIcon size={15} color={tint} />
+          <Text style={[s.title, { color: tint }]}>ENTRENAMENT</Text>
+        </View>
+        <IconChevronRight size={11} color={Colors.textVeryMuted} />
+      </View>
+
+      {/* Bloc de dalt d'alçada fixa (com a Estudi): les ratlles divisòries s'alineen */}
+      <View style={s.top}>
+      {/* Nota global (color de medalla, com a Fit) */}
+      <View style={s.markRow}>
+        <Text style={s.label}>Nota física</Text>
+        <Text style={[s.big, { color: mark === null ? Colors.textMuted : markColor(mark) }]}>{mark === null ? '—' : fmtMark(mark)}</Text>
+      </View>
+
+      {/* Cada prova: icona del seu color + nota */}
+      <View style={s.exRow}>
+        {EXERCISE_KEYS.map(k => {
+          const I = EXERCISE_ICON[k];
+          const m = marks[k];
+          return (
+            <View key={k} style={s.ex}>
+              <I size={13} color={EXERCISE_COLOR[k]} />
+              <Text style={[s.exVal, m === null && { color: Colors.textVeryMuted }]}>{m === null ? '—' : fmtMark(m)}</Text>
+            </View>
+          );
+        })}
+      </View>
+      </View>
+
+      <View style={s.divider} />
+
+      {/* Rànquing: posició al teu Torn i a la Comunitat (2 mesos, com la pantalla de Rànquing) */}
+      <View style={s.rank}>
+        <Text style={s.label}>Rànquing</Text>
+        {spots === null ? (
+          <Text style={s.hint}> </Text>
+        ) : (
+          <>
+            {spots.torn ? (
+              <TouchableOpacity style={s.rankRow} activeOpacity={0.7}
+                onPress={() => router.push({ pathname: '/ranking', params: { guardia: spots.torn!.id! } })}>
+                <IconTrophy size={13} color={tint} />
+                <Text style={s.rankPos}>{ord(spots.torn.pos)}</Text>
+                <Text style={s.rankOf} numberOfLines={1}>de {spots.torn.of} · {spots.torn.name}</Text>
+              </TouchableOpacity>
+            ) : !spots.inTorn ? (
+              <TouchableOpacity style={s.rankRow} activeOpacity={0.7} onPress={() => router.push('/fit/guardia')}>
+                <IconTrophy size={13} color={Colors.textMuted} />
+                <Text style={s.hint} numberOfLines={1}>Uneix-te a un Torn</Text>
+              </TouchableOpacity>
+            ) : null}
+            {spots.comunitat ? (
+              <TouchableOpacity style={s.rankRow} activeOpacity={0.7}
+                onPress={() => router.push({ pathname: '/ranking', params: { scope: 'comunitat' } })}>
+                <OponexMark size={13} />
+                <Text style={s.rankPos}>{ord(spots.comunitat.pos)}</Text>
+                <Text style={s.rankOf} numberOfLines={1}>de {spots.comunitat.of} · Comunitat</Text>
+              </TouchableOpacity>
+            ) : (
+              <Text style={s.hint} numberOfLines={2}>{mark === null ? 'Fes les 3 proves per entrar al rànquing' : ' '}</Text>
+            )}
+          </>
+        )}
+      </View>
+    </TouchableOpacity>
+  );
+}
+
+const s = StyleSheet.create({
+  ...homeCardStyles,
+  exRow:   { flexDirection: 'row', gap: 4 },
+  // cada prova en una cel·la (icona a sobre, nota a sota): omple l'alçada com la minigràfica d'Estudi
+  ex:      { flex: 1, alignItems: 'center', gap: 2, paddingVertical: 4, borderRadius: 8, backgroundColor: Colors.surfaceSunken },
+  exVal:   { fontFamily: 'BarlowCondensed-Bold', fontSize: 15, lineHeight: 17, color: Colors.textSecondary },
+  rank:    { gap: 5 },
+  rankRow: { flexDirection: 'row', alignItems: 'baseline', gap: 5 },
+  rankPos: { fontFamily: 'BarlowCondensed-Bold', fontSize: 18, lineHeight: 20, color: Colors.textPrimary },
+  rankOf:  { flex: 1, fontFamily: 'Barlow-Regular', fontSize: 11, color: Colors.textMuted },
+});

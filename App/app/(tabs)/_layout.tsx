@@ -1,0 +1,107 @@
+import { View, StyleSheet } from 'react-native';
+import { Tabs } from 'expo-router';
+import { IconHome, IconUsers, IconUser } from '@tabler/icons-react-native';
+import { FitIcon, StudyIcon } from '@/features/onboarding/components/ServiceIcons';
+import { SessionPill } from '@/features/study/components/SessionPill';
+import { Colors } from '@/core/theme/colors';
+import { STUDY_ONLY } from '@/core/config';
+
+const TAB_BAR_STYLE = {
+  backgroundColor: Colors.bgDark,
+  borderTopColor: Colors.border,
+  borderTopWidth: 1,
+  paddingTop: 6,
+  height: 62,
+};
+
+function tabIcon(Icon: React.ComponentType<{ size: number; color: string }>) {
+  const TabBarIcon = ({ color }: { color: string; focused: boolean }) => (
+    <Icon size={20} color={color} />
+  );
+  return TabBarIcon;
+}
+
+function serviceTabIcon(Icon: React.ComponentType<{ size?: number; color?: string }>) {
+  const ServiceTabBarIcon = ({ color }: { color: string; focused: boolean }) => (
+    <Icon size={20} color={color} />
+  );
+  return ServiceTabBarIcon;
+}
+
+// Al tocar el tab (Fit / Study) volvemos siempre a la raíz de su stack — así el
+// usuario aterriza en la sección principal aunque estuviera en una subpantalla.
+function resetToRootOnPress(target: 'fit' | 'study') {
+  return ({ navigation }: { navigation: { navigate: (name: string, params?: object) => void } }) => ({
+    tabPress: (e: { preventDefault: () => void }) => {
+      e.preventDefault();
+      navigation.navigate(target, { screen: 'index' });
+    },
+  });
+}
+
+export default function TabLayout() {
+  return (
+    // La píldora flota sobre la tab bar en TODAS las tabs: una sesión de estudio en
+    // curso no puede desaparecer de vista porque te vayas a mirar tus marcas de Fit.
+    <View style={s.root}>
+      <Tabs
+      screenOptions={{
+        headerShown: false,
+        tabBarStyle: TAB_BAR_STYLE,
+        tabBarActiveTintColor: Colors.blue,
+        // El gris de antes (#1A4060) quedaba a 1,8 de contraste: la pestaña
+        // inactiva era ilegible con poco brillo.
+        tabBarInactiveTintColor: Colors.textMuted,
+        tabBarLabelStyle: {
+          fontSize: 10,
+          fontFamily: 'Barlow-SemiBold',
+          marginBottom: 4,
+        },
+      }}
+    >
+        <Tabs.Screen
+          name="index"
+          options={{
+            title: 'Inici', tabBarLabel: 'Inici', tabBarIcon: tabIcon(IconHome),
+            // `href: null` la saca del tab bar pero NO desregistra la ruta: los
+            // enlaces internos siguen resolviendo y expo-router no protesta.
+            href: STUDY_ONLY ? null : undefined,
+          }}
+        />
+        <Tabs.Screen
+          name="fit"
+          options={{
+            title: 'Fit', tabBarLabel: 'Fit', tabBarIcon: serviceTabIcon(FitIcon),
+            href: STUDY_ONLY ? null : undefined,
+          }}
+          listeners={resetToRootOnPress('fit')}
+        />
+        <Tabs.Screen
+          name="study"
+          options={{ title: 'Study', tabBarLabel: 'Study', tabBarIcon: serviceTabIcon(StudyIcon) }}
+          listeners={resetToRootOnPress('study')}
+        />
+        <Tabs.Screen
+          name="ranking/index"
+          options={{
+            title: 'Rànquing', tabBarLabel: 'Rànquing', tabBarIcon: tabIcon(IconUsers),
+            href: STUDY_ONLY ? null : undefined,
+          }}
+        />
+        <Tabs.Screen
+          name="perfil/index"
+          options={{
+            title: 'Perfil', tabBarLabel: 'Perfil', tabBarIcon: tabIcon(IconUser),
+            href: STUDY_ONLY ? null : undefined,
+          }}
+        />
+      </Tabs>
+
+      <SessionPill />
+    </View>
+  );
+}
+
+const s = StyleSheet.create({
+  root: { flex: 1, backgroundColor: Colors.bgDark },
+});

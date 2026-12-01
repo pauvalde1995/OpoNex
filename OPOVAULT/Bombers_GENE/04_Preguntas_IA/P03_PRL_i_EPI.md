@@ -1,0 +1,1240 @@
+---
+tema: 3
+nom: PRL i EPI
+temari: "[[T03_PRL_i_EPI]]"
+estat: esborrany
+voltes: 2
+preguntes: 106
+ultima_volta: "21/11/2026"
+---
+
+# P03 · Tests de PRL i EPI
+
+> **Banc de preguntes IA del tema (en revisió).** Preguntes tipus test (4 opcions) generades a partir del temari `T03_PRL_i_EPI.md`. La resposta correcta i el desenvolupament són a la línia *Solució*. Cada pregunta cita l'apartat del temari.
+>
+> ✅ **Format d'examen de `REGLES.md` §2.0**: opcions en majúscula amb punt final, preguntes del motlle **CORRECTA/INCORRECTA** i del motlle **citant la norma**.
+>
+> **Dificultat:** 🟢 **Bàsic** · 🟡 **Mitjà** · 🔴 **Avançat** · ⚫ **Molt difícil**. Ordenades de menys a més dins de cada bloc.
+>
+> **ID:** `P03-<BLOC>-<núm>` — Llei 31/1995: OBJ · DEF · PRIN · DRET · FORM · RGI · SALUT · COL · SERV · PART · DELEG · COM · ORG · EPI: EPI · CAT · MARC · INFO.
+>
+> 🔴 **Les definicions de l'article 4 es pregunten PARAULA PER PARAULA.** El tribunal construeix els distractors **canviant una sola paraula** (`81/25#57`: «segur» per «probable», «mediat» per «immediat», «o» per «i»).
+>
+> 🔑 **Regla d'or de tot el tema:** **evitar → avaluar el que no s'ha pogut evitar → protecció col·lectiva → protecció individual.** L'**EPI és sempre l'últim recurs**, i es repeteix idèntica a l'art. 15.1.h, a l'art. 17.2 i a l'art. 4 del RD 773/1997.
+>
+> ⚠️ **No confondre les dues normes d'EPI:** el **RD 773/1997** regula la **utilització** (empresariat i treballador) i el **Reglament (UE) 2016/425**, el **producte** (fabricant): categories, conformitat i marcatge CE.
+>
+> ⚠️ **1a volta: no s'ha generat res de l'`## Annex`** (decisió de Pau, 01/08/2026).
+>
+> ⚫ **2a volta — Molt difícil (21/11/2026): +5 preguntes ⚫** (DELEG-08 · RGI-06 · MARC-05 · CAT-08 · EPI-12). Nivell per sobre de 🔴, definit a `REGLES.md` §3: creuen apartats, CORRECTA/INCORRECTA amb dues dades per opció, càlculs de més d'un pas o condicions simultànies.
+>
+> ### 🔁 Historial de voltes
+>
+> | Volta | Data | Noves | Acumulat |
+> |---|---|---|---|
+> | **1a** | 02/08/2026 | 101 | 101 |
+> | **2a · ⚫** | 21/11/2026 | +5 | **106** |
+>
+> *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
+>
+> **Revisió (Pau).** A cada pregunta hi ha `> **PAU** — ⬜ pendent · Feedback:`. Canvia `⬜ pendent` per **✅ aprovada** (va al banc oficial) o **❌ descartada**, i escriu-hi el que vulguis. No toco cap pregunta fins que m'avisis.
+
+## 1. Objecte i àmbit d'aplicació *(§1.1.1 · §1.1.2)*
+
+**P03-OBJ-01 · 🟡 Mitjà**
+Què integra «la **normativa de prevenció de riscos laborals**» segons l'article 1?
+- A) Exclusivament la Llei 31/1995 i els seus reglaments de desplegament.
+- B) La Llei, les seves disposicions de desenvolupament o complementàries **i qualsevol altra norma, legal o convencional**, que contingui prescripcions sobre mesures preventives.
+- C) La Llei 31/1995 i les normes tècniques harmonitzades EN.
+- D) La Llei 31/1995 i els convenis internacionals ratificats per l'Estat.
+
+*Solució:* **B)** — la integren la **Llei**, les seves disposicions de **desenvolupament o complementàries** i **qualsevol altra norma, legal o convencional**, que contingui prescripcions sobre la matèria: per això **un conveni col·lectiu també és normativa de PRL**. *(§1.1.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-OBJ-02 · 🔴 Avançat**
+Quin caràcter tenen les disposicions laborals de la Llei 31/1995 (art. 2.2)?
+- A) De dret dispositiu, modificable per acord entre les parts.
+- B) De dret imperatiu absolut, no modificable en cap sentit.
+- C) De **dret necessari mínim indisponible**: es poden **millorar i desenvolupar** en els convenis col·lectius, però **mai rebaixar**.
+- D) De dret supletori respecte del que pactin els convenis col·lectius.
+
+*Solució:* **C)** — «dret necessari **mínim indisponible**» és la **fórmula literal**. El conveni només pot anar **cap amunt**. *(§1.1.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-OBJ-03 · 🔴 Avançat**
+A quin col·lectiu s'aplica la Llei 31/1995 **directament i sense excepció**?
+- A) Al personal dels serveis operatius de protecció civil.
+- B) Al personal de les Forces Armades.
+- C) Al servei de la llar familiar.
+- D) Al **personal d'administració i tècnic de l'Administració pública**.
+
+*Solució:* **D)** — és la pregunta oficial `81/19.1#46`, i els tres distractors són **exactament les tres exclusions** dels arts. 3.2 i 3.4. La Llei s'aplica tant a les relacions laborals de l'Estatut dels treballadors com a les **relacions administratives o estatutàries** del personal de les administracions públiques, i també a les **societats cooperatives** amb socis que hi presten treball personal. *(§1.1.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-OBJ-04 · 🔴 Avançat**
+Quines funcions públiques exclou l'article 3.2 de la Llei?
+- A) **Policia, seguretat i resguard duaner**; **serveis operatius de protecció civil i peritatge forense** en casos de **greu risc, catàstrofe i calamitat pública**; i **Forces Armades** i activitats militars de la Guàrdia Civil.
+- B) Policia, bombers i serveis sanitaris d'emergència.
+- C) Forces Armades i personal penitenciari.
+- D) Policia, serveis d'emergència i servei de la llar familiar.
+
+*Solució:* **A)** — queden excloses **policia, seguretat i resguard duaner** i els **serveis operatius de protecció civil i peritatge forense** en casos de **greu risc, catàstrofe i calamitat pública**. ⚠️ **l'exclusió és per ACTIVITAT, no per col·lectiu**: la feina ordinària del cos (parc, formació, manteniment) **sí que queda plenament coberta**; el que se n'exclou és la **intervenció operativa** en aquells supòsits. I la Llei **ha d'inspirar la normativa específica** d'aquests treballadors: l'exclusió **no els deixa desprotegits**. *(§1.1.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-OBJ-05 · 🟡 Mitjà**
+Quin règim té el **servei de la llar familiar**?
+- A) S'hi aplica la Llei amb les particularitats de la seva normativa específica.
+- B) **NO** se li aplica la Llei, però el **titular de la llar** està obligat a tenir cura que la feina es faci en les degudes condicions de seguretat i higiene.
+- C) S'hi aplica íntegrament la Llei, sense excepcions.
+- D) S'hi aplica només el capítol de drets i obligacions.
+
+*Solució:* **B)** `[art. 3.4]` — al **servei de la llar familiar** **NO** se li aplica la Llei, però el **titular de la llar** està obligat a tenir cura que la feina es faci en les degudes condicions de seguretat i higiene. Els altres dos règims especials són diferents: als **centres i establiments militars** sí que s'hi aplica la Llei, amb les particularitats de la seva normativa, i als **establiments penitenciaris** s'hi adapten les activitats que ho justifiquin `[art. 3.3]`. *(§1.1.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-OBJ-06 · 🟡 Mitjà**
+Quin és l'**objecte** de la Llei 31/1995 (art. 2.1)?
+- A) Determinar les prestacions per accident de treball i malaltia professional.
+- B) Regular la responsabilitat de l'empresariat pels accidents de treball.
+- C) Establir el règim sancionador de les infraccions en matèria laboral.
+- D) Promoure la **seguretat i la salut dels treballadors** mitjançant mesures i activitats per **prevenir els riscos derivats del treball**.
+
+*Solució:* **D)** — a aquest efecte estableix els **principis generals** de prevenció, l'**eliminació o disminució** dels riscos i la **informació, la consulta, la participació equilibrada i la formació** dels treballadors. *(§1.1.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+**P03-OBJ-07 · 🔴 Avançat**
+Indica la resposta **INCORRECTA** sobre l'àmbit d'aplicació de la Llei 31/1995:
+- A) S'aplica a les relacions administratives o estatutàries del personal de les administracions públiques.
+- B) S'aplica a les societats cooperatives amb socis que hi presten treball personal.
+- C) Als establiments penitenciaris s'hi adapten les activitats que ho justifiquin.
+- D) Les activitats excloses de l'article 3.2 queden fora de qualsevol normativa de seguretat i salut.
+
+*Solució:* **D)** — és fals que les activitats excloses de l'**art. 3.2** quedin fora de **qualsevol** normativa de seguretat i salut: al contrari: la Llei **ha d'inspirar la normativa específica** que reguli la seguretat i la salut d'aquests treballadors. 🔑 **L'exclusió no els deixa desprotegits: els remet a una norma pròpia**, exactament el mateix mecanisme que l'exclusió dels **equips dels serveis de socors i salvament** de la definició d'EPI. *(§1.1.2 · §2.1.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+
+## 2. Definicions de l'article 4 *(§1.1.3)*
+
+**P03-DEF-01 · 🔴 Avançat**
+Què és un **risc laboral greu i imminent** segons l'article 4.4t?
+- A) El que sigui **segur racionalment** que es materialitzi en un futur immediat i pugui suposar un dany greu.
+- B) El que sigui probable racionalment que es materialitzi en un futur **mediat** i pugui suposar un dany greu.
+- C) El que sigui **probable racionalment** que es materialitzi en un **futur immediat** **i** pugui suposar un **dany greu** per a la salut dels treballadors.
+- D) El que sigui probable racionalment que es materialitzi en un futur immediat **o** pugui suposar un dany greu.
+
+*Solució:* **C)** — dues convocatòries hi van (`81/24#22` i `81/25#57`), i els distractors A), B) i D) són **literalment els tres paranys documentats**: canviar **probable → segur**, **immediat → mediat** i la **i → o** (les dues condicions són **acumulatives**). 🔑 Memoritza el trio: **probable racionalment · futur immediat · dany greu**. I `81/24#22` descarta «que **ja s'hagi produït** el dany»: si el dany ja hi és, **no és risc**. *(§1.1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-DEF-02 · 🔴 Avançat**
+Com es qualifica la **gravetat** d'un risc laboral (art. 4.2n)?
+- A) Valorant únicament la severitat del dany previsible.
+- B) Valorant únicament la probabilitat que es produeixi el dany.
+- C) Valorant **conjuntament la probabilitat** que es produeixi el dany **i la seva severitat**.
+- D) Segons el nombre de treballadors exposats i el temps d'exposició.
+
+*Solució:* **C)** — la gravetat es qualifica valorant **conjuntament la probabilitat** que es produeixi el dany **i la seva severitat**: el **risc laboral** és la **possibilitat** que un treballador pateixi un determinat dany derivat del treball. La qualificació és sempre **el producte de dos factors**, mai d'un de sol. *(§1.1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-DEF-03 · 🔴 Avançat**
+Què és la **prevenció** segons l'article 4.1r?
+- A) El conjunt de mesures adoptades per l'empresariat per complir la normativa de seguretat.
+- B) El conjunt d'activitats o mesures adoptades o previstes **en totes les fases d'activitat de l'empresa** amb la finalitat d'**evitar o disminuir** els riscos derivats del treball.
+- C) L'avaluació sistemàtica dels riscos existents als llocs de treball.
+- D) La planificació de l'activitat preventiva derivada de l'avaluació de riscos.
+
+*Solució:* **B)** — la clau és **«en totes les fases d'activitat de l'empresa»**: la prevenció no és una fase, és transversal. *(§1.1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-DEF-04 · 🟡 Mitjà**
+Què són els **danys derivats del treball**?
+- A) Els accidents de treball i les malalties professionals reconegudes.
+- B) Les lesions que causen una incapacitat superior a un dia de feina.
+- C) Les **malalties, patologies o lesions** sofertes **amb motiu o ocasió** de la feina.
+- D) Qualsevol menyscabament de la salut atribuïble a les condicions de treball.
+
+*Solució:* **C)** — la fórmula **«amb motiu o ocasió»** és literal i més àmplia que la de la Seguretat Social. *(§1.1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-DEF-05 · 🟡 Mitjà**
+Què és un **equip de treball** segons l'article 4.6è?
+- A) **Qualsevol màquina, aparell, instrument o instal·lació** utilitzada en el treball.
+- B) El conjunt de mitjans materials assignats a un lloc de treball concret.
+- C) Qualsevol equip destinat a ser portat o subjectat pel treballador.
+- D) Els equips de protecció col·lectiva instal·lats al centre de treball.
+
+*Solució:* **A)** — un **equip de treball** és **qualsevol màquina, aparell, instrument o instal·lació utilitzada en el treball** `[art. 4.6è]`: la definició va pel **mitjà**, no per a qui el fa servir. **Qualsevol equip destinat a ser portat o subjectat pel treballador** és la definició d'**EPI** del RD 773/1997. I una **condició de treball** és qualsevol característica de la feina que pugui tenir una **influència significativa** en la generació de riscos `[art. 4.7è]`. *(§1.1.3 · §2.1.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-DEF-06 · 🔴 Avançat**
+Què són els processos, activitats o equips **potencialment perillosos** (art. 4.5è)?
+- A) Els que poden causar danys irreversibles o la mort.
+- B) Els que requereixen autorització administrativa prèvia per a la seva utilització.
+- C) Els que estan sotmesos a vigilància de la salut obligatòria.
+- D) Els que originen riscos per als qui els desenvolupen o utilitzen **en absència de mesures preventives específiques**.
+
+*Solució:* **D)** — la clau és **«en absència de mesures preventives específiques»**: el perill és potencial, no actual. *(§1.1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-DEF-07 · 🔴 Avançat**
+Quan hi ha **risc greu i imminent** en cas d'**exposició a agents** que puguin causar danys greus?
+- A) Quan el dany es manifesti dins de les 24 hores següents a l'exposició.
+- B) Quan sigui probable racionalment que es materialitzi en un futur immediat una exposició de la qual se'n puguin derivar danys greus, **encara que aquests no es manifestin de manera immediata**.
+- C) Únicament quan l'exposició superi els valors límit ambientals.
+- D) Quan l'agent estigui classificat com a cancerigen o mutagènic.
+
+*Solució:* **B)** — hi ha **risc greu i imminent** quan sigui racionalment probable que es materialitzi en un futur immediat una **exposició** de la qual se'n puguin derivar danys greus, **encara que aquests no es manifestin de manera immediata**. És l'**ampliació de l'art. 4.4t**, i és la **porta d'entrada de les exposicions diferides**: el càncer no és immediat, però **l'exposició sí**. *(§1.1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+## 3. Principis de l'acció preventiva *(§1.2 · §1.3)*
+
+**P03-PRIN-01 · 🔴 Avançat**
+Quin és el **primer** principi de l'acció preventiva (art. 15.1.a)?
+- A) Avaluar els riscos que no es poden evitar.
+- B) Combatre els riscos en el seu origen.
+- C) **Evitar els riscos.**
+- D) Planificar la prevenció.
+
+*Solució:* **C)** — l'ordre de les tres primeres lletres és **evitar (a) → avaluar el que no es pot evitar (b) → combatre en l'origen (c)**. És la pregunta oficial `81/24#97`. *(§1.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-PRIN-02 · 🔴 Avançat**
+Quina d'aquestes afirmacions **NO** és un principi de l'acció preventiva?
+- A) Adaptar la feina a la persona.
+- B) Substituir el que sigui perillós pel que comporti poc perill o cap.
+- C) Tenir en compte l'evolució de la tècnica.
+- D) **Adaptar la persona al treball.**
+
+*Solució:* **D)** — és la **negació exacta** del principi de la lletra d), que és **adaptar la feina a la persona** (concepció del lloc, elecció d'equips i mètodes, atenuar la feina monòtona i repetitiva). Els altres dos paranys documentats de `81/24#97` són «combatre els riscos **només quan es manifestin**» i «prioritzar la **individual** a la col·lectiva». *(§1.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-PRIN-03 · 🔴 Avançat**
+Què estableix el principi de l'article 15.1.h?
+- A) Donar **prioritat a la protecció col·lectiva** respecte de la **individual**.
+- B) Donar prioritat a la protecció individual quan el risc sigui greu.
+- C) Combinar sempre protecció col·lectiva i individual.
+- D) Facilitar les degudes instruccions als treballadors.
+
+*Solució:* **A)** — l'art. 15.1.h mana donar **prioritat a la protecció col·lectiva** respecte de la **individual**. 🔑 és la **regla d'or** de tot el tema, i es repeteix idèntica a l'**art. 17.2** de la Llei i a l'**art. 4 del RD 773/1997**: l'**EPI és sempre l'últim recurs**. **Facilitar les degudes instruccions** als treballadors és la lletra **i)**, l'últim principi de la llista. *(§1.2 · §1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-PRIN-04 · 🔴 Avançat**
+Què ha de preveure l'**efectivitat de les mesures preventives** segons l'article 15.4?
+- A) Els errors del sistema de gestió de la prevenció.
+- B) Qualsevol conducta imprudent del treballador, inclosa la temerària.
+- C) Únicament les situacions previsibles en condicions normals de treball.
+- D) Les distraccions i les **imprudències no temeràries** del treballador.
+
+*Solució:* **D)** — la clau és **«no temeràries»**: la imprudència **temerària** queda fora. El mateix article obliga a considerar les **capacitats professionals** en encarregar les feines `[15.2]` i limita l'accés a **zones de risc greu i específic** als treballadors que hagin rebut **informació suficient i adequada** `[15.3]`. *(§1.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-PRIN-05 · 🔴 Avançat**
+Quan ha de proporcionar l'empresariat els **equips de protecció individual** (art. 17.2)?
+- A) Sempre que ho sol·liciti el treballador.
+- B) Quan els riscos **no es puguin evitar o no puguin ser prou limitats** pels mitjans tècnics de **protecció col·lectiva** o per mesures, mètodes o procediments d'**organització** de la feina.
+- C) Sempre que hi hagi risc de qualsevol naturalesa al lloc de treball.
+- D) Quan així ho determini el servei de prevenció en l'avaluació inicial.
+
+*Solució:* **B)** — l'empresariat ha de proporcionar els EPI quan els riscos **no es puguin evitar o no puguin ser prou limitats** pels mitjans tècnics de **protecció col·lectiva** o per mesures, mètodes o procediments d'organització del treball, i ha de **vetllar per l'ús efectiu** dels equips. L'article 17.1 exigeix a més que els **equips de treball** siguin **adequats** a la feina i estiguin **adaptats**, i que, si l'ús presenta un **risc específic**, la **utilització quedi reservada** als encarregats i la **reparació, transformació i manteniment** vagin a càrrec de personal **específicament capacitat**. *(§1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-PRIN-06 · 🟡 Mitjà**
+Quants principis de l'acció preventiva llista l'article 15.1?
+- A) Set.
+- B) **Nou.**
+- C) Deu.
+- D) Sis.
+
+*Solució:* **B)** — l'art. 15.1 llista **nou** principis, i **hi consten per ordre**, cosa que el tribunal explota: **a** evitar · **b** avaluar el que no s'evita · **c** combatre en l'origen · **d** adaptar la feina a la persona · **e** evolució de la tècnica · **f** substituir el perillós · **g** planificar la prevenció · **h** col·lectiva abans que individual · **i** instruccions als treballadors. *(§1.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+**P03-PRIN-07 · 🔴 Avançat**
+Assenyala la resposta **CORRECTA** sobre els principis de l'acció preventiva:
+- A) El primer principi és avaluar els riscos existents al lloc de treball.
+- B) La protecció individual té prioritat sobre la col·lectiva quan el risc és greu.
+- C) Els principis obliguen a adaptar la persona a les exigències del treball.
+- D) L'ordre de les tres primeres lletres és **evitar els riscos → avaluar els que no es poden evitar → combatre'ls en el seu origen**.
+
+*Solució:* **D)** — l'ordre de les tres primeres lletres és **evitar els riscos → avaluar els que no es poden evitar → combatre'ls en el seu origen**. 🔑 la **regla d'or** de tot el tema: **evitar → avaluar el que no s'ha pogut evitar → col·lectiva → individual**. L'avaluació **no és el primer pas** (només s'avalua el que **no s'ha pogut evitar**), la **col·lectiva sempre va primer** i el principi és adaptar **la feina a la persona**, no al revés. *(§1.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+
+## 4. Drets, pla de prevenció i documentació *(§1.4.1 · §1.4.2 · §1.4.6)*
+
+**P03-DRET-01 · 🔴 Avançat**
+A càrrec de qui va el **cost de les mesures** de seguretat i salut en el treball (art. 14.5)?
+- A) De l'**empresariat**: «de cap manera no pot ser a càrrec dels treballadors».
+- B) Es reparteix entre l'empresariat i els treballadors.
+- C) Del Servei Català de la Salut, en el cas del personal públic.
+- D) De la mútua col·laboradora amb la Seguretat Social.
+
+*Solució:* **A)** — el cost de les mesures de seguretat i salut va **íntegrament a càrrec de l'empresariat**, i la fórmula de l'art. 14.5 és **absoluta**: «**de cap manera** no pot ser a càrrec dels treballadors». És la pregunta oficial `81/19.1#52`. Per tant **no existeix cap repartiment** del cost, ni amb els treballadors, ni amb la mútua, ni amb el Servei Català de la Salut. *(§1.4.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-DRET-02 · 🔴 Avançat**
+Què implica per a l'empresariat el **dret a la protecció eficaç** dels treballadors (art. 14)?
+- A) Un deure compartit amb els representants dels treballadors.
+- B) Un deure de mitjans que decau si s'ha concertat un servei de prevenció aliè.
+- C) Un deure limitat als riscos identificats a l'avaluació inicial.
+- D) Un deure correlatiu de protecció, que és també **deure de les administracions públiques** respecte del seu personal, i que **no s'extingeix per delegar funcions ni per concertar un servei aliè**.
+
+*Solució:* **D)** `[art. 14.4]` — el dret a la protecció eficaç implica per a l'empresariat un **deure correlatiu de protecció**, que és també **deure de les administracions públiques** respecte del seu personal i que **no s'extingeix amb el compliment formal**: formen part d'aquest dret la **informació, la consulta i participació, la formació preventiva, la paralització de l'activitat** en cas de risc greu i imminent i la **vigilància de la salut**. *(§1.4.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-DRET-03 · 🔴 Avançat**
+Quins són els **dos instruments essencials** del pla de prevenció (art. 16)?
+- A) L'auditoria del sistema i la memòria anual d'activitats.
+- B) La vigilància de la salut i la investigació d'accidents.
+- C) L'**avaluació de riscos** i la **planificació de l'activitat preventiva**.
+- D) L'avaluació de riscos i la formació dels treballadors.
+
+*Solució:* **C)** — la prevenció **s'ha d'integrar en el sistema general de gestió** de l'empresa, a **tots els nivells jeràrquics**, mitjançant el **pla de prevenció de riscos laborals**. *(§1.4.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-DRET-04 · 🟡 Mitjà**
+Quan s'**actualitza** i quan es **revisa** l'avaluació de riscos?
+- A) S'actualitza i es revisa sempre alhora, en el mateix acte.
+- B) S'actualitza anualment i es revisa cada tres anys.
+- C) S'actualitza quan ho demanen els delegats de prevenció i es revisa quan ho ordena la Inspecció.
+- D) S'**actualitza** quan canvien les condicions i es **revisa** quan s'han produït danys.
+
+*Solució:* **D)** — l'avaluació s'**actualitza** quan **canvien les condicions** i es **revisa** quan **s'han produït danys**. L'avaluació **inicial** té en compte la **naturalesa de l'activitat**, les característiques dels **llocs** i dels **treballadors**. I si hi ha hagut un dany o apareixen **indicis que les mesures són insuficients**, l'empresariat ha d'**investigar-ne les causes** `[art. 16.3]`. *(§1.4.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-DRET-05 · 🔴 Avançat**
+Quina documentació ha de conservar l'empresariat a disposició de l'autoritat laboral (art. 23)?
+- A) Únicament l'avaluació de riscos i la planificació preventiva.
+- B) **Pla de prevenció · avaluació de riscos · planificació preventiva · controls de l'estat de salut · relació d'accidents i malalties professionals** que hagin causat una incapacitat **superior a un dia** de feina.
+- C) Pla de prevenció, avaluació de riscos i totes les actes del comitè de seguretat i salut.
+- D) Tota la documentació preventiva de l'empresa dels darrers cinc anys.
+
+*Solució:* **B)** — 🔑 el llindar és **incapacitat superior a UN DIA de feina**. *(§1.4.6)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-DRET-06 · 🟡 Mitjà**
+Què estableix la **coordinació d'activitats empresarials** (art. 24)?
+- A) Que quan en un mateix centre hi treballen **dues empreses o més** han de **cooperar**, i que l'**empresari titular** del centre ha d'**informar i instruir** els altres; també s'aplica als **autònoms**.
+- B) Que l'empresa principal assumeix la responsabilitat preventiva de les contractistes.
+- C) Que cada empresa respon únicament dels seus treballadors, sense deure de cooperació.
+- D) Que la coordinació correspon al servei de prevenció de l'empresa de més plantilla.
+
+*Solució:* **A)** — la inclusió dels **autònoms** és un matís que es pregunta. *(§1.4.6)*
+
+> **PAU** — ⬜ pendent · Feedback:
+**P03-DRET-07 · 🔴 Avançat**
+Indica la resposta **INCORRECTA** sobre els drets i la documentació preventiva:
+- A) La prevenció s'ha d'integrar en el sistema general de gestió de l'empresa a tots els nivells jeràrquics.
+- B) El pla de prevenció, l'avaluació de riscos i la planificació preventiva s'han de conservar a disposició de l'autoritat laboral.
+- C) **Concertar un servei de prevenció aliè eximeix l'empresariat del deure de protecció.**
+- D) Si hi ha hagut un dany o indicis que les mesures són insuficients, l'empresariat n'ha d'investigar les causes.
+
+*Solució:* **C)** — l'art. 14.4 diu exactament el contrari: **delegar funcions o concertar un servei aliè NO eximeix** l'empresariat. El deure de protecció és **indelegable**, igual que el **cost** de les mesures **de cap manera** pot ser a càrrec dels treballadors. *(§1.4.1 · §1.4.2 · §1.4.6)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+
+## 5. Informació, formació i emergències *(§1.4.3)*
+
+**P03-FORM-01 · 🔴 Avançat**
+En quin moment s'ha de donar la **formació preventiva** al treballador (art. 19)?
+- A) **Abans** de la contractació.
+- B) **En el moment de la contractació**, sigui quina sigui la modalitat o la durada, i quan hi hagi **canvis en les funcions**, **noves tecnologies** o **canvis en els equips** de treball.
+- C) Dins dels tres primers mesos de la relació laboral.
+- D) Quan ho determini el servei de prevenció en la planificació anual.
+
+*Solució:* **B)** — és la pregunta oficial `81/19.2#86`, i el distractor a descartar és precisament **«abans de la contractació»**. La formació s'ha de **repetir periòdicament** si cal. *(§1.4.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-FORM-02 · 🔴 Avançat**
+En quin horari s'ha d'impartir la **formació preventiva** i a càrrec de qui va?
+- A) Sempre fora de l'horari, compensant amb hores extraordinàries; el cost es reparteix.
+- B) Dins la jornada, amb un màxim de 40 hores anuals a càrrec de l'empresariat.
+- C) **Dins la jornada laboral sempre que sigui possible**; si no, **fora, però descomptant de la jornada** les hores esmerçades. **En cap cas** a càrrec dels treballadors.
+- D) A criteri de l'empresariat, sempre que es garanteixi la seva efectivitat.
+
+*Solució:* **C)** — la formació s'ha d'impartir **dins la jornada laboral sempre que sigui possible** i, si no, **fora però descomptant-ne les hores de la jornada**; i **en cap cas** va a càrrec del treballador. És la pregunta oficial `81/21#59`; els distractors documentats **inventen les «40 hores anuals»** i les «hores extraordinàries». La formació ha de ser **teòrica i pràctica, suficient i adequada**, i **centrada en el lloc de treball o la funció** concreta. *(§1.4.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-FORM-03 · 🔴 Avançat**
+Com es canalitza la **informació** als treballadors quan hi ha representants (art. 18)?
+- A) A través dels representants, però **cada treballador ha de ser informat directament** dels riscos **específics del seu lloc**.
+- B) Exclusivament a través dels representants, en tot cas.
+- C) Directament a cada treballador, sense intervenció dels representants.
+- D) A través del comitè de seguretat i salut, si n'hi ha.
+
+*Solució:* **A)** — la informació abasta els **riscos** (de l'empresa i del lloc concret), les **mesures de protecció i prevenció** i les **mesures d'emergència**. *(§1.4.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-FORM-04 · 🔴 Avançat**
+Quines **mesures d'emergència** ha d'adoptar l'empresariat (art. 20)?
+- A) La designació d'un cap d'emergència amb formació específica acreditada.
+- B) Un pla d'autoprotecció homologat per la comissió de protecció civil.
+- C) Un simulacre anual amb participació de tota la plantilla.
+- D) Mesures de **primers auxilis, lluita contra incendis i evacuació**, designant el personal encarregat i **comprovant-ne periòdicament** el funcionament.
+
+*Solució:* **D)** — el personal designat ha de tenir **formació**, ser en **nombre suficient** i disposar de **material adequat**. Cal, a més, organitzar les relacions amb **serveis externs**: primers auxilis, urgències i **salvament i lluita contra incendis**. *(§1.4.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-FORM-05 · 🟡 Mitjà**
+Sobre què s'ha d'informar el treballador segons l'article 18?
+- A) Sobre els riscos **de l'empresa i del seu lloc concret**, les **mesures de protecció i prevenció** i les **mesures d'emergència**.
+- B) Sobre els riscos del seu lloc i els resultats de la vigilància de la salut.
+- C) Sobre l'avaluació de riscos i la planificació preventiva completes.
+- D) Sobre els riscos generals de l'activitat i el conveni col·lectiu aplicable.
+
+*Solució:* **A)** — són **tres blocs**, i el tercer (mesures d'emergència) és el que més s'oblida als distractors. *(§1.4.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+## 6. Risc greu i imminent i paralització *(§1.4.4)*
+
+**P03-RGI-01 · 🔴 Avançat**
+Qui pot acordar la **paralització de l'activitat** de l'article 21.3?
+- A) L'inspector de Treball, quan aprecia risc greu i imminent.
+- B) Els **representants legals dels treballadors**, per **majoria**; si no es pot reunir l'òrgan de representació amb la urgència requerida, **per majoria els delegats de prevenció**.
+- C) El comitè de seguretat i salut, per acord paritari.
+- D) El servei de prevenció, previ informe a l'empresariat.
+
+*Solució:* **B)** — la paralització de l'**art. 21.3** l'acorden els **representants legals dels treballadors per majoria**; i si l'òrgan de representació no es pot reunir amb la urgència requerida, la poden acordar **per majoria els delegats de prevenció**. ⚠️ No confondre-la amb la paralització de l'**art. 44**, que és la que ordena l'**inspector de Treball** en apreciar risc greu i imminent: són **dos mecanismes diferents** i és fàcil que una pregunta els creui. *(§1.4.4 · §1.8)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-RGI-02 · 🔴 Avançat**
+En quin termini ha d'**anul·lar o ratificar** l'autoritat laboral l'acord de paralització?
+- A) En 48 hores.
+- B) En 72 hores.
+- C) En **24 hores**.
+- D) En el termini màxim de 5 dies hàbils.
+
+*Solució:* **C)** `[art. 21.3]` — l'autoritat laboral ha d'**anul·lar o ratificar** l'acord de paralització en **24 hores**, i l'acord es comunica **immediatament** a l'empresa i a l'**autoritat laboral**. *(§1.4.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-RGI-03 · 🔴 Avançat**
+Quin dret té el **treballador** davant d'un risc greu i imminent (art. 21.2)?
+- A) Exigir la presència immediata del servei de prevenció.
+- B) **Interrompre l'activitat i abandonar el lloc** de treball quan consideri que comporta un risc greu i imminent per a la seva vida o salut.
+- C) Sol·licitar el canvi de lloc de treball fins que desaparegui el risc.
+- D) Requerir la paralització a l'autoritat laboral.
+
+*Solució:* **B)** — el treballador té dret a **interrompre l'activitat i abandonar el lloc de treball** quan consideri que comporta un **risc greu i imminent** per a la seva vida o salut, i els treballadors o representants **no poden patir cap perjudici** per això, **tret que hagin actuat de mala fe o amb negligència greu** `[art. 21.4]`. *(§1.4.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-RGI-04 · 🔴 Avançat**
+Quines obligacions té l'empresariat davant d'un risc greu i imminent (art. 21.1)?
+- A) Aturar l'activitat fins que el servei de prevenció n'avaluï l'abast.
+- B) Comunicar-ho a l'autoritat laboral en el termini de 24 hores.
+- C) Convocar el comitè de seguretat i salut amb caràcter extraordinari.
+- D) **Informar-ne com més aviat millor** els treballadors afectats, adoptar mesures i donar instruccions perquè puguin **interrompre l'activitat i abandonar el lloc**, i fer possible que qui **no pugui contactar amb el seu superior** pugui adoptar les mesures necessàries.
+
+*Solució:* **D)** — l'empresariat ha d'**informar-ne com més aviat millor** els treballadors afectats, **adoptar mesures i donar instruccions** perquè puguin **interrompre l'activitat i abandonar el lloc**, i **fer possible** que qui **no pugui contactar amb el seu superior** adopti les mesures necessàries. 🔴 el perill de la lletra b) és el **greu, imminent i inevitable**, i **no se'ls pot exigir que hi tornin mentre continuï el perill**. *(§1.4.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-RGI-05 · 🔴 Avançat**
+Assenyala la resposta **CORRECTA** sobre les dues paralitzacions previstes a la Llei:
+- A) Totes dues les acorden els representants dels treballadors.
+- B) La de l'article 21.3 la ratifica el comitè de seguretat i salut.
+- C) La de l'**article 44** l'ordena l'**inspector de Treball** quan aprecia risc greu i imminent, i es comunica a l'empresa i als **treballadors, comitè i delegat de prevenció**.
+- D) La de l'article 44 exigeix la ratificació de l'autoritat laboral en 24 hores.
+
+*Solució:* **C)** — el **termini de 24 hores** i la **ratificació de l'autoritat laboral** són de l'**art. 21.3**, no del 44. Prèviament, l'inspector pot **requerir** l'empresari perquè repari les deficiències, sense perjudici de la sanció `[art. 43]`. *(§1.4.4 · §1.8)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-RGI-06 · ⚫ Molt difícil**
+Indica la resposta **INCORRECTA** sobre el risc greu i imminent i la paralització de l'activitat (art. 21 de la Llei 31/1995):
+- A) Si l'empresariat no adopta les mesures necessàries, els representants legals dels treballadors poden acordar per majoria la paralització, i l'autoritat laboral l'ha d'anul·lar o ratificar en 24 hores.
+- B) Si l'òrgan de representació no es pot reunir amb la urgència requerida, l'acord de paralització el poden prendre per majoria els delegats de prevenció.
+- C) Els treballadors o els seus representants no poden patir cap perjudici per haver paralitzat l'activitat, ni tan sols si han actuat amb negligència greu.
+- D) El treballador pot interrompre l'activitat i abandonar el lloc si considera que hi ha un risc greu i imminent, i no se li pot exigir que hi torni mentre el perill continuï.
+
+*Solució:* **C)** — la falsa és la de la protecció: els treballadors i els seus representants **no poden patir cap perjudici** per la paralització, **tret que hagin actuat de mala fe o amb negligència greu** (art. 21.4). Les altres són certes: la paralització la poden acordar **per majoria els representants legals** i l'autoritat laboral l'**anul·la o ratifica en 24 hores** (21.3); si no es poden reunir amb urgència, la poden acordar **per majoria els delegats de prevenció**; i el treballador té dret a **interrompre l'activitat i abandonar el lloc**, sense que se li pugui exigir que hi torni mentre continuï el perill (21.1.b i 21.2). No s'ha de confondre amb la paralització que **ordena l'inspector de Treball** (art. 44). *(§1.4.4 · §1.8)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+## 7. Vigilància de la salut *(§1.4.5)*
+
+**P03-SALUT-01 · 🔴 Avançat**
+Quin caràcter té la **vigilància de la salut** (art. 22)?
+- A) És obligatòria per a tots els treballadors exposats a riscos.
+- B) És **voluntària**: només es pot dur a terme **amb el consentiment del treballador**.
+- C) És obligatòria en la contractació i voluntària després.
+- D) És voluntària llevat que la sol·liciti el comitè de seguretat i salut.
+
+*Solució:* **B)** — la vigilància de la salut és **voluntària**: només es pot dur a terme **amb el consentiment del treballador**. Les **excepcions** (amb **informe previ dels representants**) són quan el reconeixement sigui **imprescindible** per avaluar els **efectes de les condicions de treball** sobre la salut, per verificar si l'estat de salut **suposa un perill** per a ell, per a altres o per a tercers, o quan ho estableixi una **disposició legal** per a riscos específics. *(§1.4.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-SALUT-02 · 🔴 Avançat**
+Què se li pot comunicar a l'**empresariat** de la vigilància de la salut?
+- A) Tota la informació mèdica, per poder adoptar mesures preventives.
+- B) La informació mèdica, si el servei de prevenció és propi.
+- C) **Només les conclusions d'aptitud** per al lloc de treball.
+- D) Les conclusions d'aptitud i el diagnòstic, si afecta la seguretat de tercers.
+
+*Solució:* **C)** — a l'empresariat se li poden comunicar **només les conclusions d'aptitud** per al lloc de treball, mai dades clíniques: l'accés a la informació mèdica es limita al **personal sanitari** i a les **autoritats sanitàries**, i **no es pot facilitar a l'empresariat sense consentiment exprés**. *(§1.4.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-SALUT-03 · 🟡 Mitjà**
+Quins reconeixements s'han d'escollir en la vigilància de la salut?
+- A) Els **menys molestos** i **proporcionals al risc**.
+- B) Els més complets disponibles, per garantir l'eficàcia preventiva.
+- C) Els que determini el servei de prevenció aliè acreditat.
+- D) Els establerts als protocols del Ministeri de Sanitat, en tot cas.
+
+*Solució:* **A)** — la vigilància es **prolonga més enllà de la fi de la relació laboral** quan els riscos ho facin necessari. *(§1.4.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-SALUT-04 · 🟡 Mitjà**
+Indica la resposta **INCORRECTA** sobre la vigilància de la salut:
+- A) Es garanteix de manera periòdica en funció dels riscos inherents al treball.
+- B) La confidencialitat limita l'accés a la informació mèdica al personal sanitari i a les autoritats sanitàries.
+- C) Pot prolongar-se més enllà de la finalització de la relació laboral.
+- D) L'empresariat pot exigir-la sempre que hi hagi qualsevol risc al lloc de treball.
+
+*Solució:* **D)** — la regla és el **consentiment del treballador**; les excepcions són **taxades** i exigeixen **informe previ dels representants**. *(§1.4.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+## 8. Col·lectius protegits i obligacions del treballador *(§1.4.7 · §1.4.8)*
+
+**P03-COL-01 · 🔴 Avançat**
+Quina és l'escala d'actuació per a la **protecció de la maternitat** (art. 26)?
+- A) **Adaptació** de condicions o temps de treball → **canvi de lloc o funció** compatible → **suspensió del contracte per risc durant l'embaràs**.
+- B) Canvi de lloc → adaptació de condicions → excedència per risc.
+- C) Suspensió del contracte → adaptació → reincorporació.
+- D) Reducció de jornada → canvi de lloc → suspensió.
+
+*Solució:* **A)** — l'adaptació inclou **no fer treball nocturn ni a torns**, i el canvi de lloc es fa **conservant les retribucions d'origen**. L'avaluació ha de determinar **naturalesa, grau i durada de l'exposició**. *(§1.4.7)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-COL-02 · 🔴 Avançat**
+Fins a quina edat del fill s'aplica la protecció de l'article 26 durant la **lactància natural**?
+- A) Fins als 12 mesos.
+- B) Fins als **9 mesos**.
+- C) Fins als 6 mesos.
+- D) Fins als 18 mesos.
+
+*Solució:* **B)** — ⚠️ **no confondre** amb el permís de **lactància** del TREBEP, que és per a menors de **12 mesos** (→ T2). Les treballadores tenen també dret a **absentar-se i ser remunerades** per a **exàmens prenatals i preparació al part**. *(§1.4.7)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-COL-03 · 🔴 Avançat**
+Quan s'ha de fer l'avaluació de riscos en el cas dels **menors** (art. 27)?
+- A) Només si el lloc comporta riscos específics.
+- B) Dins del primer mes des de la incorporació.
+- C) Anualment, mentre el treballador sigui menor d'edat.
+- D) **Abans de la incorporació** de menors de **18 anys** i abans de **qualsevol modificació important** de les condicions.
+
+*Solució:* **D)** — l'avaluació s'ha de fer **abans de la incorporació** de menors de **18 anys** i abans de **qualsevol modificació important** de les condicions de treball. S'hi ha de tenir en compte la **manca d'experiència**, la **immaduresa** per avaluar riscos i el **desenvolupament incomplet**. Cal informar-ne els **pares o tutors**. *(§1.4.7)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-COL-04 · 🔴 Avançat**
+En les **empreses de treball temporal**, de qui és responsabilitat la **formació i la vigilància de la salut**?
+- A) De l'empresa usuària, que és qui coneix els riscos del lloc.
+- B) De l'**ETT**; les **condicions d'execució de la feina** són responsabilitat de l'**empresa usuària**.
+- C) Es reparteix a parts iguals entre totes dues.
+- D) Del servei de prevenció aliè contractat conjuntament.
+
+*Solució:* **B)** `[art. 28]` — la **formació i la vigilància de la salut** són responsabilitat de l'**ETT**, i les **condicions d'execució de la feina**, de l'**empresa usuària**. Els treballadors **temporals i d'ETT** tenen **el mateix nivell de protecció** que la resta. *(§1.4.7)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-COL-05 · 🔴 Avançat**
+Qui són els **treballadors especialment sensibles** (art. 25)?
+- A) Els que superen una determinada edat o antiguitat al lloc.
+- B) Els que han patit un accident de treball amb seqüeles.
+- C) Els que ho són per **característiques personals, estat biològic conegut** o **discapacitat reconeguda**, i que **no han d'ocupar** llocs on ells o altres puguin quedar exposats a situacions de perill.
+- D) Els menors de 18 anys i les treballadores embarassades, exclusivament.
+
+*Solució:* **C)** — són **especialment sensibles** els treballadors que ho són per **característiques personals, estat biològic conegut** o **discapacitat reconeguda**, i **no han d'ocupar** llocs on puguin posar-se en perill ells o altres. Cal considerar-hi també els **factors de risc per a la procreació** (agents mutagènics o tòxics per a la reproducció). *(§1.4.7)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-COL-06 · 🔴 Avançat**
+Quin és el deure general del treballador segons l'article 29.1?
+- A) Complir les instruccions de l'empresariat en matèria de seguretat.
+- B) **Vetllar per la seva pròpia seguretat i salut i per la d'aquelles altres persones a qui pugui afectar la seva activitat**, segons les seves possibilitats i d'acord amb la seva formació i les instruccions de l'empresariat.
+- C) Utilitzar correctament els equips de protecció facilitats.
+- D) Informar el superior jeràrquic de qualsevol situació de risc.
+
+*Solució:* **B)** — 🔑 el deure **no és només envers si mateix**: abasta **les altres persones a qui pugui afectar** la seva activitat. **Utilitzar correctament els equips de protecció** i **informar el superior** de qualsevol situació de risc són **deures concrets** de l'**art. 29.2**, no el deure general. *(§1.4.8)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-COL-07 · 🔴 Avançat**
+Quina conseqüència té l'incompliment de les obligacions del treballador (art. 29.3)?
+- A) La consideració d'**incompliment laboral** (art. 58.1 ET) o de **falta** segons el règim disciplinari dels funcionaris públics.
+- B) La responsabilitat civil pels danys causats a tercers.
+- C) La pèrdua de les prestacions per accident de treball.
+- D) Cap: la responsabilitat preventiva recau sempre en l'empresariat.
+
+*Solució:* **A)** — l'incompliment de les obligacions del treballador té la consideració d'**incompliment laboral** `[art. 58.1 ET]` o de **falta** segons el règim disciplinari del personal públic. Recordant-ne el contingut, els **sis deures concrets** de l'art. 29.2 són: **utilitzar adequadament** màquines, eines, substàncies perilloses i equips de transport · **fer servir correctament els equips de protecció** · **no posar fora de funcionament** els dispositius de seguretat · **informar immediatament** el superior jeràrquic directe de qualsevol risc · **contribuir al compliment** de les obligacions de l'autoritat competent · **cooperar amb l'empresariat**. *(§1.4.8)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+## 9. Serveis de prevenció *(§1.5)*
+
+**P03-SERV-01 · 🔴 Avançat**
+Fins a quina plantilla pot l'**empresari assumir personalment** les funcions de prevenció?
+- A) Fins a 6 treballadors.
+- B) Fins a 25 treballadors.
+- C) Fins a 50 treballadors.
+- D) Fins a **10 treballadors**.
+
+*Solució:* **D)** `[art. 30.5]` — l'empresari pot assumir personalment les funcions de prevenció fins a **10 treballadors**, sempre que **desenvolupi de forma habitual la seva activitat al centre de treball** i **tingui la capacitat necessària**. ⚠️ Xifra que es creua amb el **6** (llindar de participació per representants, art. 34) i el **50** (comitè de seguretat i salut). *(§1.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-SERV-02 · 🟡 Mitjà**
+Quines **modalitats** d'organització de la prevenció preveu l'article 30.1?
+- A) **Designar un o diversos treballadors**, **constituir un servei de prevenció propi** o **concertar-lo amb una entitat especialitzada aliena**.
+- B) Servei propi o servei aliè, únicament.
+- C) Servei propi, servei mancomunat o assumpció per l'empresari.
+- D) Designació de treballadors o servei mancomunat.
+
+*Solució:* **A)** — a més, hi ha l'**assumpció personal** per l'empresari en empreses de **fins a 10 treballadors** `[art. 30.5]`. *(§1.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-SERV-03 · 🔴 Avançat**
+Què és un **servei de prevenció** (art. 31.2)?
+- A) L'entitat acreditada per l'administració laboral per fer auditories preventives.
+- B) L'òrgan paritari de participació en matèria de prevenció.
+- C) El **conjunt de mitjans humans i materials** necessaris per dur a terme les activitats preventives i **assessorar i assistir** l'empresariat, els treballadors i els seus representants.
+- D) La unitat administrativa responsable de la vigilància de la salut.
+
+*Solució:* **C)** — un **servei de prevenció** és el **conjunt de mitjans humans i materials** necessaris per dur a terme les activitats preventives i per **assessorar i assistir** l'empresariat, els treballadors i els seus representants. A més, els serveis de prevenció **aliens** han de ser **acreditats** per l'administració laboral `[art. 31.5]`. *(§1.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-SERV-04 · 🔴 Avançat**
+Sobre quines matèries ha d'assessorar el servei de prevenció (art. 31.3)?
+- A) Disseny i aplicació del pla de prevenció, avaluació dels factors de risc, planificació i prioritats, **informació i formació**, **primers auxilis i plans d'emergència** i **vigilància de la salut**.
+- B) Únicament l'avaluació de riscos i la planificació preventiva.
+- C) L'avaluació de riscos, la formació i la investigació d'accidents.
+- D) La vigilància de la salut i la coordinació d'activitats empresarials.
+
+*Solució:* **A)** — són **sis lletres (a–f)**, i la que més s'oblida als distractors és la de **primers auxilis i plans d'emergència**. Els **treballadors designats** no poden **patir cap perjudici**, gaudeixen de les garanties dels representants i han de tractar com a **secret professional** la informació de l'empresa `[art. 30.4]`. *(§1.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+## 10. Consulta, participació i Inspecció *(§1.6.1 · §1.6.2 · §1.6.5)*
+
+**P03-PART-01 · 🔴 Avançat**
+A partir de quina plantilla es canalitza la **participació** dels treballadors a través dels seus representants (art. 34)?
+- A) A partir de 50 treballadors.
+- B) A partir de 10 treballadors.
+- C) A partir de 30 treballadors.
+- D) A partir de **6 treballadors**.
+
+*Solució:* **D)** — a les empreses o centres de treball amb **sis treballadors o més**, la participació es canalitza mitjançant els representants i la **representació especialitzada** del capítol V. *(§1.6.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-PART-02 · 🔴 Avançat**
+Sobre què ha de **consultar** l'empresariat els treballadors (art. 33)?
+- A) Sobre la **planificació i organització** de la feina i la **introducció de noves tecnologies**, l'**organització de les activitats preventives**, la designació dels encarregats de les **mesures d'emergència**, els **procediments d'informació i documentació**, el **projecte i organització de la formació** i qualsevol acció amb **efectes substancials** sobre la seguretat i la salut.
+- B) Únicament sobre l'avaluació de riscos i la planificació preventiva.
+- C) Sobre la designació dels delegats de prevenció i la composició del comitè.
+- D) Sobre qualsevol decisió empresarial que afecti les condicions de treball.
+
+*Solució:* **A)** — s'ha de consultar sobre la **planificació i organització** de la feina i la **introducció de noves tecnologies**, l'**organització de les activitats preventives** i qualsevol altra acció que pugui tenir efectes substancials sobre la seguretat i la salut. La consulta ha de ser **amb la deguda antelació**, i inclou expressament la **designació** dels encarregats de la prevenció o el recurs a un **servei extern**. *(§1.6.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-PART-03 · 🟡 Mitjà**
+A qui ha de **comunicar la seva presència** l'inspector de Treball (art. 40)?
+- A) A l'**empresariat**, al **comitè de seguretat i salut** i al **delegat de prevenció**.
+- B) Únicament a l'empresariat.
+- C) A l'empresariat i a l'autoritat laboral.
+- D) Al comitè de seguretat i salut i als representants sindicals.
+
+*Solució:* **A)** — els treballadors i els seus representants **poden recórrer a la Inspecció de Treball i Seguretat Social** si consideren que les mesures i mitjans de l'empresariat **no són suficients**. *(§1.6.5)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-PART-04 · 🟡 Mitjà**
+Assenyala la resposta **CORRECTA** sobre la consulta i la participació:
+- A) La consulta es fa un cop adoptada la decisió, per informar-ne els representants.
+- B) Els delegats de prevenció han de **ser consultats** sobre les decisions de l'article 33 **abans que s'executin**.
+- C) La participació només és obligatòria a les empreses amb comitè de seguretat i salut.
+- D) La consulta sobre la formació preventiva és potestativa per a l'empresariat.
+
+*Solució:* **B)** `[art. 36.1]` — la consulta és **prèvia i amb la deguda antelació**: si es fa després, no és consulta. *(§1.6.1 · §1.6.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+## 11. Els delegats de prevenció *(§1.6.3)*
+
+**P03-DELEG-01 · 🔴 Avançat**
+Quants **delegats de prevenció** corresponen a una empresa de **2.501 treballadors**?
+- A) 5.
+- B) 7.
+- C) **6.**
+- D) 8.
+
+*Solució:* **C)** — és la pregunta oficial `81/19.2#68`: **2.501 cau al tram 2.001–3.000 → 6 delegats**. 🔑 El parany és que 2.501 «sona a» el tram següent: **situa la xifra al tram, no comptis**. *(§1.6.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-DELEG-02 · 🔴 Avançat**
+Quants delegats de prevenció corresponen a una empresa de **1.500 treballadors**?
+- A) 4.
+- B) **5** (tram 1.001–2.000).
+- C) 6.
+- D) 3.
+
+*Solució:* **B)** — ⚠️ la pregunta oficial `81/21#31` demanava exactament això, però **el tribunal la va anul·lar** perquè l'enunciat citava una «Llei **31/1985**» inexistent. Consta al banc com `anulada`; la resposta hauria estat **5**. *(§1.6.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-DELEG-03 · 🔴 Avançat**
+Quants delegats de prevenció hi ha en una empresa de **fins a 30 treballadors**?
+- A) **1**, i és el **delegat de personal**.
+- B) 1, elegit pels delegats de personal i d'entre ells.
+- C) 2, un per cada trentena de treballadors.
+- D) Cap: la funció l'assumeix l'empresari.
+
+*Solució:* **A)** — ⚠️ El parany és el tram següent: de **31 a 49** també n'hi ha **1**, però ja **no és el delegat de personal per defecte**, sinó un **elegit pels delegats de personal i d'entre ells**. De **50 a 100** ja en són **2**. *(§1.6.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-DELEG-04 · 🔴 Avançat**
+Com es computa la plantilla a efectes del nombre de delegats (art. 35.3)?
+- A) Els temporals compten com a mig treballador cadascun.
+- B) Tots els contractes compten igual, sigui quina sigui la durada.
+- C) Només compten els treballadors fixos de plantilla.
+- D) Els contractes de **durada determinada superior a un any** compten com a **fixos**; els de **fins a un any** compten segons **dies treballats**, i **cada 200 dies treballats o fracció** compten com **un treballador més**.
+
+*Solució:* **D)** — la xifra **200 dies** és la que es pregunta. *(§1.6.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-DELEG-05 · 🔴 Avançat**
+Qui **designa** els delegats de prevenció?
+- A) L'empresariat, entre els treballadors amb formació preventiva.
+- B) L'assemblea de treballadors, per votació directa.
+- C) Els **representants del personal, i d'entre ells**.
+- D) Els sindicats més representatius del sector.
+
+*Solució:* **C)** `[art. 35.1]` — són els **representants dels treballadors amb funcions específiques en matèria de prevenció**. 🔴 A les empreses **sense comitè** (per no arribar als 50 treballadors), els delegats de prevenció **n'assumeixen les competències**. *(§1.6.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-DELEG-06 · 🔴 Avançat**
+Quin temps dels delegats de prevenció **NO** s'imputa al crèdit d'hores (art. 37)?
+- A) El de les **reunions del comitè**, el de qualsevol **reunió convocada per l'empresariat** en matèria de prevenció i el de les **visites** de l'art. 36.2.a i c.
+- B) Únicament el de les reunions del comitè de seguretat i salut.
+- C) Cap: tot el temps s'imputa al crèdit d'hores mensuals retribuïdes.
+- D) El de la formació preventiva rebuda i el de les visites de la Inspecció.
+
+*Solució:* **A)** — **no** s'imputa al crèdit d'hores el temps de les **reunions del comitè** ni el de **qualsevol reunió convocada per l'empresariat** en matèria de prevenció: aquest temps és **de treball efectiu**. La resta computa dins del **crèdit d'hores** mensuals retribuïdes de l'art. 68 ET, i l'empresariat ha de proporcionar-los els **mitjans i la formació** necessaris. *(§1.6.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+**P03-DELEG-07 · 🔴 Avançat**
+Assenyala la resposta **CORRECTA** sobre els delegats de prevenció:
+- A) Els designa l'empresariat entre el personal amb formació preventiva acreditada.
+- B) A les empreses de 31 a 49 treballadors n'hi ha dos.
+- C) El seu nombre màxim és de sis, a partir de 3.001 treballadors.
+- D) Poden **acompanyar els tècnics** en les avaluacions i els **inspectors de Treball** en les visites, **accedir a la informació i documentació**, ser **informats dels danys** produïts i **proposar** millores.
+
+*Solució:* **D)** — són les **facultats** de l'art. 36.2. Els **designen els representants del personal i d'entre ells** `[art. 35.1]`; de **31 a 49** n'hi ha **1** (elegit pels delegats de personal i d'entre ells); i el **màxim són 8**, a partir de **4.001** treballadors. *(§1.6.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-DELEG-08 · ⚫ Molt difícil**
+Un centre de treball té **42 treballadors fixos**, **2 contractes de 18 mesos** i diversos contractes de **fins a un any** que sumen **1.050 dies treballats**. Segons la Llei 31/1995, quants delegats de prevenció li corresponen i cal constituir-hi el comitè de seguretat i salut?
+- A) 1 delegat de prevenció i cap comitè de seguretat i salut.
+- B) 2 delegats de prevenció i comitè de seguretat i salut.
+- C) 2 delegats de prevenció, però sense comitè, perquè no se superen els 50 treballadors.
+- D) 3 delegats de prevenció i comitè de seguretat i salut.
+
+*Solució:* **B)** — **2 delegats i comitè**. Primer cal computar la plantilla (art. 35.3): els contractes de **més d'un any** compten com a **fixos** (42 + 2 = 44), i els de **fins a un any** compten **un treballador per cada 200 dies treballats o fracció**: 1.050 / 200 = 5,25 → **6**. Total: 44 + 6 = **50**. Amb **50** s'entra al tram **de 50 a 100** (**2 delegats**) i el comitè és obligatori a partir de **50 treballadors o més**. Els paranys: arrodonir 5,25 a la baixa o oblidar els contractes de 18 mesos (49 o 48 → 1 delegat i sense comitè), llegir «50 o més» com «més de 50», o saltar al tram de 101 a 500. *(§1.6.3 · §1.6.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+
+## 12. El comitè de seguretat i salut *(§1.6.4)*
+
+**P03-COM-01 · 🔴 Avançat**
+Cada quant es reuneix el **comitè de seguretat i salut** (art. 38.3)?
+- A) Anualment.
+- B) Mensualment.
+- C) Cada semestre.
+- D) Cada **trimestre**, i sempre que ho sol·liciti **alguna de les seves representacions**.
+
+*Solució:* **D)** — el comitè es reuneix **cada trimestre**, i sempre que ho sol·liciti **alguna de les seves representacions**. És la pregunta oficial `81/19.2#75`, que demana **literalment la paraula de l'art. 38.3**; els distractors són exactament les altres tres opcions. El comitè adopta les **seves pròpies normes de funcionament**. *(§1.6.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-COM-02 · 🔴 Avançat**
+A partir de quina plantilla es constitueix el comitè de seguretat i salut?
+- A) A partir de 30 treballadors.
+- B) A partir de **50 treballadors** o més.
+- C) A partir de 100 treballadors.
+- D) A partir de 6 treballadors.
+
+*Solució:* **B)** `[art. 38.2]` — a **totes les empreses o centres de treball** amb aquesta plantilla. ⚠️ **50** és també el llindar del **primer tram de 2 delegats** de prevenció: la xifra es creua. *(§1.6.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-COM-03 · 🔴 Avançat**
+Com es compon el comitè de seguretat i salut?
+- A) Pels delegats sindicals i els responsables tècnics de prevenció.
+- B) Per representants dels treballadors i de l'empresariat en proporció a la plantilla.
+- C) Pels delegats de prevenció i el servei de prevenció.
+- D) Pels **delegats de prevenció**, d'una banda, i l'**empresariat i/o els seus representants en nombre igual**, de l'altra.
+
+*Solució:* **D)** — és un òrgan **paritari i col·legiat**. Hi participen **amb veu però sense vot** els **delegats sindicals** i els **responsables tècnics de prevenció** no inclosos en la composició. *(§1.6.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-COM-04 · 🟡 Mitjà**
+Quina és la finalitat del comitè de seguretat i salut (art. 38.1)?
+- A) La **consulta regular i periòdica** de les actuacions de l'empresa en matèria de prevenció.
+- B) La vigilància i el control del compliment de la normativa de PRL.
+- C) L'elaboració del pla de prevenció de riscos laborals.
+- D) La representació dels treballadors davant la Inspecció de Treball.
+
+*Solució:* **A)** — la finalitat del comitè és la **consulta regular i periòdica** de les actuacions de l'empresa en matèria de prevenció. La **vigilància i el control** del compliment de la normativa és una competència dels **delegats de prevenció** `[art. 36.1]`, no del comitè. El comitè **participa** en l'elaboració, posada en pràctica i avaluació dels **plans i programes de prevenció** i **promou iniciatives** de millora `[art. 39]`. *(§1.6.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-COM-05 · 🔴 Avançat**
+Indica la resposta **INCORRECTA** sobre delegats de prevenció i comitè:
+- A) El delegat de prevenció és una persona; el comitè, un òrgan paritari.
+- B) A les empreses de menys de 50 treballadors, els delegats de prevenció assumeixen les competències del comitè.
+- C) Els delegats poden acompanyar els tècnics en les avaluacions i els inspectors de Treball en les visites.
+- D) El comitè es constitueix a partir de 6 treballadors, el mateix llindar que la participació per representants.
+
+*Solució:* **D)** — el comitè es constitueix a partir de **50** treballadors; els **6** són el llindar de la **participació mitjançant representants** `[art. 34]`. ⚠️ Les tres xifres que es creuen són **6** (participació) · **10** (assumpció personal per l'empresari) · **50** (comitè i primer tram de 2 delegats). *(§1.6.2 · §1.6.3 · §1.6.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+## 13. Organismes públics i responsabilitats *(§1.7 · §1.8)*
+
+**P03-ORG-01 · 🔴 Avançat**
+Què és l'**INSST** (art. 8)?
+- A) L'organisme sancionador de les infraccions en matèria de prevenció.
+- B) L'**òrgan científic i tècnic** especialitzat de l'Administració General de l'Estat per analitzar i millorar les condicions de seguretat i salut.
+- C) L'òrgan col·legiat assessor de participació institucional.
+- D) L'entitat acreditadora dels serveis de prevenció aliens.
+
+*Solució:* **B)** — l'**Institut Nacional de Seguretat i Higiene en el Treball** (avui **INSST**, abans INSHT). L'**òrgan col·legiat assessor de participació institucional** és una altra figura: la **Comissió Nacional de Seguretat i Salut en el Treball** `[art. 13]`. *(§1.7)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-ORG-02 · 🔴 Avançat**
+Quina composició té la **Comissió Nacional de Seguretat i Salut en el Treball** (art. 13)?
+- A) Tripartida: Estat, organitzacions empresarials i sindicals.
+- B) Paritària entre l'Administració i els agents socials.
+- C) **Quadripartita paritària**: **Estat · comunitats autònomes · organitzacions empresarials · organitzacions sindicals**.
+- D) Mixta, amb representació de les administracions i dels serveis de prevenció acreditats.
+
+*Solució:* **C)** — la seva composició és **quadripartita paritària**: **Estat · comunitats autònomes · organitzacions empresarials · organitzacions sindicals**, i és l'**òrgan col·legiat assessor** i de **participació institucional**. *(§1.7)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-ORG-03 · 🔴 Avançat**
+Quines obligacions tenen els **fabricants, importadors i subministradors** (art. 41)?
+- A) Assegurar que maquinària, equips, productes i estris **no siguin font de perill** si s'usen segons les recomanacions; **envasar i etiquetar** els productes químics; i subministrar la **informació** que permeti utilitzar-los amb seguretat.
+- B) Garantir la formació dels treballadors que els utilitzin.
+- C) Acreditar-se davant l'administració laboral abans d'introduir els productes al mercat.
+- D) Assumir la responsabilitat solidària pels accidents derivats del seu ús.
+
+*Solució:* **A)** — han d'assegurar que **maquinària, equips, productes i estris no siguin font de perill** si s'usen segons les recomanacions, **envasar i etiquetar** de manera que se'n permeti la conservació i manipulació segures, i **facilitar la informació** necessària. És la **baula amb el Reglament (UE) 2016/425** sobre el producte EPI. *(§1.8)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-ORG-04 · 🔴 Avançat**
+On es regula avui el **règim d'infraccions i sancions** en matèria de PRL?
+- A) Als articles 45 a 52 de la Llei 31/1995.
+- B) Al **RDL 5/2000 (LISOS)**: els articles 45–52 de la Llei 31/1995 estan **derogats**.
+- C) Al RD 39/1997, Reglament dels Serveis de Prevenció.
+- D) Al Reglament (UE) 2016/425.
+
+*Solució:* **B)** — l'incompliment de l'empresariat genera responsabilitat **administrativa** i, si escau, **penal i civil** `[art. 42]`. Es mantenen els **arts. 53** (suspensió o tancament del centre per gravetat excepcional) i **54** (limitacions per contractar amb l'Administració). *(§1.8)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-ORG-05 · 🟡 Mitjà**
+Quina funció atribueix l'article 9 a la **Inspecció de Treball i Seguretat Social**?
+- A) La **vigilància i control** de la normativa de PRL, amb la possibilitat de **proposar sancions** i, si escau, ordenar la **paralització**.
+- B) L'assessorament tècnic a empreses i treballadors.
+- C) L'acreditació dels serveis de prevenció aliens.
+- D) L'elaboració de les normes reglamentàries de desplegament.
+
+*Solució:* **A)** — l'**assessorament tècnic, la promoció, la vigilància i control i la sanció** corresponen genèricament a les **administracions competents en matèria laboral** `[art. 7]`, i les **normes reglamentàries** les dicta el **Govern** `[art. 6]`, d'on penja el **RD 773/1997**. *(§1.7)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+## 14. L'EPI: concepte, tipus i utilització *(§2.1)*
+
+**P03-EPI-01 · 🔴 Avançat**
+Quina diferència hi ha entre el **RD 773/1997** i el **Reglament (UE) 2016/425**?
+- A) El RD regula la **utilització** (elecció, ús, manteniment i obligacions) i recau sobre **l'empresariat i el treballador**; el Reglament regula el **producte** (requisits essencials, categories, conformitat i **marcatge CE**) i recau sobre el **fabricant**.
+- B) El RD regula el producte i el Reglament, la utilització.
+- C) Tots dos regulen el producte, amb àmbits territorials diferents.
+- D) El RD és normativa bàsica i el Reglament, de desplegament.
+
+*Solució:* **A)** — el **RD 773/1997** regula la **utilització** —elecció, ús, manteniment i obligacions— i recau sobre **l'empresariat i el treballador**; el **Reglament (UE) 2016/425** regula el **producte** —disseny, fabricació i comercialització— i recau sobre **fabricants, importadors i distribuïdors**. ⚠️ **confondre-les és el parany recurrent del tema**. El **Reglament (UE) 2016/425** va **derogar la Directiva 89/686/CEE** i, en ser un **reglament** europeu, és **directament aplicable**: no cal transposar-lo. *(§2.1.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-EPI-02 · 🔴 Avançat**
+Quina és la definició d'**EPI** del RD 773/1997 (art. 2.1)?
+- A) Qualsevol màquina, aparell, instrument o instal·lació utilitzada en el treball.
+- B) **Qualsevol equip destinat a ser portat o subjectat pel treballador perquè el protegeixi d'un o diversos riscos** que puguin amenaçar la seva seguretat o la seva salut, així com **qualsevol complement o accessori** destinat a tal fi.
+- C) Qualsevol element de protecció facilitat per l'empresariat i inclòs a l'avaluació de riscos.
+- D) Qualsevol equip amb marcatge CE destinat a la protecció de la salut del treballador.
+
+*Solució:* **B)** — la definició d'**EPI** del RD 773/1997 és **qualsevol equip destinat a ser portat o subjectat pel treballador perquè el protegeixi d'un o diversos riscos** que puguin amenaçar la seva seguretat o la seva salut, **així com qualsevol complement o accessori** destinat a tal fi. **Qualsevol màquina, aparell, instrument o instal·lació utilitzada en el treball** és la definició d'**equip de treball** de la Llei `[art. 4.6è]`. La menció als **complements o accessoris** és la que hi fa entrar, per exemple, les cremes barrera segons la Directiva. *(§2.1.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-EPI-03 · 🔴 Avançat**
+Quin d'aquests **NO** és un EPI als efectes del RD 773/1997?
+- A) El casc de protecció contra la caiguda d'objectes.
+- B) Les ulleres de muntura integral.
+- C) Els **equips dels serveis de socors i salvament**.
+- D) Els guants de protecció davant riscos tèrmics.
+
+*Solució:* **C)** — els **equips dels serveis de socors i salvament** **no** són EPI als efectes del RD 773/1997: 🔴 és una de les **set exclusions** de l'art. 2.2. ⚠️ Que en quedin fora **no vol dir que el bomber no porti EPI**: vol dir que la **norma de referència no és aquest RD**, sinó la **normativa específica del cos** i les **normes EN** de cada peça (→ T20). És el **mateix mecanisme** que l'exclusió de l'art. 3.2 de la Llei per als serveis operatius de protecció civil: **les dues exclusions són coherents entre si**. *(§2.1.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-EPI-04 · 🔴 Avançat**
+Quan és un **uniforme** un equip de protecció individual?
+- A) Sempre, per formar part de la dotació obligatòria.
+- B) Mai: la roba de treball i els uniformes queden exclosos en tot cas.
+- C) Només si el subministra l'empresariat i consta a l'avaluació de riscos.
+- D) **Només si està específicament destinat a protegir** la salut o la integritat física.
+
+*Solució:* **D)** `[art. 2.2.a]` — un uniforme és EPI **només si està específicament destinat a protegir** la salut o la integritat física: l'**uniforme de passeig no ho és**; el **vestuari d'intervenció sí**. La resta d'exclusions: EPI de **militars, policies i serveis de manteniment de l'ordre** · EPI dels **mitjans de transport per carretera** · **material d'esport** · **material d'autodefensa o dissuasió** · **aparells portàtils de detecció i senyalització** de riscos. *(§2.1.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-EPI-05 · 🔴 Avançat**
+Quan ha d'utilitzar el treballador l'EPI (RD 773/1997, art. 4)?
+- A) Sempre i en qualsevol circumstància.
+- B) **Quan existeixin riscos que no s'hagin pogut evitar o limitar suficientment** per mitjans tècnics de **protecció col·lectiva** o per mesures, mètodes o procediments d'**organització** del treball.
+- C) Només quan ho indiqui expressament l'empresari.
+- D) A criteri del propi treballador, segons la percepció del risc.
+
+*Solució:* **B)** — és la pregunta oficial `81/23#25`, i els **tres distractors trenquen la jerarquia col·lectiva → individual**. La concurrència d'aquestes circumstàncies **s'ha de fer constar a la documentació de l'art. 23** de la Llei. *(§2.1.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-EPI-06 · 🔴 Avançat**
+Quines condicions ha de reunir un EPI (art. 5 del RD 773/1997)?
+- A) **Respondre a les condicions existents al lloc**, tenir en compte les **condicions anatòmiques i fisiològiques i l'estat de salut** del treballador, i **adequar-se al portador** després dels ajustos necessaris.
+- B) Disposar de marcatge CE i de declaració de conformitat vigent.
+- C) Estar inclòs a l'annex II del RD 773/1997.
+- D) Haver estat validat pel comitè de seguretat i salut.
+
+*Solució:* **A)** — l'EPI ha de **respondre a les condicions existents al lloc**, tenir en compte les **condicions anatòmiques i fisiològiques i l'estat de salut** del treballador i **adequar-se a qui el porta** després dels ajustaments necessaris. També ha de **protegir eficaçment sense generar per si mateix riscos addicionals ni molèsties innecessàries**. 🔴 En cas de **riscos múltiples** que exigeixin diversos EPI **simultàniament**, aquests han de ser **compatibles entre si** i **mantenir-ne l'eficàcia**. *(§2.1.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-EPI-07 · 🔴 Avançat**
+Quins factors determinen la **durada de l'ús** d'un EPI (art. 7)?
+- A) El que estableixi el conveni col·lectiu aplicable.
+- B) Únicament les instruccions del fabricant i la data de caducitat.
+- C) El nombre d'usos acumulats i el resultat de les revisions periòdiques.
+- D) La **gravetat del risc**, el **temps o freqüència d'exposició**, les **condicions del lloc de treball**, les **prestacions del propi equip** i els **riscos addicionals** derivats del seu ús.
+
+*Solució:* **D)** — la durada de l'ús la determinen la **gravetat del risc**, el **temps o la freqüència d'exposició**, les **condicions del lloc de treball**, les **prestacions del propi equip** i els **riscos addicionals que en derivi l'ús**. 🔴 els EPI estan destinats, **en principi, a un ús personal**; si les circumstàncies n'exigeixen l'ús per **diverses persones**, cal adoptar mesures perquè no origini **problemes de salut o higiene**. Només es poden fer servir **per als usos previstos**, excepte casos particulars excepcionals. *(§2.1.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-EPI-08 · 🔴 Avançat**
+Quines són les obligacions del treballador respecte de l'EPI (art. 10)?
+- A) **Utilitzar-lo i tenir-ne cura** correctament, **col·locar-lo després de l'ús al lloc indicat** i **informar immediatament el superior jeràrquic directe** de qualsevol **defecte, anomalia o dany** que pugui comportar una **pèrdua de l'eficàcia protectora**.
+- B) Utilitzar-lo i substituir-lo pel seu compte quan detecti que ha perdut eficàcia.
+- C) Utilitzar-lo i sol·licitar-ne la revisió anual al servei de prevenció.
+- D) Utilitzar-lo i comunicar les incidències al delegat de prevenció.
+
+*Solució:* **A)** — són **tres lletres (a, b, c)**, i la clau de la c) és **«immediatament»** i **«al superior jeràrquic directe»**. *(§2.1.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-EPI-09 · 🔴 Avançat**
+Indica la resposta **INCORRECTA** sobre els annexos del RD 773/1997:
+- A) L'annex I conté un esquema indicatiu de riscos en relació amb les parts del cos que es poden protegir.
+- B) L'annex II conté la llista **no exhaustiva** de tipus d'EPI, organitzada per part del cos protegida.
+- C) L'annex III conté la llista no exhaustiva d'activitats i sectors que poden requerir EPI.
+- D) L'annex IV recull els criteris de manteniment i substitució dels equips.
+
+*Solució:* **D)** — ⚠️ **l'annex IV del RD 773/1997 està SUPRIMIT: no s'ha de citar.** L'**annex I** és l'eina de l'art. 6.1.a per **analitzar els riscos**. *(§2.1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-EPI-10 · 🔴 Avançat**
+Quin equip és EPI segons la **Directiva 89/656/CEE** però **NO** segons el **Reglament (UE) 2016/425**?
+- A) Els taps auditius.
+- B) Les **cremes i locions barrera**.
+- C) Les redecilles per al cabell.
+- D) Els dispositius d'autorescat.
+
+*Solució:* **B)** — són les **cremes i locions barrera**: ho són com a «complement o accessori» per a la Directiva, però **l'art. 3.1 del Reglament no les considera EPI**; la mateixa nota a peu de l'annex II ho diu. 🔑 **És l'únic cas del temari on un equip és EPI per a una norma i no per a l'altra.** *(§2.1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+**P03-EPI-11 · 🔴 Avançat**
+Indica la resposta **INCORRECTA** sobre la utilització dels equips de protecció individual:
+- A) L'elecció de l'EPI s'ha de mantenir actualitzada segons les variacions de les circumstàncies.
+- B) L'empresariat ha de definir les característiques de l'EPI tenint en compte els riscos que el propi EPI pugui generar durant la seva utilització.
+- C) **Els EPI es poden destinar a usos diferents dels previstos sempre que el treballador ho consideri segur.**
+- D) L'elecció s'ha de fer amb la participació i consulta dels treballadors.
+
+*Solució:* **C)** — l'art. 7 és taxatiu: els EPI **només es poden fer servir per als usos previstos**, **excepte casos particulars excepcionals**, i sempre **segons les instruccions del fabricant**. L'elecció (art. 6) segueix tres passos: **analitzar i avaluar** els riscos que no es poden evitar (amb l'annex I) · **definir les característiques** · **comparar** amb els EPI existents al mercat. *(§2.1.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-EPI-12 · ⚫ Molt difícil**
+Assenyala la resposta **CORRECTA** sobre l'àmbit de la Llei 31/1995 i del concepte d'EPI:
+- A) La Llei 31/1995 exclou tot el personal dels serveis de protecció civil, també en les tasques ordinàries de parc, formació i manteniment.
+- B) Els equips dels serveis de socors i salvament no són EPI als efectes del RD 773/1997, i les cremes barrera no són EPI segons el Reglament (UE) 2016/425, tot i ser-ho segons la Directiva 89/656/CEE.
+- C) El servei de la llar familiar queda inclòs en l'àmbit de la Llei 31/1995, amb les peculiaritats del seu règim.
+- D) La roba de treball i els uniformes que proporciona l'empresariat són sempre EPI als efectes del RD 773/1997.
+
+*Solució:* **B)** — el **RD 773/1997** (art. 2.2.b) exclou de la definició d'EPI els **equips dels serveis de socors i salvament**, i les **cremes i locions barrera** són EPI per a la **Directiva 89/656/CEE** però **no** per a l'**art. 3.1 del Reglament (UE) 2016/425**: és l'únic cas del temari en què un equip és EPI per a una norma i no per a l'altra. Els paranys: l'exclusió de l'art. 3.2 de la Llei és **per activitat** (serveis operatius de protecció civil en **greu risc, catàstrofe i calamitat pública**), no per col·lectiu, i la feina ordinària del cos sí que hi queda coberta; al **servei de la llar familiar** la Llei **no s'hi aplica**; i la roba de treball i els uniformes **només** són EPI si estan **específicament destinats a protegir**. *(§1.1.2 · §2.1.2 · §2.1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+
+## 15. Categories d'EPI *(§2.2)*
+
+**P03-CAT-01 · 🔴 Avançat**
+On es regulen les **categories** d'EPI?
+- A) A l'annex II del RD 773/1997.
+- B) A l'**annex I del Reglament (UE) 2016/425**, i es defineixen **per riscos**, no per l'equip.
+- C) A l'annex I del RD 773/1997.
+- D) A les normes harmonitzades EN de cada tipus d'equip.
+
+*Solució:* **B)** — les **categories** d'EPI es regulen a l'**annex I del Reglament (UE) 2016/425**, i es defineixen **per riscos**, no per l'equip. 🔴 **les categories NO són al RD 773/1997**. La classificació **per disseny** (simple / intermedi / complex) era la del **derogat RD 1407/1992**: és **vocabulari de manual antic** i un parany documentat. *(§2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-CAT-02 · 🔴 Avançat**
+Com defineix el Reglament la **categoria II**?
+- A) Com els EPI de disseny intermedi.
+- B) Com els EPI destinats a protegir de riscos de grau mitjà.
+- C) Com els EPI que requereixen examen UE de tipus.
+- D) **Per exclusió**: «riscos **diferents** dels enumerats a les categories I i III».
+
+*Solució:* **D)** — ⚠️ la pregunta oficial `81/19.1#95` dona per correcta la glosa «riscos de **grau mitjà o elevat, però sense conseqüències mortals o irreversibles**», que és una **reformulació equivalent**, **però la font mana**: la definició literal és **per exclusió**. *(§2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-CAT-03 · 🔴 Avançat**
+De quina categoria és el **casc** de protecció?
+- A) De categoria I, per ser de disseny simple.
+- B) De categoria III, per protegir el crani.
+- C) De **categoria II**.
+- D) Depèn del fabricant i del procediment de conformitat triat.
+
+*Solució:* **C)** — és un dels distractors documentats de `81/19.1#95` («el casc és de categoria I» ❌). **Per què és II:** el risc d'**impacte cranial** no apareix a la llista tancada de la **I** (que arriba a «lesions mecàniques **superficials**») **ni** a la de la **III**; per **exclusió**, cau a la **II**. ⚠️ Un casc que a més protegís de **descàrregues elèctriques** (III.h) **sí que pujaria a categoria III**: 🔑 **la categoria la marca EL RISC, no la peça.** *(§2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-CAT-04 · 🔴 Avançat**
+Quin d'aquests riscos **NO** és de **categoria I**?
+- A) El contacte amb superfícies calentes que no excedeixin de 50 °C.
+- B) Les lesions mecàniques superficials.
+- C) Les **atmosferes amb manca d'oxigen**.
+- D) Les condicions atmosfèriques que no siguin de naturalesa extrema.
+
+*Solució:* **C)** — les **atmosferes amb manca d'oxigen** no són de categoria I: és de **categoria III**. La llista **tancada** de la I són **cinc** riscos mínims: lesions **mecàniques superficials** · contacte amb **materials de neteja d'acció feble** o contacte prolongat amb **aigua** · superfícies calentes **≤50 °C** · lesions oculars per **llum solar** (excepte observació del sol) · **condicions atmosfèriques no extremes**. *(§2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-CAT-05 · 🔴 Avançat**
+Quines temperatures marquen els **ambients extrems** de la **categoria III**?
+- A) Alta temperatura amb efectes comparables a **≥100 °C** i baixa temperatura comparable a **−50 °C o menys**.
+- B) ≥50 °C i −20 °C o menys.
+- C) ≥80 °C i −30 °C o menys.
+- D) ≥100 °C i −20 °C o menys.
+
+*Solució:* **A)** — els **ambients extrems** de la categoria III són l'alta temperatura amb efectes comparables a **≥ 100 °C** i la baixa comparable a **−50 °C o menys**. La resta de la llista **tancada** de la III: **substàncies i mescles perilloses** · **manca d'oxigen** · **agents biològics nocius** · **radiacions ionitzants** · **caigudes d'altura** · **descàrregues elèctriques i treballs en tensió** · **ofegament** · **talls per serres de cadena** accionades a mà · **raigs d'alta pressió** · **ferides de bala o arma blanca** · **sorolls nocius**. Són EPI contra riscos que poden tenir **conseqüències molt greus com la mort o danys irreversibles**. *(§2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-CAT-06 · 🔴 Avançat**
+Quin procediment d'avaluació de la conformitat correspon a la **categoria I**?
+- A) **Control intern de la producció** (mòdul A): el fabricant s'**autocertifica**, **sense organisme notificat**.
+- B) Examen UE de tipus més conformitat amb el tipus basada en control intern.
+- C) Examen UE de tipus més control supervisat a intervals aleatoris.
+- D) Declaració del fabricant validada per l'autoritat laboral.
+
+*Solució:* **A)** — la **II** exigeix **examen UE de tipus (mòdul B) + mòdul C**; la **III**, **examen UE de tipus (B) + mòdul C2** (control supervisat **a intervals aleatoris**) **o mòdul D** (assegurament de la **qualitat del procés**). ⚠️ Excepció: un EPI de **categoria III fet a mida** per a un usuari concret pot seguir el procediment de la **categoria II**. *(§2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+**P03-CAT-07 · 🔴 Avançat**
+Assenyala la resposta **CORRECTA** sobre les categories i la conformitat dels EPI:
+- A) La classificació vigent distingeix els EPI per disseny simple, intermedi i complex.
+- B) Els EPI de categoria II els autocertifica el fabricant sense organisme notificat.
+- C) Un EPI de categoria III fet a mida ha de seguir sempre el procediment complet de la seva categoria.
+- D) La **categoria la determina el RISC**, no la peça: un mateix tipus d'equip pot ser de categories diferents segons de què protegeixi.
+
+*Solució:* **D)** — la **categoria la determina el RISC**, no la peça: un mateix tipus d'equip pot ser de categories diferents segons de què protegeixi. En canvi, la classificació **per disseny** és la del **derogat RD 1407/1992** (vocabulari de manual antic); l'**autocertificació sense organisme notificat** és de la **categoria I**; i un EPI de **categoria III fet a mida** per a un usuari concret **pot seguir el procediment de la categoria II**. Exemple net: un **casc** és **II**, però si a més protegeix de **descàrregues elèctriques** puja a **III**. *(§2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-CAT-08 · ⚫ Molt difícil**
+Segons el Reglament (UE) 2016/425, quin d'aquests EPI és de **categoria II**?
+- A) Un casc que protegeix contra l'impacte cranial, sense protecció contra descàrregues elèctriques.
+- B) Uns guants per manipular superfícies calentes que no excedeixen els 45 °C.
+- C) Un vestit per a ambients d'alta temperatura amb efectes comparables a 120 °C.
+- D) Un arnès anticaiguda per a treballs en altura.
+
+*Solució:* **A)** — la **categoria II** es defineix **per exclusió**: són els riscos **diferents** dels enumerats a les categories I i III. L'**impacte cranial** no és a la llista tancada de la **I** (que només arriba a les lesions mecàniques **superficials**) ni a la de la **III**, i per això el **casc** és de **categoria II**; si a més protegís de **descàrregues elèctriques**, pujaria a la III. Els distractors: les superfícies calentes **que no excedeixen els 50 °C** són **categoria I**; els ambients d'alta temperatura comparables a **100 °C o més** i les **caigudes d'altura** són **categoria III**. *(§2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+
+## 16. Marcatge *(§2.3)*
+
+**P03-MARC-01 · 🔴 Avançat**
+En quins EPI va el marcatge CE **seguit del número d'identificació de l'organisme notificat**?
+- A) En tots els EPI, sigui quina sigui la categoria.
+- B) Només en els de **categoria III**.
+- C) En els de categoria II i III.
+- D) Només en els de categoria I.
+
+*Solució:* **B)** — 🔑 si veus **`CE 0123`**, és un EPI de **categoria III**. Un **CE «sol»** és de **I o II**. *(§2.3.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-MARC-02 · 🔴 Avançat**
+Com i quan s'ha de col·locar el **marcatge CE** (arts. 16–17 del Reglament)?
+- A) De manera **visible, llegible i indeleble en l'EPI** —o, si no és possible, **en l'embalatge i en els documents** que l'acompanyen— i **abans** que l'EPI s'introdueixi al mercat.
+- B) A l'embalatge exterior, en el moment de la primera comercialització.
+- C) A la fitxa tècnica i a la declaració de conformitat, no necessàriament a la peça.
+- D) A l'EPI, en el moment del lliurament al treballador.
+
+*Solució:* **A)** — el marcatge CE s'ha de col·locar de manera **visible, llegible i indeleble en l'EPI** —o, si no és possible, **en l'embalatge i en els documents** que l'acompanyen— i **abans de la comercialització**. A més, el marcatge CE (i si escau el número de l'organisme) **pot anar seguit d'un pictograma o altre marcatge** que indiqui **el risc** contra el qual protegeix. *(§2.3.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-MARC-03 · 🔴 Avançat**
+Què és el **marcatge específic** d'un EPI?
+- A) El número d'identificació de l'organisme notificat.
+- B) La declaració UE de conformitat impresa a l'equip.
+- C) La informació **impresa a la peça** que identifica **de què protegeix i amb quines prestacions**: la **norma EN** aplicable amb el seu any, el **pictograma** del risc i els **nivells o classes de prestació** assolits en els assajos.
+- D) El codi de lot i la data de fabricació de l'equip.
+
+*Solució:* **C)** — el **significat dels marcatges ha de constar a les instruccions del fabricant** `[annex II, punt 1.4.g]`. El **detall per peça** del vestuari del Cos (pictogrames de bota, nivells de la EN 469…) és a **T20**. *(§2.3.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-MARC-04 · 🟡 Mitjà**
+Quin valor tenen les **normes harmonitzades EN**?
+- A) Són recomanacions tècniques sense efecte jurídic.
+- B) Són obligatòries i substitueixen els requisits essencials del Reglament.
+- C) Concreten els requisits essencials del Reglament i complir-les dona **presumpció de conformitat**.
+- D) Determinen la categoria de cada EPI.
+
+*Solució:* **C)** — les **normes harmonitzades EN** concreten els requisits essencials del Reglament, i complir-les dona **presumpció de conformitat**. Al costat, la **fitxa tècnica** de cada equip és el document del **fabricant** que en recull prestacions, nivells i limitacions. ⚠️ Les normes **EN no són d'accés lliure**: són **de pagament**. *(§2.1.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-MARC-05 · ⚫ Molt difícil**
+Un EPI porta el marcatge **«CE 0159»**. Quina d'aquestes afirmacions és **CORRECTA**?
+- A) És de categoria II, perquè l'examen UE de tipus exigeix que hi consti l'organisme notificat.
+- B) És de categoria III, i el fabricant s'ha pogut autocertificar amb el control intern de la producció.
+- C) Pot ser de qualsevol categoria: el número de quatre xifres identifica el fabricant.
+- D) És de categoria III, i el fabricant ha superat l'examen UE de tipus més un control supervisat a intervals aleatoris o l'assegurament de la qualitat del procés.
+
+*Solució:* **D)** — el **número de l'organisme notificat** al costat del marcatge CE **només apareix als EPI de categoria III**, i la categoria III es certifica amb l'**examen UE de tipus (mòdul B)** més un **control supervisat de producte a intervals aleatoris (C2)** o l'**assegurament de la qualitat del procés (D)**. Els paranys: la categoria **II** també passa l'examen UE de tipus, però el seu marcatge CE **no** porta el número; el **control intern de la producció** (mòdul A, sense organisme notificat) és el de la **categoria I**; i el número identifica l'**organisme notificat**, no el fabricant. *(§2.2 · §2.3.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+## 17. Informació rellevant *(§2.4)*
+
+**P03-INFO-01 · 🔴 Avançat**
+Què ha d'informar l'**empresariat** al treballador sobre l'EPI (RD 773/1997, art. 8)?
+- A) Les normes EN aplicables i el significat del marcatge CE.
+- B) Únicament la categoria de l'equip i la seva data de caducitat.
+- C) El resultat de l'avaluació de riscos i la planificació preventiva.
+- D) **Abans de l'ús**, els **riscos contra els quals protegeix** i les **activitats o ocasions** en què s'ha d'utilitzar, amb **instruccions preferentment per escrit** sobre la forma correcta d'utilitzar-lo i mantenir-lo.
+
+*Solució:* **D)** — l'empresariat ha d'informar, **abans de l'ús**, dels **riscos contra els quals protegeix** l'equip i de les **activitats o ocasions** en què s'ha d'utilitzar, amb **instruccions preferentment per escrit**. 🔴 el **manual d'instruccions o la documentació del fabricant** han d'estar **a disposició dels treballadors**, i la informació ha de ser **comprensible**. *(§2.4.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-INFO-02 · 🔴 Avançat**
+Quan cal organitzar **sessions d'entrenament** en l'ús d'EPI?
+- A) Anualment, per a tot el personal que en faci servir.
+- B) Quan ho sol·licitin els delegats de prevenció.
+- C) Especialment quan calgui la **utilització simultània de diversos EPI** que per la seva complexitat ho requereixi.
+- D) Només en els EPI de categoria III.
+
+*Solució:* **C)** — calen **sessions d'entrenament** especialment quan es requereixi la **utilització simultània de diversos EPI** que per la seva complexitat ho exigeixi: l'empresariat ha de **garantir la formació** i organitzar, si escau, aquestes sessions. Tot plegat es fa **consultant els treballadors i permetent la seva participació**, d'acord amb el capítol V de la Llei 31/1995 `[art. 9]`. *(§2.4.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-INFO-03 · 🔴 Avançat**
+Quina informació sobre la **vida útil** ha de donar el fabricant?
+- A) El nombre màxim d'usos previstos.
+- B) El **mes i any o el termini de caducitat** de l'EPI o d'alguns components.
+- C) La data de fabricació i el període de garantia comercial.
+- D) La periodicitat de les revisions obligatòries.
+
+*Solució:* **B)** `[Reglament, annex II, punt 1.4.e]` — el fabricant ha de donar el **mes i any o el termini de caducitat** de l'EPI o d'alguns dels seus components; les instruccions han de contenir també les d'**emmagatzematge, ús, neteja, manteniment, revisió i desinfecció** (amb productes que **no tinguin cap efecte advers**), el **rendiment** als assajos, els **accessoris i peces de recanvi**, les **classes de protecció i límits d'ús**, l'**embalatge** per al transport, el **significat dels marcatges** i el **risc** del qual protegeix. *(§2.4.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-INFO-04 · 🔴 Avançat**
+Quant temps han de **conservar la declaració UE de conformitat** els importadors i representants autoritzats?
+- A) 5 anys des de la fabricació.
+- B) Durant tota la vida útil de l'equip.
+- C) **10 anys** des de la introducció al mercat.
+- D) No estan obligats a conservar-la: n'hi ha prou amb el fabricant.
+
+*Solució:* **C)** — la declaració UE de conformitat s'ha de conservar **10 anys** des de la introducció al mercat, i l'obligació és dels **importadors i representants autoritzats**. Pel costat del fabricant, el fabricant l'ha de **facilitar amb l'EPI** o bé incloure a les instruccions **l'adreça d'internet** on es pot consultar. *(§2.4.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P03-INFO-05 · 🔴 Avançat**
+Assenyala la resposta **CORRECTA** sobre les instruccions del fabricant:
+- A) Han d'estar redactades en castellà i català, en tot cas.
+- B) Poden ometre's si l'EPI és de categoria I.
+- C) Les referències al Reglament, l'organisme notificat, les normes harmonitzades i l'adreça de la declaració de conformitat **no calen si l'EPI ja va acompanyat de la declaració UE de conformitat**.
+- D) Han de ser validades per l'organisme notificat abans de la comercialització.
+
+*Solució:* **C)** — les referències al Reglament, a l'organisme notificat, a les normes harmonitzades i a l'adreça de la declaració de conformitat **no calen si l'EPI és de categoria I**: són les **lletres i), j), k) i l)** del punt 1.4 de l'annex II. Les instruccions han d'estar en una **llengua fàcilment comprensible** per als usuaris finals i ser **clares, comprensibles, intel·ligibles i llegibles**. *(§2.4.1)*
+
+> **PAU** — ⬜ pendent · Feedback:

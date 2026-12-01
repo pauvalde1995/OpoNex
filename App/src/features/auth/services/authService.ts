@@ -1,0 +1,344 @@
+import AsyncStorage from '@react-native-async-storage/async-storage';
+import { syncAccount, signOutUserData, withTimeout } from '@/core/sync/userData';
+import type { AuthError, Session } from '@supabase/supabase-js';
+import { supabase, isSupabaseConfigured } from '@/core/supabase';
+import { BAREM_KEY } from '@/features/fit/types';
+import { GOAL_KEY, GOAL_MIN, GOAL_MAX } from '@/features/study/hoursLog';
+
+// Cuentas reales (Supabase Auth) — 20/11/2026.
+//
+// Una sola BD para todos: cada fila lleva de quién es y la RLS
+// (`supabase/06_auth_perfil.sql`) hace que cada uno solo vea lo suyo.
+// Convención: con cuenta, `profiles.id = auth.uid()`, así las sesiones de test
+// que ya apuntan a `profiles.id` quedan atadas a la cuenta sin tocar nada más.
+//
+// 🔴 Lo que pregunta el onboarding se guarda PRIMERO en el dispositivo
+// (`user:onboarding`) y se sube después. Dos motivos:
+//   · si Supabase tiene activada la confirmación por correo, `signUp` no da
+//     sesión y no se puede escribir el perfil hasta el primer login;
+//   · sin red, el onboarding no puede quedarse colgado: la app arranca igual.
+// En cuanto hay sesión (`syncProfile`) se sube y se borra lo pendiente.
+
+const PENDING_KEY = 'user:onboarding';
+const LOCAL_PROFILE_KEY = 'user:profile';   // el que lee Estudi (profileService)
+export const USER_INFO_KEY = 'user:info';   // el perfil sencer, per a Perfil i Inici
+// Qui va entrar l'últim cop en aquest dispositiu: SOBREVIU al tancar sessió,
+// perquè el login pugui dir "Hola de nou, futur Bomber" abans de saber qui ets.
+const GREETING_KEY = 'user:greeting';
+
+export type Genere = 'H' | 'M';
+export type OposicionsFetes = 0 | 1 | 2;
+export type Oposicio = 'bombers_gene' | 'mossos';
+
+/** "futur Bomber" / "futura Bombera" / "futur Mosso d'Esquadra" / "futura Mossa d'Esquadra" */
+export function futurLabel(genere: Genere, oposicio: Oposicio): string {
+  const dona = genere === 'M';
+  const cos = oposicio === 'mossos'
+    ? (dona ? "Mossa d'Esquadra" : "Mosso d'Esquadra")
+    : (dona ? 'Bombera' : 'Bomber');
+  return `${dona ? 'futura' : 'futur'} ${cos}`;
+}
+
+export const OPOSICIO_LABEL: Record<Oposicio, string> = {
+  bombers_gene: 'Bombers de la Generalitat',
+  mossos: "Mossos d'Esquadra",
+};
+export const FETES_LABEL: Record<OposicionsFetes, string> = {
+  0: 'Primera oposició',
+  1: "1-2 oposicions fetes",
+  2: 'Més de 2 oposicions fetes',
+};
+
+export type OnboardingData = {
+  alias: string;                // NICKNAME: l'únic que veuen els altres
+  nom?: string;                 // nom i cognoms reals, PRIVATS (Pau, 27/11/2026)
+  cognoms?: string;
+  genere: Genere;
+  edat: number | null;
+  oposicio: Oposicio;
+  objectiuEstudi: number;
+  objectiuFit: number;          // ENTRENAMENTS per setmana (1–7), no hores — des del 20/11/2026
+  oposicionsFetes: OposicionsFetes;
+};
+
+export type AuthResult =
+  | { status: 'ok' }
+  | { status: 'confirm' }              // compte creat, falta confirmar el correu
+  | { status: 'error'; message: string };
+
+export const ALIAS_MIN = 2;
+export const ALIAS_MAX = 24;
+export const NOM_MAX = 40;
+export const COGNOMS_MAX = 60;
+export const EDAT_MIN = 16;
+export const EDAT_MAX = 70;
+export const PASSWORD_MIN = 6;         // mínimo por defecto de Supabase Auth
+export const FIT_GOAL_MIN = 1;
+export const FIT_GOAL_MAX = 7;         // un entrenament = un dia amb marques
+export const FIT_GOAL_DEFAULT = 4;
+
+/** Objectiu d'entrenaments setmanals, dins de 1–7 (els perfils d'abans guardaven hores). */
+export function fitGoalOf(info: { objectiuFit: number } | null): number {
+  if (!info) return FIT_GOAL_DEFAULT;
+  return Math.min(FIT_GOAL_MAX, Math.max(FIT_GOAL_MIN, Math.round(info.objectiuFit)));
+}
+
+export function isValidEmail(email: string): boolean {
+  return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.trim());
+}
+
+// ── Efectos locales ─────────────────────────────────────────────────────────
+// Lo que el resto de la app ya lee del dispositivo: el barem de Fit y el
+// objetivo semanal de Estudi. Se escribe al acabar el onboarding y al iniciar
+// sesión en un móvil nuevo, para que no se vuelva a preguntar.
+async function applyLocally(d: OnboardingData, userId?: string): Promise<void> {
+  const goal = Math.min(GOAL_MAX, Math.max(GOAL_MIN, d.objectiuEstudi));
+  const writes: [string, string][] = [
+    [BAREM_KEY, JSON.stringify(d.genere === 'M' ? 'dones' : 'resta')],
+    [GOAL_KEY, JSON.stringify(goal)],
+    [USER_INFO_KEY, JSON.stringify(d)],
+    [GREETING_KEY, JSON.stringify({ genere: d.genere, oposicio: d.oposicio })],
+  ];
+  // Con id, Estudi ya no enseña la bienvenida de alias: el perfil es la cuenta.
+  if (userId) writes.push([LOCAL_PROFILE_KEY, JSON.stringify({ id: userId, alias: d.alias })]);
+  await AsyncStorage.multiSet(writes);
+}
+
+export async function saveOnboardingLocal(d: OnboardingData): Promise<void> {
+  await AsyncStorage.setItem(PENDING_KEY, JSON.stringify(d));
+  await applyLocally(d);
+}
+
+async function readPending(): Promise<OnboardingData | null> {
+  try {
+    const raw = await AsyncStorage.getItem(PENDING_KEY);
+    return raw ? (JSON.parse(raw) as OnboardingData) : null;
+  } catch {
+    return null;
+  }
+}
+
+// ── Perfil remoto ───────────────────────────────────────────────────────────
+
+/**
+ * Deja perfil remoto y dispositivo de acuerdo. Si hay datos del onboarding
+ * pendientes, mandan ellos (son lo último que ha dicho el usuario); si no, se
+ * baja el perfil de la BD — es el caso de iniciar sesión en un móvil nuevo.
+ */
+export async function syncProfile(userId: string): Promise<void> {
+  if (!supabase) return;
+  const pending = await readPending();
+
+  if (pending) {
+    const { error } = await supabase.from('profiles').upsert({
+      id: userId,
+      user_id: userId,
+      alias: pending.alias.trim(),
+      nom: pending.nom?.trim() || null,
+      cognoms: pending.cognoms?.trim() || null,
+      oposicio: pending.oposicio,
+      genere: pending.genere,
+      edat: pending.edat,
+      objectiu_estudi: pending.objectiuEstudi,
+      objectiu_fit: pending.objectiuFit,
+      oposicions_fetes: pending.oposicionsFetes,
+      updated_at: new Date().toISOString(),
+    });
+    if (error) {
+      // 23505 = l'índex únic: el nom l'ha agafat algú altre entretant. Es
+      // queda pendent igualment; el Perfil haurà de deixar canviar-lo.
+      // Se queda pendiente: el próximo arranque con sesión lo reintenta.
+      console.warn('[auth] no s\'ha pogut desar el perfil:', error.message);
+      await applyLocally(pending, userId);
+      return;
+    }
+    await AsyncStorage.removeItem(PENDING_KEY);
+    await applyLocally(pending, userId);
+    return;
+  }
+
+  const { data, error } = await supabase
+    .from('profiles').select('*').eq('id', userId).maybeSingle();
+  if (error || !data || !data.genere) return;
+  await applyLocally({
+    alias: data.alias,
+    nom: data.nom ?? undefined,
+    cognoms: data.cognoms ?? undefined,
+    genere: data.genere,
+    edat: data.edat,
+    oposicio: data.oposicio === 'mossos' ? 'mossos' : 'bombers_gene',
+    objectiuEstudi: data.objectiu_estudi ?? GOAL_MIN,
+    objectiuFit: data.objectiu_fit ?? FIT_GOAL_DEFAULT,
+    oposicionsFetes: data.oposicions_fetes ?? 0,
+  }, userId);
+}
+
+// ── Editar el perfil des de Perfil (23/11/2026) ─────────────────────────────
+
+export type ProfileUpdateResult = { ok: true } | { ok: false; error: string };
+
+/**
+ * Canvia camps del perfil (nom, gènere, edat, objectius). Fa servir el MATEIX
+ * camí que l'onboarding: es desa com a pendent + al dispositiu (`applyLocally`
+ * reescriu també el barem i l'objectiu d'Estudi) i després `syncProfile` el
+ * puja. Sense xarxa queda pendent i es reintenta a la propera arrencada.
+ *
+ * El nom es comprova abans (si ha canviat): l'índex únic té l'última paraula,
+ * però dir-ho aquí evita que l'usuari es pensi que ja l'ha canviat.
+ */
+export async function updateProfile(
+  patch: Partial<OnboardingData>,
+  fallback: OnboardingData,
+): Promise<ProfileUpdateResult> {
+  const current = (await readUserInfo()) ?? fallback;
+  const next: OnboardingData = { ...current, ...patch };
+
+  if (patch.alias !== undefined) {
+    const alias = patch.alias.trim();
+    if (alias.length < ALIAS_MIN) return { ok: false, error: `Mínim ${ALIAS_MIN} caràcters.` };
+    next.alias = alias;
+    if (alias.toLowerCase() !== current.alias.trim().toLowerCase()) {
+      const free = await isAliasAvailable(alias);
+      if (free === false) return { ok: false, error: "Aquest nom d'usuari ja està agafat." };
+    }
+  }
+
+  await saveOnboardingLocal(next);
+  const session = await getSession();
+  if (session) await syncProfile(session.user.id);
+  return { ok: true };
+}
+
+// ── Nom d'usuari únic (08_alias_unic.sql) ───────────────────────────────────
+
+/**
+ * `true` lliure · `false` agafat · `null` no se sap (sense xarxa, o la funció
+ * encara no existeix a la BD). Amb `null` NO es bloqueja l'usuari: l'índex únic
+ * de la BD és qui té l'última paraula en desar el perfil.
+ */
+export async function isAliasAvailable(alias: string): Promise<boolean | null> {
+  if (!supabase) return null;
+  try {
+    const { data, error } = await supabase.rpc('alias_disponible', { p_alias: alias.trim() });
+    if (error || typeof data !== 'boolean') return null;
+    return data;
+  } catch {
+    return null;
+  }
+}
+
+export const ALIAS_TAKEN_MSG = "Aquest nom d'usuari ja està agafat. Torna enrere i tria'n un altre.";
+
+// ── Auth ────────────────────────────────────────────────────────────────────
+
+function message(err: AuthError | Error): string {
+  const code = (err as AuthError).code;
+  switch (code) {
+    case 'user_already_exists':
+    case 'email_exists':
+      return 'Ja hi ha un compte amb aquest correu. Inicia sessió.';
+    case 'invalid_credentials':
+      return 'Correu o contrasenya incorrectes.';
+    case 'email_not_confirmed':
+      return 'Encara no has confirmat el correu. Mira la safata d\'entrada (i el correu brossa).';
+    case 'weak_password':
+      return `La contrasenya ha de tenir com a mínim ${PASSWORD_MIN} caràcters.`;
+    case 'email_address_invalid':
+      return 'Aquest correu no és vàlid.';
+    case 'over_email_send_rate_limit':
+    case 'over_request_rate_limit':
+      return 'Massa intents seguits. Torna-ho a provar d\'aquí a uns minuts.';
+  }
+  if (/fetch|network/i.test(err.message)) {
+    return 'No s\'ha pogut connectar. Comprova la connexió i torna-ho a provar.';
+  }
+  return 'Alguna cosa ha fallat. Torna-ho a provar.';
+}
+
+const NO_BACKEND: AuthResult = {
+  status: 'error',
+  message: 'El servidor no està configurat en aquesta versió de l\'app.',
+};
+
+export async function signUp(email: string, password: string, d: OnboardingData): Promise<AuthResult> {
+  if (!isSupabaseConfigured || !supabase) return NO_BACKEND;
+  // Es torna a mirar just abans de crear el compte: entre el pas de Perfil i
+  // aquí algú altre l'hauria pogut agafar, i un compte sense perfil vàlid
+  // quedaria penjat.
+  if ((await isAliasAvailable(d.alias)) === false) return { status: 'error', message: ALIAS_TAKEN_MSG };
+  await saveOnboardingLocal(d);
+  try {
+    const { data, error } = await supabase.auth.signUp({
+      email: email.trim(),
+      password,
+      options: { data: { alias: d.alias.trim() } },
+    });
+    if (error) return { status: 'error', message: message(error) };
+    // Con la confirmación por correo activa, Supabase NO dice "ya existe" (para
+    // no revelar qué correos están dados de alta): devuelve un usuario sin
+    // identidades. Es la única forma de saberlo.
+    if (data.user && data.user.identities?.length === 0) {
+      return { status: 'error', message: 'Ja hi ha un compte amb aquest correu. Inicia sessió.' };
+    }
+    if (!data.session || !data.user) return { status: 'confirm' };
+    await syncProfile(data.user.id);
+    await withTimeout(syncAccount(data.user.id), 6000);
+    return { status: 'ok' };
+  } catch (e) {
+    return { status: 'error', message: message(e as Error) };
+  }
+}
+
+export async function signIn(email: string, password: string): Promise<AuthResult> {
+  if (!isSupabaseConfigured || !supabase) return NO_BACKEND;
+  try {
+    const { data, error } = await supabase.auth.signInWithPassword({ email: email.trim(), password });
+    if (error) return { status: 'error', message: message(error) };
+    await syncProfile(data.user.id);
+    // Les marques, el Planning i l'estudi d'aquest compte (màxim 6 s)
+    await withTimeout(syncAccount(data.user.id), 6000);
+    return { status: 'ok' };
+  } catch (e) {
+    return { status: 'error', message: message(e as Error) };
+  }
+}
+
+/**
+ * Cierra la sesión. Se borra la identidad del dispositivo (el siguiente que
+ * entre no firmará con tu nombre) y, desde el 26/11/2026, también las marcas,
+ * el Planning y el estudio: ya están en la cuenta (`core/sync/userData.ts`).
+ * Lo que no se haya podido subir se guarda aparte y vuelve al volver a entrar.
+ */
+export async function signOut(): Promise<void> {
+  await signOutUserData();   // ANTES de cerrar la sesión: aún puede subir lo pendiente
+  if (supabase) await supabase.auth.signOut().catch(() => undefined);
+  await AsyncStorage.multiRemove([LOCAL_PROFILE_KEY, PENDING_KEY, USER_INFO_KEY]);
+}
+
+export async function readUserInfo(): Promise<OnboardingData | null> {
+  try {
+    const raw = await AsyncStorage.getItem(USER_INFO_KEY);
+    return raw ? (JSON.parse(raw) as OnboardingData) : null;
+  } catch {
+    return null;
+  }
+}
+
+export async function readGreeting(): Promise<{ genere: Genere; oposicio: Oposicio } | null> {
+  try {
+    const raw = await AsyncStorage.getItem(GREETING_KEY);
+    return raw ? JSON.parse(raw) : null;
+  } catch {
+    return null;
+  }
+}
+
+export async function getSession(): Promise<Session | null> {
+  if (!supabase) return null;
+  try {
+    const { data } = await supabase.auth.getSession();
+    return data.session;
+  } catch {
+    return null;
+  }
+}

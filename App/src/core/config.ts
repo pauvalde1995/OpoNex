@@ -1,0 +1,27 @@
+// Configuración de BUILD — qué partes de la app se publican.
+//
+// ⚠️ Esto NO es una preferencia del usuario: decide qué existe en el binario.
+// Se toca a mano antes de cada despliegue.
+
+/**
+ * 🔴 SOLO ESTUDIO — build de la validación con amigos (06/09/2026).
+ *
+ * Con `true` la app arranca en Estudi y **oculta las otras cuatro pestañas**.
+ * No es por gusto: Inici y Fit siguen enseñando datos inventados (las horas de
+ * entreno del dashboard están escritas a mano) y Rànquing y Perfil son
+ * pantallas vacías. Repartir eso pediría a los amigos que ignoren tres cuartas
+ * partes de lo que ven, y el feedback vendría contaminado por lo que no
+ * funciona.
+ *
+ * Al volver a `false` reaparecen las cinco, sin tocar nada más.
+ */
+export const STUDY_ONLY = false;   // 19/11/2026: app sencera en local (gir al físic). El Netlify segueix amb el build de només Estudi
+
+/**
+ * 🔴 PLANIFICAR EN EL PASSAT — només per fer debug (Pau, 23/11/2026).
+ *
+ * Amb `true` es poden afegir i moure tasques a dies que ja han passat (útil per
+ * provar els ticks, la vista mes, etc.). Per a l'usuari no té sentit: abans de
+ * compilar per als amics, posar-ho a `false`.
+ */
+export const ALLOW_PAST_PLANNING = false;
