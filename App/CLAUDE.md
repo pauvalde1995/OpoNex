@@ -455,8 +455,8 @@ La pantalla que faltaba. Vive en la **raíz** (sin tab bar), como `/focus`: haci
 - **El resultado NO es otra ruta**, es una fase de la misma pantalla (`done`). El usuario no ha navegado: ha acabado.
 - 🔄 **Estil A + full C (01/12/2026, Pau)** — substitueix «sense ✓/✗, només color»:
   - Pregunta dins d'una caixa (`surface`) amb el tema en pastilla i «Pregunta N»; progrés **per trams** (un per pregunta, fins a 30; més → barra contínua) amb el comptador al costat.
-  - Opcions: en corregir, vora de color + **etiqueta de text** «CORRECTA» / «LA TEVA RESPOSTA»; les altres passen a `dim` (sense fons, vora, 60 %). El text cobreix el daltonisme.
-  - **Full de correcció** a baix (només test, mai simulacre): icona + «Correcta» / «Era la X · Va al repàs de pendents» (no al vocabulari), explicació amb scroll propi (88 px si la pantalla fa < 700) i botons **Temari §x** + **Següent**. Substitueix el bloc d'explicació i el «Veure més al temari».
+  - Opcions: en corregir, vora + fons de color (verd la correcta, vermell la teva); les altres passen a `dim` (sense fons, vora, 60 %). **Sense etiquetes de text ni ✓/✗** (Pau: amb els colors ja s'entén).
+  - **Full de correcció** a baix (només test, mai simulacre): capçalera 📖 **«Temari»** + tema · cita (no «Era la X»: ja es veu), explicació amb scroll propi (88 px si la pantalla fa < 700) i botons **Llegir §x** + **Següent**. Substitueix el bloc d'explicació i el «Veure més al temari».
   - Maquetes de les opcions (Ara · A · B · C): artifact «Estils de la pantalla de test».
 - **Sin nivel de dificultad en pantalla** (leer "avançat" predispone a fallar), pero el dato sigue en `QuizQuestion` para poder **componer** tests equilibrados.
 - **La barra de progreso avanza al pulsar `Següent`**, no al responder: responder ya tiene su recompensa en la corrección. Contador `3/10` pegado a la barra, alineado a la derecha.

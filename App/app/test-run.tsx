@@ -7,7 +7,7 @@ import { useLocalSearchParams, useRouter } from 'expo-router';
 import * as Haptics from 'expo-haptics';
 import {
   IconChevronLeft, IconArrowRight, IconArrowLeft, IconLayoutGrid,
-  IconMoodEmpty, IconWifiOff, IconCheck, IconRefreshDot, IconBook2,
+  IconMoodEmpty, IconWifiOff, IconBook,
 } from '@tabler/icons-react-native';
 import { Colors, FitColors, alpha } from '@/core/theme/colors';
 import { AnswerOption, type OptionState } from '@/features/study/components/AnswerOption';
@@ -786,19 +786,16 @@ export default function TestRunScreen() {
       {answered && !done && !isSim ? (
         <View style={s.sheet}>
           <View style={s.sheetHandle} />
+          {/* Capçalera = d'on surt la resposta (Pau: quina era ja es veu als colors) */}
           <View style={s.sheetHead}>
-            <View style={[s.sheetIcon, current?.correct ? s.sheetIconOk : s.sheetIconRepas]}>
-              {current?.correct
-                ? <IconCheck size={18} color={FitColors.success} />
-                : <IconRefreshDot size={18} color={Colors.blue} />}
+            <View style={s.sheetIcon}>
+              <IconBook size={18} color={Colors.teal} />
             </View>
             <View style={s.sheetTitles}>
-              <Text style={s.sheetTitle}>
-                {current?.correct ? 'Correcta' : `Era la ${'ABCD'[q.correcta]}`}
+              <Text style={s.sheetTitle}>Temari</Text>
+              <Text style={s.sheetSub} numberOfLines={1}>
+                {temaLabel(q.tema)}{q.citaFont ? ` · ${q.citaFont}` : ''}
               </Text>
-              {!current?.correct && !isVoc ? (
-                <Text style={s.sheetSub}>Va al repàs de pendents</Text>
-              ) : null}
             </View>
           </View>
           {q.explicacio ? (
@@ -820,8 +817,7 @@ export default function TestRunScreen() {
                 })}
                 activeOpacity={0.8}
               >
-                <IconBook2 size={16} color={Colors.teal} />
-                <Text style={s.temariText}>Temari §{citaTarget}</Text>
+                <Text style={s.temariText}>Llegir §{citaTarget}</Text>
               </TouchableOpacity>
             ) : null}
             <TouchableOpacity style={[s.nextBtn, s.sheetNext]} onPress={next} activeOpacity={0.85}>
@@ -1013,9 +1009,7 @@ const s = StyleSheet.create({
   },
   sheetHandle: { alignSelf: 'center', width: 40, height: 4, borderRadius: 2, backgroundColor: Colors.border },
   sheetHead:   { flexDirection: 'row', alignItems: 'center', gap: 10 },
-  sheetIcon:   { width: 34, height: 34, borderRadius: 17, alignItems: 'center', justifyContent: 'center' },
-  sheetIconOk:    { backgroundColor: alpha(Colors.success, 0.15) },
-  sheetIconRepas: { backgroundColor: alpha(Colors.blue, 0.15) },
+  sheetIcon:   { width: 34, height: 34, borderRadius: 17, alignItems: 'center', justifyContent: 'center', backgroundColor: alpha(Colors.teal, 0.12) },
   sheetTitles: { flex: 1 },
   sheetTitle:  { fontFamily: 'Barlow-SemiBold', fontSize: 16.5, color: Colors.textPrimary },
   sheetSub:    { fontFamily: 'Barlow-Regular', fontSize: 12, color: Colors.textDim },

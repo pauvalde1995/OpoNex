@@ -14,9 +14,8 @@ const FAIL = FitColors.error;     // #EF4444
 //   dim       → corregida y no es ninguna de las dos: se apaga para que el ojo
 //               vaya directo a las que importan
 //
-// 🔄 Estilo A (Pau, 01/12/2026): al corregir, vora de color + ETIQUETA de text
-// («CORRECTA» / «LA TEVA RESPOSTA»). Substitueix la regla «sense ✓/✗, només
-// color»: el text diu què ha passat sense dependre del color (daltonisme).
+// 🔄 Estilo A (Pau, 01/12/2026): al corregir, vora i fons de color; les altres
+// s'apaguen. Sense etiquetes de text ni ✓/✗ (Pau: amb els colors ja s'entén).
 export type OptionState = 'idle' | 'chosen' | 'correct' | 'wrong' | 'dim';
 
 const LETTERS = ['A', 'B', 'C', 'D'];
@@ -60,11 +59,6 @@ export function AnswerOption({ index, text, state, disabled, onPress }: Props) {
         </View>
         <Text style={[s.text, (solid || chosen) && { color: Colors.textPrimary }]}>{text}</Text>
       </View>
-      {solid ? (
-        <Text style={[s.tag, { color: state === 'correct' ? OK : alpha(FAIL, 0.9) }]}>
-          {state === 'correct' ? 'CORRECTA' : 'LA TEVA RESPOSTA'}
-        </Text>
-      ) : null}
     </TouchableOpacity>
   );
 }
@@ -90,5 +84,4 @@ const s = StyleSheet.create({
   },
   letterText: { fontFamily: 'Barlow-SemiBold', fontSize: 13, color: Colors.teal },
   text: { flex: 1, fontFamily: 'Barlow-Regular', fontSize: 15.5, lineHeight: 21, color: Colors.textSecondary },
-  tag:  { alignSelf: 'flex-end', fontFamily: 'Barlow-SemiBold', fontSize: 11, letterSpacing: 0.7 },
 });
