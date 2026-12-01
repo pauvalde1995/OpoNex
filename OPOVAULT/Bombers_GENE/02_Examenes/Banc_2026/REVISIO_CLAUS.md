@@ -30,7 +30,6 @@ Agrupats per afinitat i perquè cada lot tingui ~90 preguntes (una sessió).
 | L4 | T15 Construcció · T14 Cartografia · T19 Conducció · T32 Mobilitat | 89 | ⬜ |
 | L5 | T23 Prevenció · T24 · T27 NRBQ · T28 Sanitària · T34 | 111 | ⬜ |
 | L6 | T1–T7 Legislació | 61 | ⬜ |
-| — | **Examen 2026** (pendent: Pau ha de dir on és el PDF) | ? | ⏸ |
 
 Ordre recomanat: L6 primer (és on més respostes han canviat, per lleis derogades), després L1→L5.
 
