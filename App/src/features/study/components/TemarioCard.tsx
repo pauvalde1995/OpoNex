@@ -1,7 +1,7 @@
 import { useState, useMemo } from 'react';
 import { View, Text, StyleSheet, TouchableOpacity } from 'react-native';
 import { useRouter } from 'expo-router';
-import { IconChevronDown, IconCheck, IconArrowsSort, IconChartLine, IconChartHistogram, IconStack2 } from '@tabler/icons-react-native';
+import { IconChevronDown, IconCheck, IconArrowsSort, IconChartLine, IconChartHistogram, IconStack2, IconTrendingUp, IconTrendingDown } from '@tabler/icons-react-native';
 import { Colors, alpha } from '@/core/theme/colors';
 import { SectionCard } from './SectionCard';
 import { FilterTabs } from './Filters';
@@ -35,6 +35,14 @@ function sortBlocs(blocs: StudyBloc[], sort: StudySort, questionsOf: (id: string
 }
 
 type Props = { blocs: StudyBloc[]; temes: TemaScore[] };
+
+// Tendència d'un tema: l'últim test contra la mitjana dels últims 3 (mateix criteri
+// que el filtre «Últim» d'Estadístiques)
+const trendOf = (t: TemaScore): 'up' | 'down' | null => {
+  if (t.tests < 2 || t.latest === null || t.last === null) return null;
+  const d = t.latest - t.last;
+  return d >= 0.05 ? 'up' : d <= -0.05 ? 'down' : null;
+};
 type View_ = 'bloc' | 'tema';
 
 const TEMA_COLS = 5;
@@ -179,7 +187,13 @@ export function TemarioCard({ blocs, temes }: Props) {
                     onPress={() => router.push({ pathname: '/study/bloc', params: { bloc: t.blocId } })}
                     activeOpacity={0.8}
                   >
-                    <Text style={[s.temaNum, { color: has ? (bloc.textColor ?? Colors.textSecondary) : Colors.textDim }]}>T{t.numero}</Text>
+                    {/* Fletxa (Pau, 01/12/2026): l'últim test millora o empitjora la mitjana
+                        dels últims 3? Només amb 2+ tests. Baixar, més apagat (no alarmar) */}
+                    <View style={s.temaHead}>
+                      <Text style={[s.temaNum, { color: has ? (bloc.textColor ?? Colors.textSecondary) : Colors.textDim }]}>T{t.numero}</Text>
+                      {trendOf(t) === 'up' ? <IconTrendingUp size={11} color="#FFFFFF" /> : null}
+                      {trendOf(t) === 'down' ? <IconTrendingDown size={11} color={alpha(bloc.textColor ?? '#FFFFFF', 0.55)} /> : null}
+                    </View>
                     <Text style={[s.temaScore, { color: has ? '#FFFFFF' : Colors.textMuted }]}>
                       {has ? t.last!.toFixed(1).replace('.', ',') : '—'}
                     </Text>
@@ -240,6 +254,7 @@ const s = StyleSheet.create({
   // rajola de tema: més petita que la de bloc (n'hi ha 34). Mateixos colors del bloc
   temaTile:      { flex: 1, aspectRatio: 1, borderRadius: 12, alignItems: 'center', justifyContent: 'center', gap: 1 },
   temaTileEmpty: { backgroundColor: Colors.bgDark, borderWidth: 1, borderColor: Colors.border },
+  temaHead:      { flexDirection: 'row', alignItems: 'center', gap: 2 },
   temaNum:       { fontFamily: 'Barlow-SemiBold', fontSize: 10.5 },
   temaScore:     { fontFamily: 'BarlowCondensed-Bold', fontSize: 15, lineHeight: 16 },
 

@@ -10,7 +10,7 @@ import { StatBar } from '@/features/study/components/StatBar';
 import { FilterTabs, IconSeg } from '@/features/study/components/Filters';
 import {
   buildPersonalStats, buildUserTestStats,
-  testAverage, simulacreAverage, scoringCounts, accuracyTrend, passRate,
+  testAverage, simulacreAverage, scoringCounts, accuracyTrend, timePerQuestion, EXAM_MINUTES,
 } from '@/features/study/resultsLog';
 import { useTestResults } from '@/features/study/hooks/useTestResults';
 import { MOCK_BLOCS, MOCK_TEMES } from '@/features/study/mock';
@@ -76,7 +76,7 @@ export default function StudyStatsScreen() {
         trend: kindTrend(simulacreAverage(results, 'latest'), simulacreAverage(results, 'mean')) },
     ];
   }, [results, kindMode]);
-  const pass = useMemo(() => passRate(results), [results]);
+  const tpq = useMemo(() => timePerQuestion(results), [results]);
 
   const acc = useMemo(() => accuracyTrend(results), [results]);
   const accDelta = acc.all !== null && acc.recent !== null ? acc.recent - acc.all : null;
@@ -194,8 +194,8 @@ export default function StudyStatsScreen() {
                 {([
                   { value: `${userStats.accuracy}`, unit: '%',   label: 'Encerts', trend: accDelta },
                   { value: `${userStats.temesSeen}`, unit: `/${userStats.temesTotal}`, label: 'Temes vistos', trend: null },
-                  // Aprovats (Pau, 01/12/2026: el temps per pregunta no s'entenia)
-                  { value: pass ? `${pass.pct}` : '—', unit: '%', label: 'Aprovats', trend: null },
+                  // Temps per pregunta + l'examen a aquest ritme, TOT dins la casella (Pau, 01/12/2026)
+                  { value: tpq ? `${tpq.sec}` : '—', unit: 's', label: 'Per pregunta', trend: null },
                 ]).map((kpi, i) => (
                   <View key={kpi.label} style={s.kpiCell}>
                     {i > 0 && <View style={s.kpiDivider} />}
@@ -216,13 +216,18 @@ export default function StudyStatsScreen() {
                           </Text>
                         </View>
                       ) : null}
+                      {kpi.label === 'Per pregunta' && tpq ? (
+                        <Text style={[s.trendTxt, tpq.examMin <= EXAM_MINUTES && { color: TEAL }]}>
+                          Examen ≈{tpq.examMin}/{EXAM_MINUTES} min
+                        </Text>
+                      ) : null}
                     </View>
                   </View>
                 ))}
               </View>
               <View style={s.divider} />
               <Text style={s.footnote}>
-                {pass ? `${pass.passed} de ${pass.total} aprovats (nota ≥ 5) · ` : ''}sense els de sucre ni els deixats a mitges
+                {userStats.testsDone} tests i simulacres · sense els de sucre ni els deixats a mitges
               </Text>
             </SectionCard>
 
