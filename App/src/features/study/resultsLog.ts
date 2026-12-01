@@ -49,6 +49,9 @@ export type TestResult = {
   // Test DEIXAT A MITGES (Pau, 29/11/2026): les preguntes contestades sumen al comptador
   // i al repàs (pendents), però NO a cap nota ni mitjana (`scoring` el deixa fora)
   partial?: boolean;
+  // Tema de cada pregunta contestada (codi → tema), des del 01/12/2026. Fa falta
+  // per filtrar el Repàs per tema: les oficials («81/19.2#23») no el porten al codi.
+  temaOf?: Record<string, number>;
 };
 
 // ── Persistencia ────────────────────────────────────────────────────────────
@@ -249,6 +252,22 @@ export function pendingCodis(log: TestResult[], resetAt?: string | null): string
     for (const c of r.blanques ?? []) last.set(c, true);
   }
   return [...last.entries()].filter(([, pending]) => pending).map(([c]) => c);
+}
+
+/**
+ * Pendents agrupades per tema — el filtre del Repàs. El tema surt de `temaOf`
+ * (tests des del 01/12/2026) o, en els antics, del codi de les generades
+ * («P08-…»). Les que no se sap de quin tema són van a la clau 0.
+ */
+export function pendingByTema(log: TestResult[], resetAt?: string | null): Map<number, number> {
+  const temaOf = new Map<string, number>();
+  for (const r of log) for (const [c, t] of Object.entries(r.temaOf ?? {})) temaOf.set(c, t);
+  const out = new Map<number, number>();
+  for (const c of pendingCodis(log, resetAt)) {
+    const t = temaOf.get(c) ?? (Number(/^PV?(\d{2})-/.exec(c)?.[1]) || 0);
+    out.set(t, (out.get(t) ?? 0) + 1);
+  }
+  return out;
 }
 
 /** Notas por bloc y por tema — lo que pinta `/study/stats`. */

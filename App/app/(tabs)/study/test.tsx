@@ -11,7 +11,7 @@ import { PurposeRow } from '@/features/study/components/PurposeRow';
 import { StartTestButton } from '@/features/study/components/StartTestButton';
 import { TEST_PURPOSES } from '@/features/study/testPurposes';
 import { MOCK_BLOCS } from '@/features/study/mock';
-import { pendingCodis, resetRepas } from '@/features/study/resultsLog';
+import { pendingByTema, pendingCodis, resetRepas } from '@/features/study/resultsLog';
 import { useTestResults } from '@/features/study/hooks/useTestResults';
 import { TEMARI } from '@/features/study/temariTheme';
 import { SIMULACRE_SPECS, examMinutesFor } from '@/features/study/types';
@@ -45,6 +45,23 @@ export default function StudyTestScreen() {
   // la fila se ve igual (Pau, 01/12/2026: explica qué es antes de fallar nada).
   const { results, repasResetAt, setRepasResetAt } = useTestResults();
   const pendents = useMemo(() => pendingCodis(results, repasResetAt).length, [results, repasResetAt]);
+
+  // Filtre per tema del Repàs: només surten els temes que tenen pendents.
+  // Cap seleccionat = tots. (Pau, 01/12/2026)
+  const perTema = useMemo(() => pendingByTema(results, repasResetAt), [results, repasResetAt]);
+  const temesPendents = useMemo(() => [...perTema.keys()].filter(t => t > 0).sort((a, b) => a - b), [perTema]);
+  const [repasPicked, setRepasTemes] = useState<Set<number>>(new Set());
+  // Un tema triat que ja no té pendents (repassat o llista buidada) deixa de comptar
+  const repasTemes = useMemo(
+    () => new Set([...repasPicked].filter(t => perTema.has(t))), [repasPicked, perTema]);
+  const toggleRepasTema = (t: number) => setRepasTemes(cur => {
+    const next = new Set(cur);
+    if (next.has(t)) next.delete(t); else next.add(t);
+    return next;
+  });
+  const repasCount = repasTemes.size
+    ? [...repasTemes].reduce((n, t) => n + (perTema.get(t) ?? 0), 0)
+    : pendents;
 
   // Buidar el repàs a DOS TOCS (mateix gest que esborrar a la resta de l'app):
   // el primer arma, el segon confirma; si no, es desarma sol als 2,5 s.
@@ -110,11 +127,34 @@ export default function StudyTestScreen() {
               </Text>
             )}
             {pendents > 0 ? (<>
+            {temesPendents.length > 1 ? (
+              <View style={s.field}>
+                <Text style={s.fieldLabel}>Temes</Text>
+                <View style={s.chips}>
+                  <TouchableOpacity onPress={() => setRepasTemes(new Set())} activeOpacity={0.75}
+                    style={[s.chip, repasTemes.size === 0 && s.chipOn]}>
+                    <Text style={[s.chipTxt, repasTemes.size === 0 && s.chipTxtOn]}>Tots · {pendents}</Text>
+                  </TouchableOpacity>
+                  {temesPendents.map(t => {
+                    const on = repasTemes.has(t);
+                    return (
+                      <TouchableOpacity key={t} onPress={() => toggleRepasTema(t)} activeOpacity={0.75}
+                        style={[s.chip, on && s.chipOn]}>
+                        <Text style={[s.chipTxt, on && s.chipTxtOn]}>T{t} · {perTema.get(t)}</Text>
+                      </TouchableOpacity>
+                    );
+                  })}
+                </View>
+              </View>
+            ) : null}
             <StartTestButton
-              label={pendents === 1 ? 'Repassar-la' : `Repassar les ${pendents}`}
+              label={repasCount === 1 ? 'Repassar-la' : `Repassar les ${repasCount}`}
               onPress={() => router.push({
                 pathname: '/test-run',
-                params: { n: 'all', only: 'pendents' },
+                params: {
+                  n: 'all', only: 'pendents',
+                  ...(repasTemes.size ? { temes: [...repasTemes].join(',') } : {}),
+                },
               })}
             />
             <TouchableOpacity onPress={onResetRepas} activeOpacity={0.7} style={s.resetBtn}>

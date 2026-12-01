@@ -362,6 +362,7 @@ export default function TestRunScreen() {
       // meterla en el saco de pendientes te haría repasar lo que nunca viste.
       blanques:   isSim && !partial ? blanques.map(qq => qq.codi) : [],
       simulacre:  isSim,
+      temaOf:     Object.fromEntries(source.filter(qq => answers[qq.codi]).map(qq => [qq.codi, qq.tema])),
       ...(partial ? { partial: true } : {}),
     });
   }, [questions, answers, encerts, msTotal, sucre, blanques, isSim, byCodi]);
