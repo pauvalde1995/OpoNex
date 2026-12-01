@@ -117,7 +117,7 @@ export default function BlocScreen() {
               </View>
             ))}
           </View>
-          <InfoTip text={'Mitjana: els últims 3 tests de cada tema; el bloc, la mitjana dels seus temes fets.\nÚltim: l\'últim test de cada tema.\nUn test de diversos temes dona una nota a cada tema, amb només les seves preguntes.'} />
+          <InfoTip text={'Mitjana: els últims 3 tests de cada tema; el bloc, la mitjana dels seus temes fets.\nÚltim: l\'últim test de cada tema.'} />
         </SectionCard>
 
         <SectionCard label="TEMA A TEMA" right={<Text style={s.colHint}>{mode === 'mean' ? 'NOTA · MITJANA' : 'NOTA · ÚLTIM'}</Text>}>
