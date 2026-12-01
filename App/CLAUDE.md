@@ -453,7 +453,11 @@ La pantalla que faltaba. Vive en la **raíz** (sin tab bar), como `/focus`: haci
 
 - **Corrección INMEDIATA.** Al marcar se corrige y se explica; una respuesta por pregunta, sin rectificar después de ver la solución. Es el core loop aplicado a los tests, y coloca la valoración en el único momento en que el usuario tiene opinión formada.
 - **El resultado NO es otra ruta**, es una fase de la misma pantalla (`done`). El usuario no ha navegado: ha acabado.
-- **Sin ✓/✗ al corregir** — solo color: el bloque se tiñe y el chip de la letra se vuelve sólido. ⚠️ Eso deja el color como único canal; si hay que cubrir daltonismo, la vía acordada es **atenuar la incorrecta**, no devolver los iconos.
+- 🔄 **Estil A + full C (01/12/2026, Pau)** — substitueix «sense ✓/✗, només color»:
+  - Pregunta dins d'una caixa (`surface`) amb el tema en pastilla i «Pregunta N»; progrés **per trams** (un per pregunta, fins a 30; més → barra contínua) amb el comptador al costat.
+  - Opcions: en corregir, vora de color + **etiqueta de text** «CORRECTA» / «LA TEVA RESPOSTA»; les altres passen a `dim` (sense fons, vora, 60 %). El text cobreix el daltonisme.
+  - **Full de correcció** a baix (només test, mai simulacre): icona + «Correcta» / «Era la X · Va al repàs de pendents» (no al vocabulari), explicació amb scroll propi (88 px si la pantalla fa < 700) i botons **Temari §x** + **Següent**. Substitueix el bloc d'explicació i el «Veure més al temari».
+  - Maquetes de les opcions (Ara · A · B · C): artifact «Estils de la pantalla de test».
 - **Sin nivel de dificultad en pantalla** (leer "avançat" predispone a fallar), pero el dato sigue en `QuizQuestion` para poder **componer** tests equilibrados.
 - **La barra de progreso avanza al pulsar `Següent`**, no al responder: responder ya tiene su recompensa en la corrección. Contador `3/10` pegado a la barra, alineado a la derecha.
 - **Salir va a un destino EXPLÍCITO** (`router.replace('/study/test')`), nunca `router.back()`: en web se entra por URL directa y `back()` se queda muerto. `replace` porque un test terminado no debe quedar en el historial.

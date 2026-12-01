@@ -1,13 +1,13 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { shuffle } from '@/shared/utils/shuffle';
-import { View, Text, StyleSheet, ScrollView, TouchableOpacity, Modal, ActivityIndicator } from 'react-native';
+import { View, Text, StyleSheet, ScrollView, TouchableOpacity, Modal, ActivityIndicator, useWindowDimensions } from 'react-native';
 import Animated, { useSharedValue, useAnimatedStyle, withTiming } from 'react-native-reanimated';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import * as Haptics from 'expo-haptics';
 import {
   IconChevronLeft, IconArrowRight, IconArrowLeft, IconLayoutGrid,
-  IconInfoCircle, IconMoodEmpty, IconWifiOff,
+  IconMoodEmpty, IconWifiOff, IconCheck, IconRefreshDot, IconBook2,
 } from '@tabler/icons-react-native';
 import { Colors, FitColors, alpha } from '@/core/theme/colors';
 import { AnswerOption, type OptionState } from '@/features/study/components/AnswerOption';
@@ -53,7 +53,12 @@ function fmtClock(ms: number) {
   return `${Math.floor(total / 60)}:${String(total % 60).padStart(2, '0')}`;
 }
 
+// Fins a quantes preguntes la barra de progrés va per trams (un per pregunta)
+const SEGMENTS_MAX = 30;
+
 export default function TestRunScreen() {
+  // Mòbil petit: el full de correcció no pot menjar-se la pregunta
+  const { height: winH } = useWindowDimensions();
   const router = useRouter();
   // Configuración que llega del configurador (`/study/test`) o del lanzamiento
   // rápido (`/study/temari`). `temes` viaja como CSV porque los params de
@@ -515,7 +520,7 @@ export default function TestRunScreen() {
     if (!answered) return 'idle';
     if (i === q.correcta) return 'correct';
     if (i === current!.chosen) return 'wrong';
-    return 'idle';
+    return 'dim';
   };
 
   // ── Cargando / error de red ──────────────────────────────────────────────
@@ -617,12 +622,25 @@ export default function TestRunScreen() {
           Separarlos obligaba a mirar a dos sitios para saber lo mismo. */}
       {!done ? (
         <View style={s.progressWrap}>
+          {/* Estil A (Pau, 01/12/2026): un tram per pregunta fins a 30; amb més,
+              els trams serien ratlles i es torna a la barra contínua. */}
+          {questions.length <= SEGMENTS_MAX ? (
+            <View style={s.segments}>
+              {questions.map((qq, i) => {
+                const filled = isSim ? answers[qq.codi] !== undefined : i < idx;
+                return (
+                  <View key={i} style={[s.segment, filled && s.segmentOn, !filled && i === idx && s.segmentNow]} />
+                );
+              })}
+            </View>
+          ) : (
+            <View style={s.progressTrack}>
+              <Animated.View style={[s.progressFill, progressStyle]} />
+            </View>
+          )}
           <Text style={s.counter}>
             {idx + 1}<Text style={s.counterTotal}>/{questions.length}</Text>
           </Text>
-          <View style={s.progressTrack}>
-            <Animated.View style={[s.progressFill, progressStyle]} />
-          </View>
         </View>
       ) : null}
 
@@ -676,14 +694,15 @@ export default function TestRunScreen() {
             </Text>
           ) : null}
 
-          <Text style={s.tema} numberOfLines={1}>{temaLabel(q.tema)}</Text>
-
-          {/* El número va DENTRO del enunciado, atenuado: es una etiqueta, no
-              parte de la frase, pero tiene que envolver el texto igual que en un
-              examen en papel. */}
-          <Text style={s.enunciat}>
-            <Text style={s.enunciatNum}>{idx + 1}. </Text>{q.enunciat}
-          </Text>
+          {/* Estil A: la pregunta dins d'una caixa, amb el tema en una pastilla.
+              El número ja el diu el comptador: fora de l'enunciat. */}
+          <View style={s.qCard}>
+            <View style={s.qHead}>
+              <Text style={s.temaChip} numberOfLines={1}>{temaLabel(q.tema).toUpperCase()}</Text>
+              <Text style={s.qNum}>Pregunta {idx + 1}</Text>
+            </View>
+            <Text style={s.enunciat}>{q.enunciat}</Text>
+          </View>
 
           <View style={s.options}>
             {q.opcions.map((text, i) => (
@@ -701,50 +720,12 @@ export default function TestRunScreen() {
           {/* Explicación + valoración: solo tras responder, y NUNCA en el
               simulacre — ahí no se corrige hasta entregar, así que enseñar la
               explicación sería enseñar la respuesta. */}
-          {answered && !isSim ? (
+          {/* L'explicació viu al FULL de baix (estil C). Aquí només queda la
+              valoració, quan està activada. */}
+          {answered && !isSim && SHOW_QUESTION_FEEDBACK ? (
             <View style={s.afterBox}>
-              {q.explicacio ? (
-                <View style={s.explRow}>
-                  <IconInfoCircle size={15} color={Colors.teal} />
-                  <View style={s.explMain}>
-                    {/* La REFERENCIA va primero (decisión de Pau): antes de leer el
-                        porqué, saber de dónde sale te dice adónde ir a repasarlo.
-                        Puesta al final se leía como un pie de página. */}
-                    <Text style={s.cita}>
-                      {temaLabel(q.tema)}{q.citaFont ? ` · ${q.citaFont}` : ''}
-                    </Text>
-                    <Text style={s.expl}>{q.explicacio}</Text>
-
-                    {/* "Veure més" → el temario, en la sección que cita la
-                        explicación. Es el remate que le faltaba al bucle: hasta
-                        ahora la cita era una referencia muerta, y descubrir que
-                        no sabías algo no llevaba a ningún sitio.
-                        Solo aparece si la cita trae un §: 5 preguntas del banco
-                        citan un anexo del manual, y para esas no hay destino. */}
-                    {citaTarget ? (
-                      <TouchableOpacity
-                        style={s.explMore}
-                        onPress={() => router.push({
-                          pathname: '/tema',
-                          // clau + expl: perquè el temari marqui la frase on hi ha la dada
-                          params: {
-                            tema: String(q.tema), cita: citaTarget,
-                            clau: q.opcions[q.correcta], expl: q.explicacio ?? '',
-                          },
-                        })}
-                        activeOpacity={0.7}
-                      >
-                        <Text style={s.explMoreText}>Veure més al temari</Text>
-                        <IconArrowRight size={13} color={Colors.teal} />
-                      </TouchableOpacity>
-                    ) : null}
-                  </View>
-                </View>
-              ) : null}
-
               {SHOW_QUESTION_FEEDBACK ? (
                 <>
-                  <View style={s.divider} />
                   <QuestionFeedback
                     valoracio={current?.valoracio}
                     comentari={current?.comentari}
@@ -799,14 +780,57 @@ export default function TestRunScreen() {
         </View>
       ) : null}
 
+      {/* ── Full de correcció (estil C, Pau 01/12/2026) ────────────────────
+          Puja quan respons: què era, si va al repàs, l'explicació i els dos
+          botons on tens el dit. L'explicació llarga fa scroll DINS del full. */}
       {answered && !done && !isSim ? (
-        <View style={s.footer}>
-          <TouchableOpacity style={s.nextBtn} onPress={next} activeOpacity={0.85}>
-            <Text style={s.nextText}>
-              {idx + 1 >= questions.length ? 'Veure el resultat' : 'Següent'}
-            </Text>
-            <IconArrowRight size={18} color={Colors.onGreen} />
-          </TouchableOpacity>
+        <View style={s.sheet}>
+          <View style={s.sheetHandle} />
+          <View style={s.sheetHead}>
+            <View style={[s.sheetIcon, current?.correct ? s.sheetIconOk : s.sheetIconRepas]}>
+              {current?.correct
+                ? <IconCheck size={18} color={FitColors.success} />
+                : <IconRefreshDot size={18} color={Colors.blue} />}
+            </View>
+            <View style={s.sheetTitles}>
+              <Text style={s.sheetTitle}>
+                {current?.correct ? 'Correcta' : `Era la ${'ABCD'[q.correcta]}`}
+              </Text>
+              {!current?.correct && !isVoc ? (
+                <Text style={s.sheetSub}>Va al repàs de pendents</Text>
+              ) : null}
+            </View>
+          </View>
+          {q.explicacio ? (
+            <ScrollView style={{ maxHeight: winH < 700 ? 88 : 150 }} showsVerticalScrollIndicator={false}>
+              <Text style={s.expl}>{q.explicacio}</Text>
+            </ScrollView>
+          ) : null}
+          <View style={s.sheetBtns}>
+            {citaTarget ? (
+              <TouchableOpacity
+                style={s.temariBtn}
+                onPress={() => router.push({
+                  pathname: '/tema',
+                  // clau + expl: perquè el temari marqui la frase on hi ha la dada
+                  params: {
+                    tema: String(q.tema), cita: citaTarget,
+                    clau: q.opcions[q.correcta], expl: q.explicacio ?? '',
+                  },
+                })}
+                activeOpacity={0.8}
+              >
+                <IconBook2 size={16} color={Colors.teal} />
+                <Text style={s.temariText}>Temari §{citaTarget}</Text>
+              </TouchableOpacity>
+            ) : null}
+            <TouchableOpacity style={[s.nextBtn, s.sheetNext]} onPress={next} activeOpacity={0.85}>
+              <Text style={s.nextText}>
+                {idx + 1 >= questions.length ? 'Veure el resultat' : 'Següent'}
+              </Text>
+              <IconArrowRight size={18} color={Colors.onGreen} />
+            </TouchableOpacity>
+          </View>
         </View>
       ) : null}
 
@@ -948,22 +972,26 @@ const s = StyleSheet.create({
     backgroundColor: Colors.surfaceRaised, borderRadius: 10, padding: 11,
   },
 
-  progressWrap:  { paddingHorizontal: 14, gap: 5 },
-  counter:       { textAlign: 'right', fontFamily: 'BarlowCondensed-Bold', fontSize: 20, lineHeight: 22, color: Colors.teal },
+  progressWrap:  { paddingHorizontal: 14, flexDirection: 'row', alignItems: 'center', gap: 10 },
+  segments:      { flex: 1, flexDirection: 'row', gap: 4 },
+  segment:       { flex: 1, height: 6, borderRadius: 3, backgroundColor: Colors.divider },
+  segmentOn:     { backgroundColor: Colors.teal },
+  segmentNow:    { backgroundColor: alpha(Colors.teal, 0.4) },
+  counter:       { minWidth: 34, textAlign: 'right', fontFamily: 'BarlowCondensed-Bold', fontSize: 20, lineHeight: 22, color: Colors.teal },
   counterTotal:  { fontFamily: 'Barlow-Regular', fontSize: 13, color: Colors.textDim },
-  progressTrack: { height: 3, backgroundColor: Colors.divider, borderRadius: 2, overflow: 'hidden' },
+  progressTrack: { flex: 1, height: 3, backgroundColor: Colors.divider, borderRadius: 2, overflow: 'hidden' },
   progressFill:  { height: 3, backgroundColor: Colors.teal, borderRadius: 2 },
 
   scroll: { padding: 14, paddingBottom: 24, gap: 14 },
 
-  // ⚠️ Cursiva SINTÉTICA: de Barlow solo se cargan 4 variantes y ninguna es
-  // itálica (ver CLAUDE.md), así que el sistema la inclina por software. En web
-  // e iOS se ve bien; en Android puede ignorarse. Si convence, hay que añadir
-  // Barlow-Italic a las fuentes de `app/_layout.tsx`.
-  tema: { fontFamily: 'Barlow-Medium', fontSize: 11, letterSpacing: 0.6, color: Colors.textMuted, textTransform: 'uppercase', fontStyle: 'italic' },
-
-  enunciat:    { fontFamily: 'Barlow-SemiBold', fontSize: 19, lineHeight: 26, color: Colors.textPrimary },
-  enunciatNum: { fontFamily: 'BarlowCondensed-Bold', fontSize: 19, color: Colors.textDim },
+  qCard:    { backgroundColor: Colors.surface, borderRadius: 18, padding: 16, gap: 10 },
+  qHead:    { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 10 },
+  temaChip: {
+    flexShrink: 1, fontFamily: 'Barlow-SemiBold', fontSize: 11, letterSpacing: 0.5, color: Colors.teal,
+    backgroundColor: Colors.surfaceSunken, borderRadius: 8, paddingVertical: 4, paddingHorizontal: 8, overflow: 'hidden',
+  },
+  qNum:     { fontFamily: 'Barlow-Regular', fontSize: 12, color: Colors.textDim },
+  enunciat: { fontFamily: 'Barlow-SemiBold', fontSize: 19.5, lineHeight: 26, color: Colors.textPrimary },
 
   options: { gap: 10 },
 
@@ -973,18 +1001,31 @@ const s = StyleSheet.create({
     backgroundColor: Colors.surfaceRaised,
     borderRadius: 15, padding: 15, gap: 11,
   },
-  explRow:  { flexDirection: 'row', gap: 9 },
-  explMain: { flex: 1, gap: 3 },
-  expl: { fontFamily: 'Barlow-Regular', fontSize: 13, lineHeight: 19, color: Colors.textSecondary },
-  cita: { fontFamily: 'Barlow-SemiBold', fontSize: 11, letterSpacing: 0.4, color: Colors.teal },
-  // Enlace, no botón: el sitio al que lleva es una lectura opcional, y un
-  // botón sólido aquí competiría con "Següent", que es lo que hay que pulsar
-  // para seguir el test.
-  explMore:     { flexDirection: 'row', alignItems: 'center', gap: 5, paddingTop: 5 },
-  explMoreText: { fontFamily: 'Barlow-SemiBold', fontSize: 12.5, color: Colors.teal },
-  divider: { height: 1, backgroundColor: Colors.divider },
+  expl: { fontFamily: 'Barlow-Regular', fontSize: 14, lineHeight: 20, color: Colors.textSecondary },
 
   footer: { padding: 14, paddingTop: 8, gap: 9 },
+
+  sheet: {
+    backgroundColor: Colors.surface,
+    borderTopLeftRadius: 22, borderTopRightRadius: 22,
+    paddingHorizontal: 18, paddingTop: 10, paddingBottom: 14, gap: 12,
+    shadowColor: '#000', shadowOpacity: 0.45, shadowRadius: 20, shadowOffset: { width: 0, height: -8 }, elevation: 16,
+  },
+  sheetHandle: { alignSelf: 'center', width: 40, height: 4, borderRadius: 2, backgroundColor: Colors.border },
+  sheetHead:   { flexDirection: 'row', alignItems: 'center', gap: 10 },
+  sheetIcon:   { width: 34, height: 34, borderRadius: 17, alignItems: 'center', justifyContent: 'center' },
+  sheetIconOk:    { backgroundColor: alpha(Colors.success, 0.15) },
+  sheetIconRepas: { backgroundColor: alpha(Colors.blue, 0.15) },
+  sheetTitles: { flex: 1 },
+  sheetTitle:  { fontFamily: 'Barlow-SemiBold', fontSize: 16.5, color: Colors.textPrimary },
+  sheetSub:    { fontFamily: 'Barlow-Regular', fontSize: 12, color: Colors.textDim },
+  sheetBtns:   { flexDirection: 'row', gap: 10 },
+  temariBtn: {
+    flex: 1, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6,
+    backgroundColor: Colors.surfaceSunken, borderRadius: 15, paddingVertical: 15,
+  },
+  temariText: { fontFamily: 'Barlow-SemiBold', fontSize: 14, color: Colors.teal },
+  sheetNext:  { flex: 1.3 },
 
   // Fila de navegación del simulacre. Las flechas son cuadros hundidos y el
   // centro (mapa + contador) es lo que pesa: moverse una pregunta es barato,
