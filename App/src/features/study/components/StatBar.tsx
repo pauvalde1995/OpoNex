@@ -5,7 +5,7 @@ import { Colors, FitColors } from '@/core/theme/colors';
 import type { TablerIcon } from '../types';
 
 const UP   = FitColors.success;
-const DOWN = FitColors.error;
+const DOWN = Colors.textMuted;   // baixar es diu en gris (regla «no alarmar»)
 
 // Fila-barra genérica de la pantalla de stats. La usan las 4 combinaciones
 // (personal/oficial × bloc/tema): cambia el `value` que se muestra y el ancho

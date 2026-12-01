@@ -12,30 +12,26 @@ const INFO = Colors.blue;       // acento azul para el control de orden
 const INITIAL = 8;              // blocs visibles antes de desplegar
 const COLS = 4;
 
+// 3 ordres (Pau, 01/12/2026). «Menys fets» = menys preguntes contestades.
 const SORT_LABELS: Record<StudySort, string> = {
-  bestMark:     'Millor nota',
-  worstMark:    'Pitjor nota',
-  leastSeenPct: 'Menys % vistos',
-  leastSeenAbs: 'Menys temes vistos',
+  bestMark:  'Millor nota',
+  worstMark: 'Pitjor nota',
+  leastDone: 'Menys fets',
 };
-const SORT_ORDER: StudySort[] = ['bestMark', 'worstMark', 'leastSeenPct', 'leastSeenAbs'];
+const SORT_ORDER: StudySort[] = ['bestMark', 'worstMark', 'leastDone'];
 
 // Ordena los blocs según el criterio. Los blocs sin nota (mark null) van al
-// final en los órdenes por nota; en los órdenes por vistos manda el contador.
-function sortBlocs(blocs: StudyBloc[], sort: StudySort): StudyBloc[] {
+// final en los órdenes por nota; en «Menys fets», los de menos preguntas primero.
+function sortBlocs(blocs: StudyBloc[], sort: StudySort, questionsOf: (id: string) => number): StudyBloc[] {
   const arr = [...blocs];
-  const byMark = (dir: number) => arr.sort((a, b) => {
+  if (sort === 'leastDone') return arr.sort((a, b) => questionsOf(a.id) - questionsOf(b.id));
+  const dir = sort === 'bestMark' ? -1 : 1;
+  return arr.sort((a, b) => {
     if (a.mark === null && b.mark === null) return 0;
     if (a.mark === null) return 1;
     if (b.mark === null) return -1;
     return dir * (a.mark - b.mark);
   });
-  switch (sort) {
-    case 'bestMark':     return byMark(-1);
-    case 'worstMark':    return byMark(1);
-    case 'leastSeenPct': return arr.sort((a, b) => a.seenTemes / a.temes.length - b.seenTemes / b.temes.length);
-    case 'leastSeenAbs': return arr.sort((a, b) => a.seenTemes - b.seenTemes);
-  }
 }
 
 type Props = { blocs: StudyBloc[]; temes: TemaScore[] };
@@ -44,10 +40,10 @@ type View_ = 'bloc' | 'tema';
 const TEMA_COLS = 5;
 const TEMA_INITIAL = 15;   // 3 files; la resta, «+N temes més»
 
-// Mateixos criteris que els blocs. «Menys vistos» → els que tenen menys tests.
+// Mateixos criteris que els blocs. «Menys fets» → els que tenen menys preguntes.
 function sortTemes(temes: TemaScore[], sort: StudySort): TemaScore[] {
   const arr = [...temes];
-  if (sort === 'leastSeenPct' || sort === 'leastSeenAbs') return arr.sort((a, b) => a.tests - b.tests || a.numero - b.numero);
+  if (sort === 'leastDone') return arr.sort((a, b) => a.questions - b.questions || a.numero - b.numero);
   const dir = sort === 'bestMark' ? -1 : 1;
   return arr.sort((a, b) => {
     if (a.last === null && b.last === null) return a.numero - b.numero;
@@ -70,7 +66,11 @@ export function TemarioCard({ blocs, temes }: Props) {
   const [menu,     setMenu]     = useState(false);
   const [expanded, setExpanded] = useState(false);
 
-  const sorted  = useMemo(() => sortBlocs(blocs, sort), [blocs, sort]);
+  const sorted  = useMemo(() => {
+    const q: Record<string, number> = {};
+    for (const tm of temes) q[tm.blocId] = (q[tm.blocId] ?? 0) + tm.questions;
+    return sortBlocs(blocs, sort, id => q[id] ?? 0);
+  }, [blocs, temes, sort]);
   const visible = expanded ? sorted : sorted.slice(0, INITIAL);
 
   const sortedTemes  = useMemo(

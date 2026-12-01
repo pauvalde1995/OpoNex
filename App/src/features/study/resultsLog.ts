@@ -154,18 +154,14 @@ export function simulacreAverage(log: TestResult[], mode: AvgMode = 'mean'): num
 }
 
 /**
- * Temps per pregunta (Estadístiques, Pau 01/12/2026): temps actiu ÷ preguntes
- * contestades, de tots els tests i simulacres que compten. I l'extrapolació a
- * l'examen: 77 preguntes (70 + 7 de reserva) en 80 minuts (bases 81/26).
+ * Tests APROVATS (Estadístiques, Pau 01/12/2026; substitueix el temps per pregunta):
+ * % de tests i simulacres que compten amb nota ≥ 5 — el 5 de la app és l'aprovat.
  */
-export const EXAM_QUESTIONS = 77;
-export const EXAM_MINUTES = 80;
-export function timePerQuestion(log: TestResult[]): { sec: number; examMin: number } | null {
-  const s = scoring(log).filter(r => r.msTotal > 0);
-  const q = s.reduce((n, r) => n + answeredOf(r), 0);
-  if (!q) return null;
-  const sec = s.reduce((n, r) => n + r.msTotal, 0) / 1000 / q;
-  return { sec: Math.round(sec), examMin: Math.round((sec * EXAM_QUESTIONS) / 60) };
+export function passRate(log: TestResult[]): { pct: number; passed: number; total: number } | null {
+  const s = scoring(log);
+  if (!s.length) return null;
+  const passed = s.filter(r => notaOf(r) >= 5).length;
+  return { pct: Math.round((passed / s.length) * 100), passed, total: s.length };
 }
 
 /**
@@ -339,6 +335,7 @@ export function buildPersonalStats(
   nameOf: (bloc: StudyBloc, tema: number) => string,
 ): PersonalStats {
   const hist = historyByTema(log);
+  const totals = temaTotals(log);
 
   const blocStats: BlocScore[] = blocs.map(bloc => {
     const temes: TemaScore[] = bloc.temes.map(numero => {
@@ -351,6 +348,7 @@ export function buildPersonalStats(
         avg: h.length ? round1(mean(h)) : null,
         latest: h.length ? round1(h[h.length - 1]) : null,
         tests: h.length,
+        questions: totals[numero]?.total ?? 0,
       };
     });
 

@@ -48,7 +48,7 @@ export type StudyStats = {
 };
 
 // Criterios de orden de la matriz de blocs del Temario
-export type StudySort = 'bestMark' | 'worstMark' | 'leastSeenPct' | 'leastSeenAbs';
+export type StudySort = 'bestMark' | 'worstMark' | 'leastDone';   // «Menys fets» = menys preguntes
 
 // Un tema individual dentro de un bloc
 export type StudyTema = {
@@ -227,6 +227,7 @@ export type TemaScore = {
   avg: number | null;    // mitjana de TOTS (per a la fletxa de tendència)
   latest: number | null; // l'últim test sol (filtre «Últim»)
   tests: number;         // nº de tests hechos (para saber si la media es fiable)
+  questions: number;     // preguntes contestades del tema (ordre «Menys fets» del Temari)
 };
 
 export type BlocScore = {

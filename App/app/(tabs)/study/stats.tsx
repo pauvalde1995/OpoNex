@@ -9,8 +9,8 @@ import { Dropdown } from '@/features/study/components/Dropdown';
 import { StatBar } from '@/features/study/components/StatBar';
 import { FilterTabs, IconSeg } from '@/features/study/components/Filters';
 import {
-  buildPersonalStats, buildUserTestStats, recentNotes, recentSimulacreNotes,
-  testAverage, simulacreAverage, scoringCounts, accuracyTrend, timePerQuestion, EXAM_MINUTES,
+  buildPersonalStats, buildUserTestStats,
+  testAverage, simulacreAverage, scoringCounts, accuracyTrend, passRate,
 } from '@/features/study/resultsLog';
 import { useTestResults } from '@/features/study/hooks/useTestResults';
 import { MOCK_BLOCS, MOCK_TEMES } from '@/features/study/mock';
@@ -35,6 +35,9 @@ const kindSeg = (value: ScoreMode, onChange: (m: ScoreMode) => void) => (
     onChange={onChange}
   />
 );
+
+const kindTrend = (latest: number | null, mean: number | null) =>
+  latest !== null && mean !== null ? latest - mean : null;
 
 const blocById = (id: string) => MOCK_BLOCS.find(b => b.id === id)!;
 const fmt = (n: number | null) => (n === null ? '—' : n.toFixed(1).replace('.', ','));
@@ -66,13 +69,14 @@ export default function StudyStatsScreen() {
     return [
       // Tests: mitjana de les notes de cada tema (cadascuna, dels seus últims 3).
       // Simulacres: els últims 3. Amb «Últim», l'últim de cada tema / l'últim simulacre.
-      { key: 'test', label: 'TESTS', avg: testAverage(results, kindMode), notes: recentNotes(results), count: c.tests,
-        sub: kindMode === 'mean' ? 'per tema, últims 3' : "per tema, l'últim" },
-      { key: 'sim', label: 'SIMULACRES', avg: simulacreAverage(results, kindMode), notes: recentSimulacreNotes(results), count: c.simulacres,
-        sub: kindMode === 'mean' ? 'mitjana dels últims 3' : "l'últim" },
+      // Amb «Últim», fletxa contra la mitjana (Pau): l'últim millora o empitjora?
+      { key: 'test', label: 'TESTS', avg: testAverage(results, kindMode), count: c.tests,
+        trend: kindTrend(testAverage(results, 'latest'), testAverage(results, 'mean')) },
+      { key: 'sim', label: 'SIMULACRES', avg: simulacreAverage(results, kindMode), count: c.simulacres,
+        trend: kindTrend(simulacreAverage(results, 'latest'), simulacreAverage(results, 'mean')) },
     ];
   }, [results, kindMode]);
-  const tpq = useMemo(() => timePerQuestion(results), [results]);
+  const pass = useMemo(() => passRate(results), [results]);
 
   const acc = useMemo(() => accuracyTrend(results), [results]);
   const accDelta = acc.all !== null && acc.recent !== null ? acc.recent - acc.all : null;
@@ -92,9 +96,10 @@ export default function StudyStatsScreen() {
   type Scored = { last: number | null; avg: number | null; latest: number | null };
   // «Mitjana» = els últims 3 de cada tema (`last`) · «Últim» = l'últim test (`latest`)
   const scoreOf = (x: Scored) => (mode === 'mean' ? x.last : x.latest);
-  // tendencia = últims 3 − tots. Només té sentit mirant la mitjana.
-  const trendOf = (x: Scored) =>
-    mode === 'mean' && x.last !== null && x.avg !== null ? x.last - x.avg : null;
+  // Tendència: a «Mitjana», últims 3 − tots; a «Últim», l'últim − la mitjana dels últims 3
+  const trendOf = (x: Scored) => (mode === 'mean'
+    ? (x.last !== null && x.avg !== null && x.avg !== x.last ? x.last - x.avg : null)
+    : (x.latest !== null && x.last !== null ? x.latest - x.last : null));
 
   function sortByScore<T extends Scored>(items: T[]): T[] {
     // sin nota siempre al final, en ambos sentidos: no son "un 0"
@@ -153,24 +158,33 @@ export default function StudyStatsScreen() {
                         <Text style={s.kpiValue}>{fmt(k.avg)}</Text>
                         <Text style={s.kpiUnit}>/10</Text>
                       </View>
-                      <Text style={s.kpiLabel}>{k.count ? k.sub : 'encara cap'}</Text>
-                      {k.count ? <Text style={s.kindAll}>{k.count} {k.count === 1 ? 'fet' : 'fets'}</Text> : null}
-                      {/* Escala fixa 0–10 amb la ratlla del 5: aquí importa si aproves */}
-                      <View style={s.bars}>
-                        <View style={s.barsPass} />
-                        {k.notes.map((n, j) => (
-                          <View key={j} style={[s.bar, {
-                            height: `${Math.max(4, n * 10)}%`,
-                            backgroundColor: j === k.notes.length - 1 ? TEAL : Colors.surfaceRaised,
-                          }]} />
-                        ))}
-                      </View>
-                      <Text style={s.barsCaption}>
-                        {k.notes.length ? `Últims ${k.notes.length} · el més nou a la dreta` : ' '}
-                      </Text>
+                      {kindMode === 'latest' && k.trend !== null && Math.abs(k.trend) >= 0.05 ? (
+                        <View style={s.trendRow}>
+                          {k.trend > 0
+                            ? <IconTrendingUp size={12} color={TEAL} />
+                            : <IconTrendingDown size={12} color={Colors.textMuted} />}
+                          <Text style={[s.trendTxt, k.trend > 0 && { color: TEAL }]}>
+                            {k.trend > 0 ? '+' : '−'}{fmt(Math.abs(k.trend))} sobre la mitjana
+                          </Text>
+                        </View>
+                      ) : null}
+                      <Text style={s.kpiLabel}>{k.count ? `${k.count} ${k.count === 1 ? 'fet' : 'fets'}` : 'encara cap'}</Text>
                     </View>
                   </View>
                 ))}
+              </View>
+              {/* Què vol dir cada filtre (Pau, 01/12/2026: en lloc de les barres). Val
+                  també per a LA TEVA NOTA, que ja no ho repeteix. */}
+              <View style={s.divider} />
+              <View style={s.explain}>
+                <Text style={s.note}>
+                  <Text style={s.noteStrong}>Mitjana:</Text> la dels teus últims 3 tests de cada tema, i després la
+                  mitjana de tots els temes (un bloc, la dels seus temes). Simulacres: els últims 3.
+                </Text>
+                <Text style={s.note}>
+                  <Text style={s.noteStrong}>Últim:</Text> l&apos;últim test de cada tema o l&apos;últim simulacre. La fletxa diu si
+                  millora o empitjora respecte a la mitjana.
+                </Text>
               </View>
             </SectionCard>
 
@@ -180,8 +194,8 @@ export default function StudyStatsScreen() {
                 {([
                   { value: `${userStats.accuracy}`, unit: '%',   label: 'Encerts', trend: accDelta },
                   { value: `${userStats.temesSeen}`, unit: `/${userStats.temesTotal}`, label: 'Temes vistos', trend: null },
-                  // Temps per pregunta (Pau, 01/12/2026) en comptes del total de preguntes
-                  { value: tpq ? `${tpq.sec}` : '—', unit: 's', label: 'Per pregunta', trend: null },
+                  // Aprovats (Pau, 01/12/2026: el temps per pregunta no s'entenia)
+                  { value: pass ? `${pass.pct}` : '—', unit: '%', label: 'Aprovats', trend: null },
                 ]).map((kpi, i) => (
                   <View key={kpi.label} style={s.kpiCell}>
                     {i > 0 && <View style={s.kpiDivider} />}
@@ -206,16 +220,9 @@ export default function StudyStatsScreen() {
                   </View>
                 ))}
               </View>
-              {tpq ? (
-                <Text style={s.examTime}>
-                  A aquest ritme, l&apos;examen (77 preguntes) et duria{' '}
-                  <Text style={[s.examTimeNum, tpq.examMin <= EXAM_MINUTES && { color: TEAL }]}>≈{tpq.examMin} min</Text>
-                  {' '}de {EXAM_MINUTES}.
-                </Text>
-              ) : null}
               <View style={s.divider} />
               <Text style={s.footnote}>
-                {userStats.testsDone} tests i simulacres · sense els de sucre ni els deixats a mitges
+                {pass ? `${pass.passed} de ${pass.total} aprovats (nota ≥ 5) · ` : ''}sense els de sucre ni els deixats a mitges
               </Text>
             </SectionCard>
 
@@ -239,11 +246,6 @@ export default function StudyStatsScreen() {
                 {kindSeg(mode, setMode)}
               </View>
 
-              <Text style={s.note}>
-                {mode === 'mean'
-                  ? 'Mitjana dels teus últims 3 tests de cada tema. La fletxa diu si vas millor o pitjor que la mitjana de tots. El bloc és la mitjana dels seus temes fets.'
-                  : "La nota de l'últim test de cada tema. El bloc és la mitjana dels seus temes fets."}
-              </Text>
               <View style={s.divider} />
 
               <View style={s.list}>
@@ -301,20 +303,15 @@ const s = StyleSheet.create({
 
   // zIndex: el menú del filtro debe flotar sobre la lista de barras de abajo
   controls:     { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 8, zIndex: 20 },
-  examTime:     { fontFamily: 'Barlow-Regular', fontSize: 11.5, lineHeight: 16, color: Colors.textMuted, textAlign: 'center' },
-  examTimeNum:  { fontFamily: 'Barlow-SemiBold', color: Colors.textSecondary },
+  explain:      { gap: 4 },
+  noteStrong:   { fontFamily: 'Barlow-SemiBold', color: Colors.textSecondary },
 
   list:     { gap: 2 },
 
   kindRow:     { flexDirection: 'row', alignItems: 'stretch' },
   kindCell:    { flex: 1, flexDirection: 'row', alignItems: 'center' },
   kind:        { flex: 1, alignItems: 'center', gap: 3, paddingHorizontal: 8 },
-  kindAll:     { fontFamily: 'Barlow-Regular', fontSize: 10.5, color: Colors.textMuted },
   trendRow:    { flexDirection: 'row', alignItems: 'center', gap: 3, marginTop: 1 },
   trendTxt:    { fontFamily: 'Barlow-SemiBold', fontSize: 9.5, color: Colors.textMuted },
   kindLabel:   { fontFamily: 'Barlow-SemiBold', fontSize: 10.5, letterSpacing: 0.6, color: Colors.textMuted },
-  bars:        { alignSelf: 'stretch', height: 54, marginTop: 6, flexDirection: 'row', alignItems: 'flex-end', gap: 3 },
-  barsPass:    { position: 'absolute', left: 0, right: 0, bottom: '50%', borderTopWidth: 1, borderStyle: 'dashed', borderColor: Colors.border },
-  bar:         { flex: 1, maxWidth: 14, borderRadius: 2 },
-  barsCaption: { fontFamily: 'Barlow-Regular', fontSize: 9.5, color: Colors.textVeryMuted },
 });
