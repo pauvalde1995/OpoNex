@@ -1,11 +1,10 @@
 import { useState, useMemo } from 'react';
 import { View, Text, StyleSheet, TouchableOpacity } from 'react-native';
 import { useRouter } from 'expo-router';
-import { IconChevronDown, IconChevronRight, IconCheck, IconArrowsSort, IconChartLine, IconChartHistogram, IconStack2, IconFilter, IconHistory } from '@tabler/icons-react-native';
-import { Colors } from '@/core/theme/colors';
+import { IconChevronDown, IconCheck, IconArrowsSort, IconChartLine, IconChartHistogram, IconStack2 } from '@tabler/icons-react-native';
+import { Colors, alpha } from '@/core/theme/colors';
 import { SectionCard } from './SectionCard';
-import { FilterTabs, FilterChips } from './Filters';
-import { ExamFreqModal } from './ExamFreqModal';
+import { FilterTabs } from './Filters';
 import { BlocTile } from './BlocTile';
 import type { StudyBloc, StudySort, TemaScore } from '../types';
 
@@ -67,9 +66,6 @@ export function TemarioCard({ blocs, temes }: Props) {
   const router = useRouter();
   // Filtre Blocs | Temes (Pau, 01/12/2026)
   const [view, setView] = useState<View_>('bloc');
-  // A «Temes», quins blocs (lletres A–I, selecció múltiple com els trams de Fit). [] = tots
-  const [pickedBlocs, setPickedBlocs] = useState<string[]>([]);
-  const [freqOpen, setFreqOpen] = useState(false);   // «Què va caure als exàmens passats»
   const [sort,     setSort]     = useState<StudySort>('bestMark');
   const [menu,     setMenu]     = useState(false);
   const [expanded, setExpanded] = useState(false);
@@ -78,8 +74,8 @@ export function TemarioCard({ blocs, temes }: Props) {
   const visible = expanded ? sorted : sorted.slice(0, INITIAL);
 
   const sortedTemes  = useMemo(
-    () => sortTemes(pickedBlocs.length ? temes.filter(t => pickedBlocs.includes(t.blocId)) : temes, sort),
-    [temes, sort, pickedBlocs]);
+    () => sortTemes(temes, sort),
+    [temes, sort]);
   const visibleTemes = expanded ? sortedTemes : sortedTemes.slice(0, TEMA_INITIAL);
   const rest    = view === 'bloc' ? blocs.length - INITIAL : sortedTemes.length - TEMA_INITIAL;
   const temaRows: (TemaScore | null)[][] = [];
@@ -144,23 +140,6 @@ export function TemarioCard({ blocs, temes }: Props) {
           </TouchableOpacity>
         </View>
 
-        {/* El peu es queda: «Estadístiques» segueix valent sense tests (hi ha «Què cau més»).
-            «Test ràpid» tret el 01/12/2026 (Pau): repetia la pestanya Test. */}
-        <View style={s.actionsSep} />
-        <View style={s.actions}>
-          <TouchableOpacity style={s.action} onPress={() => router.push('/study/stats')} activeOpacity={0.7}>
-            <IconChartLine size={15} color={Colors.teal} />
-            <Text style={s.actionText}>Estadístiques</Text>
-            <IconChevronRight size={14} color={Colors.teal} />
-          </TouchableOpacity>
-          <View style={s.vsep} />
-          <TouchableOpacity style={s.action} onPress={() => setFreqOpen(true)} activeOpacity={0.7}>
-            <IconHistory size={15} color={Colors.teal} />
-            <Text style={s.actionText}>Exàmens passats</Text>
-          </TouchableOpacity>
-        </View>
-        <ExamFreqModal visible={freqOpen} onClose={() => setFreqOpen(false)}
-          onOpenBloc={id => router.push({ pathname: '/study/bloc', params: { bloc: id } })} />
       </SectionCard>
     );
   }
@@ -170,21 +149,19 @@ export function TemarioCard({ blocs, temes }: Props) {
       {/* matriz de blocs 4 columnas — tocar un tile = fitxa del bloc (/study/bloc):
           com vas a cada tema. Abans obria el «Test ràpid» (Pau, 01/12/2026) */}
       {/* Filtres amb l'estil dels gràfics de Fit (Pau, 01/12/2026) */}
-      <View style={s.filters}>
+      {/* Filtre a l'esquerra; a la dreta, Estadístiques amb el MATEIX botó-icona que
+          l'historial de Progrés (Pau, 01/12/2026: substitueix el peu d'accions) */}
+      <View style={s.headRow}>
         <FilterTabs<View_>
           icon={IconStack2}
           options={[{ value: 'bloc', label: 'Blocs' }, { value: 'tema', label: 'Temes' }]}
           value={view}
           onChange={v => { setView(v); setExpanded(false); }}
         />
-        {view === 'tema' ? (
-          <FilterChips
-            icon={IconFilter}
-            options={blocs.map(b => ({ key: b.id, label: b.letter, color: b.color }))}
-            picked={pickedBlocs}
-            onChange={p => { setPickedBlocs(p); setExpanded(false); }}
-          />
-        ) : null}
+        <TouchableOpacity style={s.iconBtn} onPress={() => router.push('/study/stats')} activeOpacity={0.75}
+          accessibilityLabel="Estadístiques">
+          <IconChartLine size={14} color={Colors.teal} />
+        </TouchableOpacity>
       </View>
 
       {view === 'tema' ? (
@@ -233,27 +210,6 @@ export function TemarioCard({ blocs, temes }: Props) {
         </TouchableOpacity>
       )}
 
-      {/* Peu: les teves estadístiques | què va caure als exàmens passats (Pau, 01/12/2026) */}
-      <View style={s.actionsSep} />
-      <View style={s.actions}>
-        <TouchableOpacity style={s.action} onPress={() => router.push('/study/stats')} activeOpacity={0.7}>
-          <IconChartLine size={15} color={Colors.teal} />
-          <Text style={s.actionText}>Estadístiques</Text>
-          <IconChevronRight size={14} color={Colors.teal} />
-        </TouchableOpacity>
-
-        <View style={s.vsep} />
-
-        <TouchableOpacity style={s.action} onPress={() => setFreqOpen(true)} activeOpacity={0.7}>
-          <IconHistory size={15} color={Colors.teal} />
-          <Text style={s.actionText}>Exàmens passats</Text>
-        </TouchableOpacity>
-      </View>
-      <ExamFreqModal
-        visible={freqOpen}
-        onClose={() => setFreqOpen(false)}
-        onOpenBloc={id => router.push({ pathname: '/study/bloc', params: { bloc: id } })}
-      />
     </SectionCard>
   );
 }
@@ -277,8 +233,9 @@ const s = StyleSheet.create({
   grid:    { gap: 6 },
   gridRow: { flexDirection: 'row', gap: 6 },
   gap:     { flex: 1 },
-  filters: { gap: 6, alignItems: 'center' },
-  vsep:    { width: 1, alignSelf: 'stretch', backgroundColor: Colors.border },
+  headRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
+  // idèntic a l'iconBtn de ProgresoCard (i de Fit)
+  iconBtn: { width: 28, height: 28, borderRadius: 8, backgroundColor: alpha(Colors.teal, 0.12), alignItems: 'center', justifyContent: 'center' },
 
   // rajola de tema: més petita que la de bloc (n'hi ha 34). Mateixos colors del bloc
   temaTile:      { flex: 1, aspectRatio: 1, borderRadius: 12, alignItems: 'center', justifyContent: 'center', gap: 1 },
@@ -290,11 +247,4 @@ const s = StyleSheet.create({
   moreBtn:  { alignItems: 'center', paddingVertical: 8, marginTop: 2 },
   moreText: { fontFamily: 'Barlow-Regular', fontSize: 11, color: Colors.textMuted },
 
-  // peu d'accions — el separador va a ample complet (compensa el padding 14 de SectionCard).
-  // Les dues accions tenen el MATEIX pes: mateix color (teal). El verd PRIMARY queda
-  // reservat als botons que arrenquen un test de veritat (EinesCard).
-  actionsSep: { height: 1, backgroundColor: Colors.border, marginHorizontal: -14, marginTop: 2 },
-  actions:    { flexDirection: 'row', alignItems: 'stretch', marginBottom: -4 },
-  action:     { flex: 1, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6, paddingVertical: 9 },
-  actionText: { fontFamily: 'Barlow-SemiBold', fontSize: 12.5, color: Colors.teal },
 });

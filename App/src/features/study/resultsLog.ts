@@ -129,16 +129,43 @@ export const notaOf = (r: { encerts: number; total: number; blanks?: number; bla
   return Math.max(0, ((r.encerts - errors * WRONG_PENALTY) * 10) / r.total);
 };
 
-/** Media de los últimos N tests. null = todavía ninguno que cuente. */
-export function testAverage(log: TestResult[], window = AVG_WINDOW): number | null {
-  const s = scoring(log).filter(r => !r.simulacre).slice(-window);
-  return s.length ? round1(mean(s.map(notaOf))) : null;
+export type AvgMode = 'mean' | 'latest';   // mitjana dels últims 3 · l'última sola
+
+const tail = (xs: number[], mode: AvgMode) => xs.slice(mode === 'latest' ? -1 : -AVG_WINDOW);
+
+/**
+ * NOTA GLOBAL DE TESTS (Pau, 01/12/2026) = mitjana, entre els temes amb test, de la
+ * nota de cada tema; i la d'un tema = mitjana dels seus últims 3 tests (o l'últim,
+ * amb `latest`). Un tema que fa setmanes que no toques segueix comptant amb els seus
+ * últims 3: la nota és «com vas al temari», no «com et van anar els 3 últims tests».
+ * Amb menys de 3 tests d'un tema, els que hi hagi; sense cap, el tema no entra.
+ * Els simulacres no hi entren (tenen la seva). null = encara cap test.
+ */
+export function testAverage(log: TestResult[], mode: AvgMode = 'mean'): number | null {
+  const hist = historyByTema(log.filter(r => !r.simulacre));
+  const perTema = Object.values(hist).map(h => mean(tail(h, mode)));
+  return perTema.length ? round1(mean(perTema)) : null;
 }
 
-/** Mitjana dels últims simulacres (mateixa finestra que els tests). */
-export function simulacreAverage(log: TestResult[], window = AVG_WINDOW): number | null {
-  const s = scoring(log).filter(r => r.simulacre).slice(-window);
-  return s.length ? round1(mean(s.map(notaOf))) : null;
+/** Mitjana dels últims 3 simulacres (o l'últim). Un simulacre ja és tot el temari. */
+export function simulacreAverage(log: TestResult[], mode: AvgMode = 'mean'): number | null {
+  const s = tail(scoring(log).filter(r => r.simulacre).map(notaOf), mode);
+  return s.length ? round1(mean(s)) : null;
+}
+
+/**
+ * Temps per pregunta (Estadístiques, Pau 01/12/2026): temps actiu ÷ preguntes
+ * contestades, de tots els tests i simulacres que compten. I l'extrapolació a
+ * l'examen: 77 preguntes (70 + 7 de reserva) en 80 minuts (bases 81/26).
+ */
+export const EXAM_QUESTIONS = 77;
+export const EXAM_MINUTES = 80;
+export function timePerQuestion(log: TestResult[]): { sec: number; examMin: number } | null {
+  const s = scoring(log).filter(r => r.msTotal > 0);
+  const q = s.reduce((n, r) => n + answeredOf(r), 0);
+  if (!q) return null;
+  const sec = s.reduce((n, r) => n + r.msTotal, 0) / 1000 / q;
+  return { sec: Math.round(sec), examMin: Math.round((sec * EXAM_QUESTIONS) / 60) };
 }
 
 /**
@@ -322,6 +349,7 @@ export function buildPersonalStats(
         blocId: bloc.id,
         last: temaNote(h),   // = mitjana dels últims 3 (no l'última sola)
         avg: h.length ? round1(mean(h)) : null,
+        latest: h.length ? round1(h[h.length - 1]) : null,
         tests: h.length,
       };
     });
@@ -330,10 +358,12 @@ export function buildPersonalStats(
     // test no es un cero, es una ausencia.
     const withLast = temes.filter(t => t.last !== null);
     const withAvg = temes.filter(t => t.avg !== null);
+    const withLatest = temes.filter(t => t.latest !== null);
     return {
       blocId: bloc.id,
       last: withLast.length ? round1(mean(withLast.map(t => t.last!))) : null,
       avg: withAvg.length ? round1(mean(withAvg.map(t => t.avg!))) : null,
+      latest: withLatest.length ? round1(mean(withLatest.map(t => t.latest!))) : null,
       tests: temes.reduce((sum, t) => sum + t.tests, 0),
       temes,
     };

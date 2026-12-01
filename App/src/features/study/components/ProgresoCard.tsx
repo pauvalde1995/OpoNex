@@ -1,5 +1,5 @@
 import { View, Text, StyleSheet, TouchableOpacity } from 'react-native';
-import { IconClipboardCheck, IconTargetArrow, IconChartLine, IconPlus, IconClock, IconBook, IconListCheck } from '@tabler/icons-react-native';
+import { IconClipboardCheck, IconTargetArrow, IconHistory, IconPlus, IconClock, IconBook, IconListCheck } from '@tabler/icons-react-native';
 import { Colors, alpha } from '@/core/theme/colors';
 import { SectionCard } from './SectionCard';
 import type { StudyStats, TablerIcon } from '../types';
@@ -68,8 +68,9 @@ export function ProgresoCard({ stats, onOpenHours, onAddHours }: Props) {
         </View>
         <View style={s.headActions}>
           {onOpenHours && (
+            // Historial: mateixa icona que el de Fit (rellotge amb fletxa, Pau 01/12/2026)
             <TouchableOpacity style={s.iconBtn} onPress={onOpenHours} activeOpacity={0.75}>
-              <IconChartLine size={14} color={TEAL} />
+              <IconHistory size={14} color={TEAL} />
             </TouchableOpacity>
           )}
           {onAddHours && (

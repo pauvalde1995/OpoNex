@@ -1,62 +1,30 @@
 import type { ComponentType } from 'react';
-import { View, Text, StyleSheet, TouchableOpacity } from 'react-native';
+import { View, Text, StyleSheet, TouchableOpacity, type ViewStyle } from 'react-native';
 import { Colors } from '@/core/theme/colors';
 
 // Filtres amb l'idioma dels gràfics de Fit (Pau, 01/12/2026): una caixa enfonsada
 // amb icona i opcions de text petites; l'activa, en color. Mateix aspecte que
-// `[📅 Dies · Setm. · Mesos]` i `[▤ Tot · 1 · 2 · 3]` d'ExerciseSection.
+// `[📅 Dies · Setm. · Mesos]` d'ExerciseSection. Alineats a l'esquerra (Pau, 01/12).
 
 type Icon = ComponentType<{ size?: number; color?: string }>;
 
 /** `[icona  Opció · Opció · Opció]` — triar-ne una. */
-export function FilterTabs<T extends string>({ icon: I, options, value, onChange, color = Colors.teal }: {
+export function FilterTabs<T extends string>({ icon: I, options, value, onChange, color = Colors.teal, style }: {
   icon?: Icon;
+  style?: ViewStyle;
   options: { value: T; label: string }[];
   value: T;
   onChange: (v: T) => void;
   color?: string;
 }) {
   return (
-    <View style={s.box}>
+    <View style={[s.box, style]}>
       {I ? <I size={13} color={Colors.textMuted} /> : null}
       {options.map(o => (
         <TouchableOpacity key={o.value} onPress={() => onChange(o.value)} hitSlop={6}>
           <Text style={[s.tab, o.value === value && { color }]}>{o.label}</Text>
         </TouchableOpacity>
       ))}
-    </View>
-  );
-}
-
-/**
- * `[icona  Tot · A · B · C …]` — selecció MÚLTIPLE amb un color per opció (com els
- * trams de Fit). Cap triada = Tot; triar-les totes també torna a Tot.
- */
-export function FilterChips({ icon: I, options, picked, onChange }: {
-  icon?: Icon;
-  options: { key: string; label: string; color: string }[];
-  picked: string[];
-  onChange: (next: string[]) => void;
-}) {
-  const toggle = (k: string) => {
-    const next = picked.includes(k) ? picked.filter(x => x !== k) : [...picked, k];
-    onChange(next.length === options.length ? [] : next);
-  };
-  return (
-    <View style={s.box}>
-      {I ? <I size={13} color={Colors.textMuted} /> : null}
-      <TouchableOpacity onPress={() => onChange([])} hitSlop={6}>
-        <Text style={[s.tab, picked.length === 0 && { color: Colors.teal }]}>Tot</Text>
-      </TouchableOpacity>
-      {options.map(o => {
-        const on = picked.includes(o.key);
-        return (
-          <TouchableOpacity key={o.key} onPress={() => toggle(o.key)} hitSlop={4}
-            style={[s.chip, on && { backgroundColor: o.color }]}>
-            <Text style={[s.tab, on && { color: Colors.bgDark }]}>{o.label}</Text>
-          </TouchableOpacity>
-        );
-      })}
     </View>
   );
 }
@@ -84,12 +52,12 @@ export function IconSeg<T extends string>({ options, value, onChange, color = Co
 }
 
 const s = StyleSheet.create({
+  // alçada FIXA de 30 (com Fit): amb minHeight + padding el text quedava desplaçat
   box: {
-    flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: 10, alignSelf: 'center',
-    backgroundColor: Colors.surfaceSunken, borderRadius: 9, paddingHorizontal: 9, minHeight: 30, paddingVertical: 4,
+    flexDirection: 'row', alignItems: 'center', gap: 10, alignSelf: 'flex-start',
+    backgroundColor: Colors.surfaceSunken, borderRadius: 9, paddingHorizontal: 9, height: 30,
   },
   tab:  { fontFamily: 'Barlow-SemiBold', fontSize: 11.5, color: Colors.textVeryMuted },
-  chip: { minWidth: 18, alignItems: 'center', paddingHorizontal: 4, paddingVertical: 2, borderRadius: 5 },
   seg:    { flexDirection: 'row', gap: 2 },
   opt:    { flexDirection: 'row', alignItems: 'center', gap: 3, paddingHorizontal: 6, paddingVertical: 3, borderRadius: 6 },
   optOn:  { backgroundColor: Colors.surfaceRaised },

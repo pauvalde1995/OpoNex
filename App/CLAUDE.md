@@ -297,13 +297,12 @@ src/
     │                          EinesCard (caja partida por línea vertical: 1/3 "POSA'T A PROVA" + 2/3 tiempo de estudio) ·
     │                          TiempoEstudioCard → TiempoEstudioContent (1 botón: `Temps` → TimerModal; el alta manual vive en PROGRÉS) ·
     │                          TimerModal (SOLO configura: crono/timer/pomodoro → router.push('/focus')) ·
-    │                          TemarioCard (matriz de BlocTile → fitxa del bloc + peu «Estadístiques») ·
+    │                          TemarioCard (matriz de BlocTile → fitxa del bloc; botó-icona 📈 → Estadístiques) ·
     │                          BlocTile · SectionCard (label opcional + accesorio `right` en la misma línea) · Dropdown · SegmentedControl ·
     │                          PurposeRow (fila-acordeón de /study/test; ROW_HEIGHT fija = 80) ·
     │                          FormatFields (nº preguntes + temps — compartido por los 5 propósitos) ·
     │                          StartTestButton (CTA verde — compartido) · SelectorPlaceholder (🚧 hueco por definir) ·
     │                          StatBar (fila-barra de /study/stats: sirve a personal/oficial × bloc/tema) ·
-    │                          ConvocatoriaPicker (chips multi-selección 19.1…25) ·
     │                          HoursChart (barras de volumen de /study/hours; escala contra el pico, no contra el objetivo) ·
     │                          TestConfigurator · SucreToggle ("Ets de sucre"; solo el test clàssic da nota) · SimulacreOptions ·
     │                          AddHoursModal (Modal: stepper + chips rápidos para alta manual de horas; haptic + check animado) ·
@@ -562,12 +561,13 @@ en el `Repàs`, porque no haber contestado no es haber resuelto. El param es
 - 🔴 **Pendiente de confirmar: ¿el examen penaliza los errores?** Si resta (típico 3 fallos = 1 acierto), `nota = encerts/total*10` está **inflada** y entrena a contestar todo en vez de dejar en blanco. No está en el vault: vive en las bases de la convocatoria.
 
 ### Study — Estadísticas (`app/(tabs)/study/stats.tsx`)
-🔄 **Sense pestanyes (01/12/2026, Pau)**: només les teves notes. «Examen oficial» es confonia amb l'examen jugable: ara és **«Què va caure als exàmens passats»** (`ExamFreqModal`), que s'obre amb el botó **«Exàmens passats»** del peu de la targeta Temari. Les 556 = ~630 preguntes de les 6 convocatòries − 74 de temes que ja no existeixen.
-- 🔄 **Nota d'un TEMA = mitjana dels seus últims 3 tests** (`temaNote`, 01/12/2026, Pau) — a tot arreu: rajoles del Temari, fitxa del bloc i Estadístiques. **Nota d'un BLOC** = mitjana de les notes dels seus temes fets (sense ponderar per preguntes; un tema sense test no és un 0). Filtre «Últims 3 · Tots» amb l'estil del «Millor · Mitjana» de Fit (`Filters.tsx`: `FilterTabs`, `FilterChips`, `IconSeg`).
-- TESTS I SIMULACRES: últims 3 en gran + «Tots (N): X». RENDIMENT: encerts amb fletxa (últims 3 tests vs tots, gris si baixa) · temes vistos · preguntes.
-- ❌ **Temes dominats, fora** (Pau: massa subjectiu) — d'Estadístiques, de la fitxa del bloc i de la barra «X/34» de l'Inici. `dominatedTemes` esborrat.
-- **Les meves notes** — 🆕 **TESTS I SIMULACRES** (01/12/2026, Pau): dues columnes, mitjana dels últims 3 + nº fets + barres de les últimes 10 notes (escala fixa 0–10, ratlla al 5; `recentNotes` / `recentSimulacreNotes`). Després KPI (encerts · temes vistos · temes dominats) + nota por bloc/tema (tocar un tema → fitxa del bloc). Filtro `Última nota` / `Mitjana` (estilo discreto, como el de orden) + orden `Millor/Pitjor nota`. En modo "última" cada fila lleva **flecha de tendencia** (última − media): verde sube, rojo baja.
-- **Exàmens passats** (`ExamFreqModal`) — cuánto pesa cada bloc/tema en las convocatorias elegidas. `ConvocatoriaPicker` multi-selección: con varias, los counts se suman y el % se recalcula sobre la muestra agregada (eso ES la media ponderada).
+🔄 **Sense pestanyes (01/12/2026, Pau)**: només les teves notes. ❌ **«Exàmens passats» tret de moment** (Pau: massa informació i incongruències; `ExamFreqModal` + `ConvocatoriaPicker` esborrats, recuperables del commit `04656ab`). `buildExamStats` segueix viu per a la fitxa del bloc («preguntes per examen»).
+- 🔄 **Nota d'un TEMA = mitjana dels seus últims 3 tests** (`temaNote`) — a tot arreu: rajoles del Temari, fitxa del bloc i Estadístiques. **Nota d'un BLOC** = mitjana de les notes dels seus temes fets (sense ponderar; un tema sense test no és un 0).
+- 🔄 **NOTA GLOBAL DE TESTS = mitjana per tema** (`testAverage`, Pau 01/12/2026): `mitjana(temes amb test) de mitjana(últims 3 tests del tema)` — un tema que fa setmanes que no toques segueix comptant. Amb <3 tests d'un tema, els que hi hagi. Simulacres fora (mitjana pròpia: últims 3 simulacres). La fan servir Progrés, Inici, Estadístiques i el casc (`rank.ts`).
+- Filtre **«Mitjana · Últim»** (`AvgMode`/`ScoreMode` = `'mean' | 'latest'`, estil «Millor · Mitjana» de Fit, `IconSeg`) a TESTS I SIMULACRES i a LA TEVA NOTA. Mitjana = últims 3; Últim = l'últim test de cada tema (`latest`) / l'últim simulacre. Fletxa de tendència només a Mitjana (últims 3 − tots).
+- RENDIMENT: encerts amb fletxa (últims 3 tests vs tots, gris si baixa) · temes vistos · **temps per pregunta** (`timePerQuestion`: temps actiu ÷ contestades) + «l'examen (77) et duria ≈X min de 80».
+- Filtres (`Filters.tsx`: `FilterTabs`, `IconSeg`): caixa d'alçada FIXA 30 (com Fit; amb minHeight el text no quedava centrat) i **alineats a l'esquerra**.
+- ❌ **Temes dominats, fora** (Pau: massa subjectiu) — d'Estadístiques, de la fitxa del bloc i de la barra «X/34» de l'Inici.
 - **Escalas distintas a propósito**: las barras personales se llenan sobre 10 (un 5,0 siempre es media barra); las oficiales se normalizan contra el bloc más preguntado (los % reales van de 3% a 16% y en escala absoluta serían invisibles). Los números mostrados son siempre los reales.
 - Sin nota → `—` y **al final en ambos sentidos de orden**: un bloc sin test no es un 0.
 
@@ -744,7 +744,7 @@ Cargadas en `app/_layout.tsx`. Solo 4 variantes: `BarlowCondensed-Bold`, `Barlow
   - Selector de semanas con swipe horizontal; semana actual destacada con bg azul (`weekLabelPillActive`)
   - Persistencia multi-semana: clave `fit:weeklyPlan:YYYY-MM-DD` por semana, `fit:weeklyPlan` para semana actual
 - **Study home** (`app/(tabs)/study/index.tsx`) — dark, estilo `s`, composición de cards modulares (`src/features/study/components/`). Orden: **PROGRESO → EINES → TEMARIO**. Cabecera: `ModuleMark` (la X, brazo Study encendido), 42px, sin fondo. **Sin chip de racha** (se quitó de Fit y Study; sigue vivo en Dashboard y Perfil):
-  - **PROGRÉS** (`ProgresoCard`) — **cabecera calcada de la card MARQUES ACTUALS de Fit**: icono + label a la izquierda, dos botones-icono a la derecha (**gràfica → `/study/hours`** · **`+` → `AddHoursModal`**). Mismo `iconBtn` (28px, radio 8, acento al 12%) y misma card (`padding: 14, gap: 10`); solo cambia el acento naranja → teal. Debajo: KPI de horas + **`%` en la misma línea, alineado donde acaba la barra**, y la barra hacia el objetivo. Al pie, **dos medias partidas por línea vertical**: `MITJANA TESTS` (portapapeles) y `MITJANA SIMULACRES` (diana), sobre los últimos 3 — **los iconos son los mismos que en `testPurposes.ts`**.
+  - **PROGRÉS** (`ProgresoCard`) — **cabecera calcada de la card MARQUES ACTUALS de Fit**: icono + label a la izquierda, dos botones-icono a la derecha (**historial 🕘 `IconHistory`, com Fit → `/study/hours`** · **`+` → `AddHoursModal`**). Mismo `iconBtn` (28px, radio 8, acento al 12%) y misma card (`padding: 14, gap: 10`); solo cambia el acento naranja → teal. Debajo: KPI de horas + **`%` en la misma línea, alineado donde acaba la barra**, y la barra hacia el objetivo. Al pie, **dos medias partidas por línea vertical**: `MITJANA TESTS` (portapapeles) y `MITJANA SIMULACRES` (diana), sobre los últimos 3 — **los iconos son los mismos que en `testPurposes.ts`**.
     - ⚠️ El acceso a `/study/hours` **no es un chevron**: se probó pegado al `%` y competía con él (uno es dato, el otro acción). El botón-icono lo despega y además **anuncia el destino** (un gráfico dice *qué* hay ahí; un chevron solo dice "hay algo").
   - **EINES** (`EinesCard`) — caja partida por línea vertical en dos columnas (regla de tercios):
     - *1/3 "POSA'T A PROVA"* — botón verde alto → `/study/test?mode=entreno` (sin acordeón abierto). Dentro, **graella 2×2**: 3 iconos reales de `testPurposes.ts` (test · simulacre · fórmules) + un **`+2` derivado de `TEST_PURPOSES.length - 3`** (añadir un 6º propósito lo actualiza solo). El portapapeles a secas era la icona del **Test** —uno de los cinco— y el botón promete más que eso.
@@ -755,7 +755,7 @@ Cargadas en `app/_layout.tsx`. Solo 4 variantes: `BarlowCondensed-Bold`, `Barlow
 - **Study Foco** (`app/focus.tsx`) — sesión a pantalla completa. Ver "Study — Sesión de foco"
 - **Study Temps d'estudi** (`app/(tabs)/study/hours.tsx`) — objectiu editable · volum (dies/setmanes/mesos, scroll lateral) · mitjanes · registre amb esborrat. Ver "Study — Tiempo de estudio"
 - **Study Fitxa del bloc** (`app/(tabs)/study/bloc.tsx`, 01/12/2026, Pau) — substitueix el llançador de Test ràpid. KPI: nota del bloc · temes amb test · **preguntes per examen** (≈N/70). Per tema: nota (últims 3) + fletxa vs tots (si n'hi ha més de 3) (teal puja, gris baixa: res de vermell) · barra 0–10 · «N tests · X % encerts · ≈N preg. per examen» (`temaTotals`, `buildExamStats`). El «cau un X %» no s'entenia → preguntes en un examen de 70. **Sense el repàs** (Pau). Llegenda que explica nota del tema, del bloc i preguntes per examen. Botó verd «Fer un test d'aquest bloc» (`StartTestButton`) → `/study/test?bloc=`.
-- **Temari (targeta) · Blocs | Temes** (01/12/2026, Pau): filtres a l'estil de Fit — `[▤ Blocs · Temes]` i, a Temes, `[Tot · A · B … I]` (selecció múltiple, cada lletra amb el color del bloc). Temes = rajoles (5 columnes, 15 + «+N temes més»), nota dels últims 3; tocar → fitxa del bloc. Peu: **Estadístiques | Exàmens passats**.
+- **Temari (targeta) · Blocs | Temes** (01/12/2026, Pau): filtre `[▤ Blocs · Temes]` a l'esquerra i botó-icona 📈 (mateix `iconBtn` que Progrés) → Estadístiques a la dreta. Sense filtre de lletres. Temes = rajoles (5 columnes, 15 + «+N temes més»), nota dels últims 3; tocar → fitxa del bloc.
 
 ### Constantes locales en `app/(tabs)/index.tsx`
 ```ts

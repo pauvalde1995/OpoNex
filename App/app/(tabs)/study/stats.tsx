@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import { View, Text, StyleSheet, ScrollView, TouchableOpacity } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
-import { IconChevronLeft, IconArrowsSort, IconHistory, IconMathAvg, IconStack2, IconTrendingUp, IconTrendingDown } from '@tabler/icons-react-native';
+import { IconChevronLeft, IconArrowsSort, IconClockHour4, IconMathAvg, IconStack2, IconTrendingUp, IconTrendingDown } from '@tabler/icons-react-native';
 import { Colors } from '@/core/theme/colors';
 import { SectionCard } from '@/features/study/components/SectionCard';
 import { Dropdown } from '@/features/study/components/Dropdown';
@@ -10,7 +10,7 @@ import { StatBar } from '@/features/study/components/StatBar';
 import { FilterTabs, IconSeg } from '@/features/study/components/Filters';
 import {
   buildPersonalStats, buildUserTestStats, recentNotes, recentSimulacreNotes,
-  testAverage, simulacreAverage, scoringCounts, accuracyTrend,
+  testAverage, simulacreAverage, scoringCounts, accuracyTrend, timePerQuestion, EXAM_MINUTES,
 } from '@/features/study/resultsLog';
 import { useTestResults } from '@/features/study/hooks/useTestResults';
 import { MOCK_BLOCS, MOCK_TEMES } from '@/features/study/mock';
@@ -24,6 +24,18 @@ const SORT_LABELS: Record<ScoreSort, string> = { desc: 'Millor nota', asc: 'Pitj
 const SORT_BY_LABEL = (label: string): ScoreSort => (label === SORT_LABELS.asc ? 'asc' : 'desc');
 
 
+// «Mitjana · Últim», amb l'aspecte del «Millor · Mitjana» de Fit. Mitjana = últims 3.
+const kindSeg = (value: ScoreMode, onChange: (m: ScoreMode) => void) => (
+  <IconSeg<ScoreMode>
+    options={[
+      { value: 'mean', label: 'Mitjana', icon: IconMathAvg },
+      { value: 'latest', label: 'Últim', icon: IconClockHour4 },
+    ]}
+    value={value}
+    onChange={onChange}
+  />
+);
+
 const blocById = (id: string) => MOCK_BLOCS.find(b => b.id === id)!;
 const fmt = (n: number | null) => (n === null ? '—' : n.toFixed(1).replace('.', ','));
 
@@ -35,7 +47,8 @@ export default function StudyStatsScreen() {
   const router = useRouter();
 
   const [groupBy, setGroupBy] = useState<StatGroupBy>('bloc');
-  const [mode,    setMode]    = useState<ScoreMode>('last');
+  const [mode,    setMode]    = useState<ScoreMode>('mean');
+  const [kindMode, setKindMode] = useState<ScoreMode>('mean');   // filtre de TESTS I SIMULACRES
   const [sort,    setSort]    = useState<ScoreSort>('desc');
   const [openId,  setOpenId]  = useState<string | null>(null);   // bloc desplegado
 
@@ -51,11 +64,15 @@ export default function StudyStatsScreen() {
   const kinds = useMemo(() => {
     const c = scoringCounts(results);
     return [
-      // Dues notes (Pau, 01/12/2026): els últims 3 (com vas ara) i tots (com vas en global)
-      { key: 'test', label: 'TESTS', avg: testAverage(results), all: testAverage(results, Infinity), notes: recentNotes(results), count: c.tests },
-      { key: 'sim', label: 'SIMULACRES', avg: simulacreAverage(results), all: simulacreAverage(results, Infinity), notes: recentSimulacreNotes(results), count: c.simulacres },
+      // Tests: mitjana de les notes de cada tema (cadascuna, dels seus últims 3).
+      // Simulacres: els últims 3. Amb «Últim», l'últim de cada tema / l'últim simulacre.
+      { key: 'test', label: 'TESTS', avg: testAverage(results, kindMode), notes: recentNotes(results), count: c.tests,
+        sub: kindMode === 'mean' ? 'per tema, últims 3' : "per tema, l'últim" },
+      { key: 'sim', label: 'SIMULACRES', avg: simulacreAverage(results, kindMode), notes: recentSimulacreNotes(results), count: c.simulacres,
+        sub: kindMode === 'mean' ? 'mitjana dels últims 3' : "l'últim" },
     ];
-  }, [results]);
+  }, [results, kindMode]);
+  const tpq = useMemo(() => timePerQuestion(results), [results]);
 
   const acc = useMemo(() => accuracyTrend(results), [results]);
   const accDelta = acc.all !== null && acc.recent !== null ? acc.recent - acc.all : null;
@@ -72,12 +89,14 @@ export default function StudyStatsScreen() {
   // ── vista PERSONAL ──
   // La nota mostrada depende del modo; la barra se llena sobre 10 (escala
   // absoluta: aquí un 5 SIEMPRE se ve como medio, no relativo al mejor bloc).
-  const scoreOf = (x: { last: number | null; avg: number | null }) => (mode === 'last' ? x.last : x.avg);
-  // tendencia = últims 3 − tots. Només té sentit mirant els últims 3.
-  const trendOf = (x: { last: number | null; avg: number | null }) =>
-    mode === 'last' && x.last !== null && x.avg !== null ? x.last - x.avg : null;
+  type Scored = { last: number | null; avg: number | null; latest: number | null };
+  // «Mitjana» = els últims 3 de cada tema (`last`) · «Últim» = l'últim test (`latest`)
+  const scoreOf = (x: Scored) => (mode === 'mean' ? x.last : x.latest);
+  // tendencia = últims 3 − tots. Només té sentit mirant la mitjana.
+  const trendOf = (x: Scored) =>
+    mode === 'mean' && x.last !== null && x.avg !== null ? x.last - x.avg : null;
 
-  function sortByScore<T extends { last: number | null; avg: number | null }>(items: T[]): T[] {
+  function sortByScore<T extends Scored>(items: T[]): T[] {
     // sin nota siempre al final, en ambos sentidos: no son "un 0"
     return [...items].sort((a, b) => {
       const sa = scoreOf(a), sb = scoreOf(b);
@@ -123,7 +142,7 @@ export default function StudyStatsScreen() {
 
         <>
             {/* Tests i simulacres: mitjana (últims 3) + les últimes 10 notes */}
-            <SectionCard label="TESTS I SIMULACRES">
+            <SectionCard label="TESTS I SIMULACRES" right={kindSeg(kindMode, setKindMode)}>
               <View style={s.kindRow}>
                 {kinds.map((k, i) => (
                   <View key={k.key} style={s.kindCell}>
@@ -134,12 +153,8 @@ export default function StudyStatsScreen() {
                         <Text style={s.kpiValue}>{fmt(k.avg)}</Text>
                         <Text style={s.kpiUnit}>/10</Text>
                       </View>
-                      <Text style={s.kpiLabel}>{k.count ? 'mitjana dels últims 3' : 'encara cap'}</Text>
-                      {k.count > 3 ? (
-                        <Text style={s.kindAll}>
-                          Tots ({k.count}): <Text style={s.kindAllNum}>{fmt(k.all)}</Text>
-                        </Text>
-                      ) : k.count ? <Text style={s.kindAll}>{k.count} {k.count === 1 ? 'fet' : 'fets'}</Text> : null}
+                      <Text style={s.kpiLabel}>{k.count ? k.sub : 'encara cap'}</Text>
+                      {k.count ? <Text style={s.kindAll}>{k.count} {k.count === 1 ? 'fet' : 'fets'}</Text> : null}
                       {/* Escala fixa 0–10 amb la ratlla del 5: aquí importa si aproves */}
                       <View style={s.bars}>
                         <View style={s.barsPass} />
@@ -165,7 +180,8 @@ export default function StudyStatsScreen() {
                 {([
                   { value: `${userStats.accuracy}`, unit: '%',   label: 'Encerts', trend: accDelta },
                   { value: `${userStats.temesSeen}`, unit: `/${userStats.temesTotal}`, label: 'Temes vistos', trend: null },
-                  { value: `${userStats.questionsAnswered}`, unit: '', label: 'Preguntes', trend: null },
+                  // Temps per pregunta (Pau, 01/12/2026) en comptes del total de preguntes
+                  { value: tpq ? `${tpq.sec}` : '—', unit: 's', label: 'Per pregunta', trend: null },
                 ]).map((kpi, i) => (
                   <View key={kpi.label} style={s.kpiCell}>
                     {i > 0 && <View style={s.kpiDivider} />}
@@ -190,6 +206,13 @@ export default function StudyStatsScreen() {
                   </View>
                 ))}
               </View>
+              {tpq ? (
+                <Text style={s.examTime}>
+                  A aquest ritme, l&apos;examen (77 preguntes) et duria{' '}
+                  <Text style={[s.examTimeNum, tpq.examMin <= EXAM_MINUTES && { color: TEAL }]}>≈{tpq.examMin} min</Text>
+                  {' '}de {EXAM_MINUTES}.
+                </Text>
+              ) : null}
               <View style={s.divider} />
               <Text style={s.footnote}>
                 {userStats.testsDone} tests i simulacres · sense els de sucre ni els deixats a mitges
@@ -211,22 +234,15 @@ export default function StudyStatsScreen() {
             >
               {/* granularidad a la izquierda; qué nota se muestra, como filtro discreto */}
               <View style={s.controls}>
-                <View style={s.controlsMain}>{groupControl}</View>
+                {groupControl}
                 {/* Com es llegeix la nota: com el «Millor · Mitjana» de Fit */}
-                <IconSeg<ScoreMode>
-                  options={[
-                    { value: 'last', label: 'Últims 3', icon: IconHistory },
-                    { value: 'avg', label: 'Tots', icon: IconMathAvg },
-                  ]}
-                  value={mode}
-                  onChange={setMode}
-                />
+                {kindSeg(mode, setMode)}
               </View>
 
               <Text style={s.note}>
-                {mode === 'last'
+                {mode === 'mean'
                   ? 'Mitjana dels teus últims 3 tests de cada tema. La fletxa diu si vas millor o pitjor que la mitjana de tots. El bloc és la mitjana dels seus temes fets.'
-                  : 'Mitjana de tots els tests que has fet de cada tema. El bloc és la mitjana dels seus temes fets.'}
+                  : "La nota de l'últim test de cada tema. El bloc és la mitjana dels seus temes fets."}
               </Text>
               <View style={s.divider} />
 
@@ -284,8 +300,9 @@ const s = StyleSheet.create({
   note:     { fontFamily: 'Barlow-Regular', fontSize: 11, lineHeight: 15, color: Colors.textMuted },
 
   // zIndex: el menú del filtro debe flotar sobre la lista de barras de abajo
-  controls:     { flexDirection: 'row', alignItems: 'center', gap: 8, zIndex: 20 },
-  controlsMain: { flex: 1 },
+  controls:     { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 8, zIndex: 20 },
+  examTime:     { fontFamily: 'Barlow-Regular', fontSize: 11.5, lineHeight: 16, color: Colors.textMuted, textAlign: 'center' },
+  examTimeNum:  { fontFamily: 'Barlow-SemiBold', color: Colors.textSecondary },
 
   list:     { gap: 2 },
 
@@ -293,7 +310,6 @@ const s = StyleSheet.create({
   kindCell:    { flex: 1, flexDirection: 'row', alignItems: 'center' },
   kind:        { flex: 1, alignItems: 'center', gap: 3, paddingHorizontal: 8 },
   kindAll:     { fontFamily: 'Barlow-Regular', fontSize: 10.5, color: Colors.textMuted },
-  kindAllNum:  { fontFamily: 'Barlow-SemiBold', color: Colors.textSecondary },
   trendRow:    { flexDirection: 'row', alignItems: 'center', gap: 3, marginTop: 1 },
   trendTxt:    { fontFamily: 'Barlow-SemiBold', fontSize: 9.5, color: Colors.textMuted },
   kindLabel:   { fontFamily: 'Barlow-SemiBold', fontSize: 10.5, letterSpacing: 0.6, color: Colors.textMuted },

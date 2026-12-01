@@ -180,7 +180,7 @@ export type ConvocatoriaId = (typeof CONVOCATORIES)[number];
 // Ejes de la pantalla de stats
 export type StatsView  = 'personal' | 'oficial';   // qué mira el usuario
 export type StatGroupBy = 'bloc' | 'tema';         // granularidad (ambas vistas)
-export type ScoreMode  = 'last' | 'avg';           // última nota vs media (vista personal)
+export type ScoreMode  = 'mean' | 'latest';        // mitjana dels últims 3 · última nota (vista personal)
 export type ScoreSort  = 'desc' | 'asc';           // orden por nota
 
 // Frecuencia con la que un tema/bloc ha caído en las convocatorias seleccionadas.
@@ -224,7 +224,8 @@ export type TemaScore = {
   name: string;
   blocId: string;
   last: number | null;   // mitjana dels ÚLTIMS 3 tests del tema (`temaNote`); null = sense test
-  avg: number | null;
+  avg: number | null;    // mitjana de TOTS (per a la fletxa de tendència)
+  latest: number | null; // l'últim test sol (filtre «Últim»)
   tests: number;         // nº de tests hechos (para saber si la media es fiable)
 };
 
@@ -232,6 +233,7 @@ export type BlocScore = {
   blocId: string;
   last: number | null;
   avg: number | null;
+  latest: number | null;
   tests: number;
   temes: TemaScore[];
 };
