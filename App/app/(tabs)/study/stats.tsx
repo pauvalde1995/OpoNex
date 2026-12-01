@@ -51,7 +51,7 @@ export default function StudyStatsScreen() {
 
   const [groupBy, setGroupBy] = useState<StatGroupBy>('bloc');
   const [mode,    setMode]    = useState<ScoreMode>('mean');
-  const [kindMode, setKindMode] = useState<ScoreMode>('mean');   // filtre de TESTS I SIMULACRES
+  const [kindMode, setKindMode] = useState<ScoreMode>('mean');   // filtre de VISIÓ GLOBAL
   const [sort,    setSort]    = useState<ScoreSort>('desc');
   const [openId,  setOpenId]  = useState<string | null>(null);   // bloc desplegado
 
@@ -146,8 +146,12 @@ export default function StudyStatsScreen() {
       <ScrollView contentContainerStyle={s.scroll} showsVerticalScrollIndicator={false}>
 
         <>
-            {/* Tests i simulacres: mitjana (últims 3) + les últimes 10 notes */}
-            <SectionCard label="TESTS I SIMULACRES" right={kindSeg(kindMode, setKindMode)}>
+            {/* VISIÓ GLOBAL (abans «Tests i simulacres», Pau 01/12/2026). El filtre va DINS
+                la caixa, com a VISIÓ DETALLADA: a tota l'app els filtres són dins; a la línia
+                del títol només hi va l'ordre */}
+            <SectionCard label="VISIÓ GLOBAL">
+              <View style={[s.controls, s.controlsEnd]}>{kindSeg(kindMode, setKindMode)}</View>
+              <View style={s.divider} />
               <View style={s.kindRow}>
                 {kinds.map((k, i) => (
                   <View key={k.key} style={s.kindCell}>
@@ -174,7 +178,7 @@ export default function StudyStatsScreen() {
                 ))}
               </View>
               {/* Què vol dir cada filtre (Pau, 01/12/2026: en lloc de les barres). Val
-                  també per a LA TEVA NOTA, que ja no ho repeteix. */}
+                  també per a VISIÓ DETALLADA, que ja no ho repeteix. */}
               <View style={s.divider} />
               <View style={s.explain}>
                 <Text style={s.note}>
@@ -227,13 +231,14 @@ export default function StudyStatsScreen() {
               </View>
               <View style={s.divider} />
               <Text style={s.footnote}>
-                {userStats.testsDone} tests i simulacres · sense els de sucre ni els deixats a mitges
+                {/* Pau no entenia «N tests i simulacres · sense…»: diem de què surten els números */}
+                Calculat amb {userStats.testsDone} {userStats.testsDone === 1 ? 'prova' : 'proves'}. No compten els tests de sucre ni els que vas deixar a mitges.
               </Text>
             </SectionCard>
 
             {/* Nota por bloc/tema */}
             <SectionCard
-              label="LA TEVA NOTA"
+              label="VISIÓ DETALLADA"
               right={
                 <Dropdown
                   value={SORT_LABELS[sort]}
@@ -307,6 +312,7 @@ const s = StyleSheet.create({
   note:     { fontFamily: 'Barlow-Regular', fontSize: 11, lineHeight: 15, color: Colors.textMuted },
 
   // zIndex: el menú del filtro debe flotar sobre la lista de barras de abajo
+  controlsEnd:  { justifyContent: 'flex-end' },
   controls:     { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 8, zIndex: 20 },
   explain:      { gap: 4 },
   noteStrong:   { fontFamily: 'Barlow-SemiBold', color: Colors.textSecondary },
