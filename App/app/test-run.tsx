@@ -185,6 +185,12 @@ export default function TestRunScreen() {
   // sesión de estudio: los timers de JS se congelan en segundo plano.
   // `startedAt` = rellotge de paret: només per al LÍMIT de temps (com a l'examen, corre igual).
   const startedAt = useRef(Date.now());
+  // El rellotge arrenca quan arriben les preguntes, no en obrir la pantalla: amb mala
+  // cobertura la càrrega es menjava segons del límit (validació 01/12/2026)
+  const clockArmed = useRef(false);
+  useEffect(() => {
+    if (questions.length && !clockArmed.current) { clockArmed.current = true; startedAt.current = Date.now(); }
+  }, [questions.length]);
 
   // TEMPS ACTIU (Pau, 29/11/2026): abans es gravava com a estudi tot el temps entre
   // començar i acabar, encara que el mòbil estigués encès sense fer res o la app en
@@ -337,13 +343,16 @@ export default function TestRunScreen() {
     //     entre 64. Dejar en blanco cuesta, aunque no penalice.
     //   · Test → solo las contestadas. No es un examen, es entrenamiento: si lo
     //     dejas a la 3ª de 10, tu nota es la de esas 3.
-    const perTema: Record<number, { total: number; encerts: number }> = {};
+    const perTema: Record<number, { total: number; encerts: number; blanks?: number }> = {};
     for (const qq of source) {
       const a = answers[qq.codi];
       if (!a && (!isSim || partial)) continue;   // a mitges: només les vistes
       const t = (perTema[qq.tema] ??= { total: 0, encerts: 0 });
       t.total += 1;
-      if (a?.chosen !== null && a?.correct) t.encerts += 1;
+      if (a?.chosen != null && a.correct) t.encerts += 1;
+      // En blanc (simulacre): ni suma ni resta. Es guarda perquè la nota PER TEMA no la
+      // compti com a error (abans restava ¼, Pau 01/12/2026)
+      else if (isSim && (!a || a.chosen === null)) t.blanks = (t.blanks ?? 0) + 1;
     }
     // Qué acertó y qué falló, por código. Las dos listas, no solo los fallos:
     // acertar una pregunta tiene que poder SACARLA del saco de pendientes.
@@ -366,7 +375,8 @@ export default function TestRunScreen() {
       // meterla en el saco de pendientes te haría repasar lo que nunca viste.
       blanques:   isSim && !partial ? blanques.map(qq => qq.codi) : [],
       simulacre:  isSim,
-      temaOf:     Object.fromEntries(source.filter(qq => answers[qq.codi]).map(qq => [qq.codi, qq.tema])),
+      // Simulacre acabat: també les en blanc (si no, al Repàs les oficials anaven a «sense tema»)
+      temaOf:     Object.fromEntries(source.filter(qq => answers[qq.codi] || (isSim && !partial)).map(qq => [qq.codi, qq.tema])),
       ...(partial ? { partial: true } : {}),
     });
   }, [questions, answers, encerts, msTotal, sucre, blanques, isSim, byCodi]);

@@ -10,7 +10,7 @@ import { SectionCard } from '@/features/study/components/SectionCard';
 import { StartTestButton } from '@/features/study/components/StartTestButton';
 import { MOCK_BLOCS, MOCK_TEMES } from '@/features/study/mock';
 import {
-  historyByTema, temaTotals, temaNote,
+  historyByTema, temaTotals, temaNote, temaNoteRaw,
 } from '@/features/study/resultsLog';
 import { buildExamStats } from '@/features/study/examStats';
 import { useTestResults } from '@/features/study/hooks/useTestResults';
@@ -48,7 +48,7 @@ export default function BlocScreen() {
     return {
       numero,
       name: MOCK_TEMES[bloc.id]?.find(x => x.numero === numero)?.name ?? `Tema ${numero}`,
-      last, avg,
+      last, avg, raw: temaNoteRaw(h),
       // fletxa: els últims 3 contra tots (només si n'hi ha més de 3, si no són el mateix)
       trend: last !== null && avg !== null && h.length > 3 ? last - avg : null,
       tests: t?.tests ?? 0,
@@ -59,8 +59,8 @@ export default function BlocScreen() {
 
   // Nota del bloc = mitjana de les últimes notes dels temes AMB test (un tema sense
   // test no és un 0, és una absència — mateix criteri que Estadístiques).
-  const withNote = temes.filter(t => t.last !== null);
-  const blocNote = withNote.length ? withNote.reduce((a, t) => a + t.last!, 0) / withNote.length : null;
+  const withNote = temes.filter(t => t.raw !== null);
+  const blocNote = withNote.length ? withNote.reduce((a, t) => a + t.raw!, 0) / withNote.length : null;
   const nFets = withNote.length;
   const Icon = bloc.icon;
 

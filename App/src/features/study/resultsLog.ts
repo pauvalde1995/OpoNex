@@ -31,7 +31,9 @@ export type TestResult = {
   msTotal: number;
   // Desglose por tema: sin él no se pueden dar notas por tema ni por bloc, que
   // es justo lo que pide la pantalla de estadísticas.
-  perTema: Record<number, { total: number; encerts: number }>;
+  // `blanks` (simulacre, des del 01/12/2026): les en blanc del tema. Sense això la nota
+  // per tema les comptava com a errors i restaven ¼ cadascuna.
+  perTema: Record<number, { total: number; encerts: number; blanks?: number }>;
   // Códigos de las preguntas ACERTADAS y FALLADAS en este test. Con los dos se
   // puede saber cuáles siguen pendientes: basta con mirar la ÚLTIMA vez que
   // contestaste cada una.
@@ -204,13 +206,13 @@ export function recentNotes(log: TestResult[], n = 10): number[] {
  * null = encara cap tema amb prou preguntes.
  */
 export function weakestTema(log: TestResult[]): { tema: number; nota: number } | null {
-  const acc: Record<number, { total: number; encerts: number }> = {};
+  const acc: Record<number, { total: number; encerts: number; blanks: number }> = {};
   const recent = [...scoring(log)].sort((a, b) => (a.date < b.date ? 1 : -1));
   for (const r of recent) {
     for (const [k, t] of Object.entries(r.perTema)) {
-      const a = (acc[Number(k)] ??= { total: 0, encerts: 0 });
+      const a = (acc[Number(k)] ??= { total: 0, encerts: 0, blanks: 0 });
       if (a.total >= DOMINI_WINDOW || !t.total) continue;
-      a.total += t.total; a.encerts += t.encerts;
+      a.total += t.total; a.encerts += t.encerts; a.blanks += t.blanks ?? 0;
     }
   }
   let best: { tema: number; nota: number } | null = null;
@@ -314,8 +316,14 @@ export function recentSimulacreNotes(log: TestResult[], n = 10): number[] {
  * Temari, la fitxa del bloc i Estadístiques («Últims 3»).
  */
 export function temaNote(h: number[] | undefined): number | null {
-  if (!h?.length) return null;
-  return round1(mean(h.slice(-AVG_WINDOW)));
+  const raw = temaNoteRaw(h);
+  return raw === null ? null : round1(raw);
+}
+
+/** Sense arrodonir: les mitjanes de bloc es fan amb aquesta, si no s'arrodoneix dues
+ *  vegades i el bloc pot sortir 0,1 per sobre (7,08 i 10 → 8,6 en lloc de 8,5). */
+export function temaNoteRaw(h: number[] | undefined): number | null {
+  return h?.length ? mean(h.slice(-AVG_WINDOW)) : null;
 }
 
 /** % d'encerts de tots els tests i dels últims 3 (Estadístiques: puja o baixa?). */
@@ -347,6 +355,7 @@ export function buildPersonalStats(
         last: temaNote(h),   // = mitjana dels últims 3 (no l'última sola)
         avg: h.length ? round1(mean(h)) : null,
         latest: h.length ? round1(h[h.length - 1]) : null,
+        raw: { last: temaNoteRaw(h), avg: h.length ? mean(h) : null, latest: h.length ? h[h.length - 1] : null },
         tests: h.length,
         questions: totals[numero]?.total ?? 0,
       };
@@ -354,14 +363,15 @@ export function buildPersonalStats(
 
     // La nota del bloc es la media de los temes que SÍ tienen nota: un tema sin
     // test no es un cero, es una ausencia.
-    const withLast = temes.filter(t => t.last !== null);
-    const withAvg = temes.filter(t => t.avg !== null);
-    const withLatest = temes.filter(t => t.latest !== null);
+    const blocMean = (k: 'last' | 'avg' | 'latest') => {
+      const xs = temes.map(t => t.raw![k]).filter((x): x is number => x !== null);
+      return xs.length ? round1(mean(xs)) : null;
+    };
     return {
       blocId: bloc.id,
-      last: withLast.length ? round1(mean(withLast.map(t => t.last!))) : null,
-      avg: withAvg.length ? round1(mean(withAvg.map(t => t.avg!))) : null,
-      latest: withLatest.length ? round1(mean(withLatest.map(t => t.latest!))) : null,
+      last: blocMean('last'),
+      avg: blocMean('avg'),
+      latest: blocMean('latest'),
       tests: temes.reduce((sum, t) => sum + t.tests, 0),
       temes,
     };
@@ -396,7 +406,7 @@ export function blocsWithProgress(blocs: StudyBloc[], log: TestResult[]): StudyB
   return blocs.map(b => {
     // Nota del bloc = mitjana de les notes dels temes fets (cada tema, els seus últims 3).
     // La mateixa a la rajola, a la fitxa i a Estadístiques.
-    const notes = b.temes.map(t => temaNote(hist[t])).filter((n): n is number => n !== null);
+    const notes = b.temes.map(t => temaNoteRaw(hist[t])).filter((n): n is number => n !== null);
     return {
       ...b,
       seenTemes: b.temes.filter(t => hist[t]?.length).length,

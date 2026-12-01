@@ -228,6 +228,7 @@ export type TemaScore = {
   latest: number | null; // l'últim test sol (filtre «Últim»)
   tests: number;         // nº de tests hechos (para saber si la media es fiable)
   questions: number;     // preguntes contestades del tema (ordre «Menys fets» del Temari)
+  raw?: { last: number | null; avg: number | null; latest: number | null };   // sense arrodonir (mitjanes de bloc)
 };
 
 export type BlocScore = {
