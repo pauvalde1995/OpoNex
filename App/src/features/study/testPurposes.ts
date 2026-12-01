@@ -3,6 +3,7 @@ import {
   IconRefreshDot,
 } from '@tabler/icons-react-native';
 import type { TablerIcon, TestPurpose } from './types';
+import { SHOW_OFICIAL } from '@/core/config';
 
 // Catálogo de los 5 propósitos de test — fuente de verdad del orden y los textos
 // de la pantalla /study/test. Añadir un propósito = añadir una entrada aquí.
@@ -14,7 +15,7 @@ export type TestPurposeMeta = {
   givesMark: boolean;   // si da nota para la media → lleva toggle "Ets de sucre"
 };
 
-export const TEST_PURPOSES: TestPurposeMeta[] = [
+const ALL_PURPOSES: TestPurposeMeta[] = [
   {
     id: 'test',
     label: 'Test',
@@ -63,3 +64,6 @@ export const TEST_PURPOSES: TestPurposeMeta[] = [
     givesMark: false,
   },
 ];
+
+// `SHOW_OFICIAL` amaga l'examen oficial mentre es revisen les claus.
+export const TEST_PURPOSES = ALL_PURPOSES.filter(p => SHOW_OFICIAL || p.id !== 'oficial');

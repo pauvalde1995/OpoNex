@@ -25,3 +25,12 @@ export const STUDY_ONLY = false;   // 19/11/2026: app sencera en local (gir al f
  * compilar per als amics, posar-ho a `false`.
  */
 export const ALLOW_PAST_PLANNING = false;
+
+/**
+ * 🔴 EXAMEN OFICIAL VISIBLE (Pau, 01/12/2026).
+ *
+ * Amagat fins que s'acabi la revisió de les 536 claus contra el temari 2026
+ * (`OPOVAULT/Bombers_GENE/02_Examenes/Banc_2026/REVISIO_CLAUS.md`): una clau
+ * antiga donada per bona fa perdre la confiança en tot el banc.
+ */
+export const SHOW_OFICIAL = false;
