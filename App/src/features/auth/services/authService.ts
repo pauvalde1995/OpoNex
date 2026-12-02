@@ -173,14 +173,53 @@ async function uploadProfile(userId: string, d: OnboardingData): Promise<void> {
     updated_at: new Date().toISOString(),
   });
   if (error) {
-    // 23505 = l'índex únic: el nom l'ha agafat algú altre entretant. Es
-    // queda pendent igualment; el Perfil haurà de deixar canviar-lo.
+    // Queda pendent i el pròxim arrencada ho reintenta. Si és 23505 (l'índex
+    // únic: el nickname l'ha agafat algú altre entretant), reintentar no
+    // servirà: `AliasConflictModal` demana un altre nickname.
     console.warn('[auth] no s\'ha pogut desar el perfil:', error.message);
     await AsyncStorage.setItem(PENDING_KEY, JSON.stringify(d));
+    if (error.code === ALIAS_TAKEN_CODE) await setAliasConflict(true);
   } else {
     await AsyncStorage.removeItem(PENDING_KEY);
+    await setAliasConflict(false);
   }
   await applyLocally(d, userId);
+}
+
+// ── Nickname agafat entre el registre i el 1r perfil (02/12/2026, Pau) ──────
+// Amb la confirmació per correu, el perfil (i, per tant, el nickname) no es
+// desa fins que la persona entra per primer cop: hores o dies en què un altre
+// el pot agafar. Cas molt rar, però deixaria el compte sense perfil.
+const ALIAS_TAKEN_CODE = '23505';
+const ALIAS_CONFLICT_KEY = 'user:aliasConflict';
+const conflictListeners = new Set<(on: boolean) => void>();
+
+async function setAliasConflict(on: boolean): Promise<void> {
+  if (on) await AsyncStorage.setItem(ALIAS_CONFLICT_KEY, '1');
+  else await AsyncStorage.removeItem(ALIAS_CONFLICT_KEY);
+  conflictListeners.forEach(cb => cb(on));
+}
+
+export async function hasAliasConflict(): Promise<boolean> {
+  try { return (await AsyncStorage.getItem(ALIAS_CONFLICT_KEY)) === '1'; } catch { return false; }
+}
+
+export function onAliasConflict(cb: (on: boolean) => void): () => void {
+  conflictListeners.add(cb);
+  return () => { conflictListeners.delete(cb); };
+}
+
+/** Desa el perfil pendent amb un nickname nou. Retorna un error per mostrar, o null si ha anat bé. */
+export async function resolveAliasConflict(alias: string): Promise<string | null> {
+  const clean = alias.trim();
+  if (clean.length < ALIAS_MIN) return `Mínim ${ALIAS_MIN} caràcters.`;
+  if ((await isAliasAvailable(clean)) === false) return "Aquest nickname també està agafat.";
+  const session = await getSession();
+  const base = (await readPending()) ?? (await readUserInfo()) ?? (await onboardingFromAccount());
+  if (!session || !base) return 'No s\'ha pogut desar. Torna-ho a provar.';
+  await uploadProfile(session.user.id, { ...base, alias: clean });
+  return (await hasAliasConflict()) ? "Aquest nickname també està agafat."
+    : (await readPending()) ? 'No s\'ha pogut desar. Comprova la connexió.' : null;
 }
 
 /** Les respostes de l'onboarding guardades dins el compte en registrar-se, si n'hi ha. */
@@ -332,6 +371,7 @@ export async function signOut(): Promise<void> {
   await signOutUserData();   // ANTES de cerrar la sesión: aún puede subir lo pendiente
   if (supabase) await supabase.auth.signOut().catch(() => undefined);
   await AsyncStorage.multiRemove([LOCAL_PROFILE_KEY, PENDING_KEY, USER_INFO_KEY]);
+  await setAliasConflict(false);
 }
 
 export async function readUserInfo(): Promise<OnboardingData | null> {

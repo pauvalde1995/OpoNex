@@ -5,6 +5,7 @@ import * as Haptics from 'expo-haptics';
 import { Colors, alpha } from '@/core/theme/colors';
 import { TextField } from '@/features/onboarding/components/TextField';
 import { WheelPicker } from '@/features/study/components/WheelPicker';
+import { hasAliasConflict, onAliasConflict, resolveAliasConflict, isAliasAvailable } from '../services/authService';
 import { ALIAS_MAX, NOM_MAX, COGNOMS_MAX, EDAT_MIN, EDAT_MAX, FETES_LABEL, type Genere, type OnboardingData, type OposicionsFetes } from '../services/authService';
 
 // Edició del perfil des de Perfil (23/11/2026). Modals i no pantalles (regla 5):
@@ -156,6 +157,68 @@ export function EditProfileModal({ visible, info, onClose, onSave }: {
       </View>
 
       <SaveButton label="Desar" onPress={() => void save()} disabled={!canSave} busy={busy} />
+    </Shell>
+  );
+}
+
+// ── Nickname agafat (02/12/2026, Pau) ─────────────────────────────────────────
+// Viu al layout arrel: surt sol quan el perfil no s'ha pogut crear perquè algú
+// altre ha agafat el nickname entre el registre i el primer cop que s'entra.
+// Es pot tancar, però torna a sortir a la pròxima arrencada fins que es resol.
+
+export function AliasConflictModal() {
+  const [open,  setOpen]  = useState(false);
+  const [alias, setAlias] = useState('');
+  const [free,  setFree]  = useState<boolean | null>(null);
+  const [error, setError] = useState<string | null>(null);
+  const [busy,  setBusy]  = useState(false);
+
+  useEffect(() => {
+    void hasAliasConflict().then(setOpen);
+    return onAliasConflict(setOpen);
+  }, []);
+
+  // Comprovació en directe, com a l'onboarding (400 ms després d'escriure)
+  useEffect(() => {
+    setFree(null);
+    const a = alias.trim();
+    if (a.length < 2) return;
+    const t = setTimeout(() => { void isAliasAvailable(a).then(setFree); }, 400);
+    return () => clearTimeout(t);
+  }, [alias]);
+
+  const save = async () => {
+    setBusy(true);
+    const err = await resolveAliasConflict(alias);
+    setBusy(false);
+    if (err) { setError(err); return; }
+    success();
+    setAlias('');
+  };
+
+  const taken = free === false;
+  return (
+    <Shell visible={open} title="Tria un altre nickname" onClose={() => setOpen(false)}>
+      <Text style={s.hint}>
+        Mentre confirmaves el correu, algú altre ha agafat el teu nickname. Tria&apos;n un de nou per acabar de crear el perfil.
+      </Text>
+      <View style={s.field}>
+        <Text style={s.label}>Nickname</Text>
+        <TextField
+          icon={c => <IconAt size={16} color={c} />}
+          value={alias}
+          onChangeText={t => { setAlias(t); setError(null); }}
+          maxLength={ALIAS_MAX}
+          autoCapitalize="words"
+          autoCorrect={false}
+          invalid={!!error || taken}
+        />
+        {error ? <Text style={s.error}>{error}</Text>
+          : taken ? <Text style={s.error}>Aquest nickname ja està agafat.</Text>
+          : free ? <Text style={s.hint}>Disponible</Text>
+          : <Text style={s.hint}>És l&apos;únic que veuen els altres.</Text>}
+      </View>
+      <SaveButton label="Desar" onPress={() => void save()} disabled={alias.trim().length < 2 || taken} busy={busy} />
     </Shell>
   );
 }

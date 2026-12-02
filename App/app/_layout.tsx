@@ -9,6 +9,7 @@ import { Barlow_600SemiBold, Barlow_700Bold } from '@expo-google-fonts/barlow';
 import { StudySessionProvider } from '@/features/study/SessionProvider';
 import { AwayModal } from '@/features/study/components/AwayModal';
 import { EndSessionModal } from '@/features/study/components/EndSessionModal';
+import { AliasConflictModal } from '@/features/auth/components/ProfileModals';
 import { SessionCelebration } from '@/features/study/components/SessionCelebration';
 import { installUserDataSync } from '@/core/sync/userData';
 
@@ -72,6 +73,7 @@ export default function RootLayout() {
       {/* aturar sesión: se pregunta guardar o descartar — se dispara igual desde
           /focus que desde la SessionPill, así que vive aquí y no en una pantalla */}
       <EndSessionModal />
+      <AliasConflictModal />
       {/* la recompensa (core loop): la sesión puede acabar con el foco minimizado,
           así que la celebración no puede vivir dentro de una pantalla */}
       <SessionCelebration />
