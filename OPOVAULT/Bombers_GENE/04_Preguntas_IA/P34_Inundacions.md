@@ -79,8 +79,8 @@ Quin episodi d'inundacions a Catalunya va deixar **prop de 1.000 morts**?
 Quins factors del territori afavoreixen les inundacions?
 - A) La densitat de població i la superfície construïda per habitant.
 - B) Exclusivament la intensitat de la precipitació.
-- C) La profunditat de la capa freàtica i el tipus de roca mare.
-- D) El creixement urbà desordenat en zones inundables, la **impermeabilització del sòl**, la **pèrdua de coberta vegetal** i la manca de manteniment de rieres i xarxes de drenatge.
+- C) La profunditat de la capa freàtica, el tipus de roca mare i l'orientació dels vessants de la conca.
+- D) La urbanització en zones inundables, la **impermeabilització del sòl** i la **pèrdua de coberta vegetal**.
 
 *Solució:* **D)** — hi afavoreixen el **creixement urbà desordenat en zones inundables**, la **impermeabilització del sòl**, la **pèrdua de coberta vegetal** i la **manca de manteniment dels cursos d'aigua**: tots redueixen l'absorció i **afavoreixen l'escorrentia**. En el context mediterrani, de pluges **irregulars però molt intenses**, potencien la vulnerabilitat. *(§1.3)*
 
@@ -89,9 +89,9 @@ Quins factors del territori afavoreixen les inundacions?
 **P34-INTRO-05 · 🔴 Avançat**
 Quin efecte té el **canvi climàtic** sobre el risc d'inundacions?
 - A) Concentra els episodis extrems exclusivament a la tardor.
-- B) Redueix la freqüència però n'augmenta la intensitat.
-- C) Afecta només les zones costaneres per la pujada del nivell del mar.
-- D) Altera els patrons meteorològics, fa els episodis extrems **més freqüents, intensos i imprevisibles**, i **estén el període de risc** més enllà de la tardor.
+- B) Redueix la freqüència dels episodis extrems però n'augmenta la intensitat, sobretot a la tardor.
+- C) Afecta només les zones costaneres, per la pujada del nivell del mar i dels temporals marítims.
+- D) Fa els episodis extrems **més freqüents, intensos i imprevisibles** i **estén el període de risc**.
 
 *Solució:* **D)** — la clau operativa és l'**extensió del període de risc**: la preparació ja no es pot concentrar en una única estació. *(§1.3)*
 
@@ -121,10 +121,10 @@ Quines quatre funcions té el servei d'emergències en la gestió del risc d'inu
 
 **P34-INTRO-08 · 🔴 Avançat**
 De quin material específic disposa la **Unitat GRAE Subaquàtica**?
-- A) Embarcacions, RAFTs, propulsors, ROVs, material de busseig professional i sistemes d'estabilització avançats.
-- B) Bombes d'esgotament d'alt cabal i mòduls de potabilització.
+- A) Embarcacions, RAFTs, propulsors, ROVs i material de busseig professional.
+- B) Bombes d'esgotament d'alt cabal, mòduls de potabilització i grups electrògens.
 - C) Barreres inflables, gabions modulars i maquinària pesada.
-- D) Drons amb càmera tèrmica i unitats canines especialitzades.
+- D) Drons amb càmera tèrmica, unitats canines especialitzades i sonars de mà.
 
 *Solució:* **A)** — la **GRAE Subaquàtica** disposa d'**embarcacions, RAFTs, propulsors, ROVs, material de busseig professional i sistemes d'estabilització avançats**, i intervé en **aigües vives, aigües obertes, zones de trencants amb fort onatge, espais confinats inundats, pous, navegació** i escenaris d'alta complexitat. 🔴 La seva **activació des dels primers moments pot ser determinant**: és un **recurs estratègic de primer nivell**, no un reforç tardà. *(§1.6)*
 
@@ -133,8 +133,8 @@ De quin material específic disposa la **Unitat GRAE Subaquàtica**?
 Assenyala la resposta **CORRECTA** sobre les mesures per reduir el risc d'inundacions:
 - A) Les mesures estructurals tenen un cost menor però requereixen més constància.
 - B) La gestió integral de conques és una mesura estructural, perquè modifica el territori.
-- C) Els sistemes d'alerta primerenca són l'acció més important per reduir el risc.
-- D) Les **mesures estructurals** són obres d'enginyeria que modifiquen el comportament de l'aigua i tenen **cost elevat i manteniment constant**.
+- C) Els sistemes d'alerta primerenca són l'acció més important per reduir el risc a llarg termini.
+- D) Les **mesures estructurals** són obres d'enginyeria de **cost elevat i manteniment constant**.
 
 *Solució:* **D)** — dics, murs de contenció, basses de laminació, clavegueram pluvial, reforç de ponts, comportes i elevació de carreteres. La **gestió integral de conques** (reforestació, conservació del sòl) és **no estructural**, i l'**acció més important** per reduir el risc és la **cartografia de zones inundables i la regulació urbanística**, no l'alerta primerenca. *(§1.4)*
 
@@ -157,8 +157,8 @@ Quin tram fluvial pot provocar **avingudes sobtades i molt violentes**, amb el c
 **P34-RIU-02 · 🔴 Avançat**
 Com són les inundacions del **tram baix** d'un riu?
 - A) Sobtades i de curta durada, amb gran capacitat d'arrossegament.
-- B) **Extenses i persistents** (hores o dies), agreujades si coincideixen amb pluges intenses o marees.
-- C) Localitzades als meandres per l'erosió del marge exterior.
+- B) **Extenses i persistents**, i pitjors si coincideixen amb marees.
+- C) Localitzades als meandres, per l'erosió del marge exterior de la corba.
 - D) Limitades a la llera, perquè el pendent hi és mínim.
 
 *Solució:* **B)** — amb pendent mínim i flux lent, el riu **pot ocupar àmplies extensions**. Al **tram mitjà**, la pèrdua de pendent forma **meandres** i alenteix el riu, però encara pot créixer amb intensitat si els marges són inestables o hi ha ocupació urbana (rieres urbanitzades amb comportament torrencial). *(§2.1.1)*
@@ -179,8 +179,8 @@ Quin tipus de curs d'aigua té un **risc molt alt de riuades flash**?
 **P34-RIU-04 · 🔴 Avançat**
 Per què les **rieres urbanes canalitzades** són especialment perilloses?
 - A) Perquè el formigó augmenta la velocitat del corrent per sobre del límit de seguretat.
-- B) Perquè generen una **falsa sensació de seguretat**, tot i ser zones de **risc alt** quan plou intensament.
-- C) Perquè el manteniment en correspon als ajuntaments i sovint no es fa.
+- B) Perquè donen una **falsa sensació de seguretat** tot i ser de **risc alt**.
+- C) Perquè el seu manteniment correspon als ajuntaments i sovint no es fa a temps.
 - D) Perquè no figuren a la cartografia de zones inundables.
 
 *Solució:* **B)** — el risc no desapareix amb la canalització: es fa **invisible**. *(§2.1.2)*
@@ -213,7 +213,7 @@ Indica la resposta **INCORRECTA** sobre la morfologia fluvial:
 - A) Al tram alt, l'aigua circula amb gran velocitat i té elevada capacitat d'arrossegament de pedres, fang i troncs.
 - B) Al tram mitjà el riu forma meandres i s'alenteix, però encara pot créixer amb intensitat.
 - C) Les terrasses fluvials són elevacions al costat del riu que poden servir de refugi o barrera natural.
-- D) Els rius permanents, com que porten aigua tot l'any, tenen la llera adaptada al cabal i no es desborden a la plana.
+- D) Els rius permanents, com que porten aigua tot l'any, no es desborden a la plana.
 
 *Solució:* **D)** — els **rius permanents poden créixer molt** amb les pluges, **sobretot al tram mitjà i baix**. Cap tipus de règim hídric elimina el risc de desbordament. *(§2.1.1 · §2.1.2 · §2.2)*
 
@@ -260,7 +260,7 @@ Indica la resposta **INCORRECTA** sobre els tipus d'inundacions i els trams fluv
 - A) Les inundacions per avinguda sobtada són les més perilloses, per la velocitat, la força i la falta d'avís previ.
 - B) Les inundacions del tram baix d'un riu són extenses i persistents, i s'agreugen si coincideixen amb marees altes.
 - C) Els torrents i les rieres, normalment secs, tenen un risc molt alt de riuades flash.
-- D) Les rieres urbanes canalitzades són zones de risc baix, fins i tot quan plou intensament, perquè la canalització evita els desbordaments.
+- D) Les rieres urbanes canalitzades són de risc baix fins i tot amb pluja intensa.
 
 *Solució:* **D)** — la falsa és la de les rieres canalitzades: poden generar una **falsa sensació de seguretat**, però són **zones de risc alt** quan plou intensament. Les altres són certes: les **avingudes sobtades** (flash floods) són **les més perilloses**; el **tram baix** té inundacions **extenses i persistents**, pitjors amb **marees altes**; i els **torrents i rieres** tenen un **risc molt alt de riuades flash**. *(§2.1.1 · §2.1.2 · §2.3)*
 
@@ -271,9 +271,9 @@ Indica la resposta **INCORRECTA** sobre els tipus d'inundacions i els trams fluv
 **P34-ZONA-01 · 🟡 Mitjà**
 Què indica el **període de retorn**?
 - A) El temps que triga una zona inundada a recuperar la normalitat.
-- B) La periodicitat amb què s'ha de revisar la cartografia de zones inundables.
+- B) La periodicitat amb què s'ha de revisar i actualitzar la cartografia de zones inundables.
 - C) El temps que triga l'aigua a tornar a la llera després d'un desbordament.
-- D) Un concepte **estadístic** que indica **cada quants anys, de mitjana, pot passar un episodi**: no és una predicció, sinó una **probabilitat associada**.
+- D) Un valor **estadístic**: **cada quants anys, de mitjana, pot passar un episodi**.
 
 *Solució:* **D)** — el **període de retorn** és un concepte **estadístic**: indica **cada quants anys, de mitjana, pot passar un episodi**, i per tant **no és una predicció sinó una probabilitat**. Un episodi de període de retorn de 100 anys pot repetir-se dos anys seguits. Es representa a les **cartografies de zones inundables**, elaborades amb **dades històriques i models hidràulics**. *(§2.4)*
 
@@ -305,8 +305,8 @@ A quina classificació correspon una zona **T50 o T100**?
 Per a què serveix operativament la classificació de zones inundables?
 - A) Per determinar les indemnitzacions després d'un episodi.
 - B) Per fixar les primes de les assegurances d'inundació.
-- C) Per establir **limitacions urbanístiques**, dissenyar **mesures de protecció** i **planificar la resposta operativa**: on desplegar recursos, la sectorització i les vies a tallar.
-- D) Per calcular la capacitat necessària de les basses de laminació.
+- C) Per a **limitacions urbanístiques**, **mesures de protecció** i **planificar la resposta operativa**.
+- D) Per calcular la capacitat necessària de les basses de laminació i dels col·lectors de pluvials.
 
 *Solució:* **C)** — serveix per establir **limitacions urbanístiques**, dissenyar **mesures de protecció** i **planificar la resposta operativa** —on desplegar recursos i quines zones evacuar primer—: no és només una eina de planificació urbanística: és el mapa amb què es preposiciona el dispositiu. *(§2.4)*
 
@@ -361,8 +361,8 @@ Quins **dos indicadors** utilitza el SMC per als avisos de pluges intenses?
 **P34-VAL-02 · 🔴 Avançat**
 Com es classifiquen els **avisos de perill** del SMC?
 - A) En quatre nivells amb codi de colors verd, groc, taronja i vermell.
-- B) En una **escala de perill de 0 a 6**, amb un codi de colors del verd al vermell segons **severitat i probabilitat**.
-- C) En tres nivells: prealerta, alerta i emergència.
+- B) En una **escala de perill de 0 a 6**, segons **severitat i probabilitat**.
+- C) En tres nivells, prealerta, alerta i emergència, segons el volum de pluja.
 - D) En una escala d'1 a 10 segons el cabal previst.
 
 *Solució:* **B)** — el SMC els classifica en una **escala de perill de 0 a 6**, amb un **codi de colors del verd al vermell** segons **severitat i probabilitat**. Són clau per a la **planificació i l'activació preventiva**: dimensionar recursos, alertar la població i fer actuacions preventives. *(§3.1)*
@@ -382,10 +382,10 @@ Quina eina permet consultar les **lectures en temps real del cabal dels rius de 
 
 **P34-VAL-04 · 🔴 Avançat**
 Per què la **saturació del sòl** després de dies de pluja augmenta el risc?
-- A) Perquè afebleix els fonaments dels edificis propers a la llera.
-- B) Perquè qualsevol nova precipitació es transforma en **escorrentia directa** i **accelera la crescuda**, provocant desbordaments **fins i tot amb pluges moderades**.
+- A) Perquè afebleix els fonaments dels edificis propers a la llera i en provoca el col·lapse.
+- B) Perquè la nova pluja es converteix en **escorrentia directa** i **accelera la crescuda**.
 - C) Perquè impedeix el funcionament de les basses de laminació.
-- D) Perquè fa pujar el nivell de la capa freàtica per sobre de la llera.
+- D) Perquè fa pujar el nivell de la capa freàtica per sobre de la llera i inunda els soterranis.
 
 *Solució:* **B)** — amb el sòl **saturat**, qualsevol nova precipitació es transforma en **escorrentia directa** i **accelera la crescuda**, de manera que hi pot haver desbordaments **fins i tot amb pluges moderades**. És el primer dels factors acumulatius que poden transformar una situació gestionable en **emergència greu**. *(§3.3)*
 
@@ -395,8 +395,8 @@ Per què la **saturació del sòl** després de dies de pluja augmenta el risc?
 Què és l'**efecte represa** en un pont o una canalització urbana?
 - A) La retenció d'aigua per una bassa de laminació situada aigües amunt.
 - B) L'acumulació de sediments que redueix la capacitat de desguàs.
-- C) El bloqueig del desguàs cap al mar per coincidència amb marea alta.
-- D) L'**embassament de l'aigua aigües amunt** en obertures estretes que fan de **coll d'ampolla**, **fins a desbordar violentament**.
+- C) El bloqueig del desguàs cap al mar quan una crescuda coincideix amb una marea alta.
+- D) L'**embassament aigües amunt** d'una obertura estreta que fa de **coll d'ampolla**.
 
 *Solució:* **D)** — comporta **risc de trencament sobtat o de desviament de la llera**. L'**efecte represa** és l'**embassament de l'aigua aigües amunt** d'una obertura estreta que fa de **coll d'ampolla**, fins a desbordar violentament. ⚠️ Un factor diferent, també recollit al manual, és la **coincidència d'un episodi intens amb marees altes**, que bloqueja el desguàs i provoca **acumulació al tram baix** i inundacions extenses al litoral. *(§3.3)*
 
@@ -416,18 +416,18 @@ Quin efecte té la **pèrdua de vegetació** a la conca?
 **P34-VAL-07 · 🟡 Mitjà**
 Per què la **urbanització de la llera o del marge** incrementa el risc?
 - A) Perquè augmenta el nombre de persones exposades.
-- B) Perquè **elimina els espais de desbordament natural** i, amb les superfícies impermeables, **incrementa la velocitat i el volum d'aigua** a la xarxa de drenatge.
+- B) Perquè **elimina els espais de desbordament natural** i **incrementa la velocitat i el volum d'aigua**.
 - C) Perquè impedeix el manteniment mecànic del curs d'aigua.
-- D) Perquè modifica el període de retorn assignat a la zona.
+- D) Perquè modifica el període de retorn assignat a la zona i obliga a refer la cartografia inundable.
 
 *Solució:* **B)** — urbanitzar la llera o el marge **elimina els espais de desbordament natural** i, amb les superfícies impermeables, **incrementa la velocitat i el volum d'aigua**: no és només una qüestió d'exposició: **modifica el comportament hidràulic** de la conca. *(§3.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 **P34-VAL-08 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre les eines digitals de valoració:
-- A) El Mapa SAIH Ebro cobreix totes les conques de Catalunya.
+- A) El Mapa SAIH Ebro cobreix totes les conques de Catalunya, també les conques internes gestionades per l'ACA.
 - B) El Mapa d'aforadors de l'ACA inclou les capes de cons de dejecció i de punts d'actuació prioritària.
-- C) El **Mapa interactiu de Protecció Civil** permet detectar **cons de dejecció, zones inundables per períodes de retorn i punts d'actuació prioritària** com passos inundables i trams de carretera.
+- C) El **Mapa interactiu de Protecció Civil** mostra **cons de dejecció** i **zones inundables per períodes de retorn**.
 - D) Els avisos del SMC substitueixen la consulta de les dades hidrològiques en temps real.
 
 *Solució:* **C)** — el **Mapa interactiu de Protecció Civil** és el que permet detectar **cons de dejecció**, **zones inundables per períodes de retorn** i **punts d'actuació prioritària**. Les altres dues eines fan coses diferents: el **SAIH Ebro** és **específic de la conca de l'Ebre**, amb menys aforadors; i el **Mapa d'aforadors de l'ACA** dona **cabals en temps real de les conques internes**, l'estat dels embassaments i el radar meteorològic, però no les capes de risc. *(§3.2)*
@@ -436,7 +436,7 @@ Assenyala la resposta **CORRECTA** sobre les eines digitals de valoració:
 
 **P34-VAL-09 · ⚫ Molt difícil**
 Assenyala la resposta **CORRECTA** sobre la valoració del risc en inundacions:
-- A) El mapa d'aforadors de l'ACA dona lectures en temps real del cabal dels rius de les conques internes, i el SAIH Ebro és específic de la conca de l'Ebre.
+- A) Els aforadors de l'ACA donen el cabal en temps real de les conques internes; el SAIH Ebro, el de l'Ebre.
 - B) El Servei Meteorològic de Catalunya classifica els avisos de pluja en una escala de perill de 0 a 4, segons la intensitat i l'acumulació.
 - C) Amb el sòl saturat després de dies de pluja, una nova precipitació s'infiltra més fàcilment i alenteix la crescuda.
 - D) La mesura no estructural més important per reduir el risc és la construcció de basses de laminació.
@@ -483,10 +483,10 @@ Quin equip de buidatge s'utilitza en **llocs de difícil accés**?
 
 **P34-MAN-02 · 🔴 Avançat**
 Què cal tenir en compte, a més de l'equip, en una operació de buidatge?
-- A) El tipus d'aigua, la capacitat de bombeig, la distància o desnivell, i **gestionar el destí de l'aigua extreta per no perjudicar altres zones**.
+- A) El tipus d'aigua, el bombeig, el desnivell i **gestionar el destí de l'aigua extreta**.
 - B) Únicament el cabal de la bomba i l'alçada d'aspiració.
-- C) La disponibilitat de subministrament elèctric a la zona.
-- D) L'autorització prèvia de l'Agència Catalana de l'Aigua.
+- C) La disponibilitat de subministrament elèctric a la zona i l'autorització del propietari.
+- D) L'autorització prèvia de l'Agència Catalana de l'Aigua per abocar l'aigua a la llera.
 
 *Solució:* **A)** — cal valorar el **tipus d'aigua**, la **capacitat de bombeig**, la **distància o el desnivell** i, sobretot, **gestionar el destí de l'aigua extreta** per no perjudicar altres zones. El **destí de l'aigua** és el punt que sovint s'oblida: buidar un soterrani abocant a un carrer ja saturat només desplaça el problema. *(§4.1)*
 
@@ -505,9 +505,9 @@ Quin element de contenció ofereix **més estabilitat i llarga durada**?
 
 **P34-MAN-04 · 🟡 Mitjà**
 Per a què s'apliquen les maniobres de **contenció i canalització**?
-- A) Per protegir àrees habitades o equipaments crítics, **taponar filtracions** i **reduir la força del corrent** on l'erosió genera més risc.
+- A) Protegir zones habitades, **taponar filtracions** i **reduir la força del corrent**.
 - B) Per recuperar la llera original d'un curs desviat.
-- C) Per facilitar l'accés de les embarcacions de rescat.
+- C) Per facilitar l'accés de les embarcacions de rescat a les zones de més calat i corrent.
 - D) Per evitar la contaminació de l'aigua per hidrocarburs.
 
 *Solució:* **A)** — la **contenció i canalització** serveix per protegir **àrees habitades o equipaments crítics**, **taponar filtracions** i **reduir la força del corrent** allà on l'erosió genera més risc: l'objectiu és **reduir o redirigir el flux** per protegir zones vulnerables i infraestructures. *(§4.2)*
@@ -517,8 +517,8 @@ Per a què s'apliquen les maniobres de **contenció i canalització**?
 **P34-MAN-05 · 🔴 Avançat**
 Quins dos tractaments fan els mòduls de **potabilització d'emergència**?
 - A) Filtració per carbó actiu i osmosi inversa.
-- B) Cloració i control de pH.
-- C) **Clarificació** (elimina partícules en suspensió per filtració o decantació) i **desinfecció** (elimina microorganismes patògens).
+- B) Cloració i control del pH.
+- C) **Clarificació** i **desinfecció**.
 - D) Sedimentació i mineralització.
 
 *Solució:* **C)** — els mòduls fan **clarificació** —eliminen partícules en suspensió per **filtració o decantació**— i **desinfecció** —eliminen **microorganismes patògens**. S'utilitzen quan l'aigua s'ha **contaminat** o el **subministrament s'ha interromput**; els mòduls **analitzen la qualitat** i tracten d'emergència. *(§4.3)*
@@ -564,7 +564,7 @@ Quina és la **limitació** de les maniobres indirectes?
 Quines **tres condicions** han de donar-se per executar una maniobra **directa**?
 - A) Que la víctima estigui conscient, que hi hagi visibilitat i que el corrent sigui suau.
 - B) Que hi hagi ordre del comandament, EPI complet i embarcació de suport.
-- C) Que el rescatador tingui **formació específica**, que hi hagi **EPI aquàtic adequat** i que hi hagi **personal de suport a la vora capaç de recuperar el rescatador**.
+- C) **Formació específica**, **EPI aquàtic adequat** i **personal de suport a la vora**.
 - D) Que la profunditat sigui inferior a 1,5 m, que hi hagi corda de seguretat i que la distància sigui curta.
 
 *Solució:* **C)** — les tres condicions són **formació específica** del rescatador, **EPI aquàtic adequat** i **personal de suport a la vora capaç de recuperar-lo**. Són d'**alt risc** i s'apliquen quan la víctima està en **perill vital, no pot col·laborar o està atrapada**. Tècniques: **natació operativa, immobilització i control de la víctima, remolc directe** (amb o sense flotador). *(§4.4.2)*
@@ -573,10 +573,10 @@ Quines **tres condicions** han de donar-se per executar una maniobra **directa**
 
 **P34-RESC-04 · 🔴 Avançat**
 Quan estan indicades les maniobres **combinades**?
-- A) Quan hi ha risc d'arrossegament o pèrdua de flotabilitat, quan l'escenari és gran (rius, deltes, platges) o quan el temps de contacte és limitat.
-- B) Quan la víctima és conscient però no pot desplaçar-se.
+- A) Amb risc d'arrossegament, en escenaris grans o quan el temps de contacte és limitat.
+- B) Quan la víctima és conscient i col·laboradora però no pot desplaçar-se per si mateixa.
 - C) Quan no es disposa d'embarcació ni de mitjans aeris.
-- D) Quan cal rescatar més d'una víctima simultàniament.
+- D) Quan cal rescatar més d'una víctima alhora i no hi ha cap embarcació disponible.
 
 *Solució:* **A)** — combinen l'**eficàcia del contacte directe** amb la **seguretat d'un sistema de recuperació des de zona seca**, i són útils en **aigües vives, corrents o llargs recorreguts**. *(§4.4.3)*
 
@@ -584,10 +584,10 @@ Quan estan indicades les maniobres **combinades**?
 
 **P34-RESC-05 · 🔴 Avançat**
 Quina tècnica combinada s'utilitza en **rieres urbanes, torrents o canals amb pendent**?
-- A) La línia de rescat amb cap flotant de llarga distància.
+- A) La línia de rescat amb cap flotant de llarga distància, des de la riba.
 - B) El remolc directe amb flotador.
-- C) L'**armilla amb bossa amb corda de rescat**, amb l'extrem lligat al **sistema desembragable** de l'armilla.
-- D) El llançament de corda des de la vora.
+- C) L'**armilla amb bossa amb corda**, lligada al **sistema desembragable**.
+- D) El llançament de corda des de la vora, amb un rescatador assegurat.
 
 *Solució:* **C)** — en **rieres urbanes, torrents o canals amb pendent** s'usa l'**armilla amb bossa amb corda de rescat**, amb l'extrem lligat al **sistema desembragable** de l'armilla, cosa que permet una **recuperació ràpida des de terra**. La **línia de rescat (cap flotant de llarga distància)** és per a **platges, làmines d'aigua extenses o zones litorals**: el rescatador avança amb flotador i línia **guiada per personal de suport**, que assegura el retorn i manté **comunicació visual i física**. *(§4.4.3)*
 
@@ -595,9 +595,9 @@ Quina tècnica combinada s'utilitza en **rieres urbanes, torrents o canals amb p
 
 **P34-RESC-06 · 🟡 Mitjà**
 De què depèn l'elecció de la maniobra de rescat en zona inundada?
-- A) Del tipus de zona, la profunditat i força del corrent, la visibilitat i accessibilitat, el temps transcorregut, i el nombre i condició de les persones.
+- A) Del tipus de zona, el corrent, la visibilitat, el temps transcorregut i les persones afectades.
 - B) Únicament de la formació disponible a la dotació.
-- C) Del període de retorn assignat a la zona afectada.
+- C) Del període de retorn assignat a la zona afectada a la cartografia oficial de zones inundables.
 - D) De la distància fins al punt d'evacuació més proper.
 
 *Solució:* **A)** — el medi aquàtic és **canviant, inestable i amaga riscos ocults**: corrents, desnivells, obstacles i contaminació. *(§4.4)*
@@ -616,10 +616,10 @@ Indica la resposta **INCORRECTA** sobre les maniobres de rescat en zones inundad
 
 **P34-RESC-08 · ⚫ Molt difícil**
 Una persona **conscient i col·laboradora** ha quedat atrapada en una riera urbana amb corrent i pendent. Quin tipus de maniobra cal intentar primer i, si cal entrar a l'aigua amb risc d'arrossegament, quina tècnica és la indicada?
-- A) Una maniobra directa; natació operativa sense assegurament, per guanyar temps.
+- A) Una maniobra directa; natació operativa sense assegurament, per guanyar temps davant del corrent.
 - B) Una maniobra combinada; línia de rescat amb cap flotant de llarga distància.
 - C) Una maniobra indirecta; recerca subaquàtica amb bussejadors.
-- D) Una maniobra indirecta, com llançar una bossa de rescat; si cal entrar, una maniobra combinada amb armilla i bossa amb corda lligada al sistema desembragable.
+- D) Indirecta (bossa de rescat); si cal entrar, combinada amb armilla i bossa al desembragable.
 
 *Solució:* **D)** — les **maniobres indirectes** (sense que el rescatador entri a l'aigua) són les **preferents en primera instància** si la víctima està **conscient i col·laboradora**. Si cal entrar amb **risc d'arrossegament**, la combinada **amb armilla i bossa amb corda de rescat**, lligada al **sistema desembragable**, és la indicada per a **rieres urbanes, torrents o canals amb pendent**. Els paranys: les **directes** són d'**alt risc** i només si la víctima no pot col·laborar; la **línia de rescat** de llarga distància és per a **platges i làmines d'aigua extenses**; i la **subaquàtica** és només amb indicis clars de víctima **submergida**. *(§4.4.1 · §4.4.2 · §4.4.3 · §4.9)*
 
@@ -697,9 +697,9 @@ Quin avantatge tenen els **drons** respecte de l'helicòpter en la recerca?
 **P34-REC-06 · 🔴 Avançat**
 Quan es fa una **recerca subaquàtica**?
 - A) Sempre que la làmina d'aigua superi 1,5 m de profunditat.
-- B) Quan la recerca visual i amb embarcació no ha donat resultat.
+- B) Quan la recerca visual i la feta amb embarcació no han donat cap resultat.
 - C) A petició del comandament del grup d'intervenció.
-- D) Només amb **indicis clars de presència d'una víctima** i amb **personal format i equipat per a la immersió**.
+- D) Amb **indicis clars d'una víctima** i **personal format per a la immersió**.
 
 *Solució:* **D)** — s'aplica quan hi ha indicis que la víctima és **submergida i inaccessible per altres mitjans** (canals, basses, pous, zones portuàries). Són maniobres d'**alt risc i alt cost operatiu**, en medi hostil i amb **protocols estrictes**. *(§4.9)*
 
@@ -707,7 +707,7 @@ Quan es fa una **recerca subaquàtica**?
 
 **P34-REC-07 · 🔴 Avançat**
 Quin grup del Cos de Bombers fa la **valoració de l'afectació estructural** després d'una inundació?
-- A) La guàrdia **GREC (Grup de Recolzament en Estructures Col·lapsades)**.
+- A) La guàrdia **GREC**.
 - B) El GRAE Subaquàtic.
 - C) El Grup d'Actuacions Forestals.
 - D) La unitat tècnica de l'Agència Catalana de l'Aigua.
@@ -729,9 +729,9 @@ Quan és útil la **recerca a peu per la riba**?
 **P34-REC-09 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre els mètodes de recerca en inundacions:
 - A) El rastreig extensiu revisa cada punt del perímetre i dels marges amb pals i sondes.
-- B) Les **embarcacions sense motor** s'utilitzen en zones **pantanoses, costaneres, de poc calat o amb vegetació densa**, per a rescats de **curta distància**.
+- B) Les **embarcacions sense motor** s'usen en zones **pantanoses o de poc calat**, a **curta distància**.
 - C) El dron pot intervenir activament davant d'una víctima localitzada.
-- D) La recerca subaquàtica s'activa sempre que la víctima no aparegui en la recerca visual.
+- D) La recerca subaquàtica s'activa sempre que la víctima no aparegui en la primera recerca visual.
 
 *Solució:* **B)** — les **embarcacions sense motor** s'usen en zones **pantanoses, costaneres, de poc calat o amb vegetació densa**, per a rescats de **curta distància**, i són **més lentes i exigents físicament**. El **rastreig extensiu** és de recorreguts **llargs i ràpids** (el detallat és l'**intensiu**); qui pot **intervenir activament** és l'**helicòpter**, no el dron; i la **recerca subaquàtica** només s'activa amb **indicis clars de presència d'una víctima**. *(§4.5 · §4.6 · §4.8 · §4.9)*
 
@@ -786,9 +786,9 @@ Quin és l'objectiu de l'**obertura de vies de comunicació**?
 
 **P34-SUP-03 · 🟡 Mitjà**
 Què inclou l'**acompanyament i assistència a persones vulnerables**?
-- A) Acompanyar gent gran, persones amb mobilitat reduïda o famílies amb infants a **punts segurs**, ajudar a **recuperar pertinences essencials** i col·laborar en el lliurament de **medicaments, aliments o aigua**.
+- A) Acompanyar persones vulnerables a **punts segurs** i ajudar-les a **recuperar pertinences essencials**.
 - B) L'allotjament temporal en equipaments municipals.
-- C) L'atenció psicològica immediata a les persones afectades.
+- C) L'atenció psicològica immediata a totes les persones afectades per part dels bombers de la dotació.
 - D) La tramitació dels ajuts per danys.
 
 *Solució:* **A)** — inclou **acompanyar gent gran, persones amb mobilitat reduïda o famílies amb infants a punts segurs** i **ajudar a recuperar pertinences essencials**: el manual ho qualifica de **part fonamental del paper social** del servei, al mateix nivell que la resta de maniobres de restabliment. *(§4.11)*
@@ -799,9 +799,9 @@ Què inclou l'**acompanyament i assistència a persones vulnerables**?
 
 **P34-SEG-01 · 🔴 Avançat**
 En quins tres supòsits s'ha d'**evitar l'entrada de rescatadors no especialitzats**?
-- A) Onatge **>2,5 m** al mar, graus **>3** en rius i aigües braves, i durant maniobres de **desembossament**.
-- B) Onatge >1,5 m, graus >2 i durant la nit.
-- C) Onatge >3 m, graus >4 i amb visibilitat reduïda.
+- A) Onatge **>2,5 m**, graus **>3** i maniobres de **desembossament**.
+- B) Onatge >1,5 m, graus >2 en rius i aigües braves, i de nit.
+- C) Onatge >3 m, graus >4 en rius i aigües braves, i amb boira.
 - D) Sempre que hi hagi corrent, sigui quina sigui la seva intensitat.
 
 *Solució:* **A)** — els tres supòsits són onatge **superior a 2,5 m** al mar, **graus superiors a 3** en rius i aigües braves, i les maniobres de **desembossament**. El risc principal ve del caràcter **canviant, imprevisible i amb força dinàmica** de l'aigua: velocitat del corrent, alçada, materials arrossegats i obstacles submergits. Un **canvi meteorològic sobtat** incrementa dràsticament el risc. *(Referència: taula **Douglas** de l'estat de la mar.)* *(§5.1)*
@@ -812,8 +812,8 @@ En quins tres supòsits s'ha d'**evitar l'entrada de rescatadors no especialitza
 Què estableix la regla **"un dins / un fora"**?
 - A) Que a cada maniobra hi ha d'haver un rescatador i un observador.
 - B) Que per cada bomber a la zona calenta n'hi ha d'haver un a la freda.
-- C) Que sempre que un bomber entri al medi aquàtic n'hi ha d'haver **un altre a l'exterior preparat per intervenir**, amb **equip complet** i **línia de recuperació preparada**.
-- D) Que els relleus s'han de fer d'un en un per no deixar la zona sense cobertura.
+- C) Que si un bomber entra a l'aigua, **un altre a l'exterior** estigui a punt i equipat.
+- D) Que els relleus s'han de fer d'un en un per no deixar mai la zona calenta sense cobertura.
 
 *Solució:* **C)** — la regla **«un dins / un fora»** vol dir que sempre que un bomber entri al medi aquàtic n'hi ha d'haver **un altre a l'exterior preparat per intervenir**, amb **equip complet**: la clau és que el de fora ha d'estar **operatiu**, no simplement present. *(§5.1)*
 
@@ -832,21 +832,21 @@ Què ha d'incloure l'**EPI aquàtic**?
 
 **P34-SEG-04 · 🔴 Avançat**
 Què és un **guaita aigües amunt** i què cal preveure aigües avall?
-- A) Un observador que vigila l'evolució del nivell; aigües avall cal preveure **recursos que puguin intervenir si la víctima o un rescatador són arrossegats**.
-- B) Un rescatador de reserva; aigües avall cal instal·lar una barrera de contenció.
+- A) Un observador del nivell de l'aigua; aigües avall, **recursos per si algú és arrossegat**.
+- B) Un rescatador de reserva preparat per entrar; aigües avall cal instal·lar una barrera de contenció.
 - C) Un dron de vigilància; aigües avall cal tancar el pas de vehicles.
 - D) Un tècnic de l'ACA; aigües avall cal establir el punt de comandament.
 
-*Solució:* **A)** — forma part del **dispositiu de seguretat**, juntament amb la **visió permanent**: els rescatadors s'han de mantenir **a la vista d'un supervisor**, evitant perdre el contacte visual per **barreres, corbes del curs o vegetació**. *(§5.1)*
+*Solució:* **A)** — el **guaita aigües amunt** és un **observador** que vigila l'evolució del **nivell de l'aigua**, i aigües avall cal preveure **recursos** per si la víctima o un rescatador són **arrossegats**. forma part del **dispositiu de seguretat**, juntament amb la **visió permanent**: els rescatadors s'han de mantenir **a la vista d'un supervisor**, evitant perdre el contacte visual per **barreres, corbes del curs o vegetació**. *(§5.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
 **P34-SEG-05 · 🔴 Avançat**
 Com es divideix la **zona calenta** en una intervenció en medi aquàtic?
-- A) En zona d'aigua i zona de treball.
-- B) En zona crítica i zona de seguretat.
+- A) En zona d'aigua, on es fa el rescat, i zona de treball, on es munten els sistemes de recuperació.
+- B) En zona crítica, dins l'aigua, i zona de seguretat, a més de 5 m de la riba.
 - C) En zona d'immersió i zona de riba.
-- D) En **zona d'aigua (o crítica)** — contacte **directe i voluntari** amb l'aigua — i **zona humida** — marges, espigons, rampes o riberes amb risc de **caiguda o contacte involuntari**.
+- D) En **zona d'aigua (o crítica)**, de contacte voluntari, i **zona humida**, amb risc de caiguda.
 
 *Solució:* **D)** — la zona calenta és la de **màxim risc** i engloba **com a mínim la làmina d'aigua o qualsevol superfície inestable**. Tot intervinent que hi és dins ha de tenir una **funció concreta** i estar sota **supervisió directa**. ⚠️ El **posicionament de vehicles i equips no pot comprometre la retirada** en cas d'agreujament del risc. *(§5.2)*
 
@@ -854,10 +854,10 @@ Com es divideix la **zona calenta** en una intervenció en medi aquàtic?
 
 **P34-SEG-06 · 🔴 Avançat**
 Què significa la **A** del **LACES** adaptat al medi aquàtic?
-- A) **Punts d'ancoratge**: tota persona exposada a l'aigua ha d'estar subjecta amb una **línia desembragable** o assegurada, o disposar d'un **punt de referència segur per a la retirada**.
-- B) *Awareness*: consciència situacional permanent de l'equip.
+- A) **Punts d'ancoratge**: anar subjecte amb **línia desembragable** o tenir un punt segur de retirada.
+- B) *Awareness*: consciència situacional permanent de tot l'equip sobre l'evolució de l'aigua.
 - C) Accessos: vies d'entrada controlades a la zona calenta.
-- D) Assegurament de la víctima abans de qualsevol desplaçament.
+- D) Assegurament de la víctima amb una línia de vida abans de qualsevol desplaçament cap a la riba.
 
 *Solució:* **A)** — ⚠️ **aquest LACES no és el de T25 ni el de T30.** Aquí: **L** – Observador que vigila l'evolució de l'aigua · **A** – Punts d'ancoratge · **C** – Comunicacions clares entre interior i exterior (visual, verbal o ràdio) · **E** – **Rutes d'escapament** definides **abans** d'iniciar la maniobra · **S** – **Zona segura**: espai lliure d'aigua o **punts elevats**. *(§5.3)*
 
@@ -910,7 +910,7 @@ Per què és especialment rellevant el LACES en intervencions per inundacions?
 **P34-SEG-11 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre el zonatge i la seguretat en medi aquàtic:
 - A) La zona humida és la de contacte directe i voluntari amb l'aigua.
-- B) Tot intervinent dins la **zona calenta** ha de tenir una **funció concreta** i estar sota **supervisió directa**.
+- B) Tot intervinent a la **zona calenta** té una **funció concreta** i **supervisió directa**.
 - C) El posicionament de vehicles i equips es fa buscant la màxima proximitat a la làmina d'aigua.
 - D) La zona calenta comprèn únicament la làmina d'aigua.
 

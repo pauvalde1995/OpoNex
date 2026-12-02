@@ -89,10 +89,10 @@ Què és el **GROS Índia**?
 
 **P28-MARC-05 · 🟡 Mitjà**
 Quins són els **principis d'actuació** en assistència sanitària?
-- A) Prioritzar les funcions vitals, aplicar una **sistemàtica clara** (XABCDE + secundària), **minimitzar les interrupcions** de les compressions, comunicació efectiva i **revaloració contínua**.
+- A) Prioritzar les funcions vitals, una **sistemàtica clara** i **revaloració contínua**.
 - B) Actuar sempre segons l'ordre d'arribada de les víctimes.
 - C) Esperar instruccions del SEM abans de qualsevol maniobra.
-- D) Prioritzar el trasllat immediat per damunt de l'estabilització.
+- D) Prioritzar el trasllat immediat per damunt de l'estabilització de la víctima al lloc.
 
 *Solució:* **A)** — la **revaloració contínua** és el que impedeix que una valoració inicial correcta es converteixi en una foto fixa: l'estat de la víctima canvia. *(§1.5)*
 
@@ -125,8 +125,8 @@ Indica la resposta INCORRECTA sobre l'assistència sanitària de Bombers:
 **P28-TERM-01 · 🟡 Mitjà**
 Quina diferència hi ha entre **urgència** i **emergència**?
 - A) La urgència afecta un sol pacient i l'emergència, diversos.
-- B) La **urgència** no suposa risc vital imminent (si no s'atén en **24-48 h** pot comportar complicacions); l'**emergència** implica **risc real per a la vida** i requereix actuació immediata.
-- C) La urgència la valora Bombers i l'emergència, el SEM.
+- B) La **urgència** no té risc vital imminent (**24-48 h**); l'**emergència** sí.
+- C) La urgència la valora Bombers i l'emergència, el SEM, segons el codi d'alerta.
 - D) Són sinònims en l'àmbit extrahospitalari.
 
 *Solució:* **B)** — el llindar de les **24-48 hores** és el que marca la diferència. *(§2.1)*
@@ -135,9 +135,9 @@ Quina diferència hi ha entre **urgència** i **emergència**?
 
 **P28-TERM-02 · 🟡 Mitjà**
 Quina diferència hi ha entre **signe**, **símptoma** i **síndrome**?
-- A) El **signe** és observable i mesurable (pal·lidesa, febre); el **símptoma** és subjectiu (dolor, mareig); la **síndrome** és un conjunt de signes i símptomes.
+- A) **Signe**: observable · **símptoma**: subjectiu · **síndrome**: conjunt.
 - B) El signe és subjectiu i el símptoma, objectiu.
-- C) El signe el descriu el pacient i el símptoma, el sanitari.
+- C) El signe el descriu el pacient i el símptoma, el sanitari que l'atén.
 - D) Els tres termes són equivalents segons el context.
 
 *Solució:* **A)** — la clau és qui ho pot constatar: el **signe** el veu qualsevol observador; el **símptoma** només el pot referir la víctima. *(§2.1)*
@@ -148,8 +148,8 @@ Quina diferència hi ha entre **signe**, **símptoma** i **síndrome**?
 Quina és la posició **Trendelemburg** i per a què serveix?
 - A) Decúbit supí amb la part superior a 30-90°, per afavorir la respiració.
 - B) Decúbit lateral esquerre, per afavorir el retorn venós en embarassades.
-- C) Decúbit pron amb el cap girat, per drenar secrecions.
-- D) **Decúbit supí amb el cap més avall que els peus**, per afavorir la **circulació**.
+- C) Decúbit pron amb el cap girat, per drenar les secrecions orals.
+- D) **Supí amb el cap més avall que els peus**, per la **circulació**.
 
 *Solució:* **D)** — la **Trendelemburg** és el **decúbit supí amb el cap més avall que els peus**, i serveix per afavorir la **circulació**, perquè facilita el retorn venós cap al tronc i el cap. La posició que aixeca la part superior a **30–90°** per afavorir la **respiració** és la **Fowler**, i el **decúbit lateral esquerre** és el de les **embarassades**. La resta de postures del manual: **bipedestació** (dret), **decúbit supí** (d'esquena), **decúbit pron** (de panxa) i **decúbit lateral** (de costat). *(§2.1)*
 
@@ -182,9 +182,9 @@ Com es classifica una víctima **molt greu (reanimació)**?
 **P28-TERM-06 · 🔴 Avançat**
 Quines actuacions pot fer el **GEM** que no pot fer una dotació ordinària?
 - A) El triatge i la immobilització bàsica.
-- B) La valoració primària XABCDE i el suport vital bàsic.
+- B) La valoració primària XABCDE, el suport vital bàsic i la desfibril·lació.
 - C) L'OVACE i la posició lateral de seguretat.
-- D) Amb autorització: **canalització venosa, intubació, ventilació assistida, medicació, monitoratge i valoració avançada**.
+- D) Amb autorització: **via venosa, intubació, medicació i monitoratge**.
 
 *Solució:* **D)** — amb autorització, el **GEM** pot fer **canalització venosa, intubació, ventilació assistida, medicació, monitoratge i valoració avançada**. És l'**assistència especialitzada**, feta per **personal sanitari del Cos**. Els altres dos tipus d'intervenció són l'**assistència sanitària bàsica** (la més freqüent: XABCDE, SVB, OVACE, immobilització bàsica) i la **de context de rescat**, combinada amb operacions tècniques en muntanya, trànsit o col·lapses. *(§2.2)*
 
@@ -226,9 +226,9 @@ Què significa la **X** de l'esquema **XABCDE** i per què va primera?
 **P28-XABCDE-02 · 🟡 Mitjà**
 Com es valora ràpidament la **via aèria (A)**?
 - A) Prenent la saturació d'oxigen amb pulsioxímetre.
-- B) Comptant la freqüència respiratòria durant 30 segons.
+- B) Comptant la freqüència respiratòria durant 30 segons i multiplicant per 2.
 - C) Palpant el pols carotidi.
-- D) Si la víctima **parla i respon**, la via és probablement permeable; si no parla, no respira o fa **sorolls** (estridor, roncs), pot estar obstruïda.
+- D) Si la víctima **parla i respon**, la via és probablement **permeable**.
 
 *Solució:* **D)** — si la víctima **parla i respon**, la via és probablement **permeable**; si **no parla, no respira o fa sorolls** —estridor, roncs—, pot estar **compromesa**. També cal buscar sang, vòmits o cossos estranys. És la valoració més ràpida de totes: n'hi ha prou de fer-li una pregunta. *(§3.1.2)*
 
@@ -238,8 +238,8 @@ Com es valora ràpidament la **via aèria (A)**?
 Què indica un **envermelliment de color cirera** a la cara?
 - A) Un xoc anafilàctic en fase inicial.
 - B) Hipertèrmia per cop de calor.
-- C) Una possible **intoxicació per monòxid de carboni (CO)**.
-- D) Un TCE amb hipertensió intracranial.
+- C) Una possible **intoxicació per CO**.
+- D) Un TCE amb hipertensió intracranial i reflex de Cushing.
 
 *Solució:* **C)** — un **envermelliment de color cirera** indica una possible **intoxicació per monòxid de carboni (CO)**. S'oposa a la **cianosi** (coloració blavosa als llavis i dits, senyal de mala oxigenació). ⚠️ En sospita d'intoxicació per CO, la **SpO₂ del pulsioxímetre no és fiable**: cal un **pulsicooxímetre**. *(§3.1.3 · §4.8)*
 
@@ -261,7 +261,7 @@ Quina pressió sistòlica mínima indiquen el pols **radial** i el **carotidi**?
 - A) Radial ~120 mmHg · carotidi ~90 mmHg.
 - B) Radial ~60 mmHg · carotidi ~80-90 mmHg.
 - C) Radial ~100 mmHg · carotidi ~70 mmHg.
-- D) **Radial ~80-90 mmHg · carotidi ~60 mmHg** (s'usa quan el radial no és palpable).
+- D) **Radial ~80-90 · carotidi ~60 mmHg**.
 
 *Solució:* **D)** — com més central és el pols, més baixa és la pressió amb què encara es palpa: per això la desaparició del radial ja és un signe d'alarma. ⚠️ **Palpar sempre un sol costat del coll.** *(§3.1.4)*
 
@@ -291,7 +291,7 @@ Indica la resposta **INCORRECTA** sobre la valoració de la **circulació (C)**:
 
 **P28-XABCDE-08 · 🔴 Avançat**
 Què indiquen l'**anisocòria**, la **midriasi** i la **miosi** en la valoració de la disfunció (**D**)?
-- A) **Anisocòria**: **lesió intracranial** · **midriasi**: **TCE greu, hipòxia o drogues** · **miosi**: intoxicació per **opioides**.
+- A) Anisocòria: **lesió intracranial** · midriasi: **TCE, hipòxia o drogues** · miosi: **opioides**.
 - B) Anisocòria: intoxicació per opioides · midriasi: lesió intracranial · miosi: hipòxia.
 - C) Anisocòria: hipotèrmia · midriasi: intoxicació per opioides · miosi: TCE greu.
 - D) Les tres indiquen el mateix: una alteració del nivell de consciència de causa indeterminada.
@@ -370,8 +370,8 @@ A partir de quina temperatura corporal es parla d'**hipotèrmia** i d'**hipertè
 
 **P28-CONST-05 · 🔴 Avançat**
 Quins són els **signes de xoc inicial**?
-- A) Bradicàrdia, pell calenta i seca i hipertensió.
-- B) **Mareig, pell suada i pàl·lida, taquipnea aïllada, pols ràpid i dèbil, alteració de la consciència i hipotensió** (TAS 90 mmHg).
+- A) Bradicàrdia, pell calenta i seca, hipertensió i midriasi bilateral.
+- B) **Mareig, pell pàl·lida i suada, pols ràpid i dèbil i hipotensió**.
 - C) Midriasi bilateral i respiració paradoxal.
 - D) Febre, calfreds i dolor toràcic.
 
@@ -381,9 +381,9 @@ Quins són els **signes de xoc inicial**?
 
 **P28-CONST-06 · 🔴 Avançat**
 Quins signes fan sospitar una **hemorràgia interna** i què cal fer davant d'una pelvis inestable?
-- A) Pupil·les reactives i ompliment capil·lar inferior a 2 segons; immobilitzar amb collaret.
+- A) Pupil·les reactives i ompliment capil·lar inferior a 2 segons; immobilitzar amb collaret cervical.
 - B) Taquipnea aïllada i sudoració freda; administrar oxigen a alt flux.
-- C) Abdomen **rígid "en taula"**, **pelvis inestable** i **fèmurs deformats o escurçats**; col·locar el **cinturó pelvià** com més aviat millor.
+- C) Abdomen **rígid**, **pelvis inestable** i **fèmurs deformats**; **cinturó pelvià**.
 - D) Pols carotidi present i radial absent; elevar les extremitats inferiors.
 
 *Solució:* **C)** — la palpació busca tres signes: l'**abdomen rígid «en taula»** (hemorràgia abdominal), la **inestabilitat de la pelvis** (fractura més hemorràgia) i els **fèmurs deformats o escurçats**. Davant la sospita d'inestabilitat pelviana, cal el **cinturó pelvià tan aviat com sigui possible**. L'**ompliment capil·lar inferior a 2 segons** és, de fet, el valor **normal**: per sobre de 2 s indica perfusió reduïda. *(§3.1.4)*
@@ -450,7 +450,7 @@ Què significa la regla **SPUMA** de l'anamnesi?
 **P28-SEC-02 · 🔴 Avançat**
 Quin és el rang de puntuació de l'**Escala de Coma de Glasgow** i què valora?
 - A) De 0 a 15, valorant respiració, circulació i consciència.
-- B) De **3 a 15**, sumant resposta **ocular (4)**, **verbal (5)** i **motora (6)**.
+- B) De **3 a 15**: ocular, verbal i motora.
 - C) De 1 a 10, valorant només la resposta motora.
 - D) De 3 a 12, sumant resposta ocular i verbal.
 
@@ -471,12 +471,12 @@ Quina puntuació màxima té la **resposta motora** de l'Escala de Glasgow i a q
 
 **P28-SEC-04 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre els signes de **TCE**:
-- A) La pèrdua de consciència només és rellevant si dura més de cinc minuts.
-- B) Els **vòmits projectats "en escopeta"**, l'**anisocòria** i la sortida de sang o líquid transparent pel nas o les orelles són indicadors; aquest últim suggereix **fractura de base de crani**.
+- A) La pèrdua de consciència només és rellevant si dura més de cinc minuts o es repeteix al trasllat.
+- B) Els **vòmits en escopeta**, l'**anisocòria** i el líquid pel nas o les orelles en són indicadors.
 - C) L'hematoma "ull de mapatxe" indica sempre una lesió ocular directa.
-- D) Davant sospita de TCE cal mobilitzar ràpidament la víctima per traslladar-la.
+- D) Davant sospita de TCE cal mobilitzar ràpidament la víctima per traslladar-la a l'hospital més proper.
 
-*Solució:* **B)** — la pèrdua de consciència és indicador **encara que sigui breu** (per això «La pèrdua de consciència només és rellevant si dura més de cinc minuts» és falsa), l'**"ull de mapatxe"** i l'hematoma retroauricular són signes de **fractura de base de crani**, i davant la mínima sospita cal **evitar mobilitzacions innecessàries**, **mantenir alineada la columna cervical** i assegurar l'XABCDE. *(§3.3)*
+*Solució:* **B)** — els **vòmits en escopeta**, l'**anisocòria** i la sortida de sang o **líquid** transparent pel **nas** o les **orelles** (que suggereix fractura de base de crani) en són **indicadors**. la pèrdua de consciència és indicador **encara que sigui breu** (per això «La pèrdua de consciència només és rellevant si dura més de cinc minuts» és falsa), l'**"ull de mapatxe"** i l'hematoma retroauricular són signes de **fractura de base de crani**, i davant la mínima sospita cal **evitar mobilitzacions innecessàries**, **mantenir alineada la columna cervical** i assegurar l'XABCDE. *(§3.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -541,10 +541,10 @@ Quin és el **primer pas** en el control d'una hemorràgia?
 Com s'ha de col·locar un **torniquet**?
 - A) Directament sobre la ferida, per fer-hi pressió màxima.
 - B) Sobre l'articulació més propera, per comprimir millor.
-- C) **5-7 cm per sobre de la lesió**, **mai sobre una articulació** (si cal, per sobre) i **registrant l'hora**.
-- D) Al terç superior de l'extremitat, sempre, sense necessitat d'anotar res.
+- C) **5-7 cm per sobre de la lesió**, **mai sobre una articulació**, amb l'hora.
+- D) Al terç superior de l'extremitat, sempre, sense necessitat d'anotar-ne res a l'informe.
 
-*Solució:* **C)** — s'aplica **tan aviat com sigui possible** davant una hemorràgia a les extremitats que **posi en perill la vida** i **no sigui controlable amb pressió directa**. El registre de l'hora és crític per als equips que rebin la víctima. *(§4.1)* *(Corregida el 21/11/2026 per la correcció oficial de la Guia.)*
+*Solució:* **C)** — es col·loca **5-7 cm per sobre de la lesió**, **mai sobre una articulació** (si cal, per sobre), i cal registrar l'**hora**. s'aplica **tan aviat com sigui possible** davant una hemorràgia a les extremitats que **posi en perill la vida** i **no sigui controlable amb pressió directa**. El registre de l'hora és crític per als equips que rebin la víctima. *(§4.1)* *(Corregida el 21/11/2026 per la correcció oficial de la Guia.)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -564,7 +564,7 @@ Indica la resposta **INCORRECTA** sobre el control d'hemorràgies:
 - A) Es fa pressió directa sobre la ferida i, si la gasa es satura, no es retira: s'hi afegeixen capes a sobre.
 - B) El torniquet es col·loca 5-7 cm per sobre de la lesió, mai sobre una articulació, i se'n registra l'hora.
 - C) Davant la sospita d'inestabilitat pelviana, cal col·locar el cinturó pelvià tan aviat com sigui possible.
-- D) Si la pressió directa no és suficient, la primera mesura és elevar l'extremitat i comprimir l'artèria proximal, abans de valorar el torniquet.
+- D) Si la pressió no n'hi ha prou, primer s'eleva l'extremitat i es comprimeix l'artèria.
 
 *Solució:* **D)** — la falsa és la de l'elevació: l'**elevació de l'extremitat** i la **compressió de l'artèria proximal** **ja no es consideren prioritàries**. Davant d'una hemorràgia d'una extremitat que posa en perill la vida i no es controla amb pressió directa, cal el **torniquet tan aviat com sigui possible**. Les altres són certes: **pressió directa** sense retirar la gasa (afegint capes); torniquet **5-7 cm per sobre de la lesió**, **mai sobre una articulació** i amb l'**hora registrada**; i **cinturó pelvià** davant sospita d'inestabilitat pelviana. *(§3.1.4 · §4.1)*
 
@@ -597,9 +597,9 @@ Quina maniobra d'obertura de la via aèria s'aplica en víctimes **traumàtiques
 **P28-VIA-02 · 🔴 Avançat**
 Quina és la seqüència de desobstrucció (**OVACE**) en una víctima **conscient** que no pot estossegar?
 - A) 5 compressions abdominals seguides de 5 cops interescapulars.
-- B) 10 cops interescapulars fins que expulsi el cos estrany.
+- B) 10 cops interescapulars seguits fins que expulsi el cos estrany, sense compressions.
 - C) Iniciar RCP 30:2 immediatament.
-- D) **5 cops interescapulars** amb el taló de la mà (inclinant el tronc endavant) i **5 compressions abdominals (Heimlich)**, alternant **5 + 5**.
+- D) **5 cops interescapulars** i **5 compressions abdominals**, alternant.
 
 *Solució:* **D)** — la seqüència és **5 cops interescapulars** amb el taló de la mà, inclinant el tronc endavant, i **5 compressions abdominals** (maniobra de Heimlich), alternant les dues sèries. Si **pot estossegar**, només cal **encoratjar-la** (obstrucció parcial). Si perd la consciència: **RCP 30:2**, retirar cossos estranys **visibles** i col·locar **cànula orofaríngia (Guedel)**. *(§4.3)*
 
@@ -607,8 +607,8 @@ Quina és la seqüència de desobstrucció (**OVACE**) en una víctima **conscie
 
 **P28-VIA-03 · 🔴 Avançat**
 Com es fa l'OVACE en **lactants**, **embarassades** i **persones amb obesitat**?
-- A) Igual que en l'adult, amb compressions abdominals en tots els casos.
-- B) Amb 5 copets interescapulars i 5 compressions **toràciques**; en embarassades i obesitat, a la **meitat inferior de l'estèrnum**, perquè la **Heimlich està desaconsellada**.
+- A) Igual que en l'adult, amb compressions abdominals en tots els casos i copets interescapulars.
+- B) 5 copets i 5 compressions **toràciques**, perquè la **Heimlich està desaconsellada**.
 - C) Només amb compressions abdominals suaus.
 - D) Amb 10 copets interescapulars i cap compressió.
 
@@ -654,8 +654,8 @@ Quins són la profunditat i el ritme de les **compressions toràciques** en l'ad
 **P28-RCP-02 · 🔴 Avançat**
 Per què la RCP **pediàtrica** comença amb **5 ventilacions de rescat**?
 - A) Perquè els infants tenen menys massa muscular toràcica.
-- B) Perquè permet valorar millor la permeabilitat de la via aèria.
-- C) Perquè l'aturada cardiorespiratòria en pediatria **sol tenir origen respiratori**.
+- B) Perquè permet valorar millor la permeabilitat de la via aèria abans de les compressions.
+- C) Perquè en pediatria **sol tenir origen respiratori**.
 - D) Perquè les compressions són menys eficaces en infants.
 
 *Solució:* **C)** — perquè l'aturada cardiorespiratòria en pediatria **sol tenir origen respiratori**, i per tant el dèficit inicial és d'**oxigen**: la mateixa lògica s'aplica als **ofegats** (causa **hipòxica**) i a les víctimes d'**allaus**. ⚠️ Si el rescatador està **sol** amb una víctima pediàtrica, fa **RCP durant 1 minut abans de demanar ajuda**. Compressions: **lactants** amb dos dits o envoltant el tòrax; **infants** amb una o dues mans. *(§4.5)*
@@ -698,8 +698,8 @@ En quines víctimes, a banda de la població pediàtrica, cal començar amb **5 
 **P28-RCP-06 · ⚫ Molt difícil**
 Es treu de l'aigua un adult **ofegat**, inconscient i sense respiració. Quina és la seqüència correcta de reanimació?
 - A) Obrir la via aèria amb la maniobra front-mentó i començar directament amb 30 compressions i 2 ventilacions.
-- B) Obrir la via aèria amb tracció mandibular, fer 5 ventilacions de rescat i continuar amb 30 compressions i 2 ventilacions, a 100-120 compressions per minut i 5-6 cm de profunditat.
-- C) Obrir la via aèria amb tracció mandibular, fer 5 ventilacions de rescat i continuar amb 15 compressions i 2 ventilacions, a 80-100 compressions per minut.
+- B) Tracció mandibular, 5 ventilacions de rescat i 30:2 a 100-120 per minut i 5-6 cm.
+- C) Obrir la via aèria amb tracció mandibular, fer 5 ventilacions de rescat i continuar amb 15 compressions i 2 ventilacions.
 - D) Obrir la via aèria amb la maniobra front-mentó, fer 5 ventilacions de rescat i continuar amb 30 compressions i 2 ventilacions, a 100-120 per minut.
 
 *Solució:* **B)** — els **ofegats** es consideren víctimes **traumàtiques**, de manera que la via aèria s'obre amb **tracció mandibular**. Com que l'aturada té una **causa hipòxica**, es fan **5 ventilacions de rescat** abans de les compressions, i després es continua amb **30:2**, a **100-120 per minut** i **5-6 cm** de profunditat. Els paranys: la maniobra **front-mentó** és per a víctimes **no traumàtiques**; ometre les ventilacions de rescat; i alterar la proporció o el ritme de les compressions. *(§4.2 · §4.5)*
@@ -756,7 +756,7 @@ Què s'ha de fer amb un **cos estrany clavat profundament** en una ferida?
 Indica la resposta **INCORRECTA** sobre el tractament de picades i mossegades:
 - A) Cal netejar amb aigua i sabó, sense tallar, xuclar ni aplicar torniquets.
 - B) En picada d'abella o vespa, retirar el fibló **sense esprémer** i aplicar fred local.
-- C) La **paparra** s'extreu amb pinces fines, amb tracció suau i contínua i **girant-la** per facilitar-ne la sortida.
+- C) La **paparra** s'extreu amb pinces fines **girant-la**.
 - D) Les mossegades d'animals requereixen consulta urgent per a profilaxi antiràbica i antibiòtica.
 
 *Solució:* **C)** — s'extreu **sense girar**, amb tracció suau i contínua, i després cal fer **seguiment per eritema**. En les picades d'himenòpters, a més, cal **controlar els signes de xoc anafilàctic**. *(§4.10)*
@@ -766,9 +766,9 @@ Indica la resposta **INCORRECTA** sobre el tractament de picades i mossegades:
 **P28-CURES-04 · 🔴 Avançat**
 Com s'ha d'actuar davant una **hipotèrmia**?
 - A) Aplicar fonts de calor directes per escalfar ràpidament.
-- B) Donar begudes calentes sempre, per recuperar temperatura interna.
+- B) Donar begudes calentes sempre, per recuperar la temperatura interna de seguida.
 - C) Fer moure la víctima per activar la circulació.
-- D) Retirar del fred, treure la roba humida, **aïllament tèrmic** i **escalfament progressiu**, **minimitzant els moviments** i mantenint-la horitzontal.
+- D) **Aïllament tèrmic**, **escalfament progressiu** i **pocs moviments**.
 
 *Solució:* **D)** — els moviments es minimitzen pel risc d'**arítmies**, i **no s'han de donar begudes calentes** amb alteració de la consciència. ⚠️ Cal valorar el **pols central** (el perifèric pot no ser detectable) i recordar que el **pulsioxímetre no és fiable**. *(§4.11)*
 
@@ -824,8 +824,8 @@ Com s'ha de mobilitzar una víctima amb sospita de **trauma vertebral**?
 Quina tècnica es recomana per a **víctimes traumàtiques amb sospita de lesió vertebral**?
 - A) El pont amb tres rescatadors.
 - B) El volteig en bloc.
-- C) El **pont millorat**, amb **quatre rescatadors** (cap, espatlles, pelvis, cames).
-- D) La llitera de cullera amb dos rescatadors.
+- C) El **pont millorat**, amb **quatre rescatadors**.
+- D) La llitera de cullera amb dos rescatadors i matalàs.
 
 *Solució:* **C)** — el **pont** clàssic el fan **tres** rescatadors dirigits pel del cap; el **pont millorat** hi afegeix un quart punt de subjecció i és més estable. La **llitera de cullera** aixeca la víctima **sense voltejar-la** (ideal en espais reduïts) i la **fusta espinal** és la taula rígida d'immobilització total, fixada amb **arnès aranya**, corretges i **dama d'Elx**. *(§4.13)*
 

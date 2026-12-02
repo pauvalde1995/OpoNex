@@ -112,8 +112,8 @@ Indica la resposta **INCORRECTA** sobre el marc normatiu de prevenció:
 **P23-NORM-07 · 🟡 Mitjà**
 Quantes **Unitats Territorials de Prevenció** hi ha i quina funció fan?
 - A) Una per província, i només fan tasques de divulgació.
-- B) **Una per cadascuna de les set regions d'emergències**; elaboren els informes preceptius i fan inspeccions als municipis **sense servei de prevenció propi**.
-- C) Una de sola, centralitzada, que assumeix totes les inspeccions de Catalunya.
+- B) **Una per regió d'emergències**; fan informes i inspeccions on no hi ha **servei propi**.
+- C) Una de sola, centralitzada, que assumeix totes les inspeccions i els informes de Catalunya.
 - D) Una per parc de bombers.
 
 *Solució:* **B)** — n'hi ha **una per cadascuna de les set regions d'emergències**, i elaboren els **informes preceptius** i fan **inspeccions** als municipis sense servei propi. Segons el **Decret 12/2023**, la prevenció s'assigna a l'**Àrea de Prevenció**, dins la Subdirecció General de Suport Tècnic, Avaluació i Prevenció, amb tres unitats: **Prevenció Tècnica**, **Entitats Col·laboradores** i **Territorials de Prevenció**. *(§1.3)*
@@ -123,7 +123,7 @@ Quantes **Unitats Territorials de Prevenció** hi ha i quina funció fan?
 **P23-NORM-08 · 🔴 Avançat**
 Quina relació hi ha entre el **RIPCI** i la resta de normativa, i quin abast temporal tenen aquestes normes?
 - A) El RIPCI substitueix el CTE i el RSCIEI, i s'aplica amb caràcter retroactiu.
-- B) **Tant el RSCIEI com el CTE obliguen a complir el RIPCI**, i aquestes normatives **no són retroactives**.
+- B) **RSCIEI i CTE obliguen a complir el RIPCI**, i **no són retroactives**.
 - C) El RIPCI només obliga els establiments industrials, i és retroactiu des del 2017.
 - D) El RIPCI és una ITC de l'Àrea de Prevenció i té caràcter orientatiu.
 
@@ -190,10 +190,10 @@ A partir de quina alçada d'evacuació es regulen els **espais de maniobra** per
 
 **P23-ACC-02 · 🟡 Mitjà**
 Assenyala la resposta **CORRECTA** sobre les **vies o carrers d'intervenció**:
-- A) Són vies d'ús exclusiu dels serveis d'emergència, tancades al trànsit ordinari.
+- A) Són vies d'ús exclusiu dels serveis d'emergència, tancades al trànsit ordinari i senyalitzades en groc.
 - B) Només es regulen l'amplada i l'alçada lliure.
 - C) La normativa no en fixa cap requisit: depèn de cada municipi.
-- D) Són vies públiques per on els vehicles arriben fins a l'emplaçament davant d'una façana accessible, i es regulen per **amplada, alçada, radi de gir, pendent màxima i capacitat portant**.
+- D) Són **vies públiques** fins a una façana accessible, amb **amplada, alçada i radi de gir** regulats.
 
 *Solució:* **D)** — són **vies públiques** per on els vehicles arriben fins a l'emplaçament davant d'una **façana accessible**, i es regulen per **amplada, alçada lliure, capacitat portant i radis de gir**. A la pràctica sovint hi ha elements que en dificulten l'ús: **pilones no normalitzades, vehicles mal estacionats, contenidors, bastides i talls de circulació**. L'accés des de l'exterior el regulen el **DB SI (secció 5)** del CTE i el **RSCIEI (secció 4 de l'annex II)**, amb el document **DT-12** de la **TINSCI** i la ITC **SP113** (vials sense sortida). *(§2.1 · §2.1.1)*
 
@@ -212,8 +212,8 @@ Fins a quina ocupació pot tenir un edifici **una sola façana accessible**?
 
 **P23-ACC-04 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre les **vies de penetració protegides**:
-- A) Són la via prioritària d'aproximació interior; la distància des de l'accés exterior no supera els **15 m**, tenen **càrrega de foc molt baixa** i estan compartimentades amb elements **EI-120**.
-- B) Són prioritàries però admeten càrrega de foc, ja que s'hi pot emmagatzemar material.
+- A) Són la via prioritària; a **15 m** com a màxim de l'accés, amb **poca càrrega de foc** i **EI-120**.
+- B) Són prioritàries però admeten càrrega de foc, ja que s'hi pot emmagatzemar material de l'edifici.
 - C) No requereixen cap protecció contra el fum.
 - D) Només donen accés a la planta baixa i a la coberta.
 
@@ -293,18 +293,18 @@ Quantes classes de reacció al foc hi ha i quina és la de grau màxim?
 Què signifiquen els sufixos **s** i **d** d'una classificació de reacció al foc com **C-s2,d0**?
 - A) La superfície i la densitat del material.
 - B) La resistència estructural i la durada.
-- C) El sector d'incendi i la distància a la façana.
-- D) L'**opacitat dels fums** (s1 baixa, s2 mitja, s3 elevada) i la **caiguda de gotes o partícules inflamades** (d0 cap en 600 s, d1 cap durant més de 10 s, d2 no classificat).
+- C) El sector d'incendi i la distància mínima a la façana.
+- D) L'**opacitat dels fums** i la **caiguda de gotes inflamades**.
 
-*Solució:* **D)** — el **C-s2,d0** és precisament el que el CTE exigeix als **sostres i parets de les zones ocupables**. *(§3.1.1)*
+*Solució:* **D)** — la **s** és l'**opacitat dels fums** (s1 baixa, s2 mitja, s3 elevada) i la **d**, la **caiguda de gotes** o partícules **inflamades** (d0 cap en 600 s, d1 cap durant més de 10 s, d2 no classificat). el **C-s2,d0** és precisament el que el CTE exigeix als **sostres i parets de les zones ocupables**. *(§3.1.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
 **P23-REAC-04 · 🟡 Mitjà**
 Què signifiquen les lletres **R**, **E** i **I** de la resistència al foc?
 - A) Resistència, Estabilitat i Ignifugació.
-- B) **Capacitat portant** (R), **integritat** (E: prevé el pas de flames i gasos calents) i **aïllament tèrmic** (I: impedeix el pas de la calor).
-- C) Reacció, Emissió de fums i Inflamabilitat.
+- B) **Capacitat portant**, **integritat** i **aïllament tèrmic**.
+- C) Reacció al foc, Emissió de fums i Inflamabilitat del material.
 - D) Risc, Exposició i Intensitat.
 
 *Solució:* **B)** — la **R** (portant) s'aplica a pilars, jàsseres, bigues i encavallades. La classificació és conforme al **RD 842/2013**; el **08/01/2025** va entrar en vigor el **Reglament (UE) 2024/3110 (RPC 2024)** i està en projecte el RD que el desplegarà. *(§3.1.2)*
@@ -313,9 +313,9 @@ Què signifiquen les lletres **R**, **E** i **I** de la resistència al foc?
 
 **P23-REAC-05 · 🔴 Avançat**
 Quina classificació correspon a una **porta de pas entre sectors** d'incendi?
-- A) EI-t.
-- B) REI-t.
-- C) E-t.
+- A) EI-t-C5.
+- B) REI-t-C5.
+- C) E-t-C5.
 - D) **EI2-t-C5**.
 
 *Solució:* **D)** — integritat i aïllament, amb el **tipus d'aïllament** (EI2) i el **tancament automàtic** (C5). Les altres: **EI-t** per a parets **no portants** entre sectors · **REI-t** per a forjats i parets **portants** · **E-t** (només integritat) per a portes d'**ascensors i muntacàrregues**. *(§3.1.2)*
@@ -327,7 +327,7 @@ Un revestiment està classificat com a **B-s3,d1** de reacció al foc. Què indi
 - A) Material no combustible, amb opacitat de fums elevada i sense caiguda de gotes inflamades durant més de 10 segons.
 - B) Material combustible amb contribució limitada al foc, opacitat de fums elevada i sense caiguda de gotes inflamades durant més de 10 segons.
 - C) Material combustible amb contribució molt limitada al foc, opacitat de fums baixa i sense caiguda de gotes inflamades durant més de 10 segons.
-- D) Material combustible amb contribució molt limitada al foc, opacitat de fums elevada i sense caiguda de gotes inflamades durant més de 10 segons.
+- D) Material combustible amb contribució molt limitada, opacitat de fums elevada i sense caiguda de gotes inflamades durant més de 10 segons.
 
 *Solució:* **D)** — la classe **B** és un material **combustible amb contribució molt limitada**; **s3** és una **opacitat de fums elevada**; i **d1** vol dir que **no hi ha caiguda de gotes o partícules inflamades durant més de 10 segons**. Els paranys: els **no combustibles** són els **A1 i A2**; la **contribució limitada** (sense "molt") és la classe **C**; i l'opacitat **baixa** és la **s1**. *(§3.1.1)*
 
@@ -370,10 +370,10 @@ Què és un **sector d'incendi**?
 
 **P23-SECT-02 · 🟡 Mitjà**
 Quins tres objectius s'aconsegueixen si l'incendi queda **confinat** en un sector?
-- A) Limitar l'incendi (les edificacions veïnes no s'afecten), limitar els danys a les persones (temps d'evacuar per zones no afectades) i **facilitar l'extinció** (actuar abans que el foc sigui generalitzat).
+- A) **Limitar l'incendi**, **limitar els danys a les persones** i **facilitar l'extinció**.
 - B) Reduir la càrrega de foc, augmentar la ventilació i millorar la visibilitat.
 - C) Evitar la intervenció dels bombers, reduir costos i simplificar l'evacuació.
-- D) Impedir la propagació exterior, protegir la coberta i garantir l'accés dels vehicles.
+- D) Impedir la propagació exterior, protegir la coberta i garantir l'accés dels vehicles d'extinció.
 
 *Solució:* **A)** — els tres objectius són **limitar l'incendi** —les edificacions veïnes no s'afecten—, **limitar els danys a les persones** —hi ha temps d'evacuar per zones no afectades— i **facilitar l'extinció**. Són els tres beneficis que justifiquen tota la inversió en protecció passiva. *(§3.2)*
 
@@ -393,8 +393,8 @@ Quina resistència mínima ha de tenir una **paret mitgera** per evitar la propa
 **P23-SECT-04 · 🔴 Avançat**
 Què és un **mur tallafocs** segons el manual?
 - A) Qualsevol paret amb classificació EI-120.
-- B) La franja longitudinal sota coberta resistent al foc.
-- C) La prolongació de la paret mitgera **1 metre per sobre de la coberta**.
+- B) La franja longitudinal sota coberta resistent al foc EI-120.
+- C) La mitgera prolongada **1 m per sobre de la coberta**.
 - D) El tancament perimetral d'un sector d'incendi.
 
 *Solució:* **C)** — i el manual n'ofereix una **alternativa**: una **franja longitudinal sota coberta** resistent al foc (que és un dels distractors, per això no és la definició del mur tallafocs). A **façana** el criteri és el de distàncies mínimes entre obertures no resistents al foc; al RSCIEI, **1 m EIt/2**. *(§3.3)*
@@ -404,8 +404,8 @@ Què és un **mur tallafocs** segons el manual?
 **P23-SECT-05 · 🔴 Avançat**
 Quina resistència al foc ha de tenir una **paret mitgera** en ús **industrial** i quina distància fixa el RSCIEI entre obertures de façana?
 - A) Sempre EI-120, i una distància de 2 m entre obertures.
-- B) EI-60, EI-90 o EI-120 segons el risc, i una distància d'1 m fixa.
-- C) **EI-120, EI-180 o EI-240** segons el risc intrínsec baix, mig o alt, i una distància d'**1 m EIt/2**.
+- B) EI-60, EI-90 o EI-120 segons el risc intrínsec, i una distància fixa d'1 m.
+- C) **EI-120, EI-180 o EI-240** segons el risc, i **1 m EIt/2**.
 - D) EI-240 en tots els casos industrials, i una distància de 3 m entre obertures.
 
 *Solució:* **C)** — el mínim general de la paret mitgera és **EI-120**, però en ús **industrial** varia entre **EI-120, EI-180 i EI-240** segons el **risc intrínsec** (baix, mig i alt). A les **façanes**, el RSCIEI fixa la distància mínima entre obertures no resistents al foc en **1 m EIt/2**, on **EIt** és el grau exigit a l'element de sectorització: la distància depèn, doncs, del grau de sectorització i no és un valor fix. *(§3.3)*
@@ -506,10 +506,10 @@ Segons la ITC **SP-120**, a quina distància màxima de tot establiment hi ha d'
 
 **P23-HIDR-02 · 🔴 Avançat**
 Quin cabal ha de poder subministrar la xarxa d'hidrants per a l'omplerta de camions?
-- A) 500 l/min a un hidrant durant 1 hora.
+- A) 500 l/min a un sol hidrant durant 1 hora seguida.
 - B) 1.000 l/min a un sol hidrant durant 4 hores.
-- C) **1.000 l/min a dos hidrants simultàniament durant 2 hores.**
-- D) 1.500 l/min a dos hidrants durant 1 hora.
+- C) **1.000 l/min a dos hidrants alhora durant 2 h**.
+- D) 1.500 l/min a dos hidrants alhora durant 1 hora.
 
 *Solució:* **C)** — amb pressió de sortida per boca **superior a 100 kPa (1 bar)** i una **reserva d'aigua mínima de 240 m³**. Compte de no barrejar aquestes xifres amb les dels **hidrants d'impulsió directa industrials**, que són molt diferents. *(§4.2.2)*
 
@@ -517,10 +517,10 @@ Quin cabal ha de poder subministrar la xarxa d'hidrants per a l'omplerta de cami
 
 **P23-HIDR-03 · 🔴 Avançat**
 Quines característiques tenen els **hidrants d'impulsió directa** (propis industrials)?
-- A) Cabal mínim entre **1.500 i 3.000 l/min**, autonomia entre **60 i 90 minuts** i pressió mínima a les boques de **5 bars**.
+- A) **1.500–3.000 l/min**, **60–90 min** d'autonomia i **5 bars** a les boques.
 - B) Cabal de 1.000 l/min i pressió d'1 bar.
 - C) Cabal de 500 l/min i autonomia de 2 hores.
-- D) No tenen cabal ni pressió regulats: depenen de la xarxa pública.
+- D) No tenen cabal ni pressió regulats: depenen de la pressió de la xarxa pública.
 
 *Solució:* **A)** — regulats pel **RSCIEI** i el **RIPCI**. Almenys un serà de **100 mm** prop de l'accés i la resta normalment de **80 mm**, amb **dues boques de 45 mm i una de 70 mm**, a una distància a la façana **entre 5 i 15 m**. ⚠️ **Compte:** fer entrar aigua d'aquests hidrants al cos de la bomba **a 8–12 bar podria malmetre-la**. *(§4.2.3)*
 
@@ -574,10 +574,10 @@ Com són la presa de façana i la columna ascendent d'una **columna seca**?
 
 **P23-COLS-02 · 🔴 Avançat**
 A quines plantes hi ha sortides en una columna seca?
-- A) A totes les plantes, sense excepció.
+- A) A totes les plantes, sense excepció, des de la planta baixa.
 - B) Només a les plantes imparells.
 - C) Cada tres plantes.
-- D) A les plantes **parells fins a la 8a**, i a **totes** a partir d'aquesta.
+- D) A les **parells fins a la 8a** i a **totes** a partir d'aquí.
 
 *Solució:* **D)** — hi ha sortides a les **plantes parells fins a la 8a** i a **totes** a partir d'aquesta; a més, hi ha una **vàlvula de seccionament cada 4 plantes** per sobre de la sortida, i el nombre de columnes ha de ser suficient perquè el recorregut màxim per vies d'evacuació sigui **menor de 60 m**. Les sortides se situen als recintes de l'escala o als vestíbuls previs. *(§4.2.4)*
 
@@ -585,10 +585,10 @@ A quines plantes hi ha sortides en una columna seca?
 
 **P23-COLS-03 · 🔴 Avançat**
 En quins casos cal instal·lar **columna seca**?
-- A) En qualsevol edifici de més de 3 plantes.
+- A) En qualsevol edifici de més de 3 plantes, sigui quin sigui l'ús, i en tots els aparcaments soterrats.
 - B) Només en establiments industrials.
-- C) Industrials amb alçada d'evacuació **≥ 15 m** · residencial habitatge, administratiu, residencial públic, docent, comercial i pública concurrència amb **> 24 m** · **hospitalaris > 15 m** · aparcaments amb **> 3 plantes sota rasant o > 4 sobre rasant**.
-- D) Únicament en edificis de més de 50 m d'alçada d'evacuació.
+- C) Industrials **≥ 15 m**, la majoria d'usos **> 24 m**, **hospitalaris > 15 m** i aparcaments de diverses plantes.
+- D) Únicament en edificis de més de 50 m d'alçada d'evacuació i en establiments industrials de risc alt.
 
 *Solució:* **C)** — els **hospitalaris** tenen el llindar més exigent dels edificis (15 m en comptes de 24), coherent amb la dificultat d'evacuar-los. Abans de la posada en servei es fa una **prova d'estanquitat i resistència mecànica de 2 hores**, a **1.470 kPa (15 kg/cm²)** fins a 30 m i **2.450 kPa (25 kg/cm²)** per sobre. *(§4.2.4)*
 
@@ -665,8 +665,8 @@ Quina norma ha de complir un sistema d'abastament d'aigua contra incendis?
 **P23-AUTO-03 · 🟡 Mitjà**
 Quina diferència hi ha entre un sistema de ruixadors de **canonada mullada** i un de **canonada seca**?
 - A) El mullat funciona amb escuma i el sec amb aigua nebulitzada.
-- B) El **mullat** està sempre ple d'aigua (sense risc de glaçada); el **sec** està ple d'aire a pressió i, en obrir-se un ruixador, la pressió baixa i s'omple.
-- C) El sec s'utilitza en zones humides i el mullat en zones seques.
+- B) El **mullat** és sempre ple d'aigua; el **sec**, d'**aire a pressió**.
+- C) El sec s'utilitza en zones humides i el mullat en zones seques i calentes.
 - D) El mullat requereix detecció automàtica i el sec no.
 
 *Solució:* **B)** — el **mullat** està **sempre ple d'aigua** —sense risc de glaçada—; el **sec** està ple d'**aire a pressió** i, en obrir-se un ruixador, l'aire surt i deixa entrar l'aigua. Hi ha un tercer tipus, el d'**acció prèvia**: canonada seca **amb detecció** que omple la canonada **abans** que es disparin els ruixadors. Els ruixadors actuen per l'augment de temperatura sobre el **fusible**, de manera que **combinen detecció i extinció**. *(§4.2.6)*
@@ -677,8 +677,8 @@ Quina diferència hi ha entre un sistema de ruixadors de **canonada mullada** i 
 Com s'activen els sistemes d'extinció per **agents gasosos** i quina precaució incorporen?
 - A) Per un únic detector, amb activació immediata.
 - B) Manualment des de la central d'alarmes, sense automatisme.
-- C) Per l'augment de temperatura sobre un fusible, com els ruixadors.
-- D) Per detecció de **dues zones** (cal senyal d'ambdues), amb un **retard** per advertir el personal i rètol indicatiu a l'entrada.
+- C) Per l'augment de temperatura sobre un fusible tèrmic, com els ruixadors.
+- D) Per detecció de **dues zones**, amb un **retard** per avisar el personal.
 
 *Solució:* **D)** — s'activen per **detecció de dues zones** —cal senyal d'ambdues—, amb un **retard** per advertir el personal i un **rètol indicatiu** a l'exterior. La precaució té una raó de pes: l'atmosfera resultant pot esdevenir **asfixiant** (CO₂, agents inerts i nets). S'usen per **inundació total** (arxius, centres de dades) o **actuació local** (cuines, transformadors amb oli), i són apropiats quan els equips **no toleren l'aigua**. *(§4.2.6)*
 
@@ -743,10 +743,10 @@ Quantes fases té el **cicle de la FOER**?
 
 **P23-PREV-03 · 🔴 Avançat**
 Com s'estructura el **codi d'una fitxa FOER**?
-- A) **Codi PARC (3 o 4 lletres) + codi ESTABLIMENT (3 lletres) + núm. ELEMENT GIS (5 números)**.
+- A) **PARC + ESTABLIMENT + núm. ELEMENT GIS**.
 - B) Codi de regió (2 lletres) + any (4 números).
 - C) Número d'expedient correlatiu de 8 xifres.
-- D) Codi municipal INE + tipus d'establiment.
+- D) Codi municipal INE + tipus d'establiment + any.
 
 *Solució:* **A)** — el codi és **PARC (3 o 4 lletres) + ESTABLIMENT (3 lletres) + núm. ELEMENT GIS (5 números)**: l'exemple del manual és **BAD-HOS-00001**: un centre hospitalari a l'àmbit del parc de **Badalona**, amb número GIS 00001. *(§5.2.2)*
 
@@ -767,7 +767,7 @@ Indica la resposta **INCORRECTA** sobre les parts de la **FOER**:
 Quins elements, a banda dels edificis de gran alçada, entren al **Catàleg d'Elements de Risc (CER)**?
 - A) Només els establiments Seveso i els que manipulen explosius.
 - B) Els túnels a partir de 200 m i els establiments residencials públics de més de 50 places.
-- C) Els **túnels a partir de 400 m**, el **residencial públic de més de 20 places** i els establiments **Seveso** i amb **explosius**.
+- C) **Túnels de 400 m**, **residencial públic > 20 places**, **Seveso** i **explosius**.
 - D) Qualsevol establiment amb una fitxa FOER redactada i validada pel parc de referència.
 
 *Solució:* **C)** — el CER inclou els **edificis de gran alçada** (**EGA 50**: alçada d'evacuació **≥ 50 m**), els **túnels a partir de 400 m**, el **residencial públic de més de 20 places** i els establiments **Seveso** i amb **explosius** (Ordre PRE/252/2006). La **FOER** és una altra cosa: és la **fitxa operativa** de l'element de risc, amb el codi **PARC + ESTABLIMENT + GIS** (per exemple **BAD-HOS-00001**) i una caràtula de **18 camps en 4 blocs**. *(§5.1 · §5.2.2)*
@@ -777,7 +777,7 @@ Quins elements, a banda dels edificis de gran alçada, entren al **Catàleg d'El
 **P23-PREV-06 · 🔴 Avançat**
 En quines **dues línies** treballa la divulgació de la seguretat en cas d'incendi?
 - A) La formació del personal operatiu i la inspecció dels establiments de risc.
-- B) La **preventiva** (evitar els incendis) i la d'**autoprotecció** (com actuar en els primers moments).
+- B) La **preventiva** i la d'**autoprotecció**.
 - C) La divulgació escolar i la divulgació a les comunitats de veïns.
 - D) La redacció de fitxes FOER i l'actualització del catàleg CER.
 
@@ -847,7 +847,7 @@ Assenyala la resposta **CORRECTA** sobre la "**classe E**" de focs:
 - A) És la classe dels focs de metalls combustibles.
 - B) És la classe dels olis i greixos de cuina.
 - C) És la classe vigent per als focs amb presència de tensió elèctrica a partir de 25 V.
-- D) **Avui no es considera una classe específica**: l'electricitat no crema, cremen els components sota tensió; cal **tallar el corrent** i llavors passa a ser A, B, C o D.
+- D) **Avui no és una classe específica**: cal **tallar el corrent**.
 
 *Solució:* **D)** — les classes vigents són **A** (sòlids que fan brasa) · **B** (líquids inflamables o sòlids liquables) · **C** (gasos inflamables) · **D** (metalls combustibles) · **F** (olis i greixos de cuina). El **25 V** era el llindar a partir del qual es parlava de "classe E". *(§7)*
 
@@ -867,7 +867,7 @@ Quins són els **quatre mecanismes bàsics d'extinció**?
 **P23-GLOS-05 · 🔴 Avançat**
 Quina diferència hi ha entre **ocupació** i **aforament**?
 - A) L'ocupació són les persones que hi ha en un moment donat i l'aforament, les places de pàrquing.
-- B) L'**ocupació** són les persones que pot contenir segons densitats normatives; l'**aforament** és el màxim **autoritzat per l'Administració**.
+- B) L'**ocupació** surt de **densitats normatives**; l'**aforament** l'**autoritza l'Administració**.
 - C) Són sinònims en la normativa de prevenció.
 - D) L'ocupació s'aplica a indústries i l'aforament a habitatges.
 
@@ -878,8 +878,8 @@ Quina diferència hi ha entre **ocupació** i **aforament**?
 **P23-GLOS-06 · 🔴 Avançat**
 Què distingeix una **escala especialment protegida** d'una **escala protegida**?
 - A) Que és exterior a l'edifici.
-- B) Que té més amplada útil.
-- C) Que disposa d'un **vestíbul d'independència a cada accés** (ITC **SP133**).
+- B) Que té més amplada útil i ventilació forçada.
+- C) Un **vestíbul d'independència a cada accés**.
 - D) Que no requereix sectorització.
 
 *Solució:* **C)** — totes dues són elements d'evacuació vertical continus i recintes prou segurs (sectorització, absència de càrrega de foc, ventilació); el que afegeix l'**especialment protegida** és el **vestíbul d'independència**. Els **locals i zones de risc especial** (cuines, magatzems, locals d'instal·lacions) es classifiquen, per la seva banda, en risc **alt, mitjà o baix**. *(§7)*

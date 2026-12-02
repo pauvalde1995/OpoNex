@@ -65,7 +65,7 @@ Quines són les **tres grans tipologies** del dispositiu de rescat urbà?
 **P33-INTRO-03 · 🟡 Mitjà**
 Quin criteri general regeix l'elecció de l'accés en un rescat urbà?
 - A) L'accés que menys danys materials causi, encara que sigui més lent.
-- B) L'accés **més fàcil, segur i ràpid**, evitant accions innecessàriament destructives i valorant constantment el **risc-benefici**.
+- B) L'accés **més fàcil, segur i ràpid**, valorant el **risc-benefici**.
 - C) L'accés que permeti treballar amb el mínim d'efectius.
 - D) L'accés que indiqui el responsable de l'edifici.
 
@@ -76,8 +76,8 @@ Quin criteri general regeix l'elecció de l'accés en un rescat urbà?
 Assenyala la resposta **CORRECTA** sobre el rescat urbà a Catalunya:
 - A) Es limita a les intervencions en edificis d'habitatges.
 - B) Només s'activa quan hi ha risc estructural de col·lapse.
-- C) És competència exclusiva dels grups especials, no de les dotacions ordinàries.
-- D) Es produeix sovint en **contextos habituals** (habitatges, edificis públics, infraestructures urbanes) però amb condicions que **generen risc per a la víctima i per al personal**.
+- C) És competència exclusiva dels grups especials, no de les dotacions ordinàries dels parcs.
+- D) Es dona sovint en **contextos habituals** però amb **risc per a víctima i personal**.
 
 *Solució:* **D)** — el rescat urbà es produeix sovint en **contextos habituals** —habitatges, edificis públics, infraestructures urbanes— però amb condicions que **generen risc afegit**: són entorns construïts **complexos i canviants**, i cal aplicar-hi coneixements tècnics, planificació operativa i maniobres específiques **amb criteri professional**. *(§1.1)*
 
@@ -111,7 +111,7 @@ A partir de quina alçada obliga el **Reial decret 486/1997** a protegir les zon
 **P33-NORM-03 · 🔴 Avançat**
 En quin supòsit pot **no aplicar-se** íntegrament la **Llei 31/1995 de Prevenció de Riscos Laborals** als serveis d'emergència?
 - A) Quan la intervenció es fa fora de la jornada ordinària.
-- B) En **situacions de catàstrofe o risc vital imminent**, on pot prevaldre la necessitat operativa.
+- B) En **catàstrofe o risc vital imminent**.
 - C) Quan la intervenció la dirigeix una autoritat diferent de Bombers.
 - D) En qualsevol intervenció d'emergència, per definició.
 
@@ -123,8 +123,8 @@ En quin supòsit pot **no aplicar-se** íntegrament la **Llei 31/1995 de Prevenc
 Què aporta el marc normatiu als procediments de Bombers?
 - A) L'exempció de responsabilitat en cas d'accident durant un salvament.
 - B) La determinació dels efectius mínims per a cada tipus de maniobra.
-- C) El reforç de la necessitat de **formació específica, equips certificats i planificació prèvia**, i el **suport legal** als procediments.
-- D) L'obligació de fer servir sempre proteccions col·lectives abans que EPI.
+- C) Reforça la **formació específica, els equips certificats i la planificació prèvia**.
+- D) L'obligació de fer servir sempre proteccions col·lectives abans que cap EPI individual.
 
 *Solució:* **C)** — el marc normatiu reforça la necessitat de **formació específica, equips certificats i planificació prèvia**, i dona **suport legal** als procediments: el marc no substitueix el criteri professional: el fonamenta. *(§2.1)*
 
@@ -134,8 +134,8 @@ Què aporta el marc normatiu als procediments de Bombers?
 Assenyala la resposta **CORRECTA** sobre el marc normatiu del treball en alçada:
 - A) La Llei 31/1995 de Prevenció de Riscos Laborals no s'aplica mai als serveis d'emergència.
 - B) El Reial decret 486/1997 obliga a protegir les zones amb risc de caiguda de més de 3 metres.
-- C) El procediment de Bombers per a treballs en alçada parteix del Reial decret 2177/2004, que defineix el treball temporal en alçada com el que es fa a més de 2 metres amb risc de caiguda.
-- D) El Reial decret 2177/2004 regula les condicions mínimes de seguretat i salut als llocs de treball.
+- C) El procediment de Bombers parteix del RD 2177/2004: treball en alçada és el de més de 2 m.
+- D) El Reial decret 2177/2004 regula les condicions mínimes de seguretat i salut a tots els llocs de treball.
 
 *Solució:* **C)** — el procediment específic de Bombers per a treballs en alçada parteix del **RD 2177/2004** (que modifica el RD 1215/1997), que defineix el **treball temporal en alçada** com el que es fa a **més de 2 metres** amb risc de caiguda. Els paranys: la **Llei 31/1995** sí que s'aplica als serveis d'emergència, **excepte en catàstrofe o risc vital imminent**; el **RD 486/1997** fixa la protecció a partir de **més de 2 metres**; i les condicions mínimes dels llocs de treball són les del **RD 486/1997**, mentre que el **2177/2004** regula els **equips de treball** en alçada. *(§2 · §2.1)*
 
@@ -168,7 +168,7 @@ Indica la resposta INCORRECTA sobre el marc normatiu del rescat en alçada:
 **P33-TEC-01 · 🟡 Mitjà**
 Quina diferència hi ha entre una corda **estàtica** i una **dinàmica**?
 - A) L'estàtica és de fibra natural i la dinàmica, sintètica.
-- B) L'**estàtica** té molt poca elasticitat i s'usa en rescat, descens i ascens controlat; la **dinàmica** **absorbeix impactes** i s'usa en escalada o situacions amb possible caiguda.
+- B) L'**estàtica** quasi no s'estira; la **dinàmica absorbeix impactes**.
 - C) L'estàtica es fa servir com a línia de vida i la dinàmica, com a corda principal.
 - D) L'estàtica té una sola ànima i la dinàmica, dues.
 
@@ -192,7 +192,7 @@ Quina és la funció del **nus de vuit simple**?
 - A) Assegurar l'ancoratge de la corda a l'arnès o a un punt fix.
 - B) Fer de nus **autoblocant** en descensos o ascensos.
 - C) Fer connexions ràpides i ajustables a punts d'ancoratge provisionals.
-- D) Fer de **nus de topall**, per evitar que la corda s'escapi d'un dispositiu.
+- D) Fer de **nus de topall** a l'extrem de la corda.
 
 *Solució:* **D)** — el **vuit simple** fa de **nus de topall**: es fa a l'extrem de la corda per evitar que s'escapi d'un dispositiu. Assegurar l'ancoratge de la corda a l'arnès o a un punt fix és feina del **vuit resseguit o per sinus**; els nusos **autoblocants** per a descensos i ascensos són el **Prusik** i el **Machard**; i les connexions ràpides i ajustables a punts d'ancoratge provisionals es fan amb la **ballestrinca o pardal**. *(§2.2.2)*
 
@@ -223,9 +223,9 @@ Què fa una **politja simple**?
 **P33-TEC-06 · 🔴 Avançat**
 Què és un **ancoratge de fortuna** en entorn urbà?
 - A) Un ancoratge homologat instal·lat prèviament a l'edifici.
-- B) Un punt creat sobre **estructures artificials** (pilars, bigues, xemeneies, baranes metàl·liques, suports d'instal·lacions), que cal **inspeccionar visualment, verificar-ne la resistència i reforçar** si cal.
-- C) Un ancoratge provisional que només es pot usar per a càrregues de material, no de persones.
-- D) L'ancoratge que substitueix el SAS quan no hi ha temps de muntar-lo.
+- B) Un punt sobre **estructures artificials** (pilars, bigues, baranes) que cal **inspeccionar i reforçar**.
+- C) Un ancoratge provisional que només es pot fer servir per a càrregues de material, mai de persones.
+- D) L'ancoratge homologat que substitueix el SAS quan no hi ha temps de muntar-lo amb dos punts.
 
 *Solució:* **B)** — un **ancoratge de fortuna** és un punt creat sobre **estructures artificials** —pilars, bigues, xemeneies, baranes metàl·liques, suports d'instal·lacions— que cal **inspeccionar sempre** abans de confiar-hi: també es poden fer servir **arbres** o el **propi vehicle de bombers** com a ancoratge de fortuna. *(§2.2.4)*
 
@@ -233,7 +233,7 @@ Què és un **ancoratge de fortuna** en entorn urbà?
 
 **P33-TEC-07 · 🔴 Avançat**
 Què és un **SAS** i quants punts d'ancoratge exigeix com a mínim?
-- A) Un Sistema d'Ancoratge de Seguretat, amb un **mínim de dos punts** d'ancoratge amb total garantia.
+- A) Sistema d'Ancoratge de Seguretat; **mínim dos punts**.
 - B) Un Sistema d'Assegurament Superior, amb un únic punt reforçat.
 - C) Un Sistema d'Ancoratge Simple, amb tres punts triangulats.
 - D) Un Sistema d'Alçada Segura, amb tants punts com rescatadors.
@@ -268,7 +268,7 @@ Quin nus o element correspon a cada funció? **(1)** Evitar que la corda s'escap
 - A) (1) Ballestrinca; (2) nus de vuit simple; (3) Prusik.
 - B) (1) Nus de vuit simple; (2) ballestrinca; (3) politja autoblocant.
 - C) (1) Machard; (2) nus de vuit resseguit; (3) Prusik.
-- D) (1) Nus de vuit simple; (2) nus de vuit resseguit o per sinus; (3) Machard.
+- D) (1) Vuit simple; (2) vuit resseguit o per sinus; (3) Machard.
 
 *Solució:* **D)** — el **nus de vuit simple** és un **nus de topall** que evita que la corda s'escapi d'un dispositiu; el **nus de vuit resseguit o per sinus** assegura l'ancoratge de la corda a l'**arnès o a un punt fix**; i el **Prusik** i el **Machard** són **nusos autoblocants** que fan de sistema de seguretat en descensos o ascensos. Els paranys: la **ballestrinca** serveix per a connexions **ràpides i ajustables** a ancoratges provisionals; la **politja autoblocant** és un element mecànic, no un nus; i el Machard no és un nus de topall. *(§2.2.2 · §2.2.3)*
 
@@ -323,8 +323,8 @@ Un bomber vol muntar un SAS amb un únic pilar de formigó molt sòlid. És corr
 
 **P33-MAN-01 · 🟡 Mitjà**
 Quin és l'objectiu de les **maniobres amb elements de retenció**?
-- A) Descendir de manera controlada una víctima immobilitzada.
-- B) Garantir la seguretat dels intervinents amb **risc de caiguda a diferent nivell**, evitant l'entrada involuntària a l'àrea de perill.
+- A) Descendir de manera controlada una víctima immobilitzada en llitera.
+- B) Protegir els intervinents amb **risc de caiguda a diferent nivell**.
 - C) Retenir la corda en cas de fallada del descensor.
 - D) Assegurar la víctima a la llitera durant el gruatge.
 
@@ -358,8 +358,8 @@ Què inclou una maniobra de **descens per corda (ràpel)**?
 En què consisteix la **maniobra de progressió i assegurament amb sistema MGO**?
 - A) A muntar un polispast amb mosquetons de gran obertura per elevar la víctima.
 - B) A assegurar la llitera amb dos mosquetons independents durant l'evacuació.
-- C) A instal·lar una línia de vida horitzontal amb mosquetons de gran obertura.
-- D) A desplaçar-se **assegurant-se successivament amb dos MGO** connectats a elements grans (barres, perfils, passamans), **sempre assegurat per dos punts** i mantenint un punt connectat.
+- C) A instal·lar una línia de vida horitzontal amb mosquetons de gran obertura entre dos pilars.
+- D) A desplaçar-se **assegurant-se successivament amb dos MGO**, sempre amb un punt connectat.
 
 *Solució:* **D)** — consisteix a desplaçar-se **assegurant-se successivament amb dos MGO** connectats a elements grans —barres, perfils, passamans—, de manera que s'està **sempre assegurat per un dels dos**. S'utilitza per a la **progressió vertical autònoma** per estructures metàl·liques, escales, bastides, balcons i línies de vida industrials. El principi és el mateix que el de l'autoprotecció general: **mai desconnectar els dos punts alhora**. *(§2.3.5)*
 
@@ -390,8 +390,8 @@ Quina diferència hi ha entre una **escala de ganxos** i una **escala colissa**?
 **P33-MAN-07 · 🔴 Avançat**
 Quan s'executa la **maniobra de ràpel del bomber**?
 - A) Quan cal descendir més de 30 metres en un sol tram.
-- B) Quan **no hi ha un punt fiable d'ancoratge fix** i hi ha **risc vital imminent**.
-- C) Quan la víctima no pot ser immobilitzada en llitera.
+- B) **Sense ancoratge fix fiable** i amb **risc vital imminent**.
+- C) Quan la víctima no pot ser immobilitzada en llitera ni en triangle.
 - D) Quan l'AEA no arriba a l'alçada necessària.
 
 *Solució:* **B)** — el **ràpel del bomber** s'executa quan **no hi ha un punt fiable d'ancoratge fix** **i** hi ha **risc vital imminent** —han de donar-se les dues condicions—: consisteix a despenjar un bomber utilitzant **un altre bomber com a punt fix**, amb cordes. El manual la qualifica de **maniobra crítica** que cal **conèixer i practicar**: els dos requisits han de donar-se alhora. *(§2.3.10)*
@@ -402,10 +402,10 @@ Quan s'executa la **maniobra de ràpel del bomber**?
 Quines modalitats de **gruatge lleuger** permet l'**AEA**?
 - A) Gruatge simple i gruatge amb cistella.
 - B) Gruatge directe i gruatge indirecte.
-- C) **Gruatge simple, gruatge complex, punt fix i salvament urgent amb triangle de rescat.**
-- D) Gruatge vertical, gruatge inclinat i gruatge en tirolina.
+- C) **Simple, complex, punt fix i salvament urgent amb triangle**.
+- D) Gruatge vertical, gruatge inclinat i gruatge en tirolina des de la cistella.
 
-*Solució:* **C)** — el rescat amb AEA es pot fer accedint a la **cistella**, amb la víctima **immobilitzada en llitera a la cistella**, o mitjançant aquest **gruatge lleuger**. *(§2.3.8)*
+*Solució:* **C)** — l'AEA permet quatre modalitats de gruatge lleuger: **simple**, **complex**, **punt fix** i **salvament urgent amb triangle** de rescat. el rescat amb AEA es pot fer accedint a la **cistella**, amb la víctima **immobilitzada en llitera a la cistella**, o mitjançant aquest **gruatge lleuger**. *(§2.3.8)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -434,8 +434,8 @@ Quin material caracteritza la **maniobra d'ascens per corda fixa**?
 Assenyala la resposta **CORRECTA** sobre les maniobres de rescat en alçada:
 - A) L'ascens per corda fixa s'aplica quan no es pot instal·lar una corda des de dalt.
 - B) El ràpel del bomber s'utilitza sempre que el descens supera l'alçada de l'AEA.
-- C) L'escala colissa està dissenyada per penjar-se en façanes sense accés.
-- D) El **sistema MGO** exigeix estar **sempre assegurat per dos punts**, mantenint un mosquetó connectat mentre s'allibera l'altre.
+- C) L'escala colissa està dissenyada per penjar-se en façanes sense cap accés des de baix.
+- D) El **sistema MGO** exigeix estar **sempre assegurat per dos punts**.
 
 *Solució:* **D)** — el **sistema MGO** exigeix estar **sempre assegurat per dos punts**: es manté un mosquetó connectat mentre s'allibera l'altre, de manera que no hi ha **cap instant sense assegurament**. Les altres tres afirmacions estan desplaçades: qui s'aplica **quan no es pot instal·lar una corda des de dalt** és la **progressió tipus escalada** —l'ascens per corda fixa necessita, per definició, una corda **ja instal·lada**—; el **ràpel del bomber** requereix que **no hi hagi punt fiable d'ancoratge fix** **i** **risc vital imminent**, no només superar l'alçada de l'AEA; i l'escala **colissa** està dissenyada per ser **recolzada**, mentre que la de **ganxos** és la que es **penja**. *(§2.3.2 · §2.3.4 · §2.3.5 · §2.3.9 · §2.3.10)*
 
@@ -444,7 +444,7 @@ Assenyala la resposta **CORRECTA** sobre les maniobres de rescat en alçada:
 **P33-MAN-12 · ⚫ Molt difícil**
 Assenyala la resposta **CORRECTA** sobre les maniobres de rescat en alçada:
 - A) La progressió tipus escalada s'utilitza quan es pot instal·lar una corda des de dalt.
-- B) En la maniobra amb sistema MGO, el bomber es desplaça assegurant-se successivament amb dos mosquetons de gran obertura, sempre assegurat per dos punts.
+- B) Amb el sistema MGO, el bomber avança amb dos mosquetons, sempre assegurat per dos punts.
 - C) L'escala colissa està dissenyada per penjar-se, i l'escala de ganxos, per ser recolzada.
 - D) El ràpel del bomber s'utilitza quan hi ha un punt fiable d'ancoratge fix, per guanyar temps.
 
@@ -490,7 +490,7 @@ Quin sistema de protecció individual contra caigudes **impedeix** que l'usuari 
 
 **P33-SEGA-03 · 🔴 Avançat**
 A quina anella de l'arnès es connecta el **sistema anticaigudes** i què cal preveure?
-- A) A l'anella **'A' (anticaigudes)** de l'arnès integral, i cal preveure l'**"alçada lliure"**.
+- A) A l'anella **'A'** de l'arnès, preveient l'**alçada lliure**.
 - B) A l'anella ventral de retenció, i cal preveure la longitud del cordí.
 - C) A l'anella dorsal del sobrepantaló, i cal preveure la força de xoc.
 - D) A qualsevol punt certificat de l'arnès, sense previsions addicionals.
@@ -523,9 +523,9 @@ Indica la resposta **INCORRECTA** sobre les pautes de seguretat en intervencions
 
 **P33-SEGA-06 · 🟡 Mitjà**
 Amb què ha de començar tota intervenció en alçada?
-- A) Amb la instal·lació del SAS al punt més alt accessible.
+- A) Amb la instal·lació del SAS al punt més alt accessible de l'edifici o de la coberta.
 - B) Amb la delimitació del perímetre a peu de façana.
-- C) Amb una **bona avaluació**: identificar els punts amb perill de caiguda i analitzar l'**estabilitat estructural** (cobertes, bastides, cornises).
+- C) Amb una **bona avaluació** del perill de caiguda i de l'**estabilitat estructural**.
 - D) Amb la petició d'AEA a la sala de control.
 
 *Solució:* **C)** — tota intervenció en alçada ha de començar amb una **bona avaluació**: identificar els punts amb perill de caiguda i analitzar l'**estabilitat estructural** —cobertes, bastides, cornises, baranes. Després cal **delimitar clarament les zones de perill** perquè l'equip sàpiga **fins on acostar-se sense estar assegurat**, i **revisar el material** individual i col·lectiu (arnès, casc, mosquetons, cordes, descensors), comunicant qualsevol anomalia. *(§2.4.2)*
@@ -580,10 +580,10 @@ Assenyala la resposta CORRECTA sobre les intervencions amb autoescala (AEA):
 
 **P33-ASC-01 · 🟡 Mitjà**
 Quines són les causes freqüents d'intervenció en ascensors?
-- A) La sobrecàrrega de la cabina per excés de passatgers.
+- A) La sobrecàrrega de la cabina per excés de passatgers o de mercaderies.
 - B) Exclusivament els talls de subministrament elèctric.
 - C) La manca de manteniment periòdic obligatori.
-- D) Avaries elèctriques o mecàniques, talls de subministrament, errors dels sistemes de control i usuaris amb crisi d'angoixa o risc mèdic.
+- D) Avaries, talls de corrent, errors de control i usuaris amb angoixa.
 
 *Solució:* **D)** — les causes freqüents són **avaries elèctriques o mecàniques**, **talls de subministrament**, **errors dels sistemes de control** i **usuaris amb crisi d'angoixa o risc mèdic**: malgrat la modernització i les normatives europees, continuen sent de les intervencions **més habituals** del rescat urbà. *(§3)*
 
@@ -602,10 +602,10 @@ Quines tres tipologies principals d'ascensor hi ha a Catalunya?
 
 **P33-ASC-03 · 🔴 Avançat**
 Com transmeten el moviment els **cables d'acer** d'un ascensor electromecànic d'adherència?
-- A) Per **adherència a la politja**, no per tracció directa.
+- A) Per **adherència a la politja**.
 - B) Per tracció directa des del motor.
 - C) Per fricció contra les guies de la cabina.
-- D) Per un sistema de cadena solidària al contrapès.
+- D) Per una cadena solidària al contrapès.
 
 *Solució:* **A)** — d'aquí el nom del tipus d'ascensor. La **politja d'adherència** és accionada pel motor i té **ranures que guien els cables**; el **contrapès** equilibra el pes i es mou **en sentit oposat** a la cabina. *(§3.1.1)*
 
@@ -614,7 +614,7 @@ Com transmeten el moviment els **cables d'acer** d'un ascensor electromecànic d
 **P33-ASC-04 · 🔴 Avançat**
 Què passa amb la cabina d'un ascensor electromecànic quan hi ha un **tall elèctric**?
 - A) Descendeix lentament fins a la planta inferior per gravetat.
-- B) Queda bloquejada pel **fre del motor**, que cal **desbloquejar manualment** des de la **cambra de màquines**.
+- B) Queda bloquejada pel **fre del motor**, que cal **desbloquejar a mà**.
 - C) Queda retinguda pel limitador de velocitat fins al restabliment del corrent.
 - D) Continua fins a la planta més propera amb l'energia de la bateria d'emergència.
 
@@ -636,8 +636,8 @@ Què diferencia un motor **geared** d'un **gearless**?
 **P33-ASC-06 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre els **ascensors hidràulics**:
 - A) Necessiten contrapès per equilibrar la càrrega de la cabina.
-- B) El motor i la bomba se situen a la cambra de màquines superior.
-- C) Desplacen la cabina amb un **pistó impulsat per oli a pressió** i **no permeten elevar la cabina sense el funcionament actiu de la bomba**.
+- B) El motor i la bomba se situen a la cambra de màquines superior, sobre el forat de l'ascensor.
+- C) Mouen la cabina amb un **pistó d'oli a pressió** i no la poden pujar **sense la bomba**.
 - D) Assoleixen velocitats superiors a les dels electromecànics.
 
 *Solució:* **C)** — els **hidràulics** desplacen la cabina amb un **pistó impulsat per oli a pressió** i, per tant, **no permeten elevar-la sense el funcionament actiu de la bomba**. El grup hidràulic i els equips de control són a la **cambra de màquines o armari tècnic**, habitualment **proper al buit** i sovint a les **plantes inferiors**; i **generalment no necessiten contrapès**, tot i que algunes configuracions d'**accionament indirecte** en poden incorporar. El pistó pot actuar de forma **directa** (sota la cabina) o **indirecta** (amb politges o palanques). Són habituals en edificis de **poca alçada** o amb limitacions d'espai, amb velocitat inferior però **arquitectura simple i fiable**. *(§3.1.2)*
@@ -646,8 +646,8 @@ Assenyala la resposta **CORRECTA** sobre els **ascensors hidràulics**:
 
 **P33-ASC-07 · 🔴 Avançat**
 On se situa el **quadre de maniobra** en un ascensor **sense cambra de màquines**?
-- A) A la planta superior (armari de control) o en una planta intermèdia.
-- B) Al fossat, sota la cabina.
+- A) A la planta superior o en una intermèdia.
+- B) Al fossat, sota la cabina, en un armari estanc.
 - C) Sobre el sostre de la cabina.
 - D) Integrat al propi motor gearless.
 
@@ -678,7 +678,7 @@ Indica la resposta **INCORRECTA** sobre els tipus d'ascensor:
 
 **P33-ASC-10 · ⚫ Molt difícil**
 Un ascensor **hidràulic** s'ha aturat entre dues plantes amb persones a dins. Com es fa el rescat i on es troben el motor i la bomba?
-- A) S'activa la vàlvula de descàrrega manual, després de tallar la tensió, i la cabina baixa lentament fins a la planta inferior; el grup hidràulic és en una cambra o armari tècnic, sovint a les plantes inferiors.
+- A) Es talla la tensió i s'obre la vàlvula de descàrrega: la cabina baixa; el grup és en un armari a baix.
 - B) Es desbloqueja el fre motor i es gira el volant fins a una planta transitable; el motor és a la cambra de màquines de la part superior.
 - C) S'activa la vàlvula de descàrrega manual i la cabina es pot pujar o baixar fins a la planta més propera; el motor i la bomba són dins del forat.
 - D) Es fa servir el desbloqueig automàtic des de l'armari de control electrònic; el motor i la bomba són a la planta superior.
@@ -738,8 +738,8 @@ Indica la resposta INCORRECTA sobre els ascensors electromecànics d'adherència
 Quina seqüència segueix el rescat en un ascensor **electromecànic d'adherència**?
 - A) Activar la vàlvula de descàrrega manual perquè la cabina baixi lentament.
 - B) Localitzar l'armari de control electrònic i usar el desbloqueig automàtic.
-- C) Obrir les portes amb la clau de desbloqueig i extreure la víctima directament.
-- D) Accedir a la cambra de màquines, **tallar el subministrament elèctric**, **desbloquejar el fre motor** i **girar el volant** fins a fer coincidir la cabina amb una planta transitable.
+- C) Obrir les portes amb la clau de desbloqueig i extreure la víctima directament des del replà.
+- D) Cambra de màquines, **tallar el corrent**, **desbloquejar el fre** i **girar el volant**.
 
 *Solució:* **D)** — la seqüència és **accedir a la cambra de màquines → tallar el subministrament elèctric → desbloquejar el fre motor → girar el volant** fins a fer coincidir la cabina amb una planta. Exigeix **coordinació entre els efectius de la cambra de màquines i els que estan amb les víctimes**. Les altres dues maniobres corresponen als ascensors **hidràulics** i als **sense cambra de màquines**, que tenen procediments propis. *(§3.2.1)*
 
@@ -747,9 +747,9 @@ Quina seqüència segueix el rescat en un ascensor **electromecànic d'adherènc
 
 **P33-RESC-02 · 🔴 Avançat**
 Quin és el pas específic del rescat en un ascensor **hidràulic**?
-- A) **Activar la vàlvula de descàrrega manual** perquè la cabina **descendeixi lentament** fins a la planta inferior.
+- A) **Obrir la vàlvula de descàrrega manual** perquè la cabina **baixi lentament**.
 - B) Desbloquejar el fre motor i girar el volant.
-- C) Elevar la cabina amb la bomba manual d'emergència.
+- C) Elevar la cabina amb la bomba manual d'emergència fins a la planta superior.
 - D) Alliberar el limitador de velocitat des del fossat.
 
 *Solució:* **A)** — el pas específic de l'**hidràulic** és **activar la vàlvula de descàrrega manual** perquè la cabina **descendeixi lentament** fins a la planta inferior. Abans cal **localitzar el motor hidràulic**, **comprovar que l'ascensor està fora de servei** i **tallar la tensió des del quadre**. ⚠️ **No es pot elevar la cabina sense la bomba**: l'evacuació és sempre cap avall. *(§3.2.2)*
@@ -804,9 +804,9 @@ Quantes **sèries de seguretat de tall elèctric** cal activar com a mínim aban
 
 **P33-SEGB-03 · 🟡 Mitjà**
 Què cal comprovar de l'**estat dels elements** de l'ascensor?
-- A) Portes i mecanismes de bloqueig, cabina, guies i cables, deformacions, i l'absència d'**obstacles, olis o aigua al fossat**.
+- A) Portes i bloquejos, cabina, guies i cables, i **obstacles, olis o aigua al fossat**.
 - B) Únicament l'estat dels cables de suspensió.
-- C) La data de l'última inspecció reglamentària.
+- C) La data de l'última inspecció reglamentària i el llibre de manteniment de l'aparell.
 - D) La càrrega màxima autoritzada de la cabina.
 
 *Solució:* **A)** — cal comprovar **portes i mecanismes de bloqueig**, **cabina**, **guies i cables**, **deformacions** i l'absència d'**obstacles, olis o aigua al fossat**. La comprovació va sempre acompanyada del **bloqueig i la senyalització de l'armari de comandament**, per evitar **intervencions externes**. *(§3.3)*
@@ -817,8 +817,8 @@ Què cal comprovar de l'**estat dels elements** de l'ascensor?
 Quina limitació tenen les **claus de desbloqueig** de portes?
 - A) Que només les pot utilitzar el personal de l'empresa de manteniment.
 - B) Que només funcionen amb el subministrament elèctric connectat.
-- C) Que **només actuen si la cabina és a la planta corresponent o molt propera**.
-- D) Que només obren les portes de planta baixa.
+- C) **Només actuen si la cabina és a la planta o molt a prop**.
+- D) Que només obren les portes de la planta baixa i del primer pis.
 
 *Solució:* **C)** — les **claus de desbloqueig** **només actuen si la cabina és a la planta corresponent o molt propera**: per això cal **verificar prèviament la posició de la cabina** (inspecció visual des de les portes o pels indicadors) i saber si és accessible des d'una planta o **cal accedir des de dalt**. *(§3.3)*
 
@@ -837,19 +837,19 @@ Què cal fer amb les persones atrapades durant tota la intervenció?
 
 **P33-SEGB-06 · 🟡 Mitjà**
 Què cal fer un cop finalitzat el rescat?
-- A) Restablir el subministrament i comprovar que l'aparell funciona correctament.
-- B) Fer la **valoració final** i **posar l'ascensor fora de servei** fins a la revisió de l'empresa de manteniment, **notificant la intervenció** als responsables de l'edifici.
+- A) Restablir el subministrament elèctric i comprovar que l'aparell funciona correctament.
+- B) La **valoració final** i **deixar l'ascensor fora de servei** fins a la revisió.
 - C) Deixar l'aparell en servei si no s'han detectat danys visibles.
 - D) Precintar el forat de l'ascensor a totes les plantes.
 
-*Solució:* **B)** — l'obertura de portes i l'extracció s'han de fer **un cop confirmada la posició segura**, evitant caigudes o atrapaments; i la intervenció no acaba amb l'evacuació sinó amb la **posada fora de servei**. *(§3.3)*
+*Solució:* **B)** — cal fer la **valoració final** i deixar l'ascensor **fora de servei** fins a la **revisió** de l'empresa de manteniment. l'obertura de portes i l'extracció s'han de fer **un cop confirmada la posició segura**, evitant caigudes o atrapaments; i la intervenció no acaba amb l'evacuació sinó amb la **posada fora de servei**. *(§3.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
 **P33-SEGB-07 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre les pautes de seguretat en intervencions amb ascensors:
 - A) El tall del subministrament és recomanable però no imprescindible si la cabina està aturada.
-- B) El **bloqueig i la senyalització** de l'armari de comandament serveixen per **evitar intervencions externes** durant el rescat.
+- B) El **bloqueig i la senyalització** de l'armari **eviten intervencions externes**.
 - C) La posició de la cabina es dedueix del pis on es va prémer l'última trucada.
 - D) Un cop evacuades les persones, l'ascensor es pot deixar en servei si les portes tanquen correctament.
 

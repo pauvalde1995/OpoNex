@@ -179,12 +179,12 @@ Quines dues característiques de seguretat destaquen a la **BRP**?
 
 **P18-AUTO-06 · 🔴 Avançat**
 Quines són les capacitats de la **BNP**?
-- A) 3.000–4.000 l d'aigua i 200 l d'escumogen.
+- A) 3.000–4.000 l d'aigua, bomba de 2.000 l/min i 200 l d'escumogen.
 - B) 4.000 l d'aigua i bomba de 2.000 l/min.
-- C) **7.000–10.000 l d'aigua**, bomba **fins a 5.000 l/min a 10 bars** i **500–1.000 l d'escumogen**.
+- C) **7.000–10.000 l d'aigua** i bomba **fins a 5.000 l/min**.
 - D) 10.000 l d'aigua i bomba de 1.000 l/min.
 
-*Solució:* **C)** — la **Bomba Nodrissa Pesada** és essencial en serveis amb necessitat de grans cabals o en **zones sense hidrants**. Porta escumogen **multi expansió i tipus AR (resistents als alcohols)**, i genera escuma de **baixa, mitja i alta expansió**. Personal: **2 a 3 bombers**. *(§3.5)*
+*Solució:* **C)** — la **BNP** porta **7.000–10.000 l d'aigua** i una bomba **fins a 5.000 l/min** a 10 bars, amb 500–1.000 l d'escumogen. la **Bomba Nodrissa Pesada** és essencial en serveis amb necessitat de grans cabals o en **zones sense hidrants**. Porta escumogen **multi expansió i tipus AR (resistents als alcohols)**, i genera escuma de **baixa, mitja i alta expansió**. Personal: **2 a 3 bombers**. *(§3.5)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -324,9 +324,9 @@ On **no** s'ha d'emplaçar mai una autoescala?
 
 **P18-AEA-03 · 🔴 Avançat**
 Quina diferència hi ha entre la maniobra de **grua pesada** i la de **grua lleugera** amb una AEA?
-- A) La pesada es fa amb tot el braç i la lleugera només amb el primer tram.
+- A) La pesada es fa amb tot el braç desplegat i la lleugera només amb el primer tram.
 - B) La pesada requereix dues AEA i la lleugera una.
-- C) La **pesada** utilitza **només el primer tram** (els altres recollits) per elevar càrregues pesades; la **lleugera** es fa amb **tot el braç**, subjectant la càrrega a l'extrem de l'últim tram.
+- C) La **pesada** usa **només el primer tram**; la **lleugera**, **tot el braç**.
 - D) La pesada només es pot fer amb AEA de braç articulat.
 
 *Solució:* **C)** — ⚠️ el manual hi afegeix un avís important: la grua pesada **només en emergències**, perquè **l'AEA no és un vehicle dissenyat per moure càrregues**. Altres maniobres habituals: accés a punts elevats, salvament amb cistella, rescat amb llitera i **pont** (pas entre dues zones). *(§4.2.1)*
@@ -335,8 +335,8 @@ Quina diferència hi ha entre la maniobra de **grua pesada** i la de **grua lleu
 
 **P18-AEA-04 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre la seguretat en la conducció d'una AEA:
-- A) Tenen el centre de gravetat baix, cosa que les fa molt estables en els girs.
-- B) Tenen un **centre de gravetat molt alt** (risc de balanceig en girs) i una llargada considerable amb **voladís davanter i posterior**.
+- A) Tenen el centre de gravetat baix, cosa que les fa molt estables en els girs tancats.
+- B) Tenen un **centre de gravetat molt alt** i **voladís davanter i posterior**.
 - C) El voladís només afecta la part posterior del vehicle.
 - D) La marxa enrere no comporta cap risc addicional respecte d'altres vehicles pesants.
 
@@ -348,8 +348,8 @@ Assenyala la resposta **CORRECTA** sobre la seguretat en la conducció d'una AEA
 Quins riscos externs condicionen el treball amb autoescala?
 - A) Només la pluja, per la relliscada de la cistella.
 - B) Només el trànsit rodat de la via.
-- C) El **vent** (oscil·lacions: cal usar tensors i el màxim de punts de recolzament) i el **risc elèctric** (distàncies segures al cablejat, connexió a terra i **cap contacte de l'escala amb cables en tensió**).
-- D) La temperatura ambient, que altera la hidràulica dels estabilitzadors.
+- C) El **vent** (cal usar tensors) i el **risc elèctric** (cap contacte amb cables en tensió).
+- D) La temperatura ambient, que altera la hidràulica dels estabilitzadors i del braç telescòpic.
 
 *Solució:* **C)** — el manual és taxatiu amb el contacte elèctric: **pot ser mortal**. *(§4.2.2)*
 
@@ -368,7 +368,7 @@ Dins de les funcions d'una autoescala, a quin grup pertanyen el **sanejament de 
 
 **P18-AEA-07 · 🔴 Avançat**
 Quina diferència hi ha entre una **AEA sense braç articulat** i una **amb braç articulat**?
-- A) La primera munta només **trams rígids**; la segona combina trams rígids i articulats i guanya **maniobrabilitat**.
+- A) La primera només té **trams rígids**; la segona guanya **maniobrabilitat**.
 - B) La primera munta trams articulats; la segona, només trams rígids, i guanya alçada útil.
 - C) La primera arriba als 42 metres; la segona es queda en 20 metres per la pèrdua de rigidesa.
 - D) La primera porta cistella i la segona, llitera, i per això només la segona fa rescat per façana.
@@ -787,7 +787,7 @@ Què s'ha de comprovar en la fase de **funcionament mecànic** de la revisió di
 Assenyala la resposta **CORRECTA** sobre el manteniment dels vehicles:
 - A) La revisió diària substitueix el pla de manteniment periòdic.
 - B) El manteniment periòdic només depèn del temps, no del quilometratge.
-- C) A banda de la revisió diària, cada vehicle segueix un **pla de manteniment periòdic** segons el **quilometratge o el temps d'ús**, amb **registre**.
+- C) A més de la diària, hi ha un **pla de manteniment periòdic** amb **registre**.
 - D) La revisió diària es fa al final de la jornada, per deixar constància de les incidències.
 
 *Solució:* **C)** — el periòdic inclou revisions a fons i canvi de líquids i peces. La **revisió diària**, en canvi, es fa **a l'inici de la jornada** per detectar incidències mecàniques, estructurals o funcionals. Són dues capes complementàries, no alternatives. *(§7.2)*

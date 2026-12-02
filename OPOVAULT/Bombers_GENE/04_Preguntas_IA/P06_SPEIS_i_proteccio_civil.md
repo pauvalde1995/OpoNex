@@ -58,10 +58,10 @@ Quin és l'**objecte** de la Llei 5/1994, segons el seu article 1?
 Segons l'article 5, **qui integra** els SPEIS de Catalunya?
 - A) El Cos de Bombers de la Generalitat i els SPEIS de les entitats locals, únicament.
 - B) El Cos de Bombers de la Generalitat, els bombers voluntaris i els bombers d'empresa.
-- C) El **Cos de Bombers de la Generalitat**, el **personal dels SPEIS de les entitats locals**, els **bombers voluntaris**, els **bombers d'empresa** i el **personal de la disposició addicional tercera**.
-- D) Tots els serveis públics i privats amb funcions de prevenció i extinció d'incendis del territori.
+- C) El **Cos** de la Generalitat, els **SPEIS locals**, els **voluntaris**, els **d'empresa** i el personal de la DA 3a.
+- D) Tots els serveis públics i privats amb funcions de prevenció i extinció d'incendis del territori de Catalunya.
 
-*Solució:* **C)** — són **cinc col·lectius**. El de la **DA tercera** és el **personal tècnic especialitzat de caràcter laboral** per a **tasques d'ajut al Cos**, que ha de superar els cursos de capacitació establerts. *(§1.1)*
+*Solució:* **C)** — integren els SPEIS el **Cos** de Bombers de la Generalitat, els **SPEIS locals**, els bombers **voluntaris**, els bombers **d'empresa** i el personal de la **DA 3a**. són **cinc col·lectius**. El de la **DA tercera** és el **personal tècnic especialitzat de caràcter laboral** per a **tasques d'ajut al Cos**, que ha de superar els cursos de capacitació establerts. *(§1.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -69,8 +69,8 @@ Segons l'article 5, **qui integra** els SPEIS de Catalunya?
 Quin règim jurídic tenen els **bombers voluntaris**?
 - A) Són personal funcionari de l'escala tècnica.
 - B) Són personal laboral de la Generalitat.
-- C) Són personal eventual, amb nomenament de lliure designació.
-- D) **No** tenen la consideració de personal **funcionari ni laboral**: es regeixen per **reglament**.
+- C) Són personal eventual, amb nomenament de lliure designació per l'alcalde del municipi.
+- D) **No** són personal **funcionari ni laboral**: es regeixen per **reglament**.
 
 *Solució:* **D)** — els **bombers voluntaris** **no** tenen la consideració de personal **funcionari ni laboral**: es regeixen per **reglament**. Presten servei per **vocació benèfico-social** i de manera **altruista** dins l'estructura de qualsevol SPEIS de Catalunya `[arts. 8 i 51.1]`. Són l'única de les cinc categories amb aquest règim. *(§1.1 · §1.8)*
 
@@ -101,8 +101,8 @@ Qui expedeix l'**habilitació** de bomber d'empresa?
 **P06-PERS-06 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre la condició d'**agent de l'autoritat** (art. 10):
 - A) La tenen només els membres del Cos de Bombers de la Generalitat.
-- B) La tenen en tot moment, estiguin o no en acte de servei.
-- C) La tenen **tant els membres del Cos de la Generalitat com els dels SPEIS de les entitats locals**, **si estan en acte de servei**.
+- B) La tenen en tot moment, estiguin o no en acte de servei, per raó de la seva condició.
+- C) La tenen els membres del Cos i dels SPEIS locals **si estan en acte de servei**.
 - D) La tenen només els comandaments a partir de la categoria de caporal.
 
 *Solució:* **C)** — és **als efectes de garantir la protecció de persones i béns en situacions de perill**. 🔴 L'apartat 2 hi afegeix que es considera que estan **també en acte de servei** si, **tot i estar lliures de servei, intervenen en qualsevol tipus de sinistre**, **havent acreditat prèviament la seva condició**. *(§1.1)*
@@ -259,8 +259,8 @@ Quines categories integren l'**escala de suport**?
 **P06-ESC-04 · 🔴 Avançat**
 Quines funcions corresponen a l'**escala executiva** (art. 16.1)?
 - A) La direcció, coordinació i orientació d'unitats de nivell superior.
-- B) La **coordinació i el comandament** d'unitats tècniques i operatives de **nivell intermedi**.
-- C) Les funcions operatives i tècniques d'execució.
+- B) La **coordinació i el comandament** d'unitats de **nivell intermedi**.
+- C) Les funcions operatives i tècniques d'execució de les unitats del Cos.
 - D) Les pròpies de la seva especialitat.
 
 *Solució:* **B)** — l'**escala superior** té la **direcció, coordinació i orientació** d'unitats de **nivell superior** i el comandament com a **cap de guàrdia** quan se li encomani; la **tècnica**, les d'**execució**; i la **de suport**, les **pròpies de la seva especialitat** *(lletra afegida pel Decret llei 14/2025)*. *(§1.3)*
@@ -270,9 +270,9 @@ Quines funcions corresponen a l'**escala executiva** (art. 16.1)?
 **P06-ESC-05 · 🔴 Avançat**
 Quina norma va afegir l'**escala de suport** i quins altres articles va modificar?
 - A) El Decret 12/2023; els articles 24 i 25.
-- B) La Llei 10/2007; els articles 55, 56 i 57.
-- C) El **Decret llei 14/2025, de 15 de juliol**; els articles **16, 17, 17 bis, 28 i 38**.
-- D) El Decret llei 5/2022; els articles 7 i 27.
+- B) La Llei 10/2007 de l'ISPC; els articles 55, 56 i 57.
+- C) El **Decret llei 14/2025**; arts. **16, 17, 17 bis, 28 i 38**.
+- D) El Decret llei 5/2022; els articles 7, 27 i 39 de la Llei 5/1994.
 
 *Solució:* **C)** — es va publicar **literalment un dia abans** del temari nou (16/07/2026). El **Decret llei 5/2022** és el que va tocar la **Llei 4/1997** (art. 7.6, PROCICAT), i el **Decret 12/2023** és el d'estructura, que dona la **denominació operativa** de zones i brigades. *(§1.3 · §1.5 · §2.1)*
 
@@ -326,10 +326,10 @@ Quin percentatge màxim de places es pot **reservar per a promoció interna** en
 
 **P06-ACC-03 · 🔴 Avançat**
 Quins **límits percentuals** fixa la disposició addicional desena per a les places reservades a dones?
-- A) No inferior al **25 %** ni superior al **40 %** de les places convocades.
-- B) No inferior al 30 % ni superior al 50 %.
-- C) No inferior al 20 % ni superior al 40 %.
-- D) No inferior al 25 % ni superior al 50 %.
+- A) Entre el **25 %** i el **40 %** de les places convocades.
+- B) Entre el 30 % i el 50 % de les places convocades.
+- C) Entre el 20 % i el 40 % de les places convocades.
+- D) Entre el 25 % i el 50 % de les places convocades.
 
 *Solució:* **A)** — la pregunta oficial `81/25#102` va sobre aquests percentatges, i un dels distractors és precisament **«no inferior al 30 % ni superior al 50 %»** ❌. El nombre ha de ser **proporcional als objectius** d'equilibrar la presència de dones en les diferents categories. *(§1.4)*
 
@@ -362,7 +362,7 @@ Assenyala la resposta **CORRECTA** sobre la participació dels **membres dels SP
 - A) No hi poden participar, perquè pertanyen a una administració diferent.
 - B) Hi accedeixen directament per equivalència de categoria, sense procés selectiu.
 - C) Només hi poden participar per torn lliure, com qualsevol altre aspirant.
-- D) Hi poden participar **pel torn de promoció interna** si en compleixen els requisits (art. 22).
+- D) Hi poden participar **pel torn de promoció interna** si compleixen els requisits.
 
 *Solució:* **D)** — els membres dels **SPEIS locals** hi poden participar **pel torn de promoció interna** si compleixen els requisits `[art. 22]`, i, a més, l'**art. 23** preveu que, **si la convocatòria ho preveu**, hi puguin participar en places de **categoria idèntica** a la seva sempre que tinguin la **titulació** i superin el **curs selectiu** de l'Escola. *(§1.4)*
 
@@ -383,7 +383,7 @@ Indica la resposta **INCORRECTA** sobre l'accés al Cos de Bombers de la General
 - A) A la categoria de bomber/a de primera s'hi accedeix per oposició o concurs-oposició lliure més curs selectiu.
 - B) A caporal/a, sergent/a i oficial/a s'hi accedeix per promoció interna amb dos anys d'antiguitat en la categoria inferior.
 - C) A sotsinspector/a i inspector/a s'hi accedeix per concurs-oposició lliure amb curs selectiu de capacitació.
-- D) La reserva de places per a promoció interna a sotsinspector/a exigeix dos anys d'antiguitat en la categoria inferior, com la resta de promocions.
+- D) La promoció interna a sotsinspector/a exigeix dos anys d'antiguitat, com la resta.
 
 *Solució:* **D)** — n'exigeix **3 anys**, no 2 `[art. 21]`. És l'única promoció interna del Cos amb un llindar diferent, i per això és un distractor natural. *(§1.4)*
 
@@ -497,8 +497,8 @@ Quina parella de figura de la Llei 5/1994 i denominació operativa actual és co
 Quin d'aquests és un **deure específic** de l'article 38.1?
 - A) El deure d'obediència a les instruccions dels superiors jeràrquics.
 - B) El deure d'imparcialitat en l'exercici de les funcions.
-- C) **Romandre en servei** un cop finalitzat l'horari, després d'actuar en un sinistre, mentre no hagin estat rellevats o quan la **gravetat** ho requereixi.
-- D) El deure de sigil respecte dels assumptes que es coneguin per raó del càrrec.
+- C) **Romandre en servei** acabat l'horari, després d'un sinistre, fins que siguin rellevats.
+- D) El deure de sigil respecte de tots els assumptes que es coneguin per raó del càrrec o funció.
 
 *Solució:* **C)** — és deure específic **romandre en servei** un cop finalitzat l'horari, després d'actuar en un sinistre, mentre no hagin estat rellevats o quan la **gravetat** ho requereixi. La llista de l'article 38.1 és **específica del Cos**: els deures genèrics de funcionari (obediència, imparcialitat, sigil) **no hi són**. La pregunta oficial `81/25#74` va exactament sobre això. *(§1.6)*
 
@@ -529,8 +529,8 @@ Indica la resposta **INCORRECTA** sobre els deures específics de l'article 38.1
 **P06-DEU-04 · 🔴 Avançat**
 En quin cas **NO** es pot passar a **segona activitat** (arts. 39–40)?
 - A) Quan la disminució de capacitat sigui temporal.
-- B) Quan del dictamen mèdic es desprengui **invalidesa absoluta o gran invalidesa**.
-- C) Quan la persona interessada no ho sol·liciti expressament.
+- B) Si el dictamen mèdic indica **invalidesa absoluta o gran invalidesa**.
+- C) Quan la persona interessada no ho sol·liciti expressament per escrit al seu cap.
 - D) Quan no s'hagi esgotat el període d'incapacitat temporal.
 
 *Solució:* **B)** — **no** s'hi pot passar quan del dictamen mèdic es desprengui **invalidesa absoluta o gran invalidesa**. La regla és: qui, **segons dictamen mèdic**, tingui **disminuïda la capacitat** per al servei ordinari pot ser **rellevat de les funcions operatives** i passar a segona activitat, **excepte** en aquest supòsit. *(§1.6)*
@@ -586,9 +586,9 @@ Com es qualifica **embriagar-se o consumir drogues** de manera que repercuteixi 
 **P06-DISC-04 · 🔴 Avançat**
 Qui té la competència per a la **incoació** dels expedients disciplinaris?
 - A) La persona titular del Departament.
-- B) La persona titular de la **direcció general** competent en matèria de prevenció i extinció d'incendis.
+- B) La persona titular de la **direcció general** competent en incendis.
 - C) El cap de la regió d'emergències corresponent.
-- D) L'òrgan competent en matèria de funció pública de la Generalitat.
+- D) L'òrgan competent en matèria de funció pública de la Generalitat, en tots els casos.
 
 *Solució:* **B)** `[art. 45]` — la pregunta oficial `81/21#2` va sobre això. ⚠️ El **director general incoa sempre** i **sanciona les lleus i les greus**; la **persona titular del Departament** només **sanciona les molt greus**. La **incoació mai és del conseller**. *(§1.7)*
 
@@ -608,8 +608,8 @@ Quina d'aquestes és una **falta lleu** (art. 44)?
 **P06-DISC-06 · 🔴 Avançat**
 On es regulen les **sancions** aplicables a les faltes de la Llei 5/1994?
 - A) Als articles 42 a 44 de la mateixa llei.
-- B) A l'article 45, juntament amb la competència sancionadora.
-- C) A la **legislació general de la funció pública**, com a règim supletori `[art. 41]`.
+- B) A l'article 45 de la Llei 5/1994, juntament amb la competència sancionadora.
+- C) A la **legislació general de la funció pública**, com a règim supletori.
 - D) Al reglament de règim interior del Cos.
 
 *Solució:* **C)** — la 5/1994 **tipifica les faltes** però **no les sancions**. De fet, les faltes ho són **«a més de les tipificades en la legislació general de la funció pública»**. *(§1.7)*
@@ -630,7 +630,7 @@ Quina d'aquestes conductes és **falta molt greu** relacionada amb documents o m
 Assenyala la resposta **CORRECTA** sobre el règim disciplinari de la Llei 5/1994:
 - A) La llei tipifica les faltes i també les sancions corresponents a cada gravetat.
 - B) La persona titular del Departament incoa els expedients per faltes molt greus.
-- C) Les faltes que tipifica la llei ho són **«a més de les tipificades en la legislació general de la funció pública»**.
+- C) Les seves faltes s'afegeixen a **les de la legislació general de la funció pública**.
 - D) La negativa a sotmetre's a les revisions físiques i de medicina preventiva és falta molt greu.
 
 *Solució:* **C)** — les faltes que tipifica la llei ho són **«a més de les tipificades en la legislació general de la funció pública»**: la llei hi **suma**, no hi substitueix. De fet, la llei **no conté el quadre de sancions**: hi remet supletòriament `[art. 41]`. La **incoació** és **sempre** de la **direcció general** `[art. 45]`, i la **negativa a les revisions** és falta **greu** `[art. 43.g]` (el que és molt greu és **negar-se a les comprovacions** en el context d'embriaguesa o drogues, `art. 42.a`). *(§1.7)*
@@ -686,9 +686,9 @@ Un bomber lliure de servei rep l'ordre de comparèixer per un incendi i no hi va
 
 **P06-MUNI-01 · 🔴 Avançat**
 Què estableix l'article 46 per als municipis de **menys de 20.000 habitants**?
-- A) Que la Generalitat n'assumeix la competència en exclusiva.
-- B) Que hi és obligatori un servei mancomunat amb els municipis veïns.
-- C) Que si **no presten** el servei de prevenció i extinció d'incendis, **l'ha d'establir la Generalitat**, **sens perjudici de la competència municipal** per prestar-lo.
+- A) Que la Generalitat n'assumeix la competència en exclusiva i els municipis ja no la poden exercir mai.
+- B) Que hi és obligatori un servei mancomunat amb els municipis veïns fins a sumar 20.000 habitants.
+- C) Que si **no presten** el servei, **l'ha d'establir la Generalitat**.
 - D) Que poden sol·licitar la dispensa del servei mínim.
 
 *Solució:* **C)** — l'art. 46 estableix que si els municipis de menys de 20.000 habitants **no presten** el servei, **l'ha d'establir la Generalitat**, **sens perjudici de la competència municipal**. Les condicions es fixen **per reglament**. L'altre llindar del tema és el dels municipis de **més de 20.000 habitants** `[art. 47]`, que és un supòsit diferent. *(§1.8)*
@@ -698,9 +698,9 @@ Què estableix l'article 46 per als municipis de **menys de 20.000 habitants**?
 **P06-MUNI-02 · 🔴 Avançat**
 Quina naturalesa té la prevenció i extinció d'incendis als municipis de **més de 20.000 habitants**?
 - A) És una competència delegable a la Generalitat.
-- B) És un **servei mínim municipal**, de la qual se'n pot **sol·licitar la dispensa**.
+- B) És un **servei mínim municipal**, amb possible **dispensa**.
 - C) És un servei de prestació voluntària.
-- D) És una competència compartida amb el consell comarcal.
+- D) És una competència compartida amb el consell comarcal de la zona.
 
 *Solució:* **B)** `[art. 47, en relació amb l'art. 64 de la Llei municipal i de règim local de Catalunya]` — la dispensa es pot demanar **en els supòsits que la llei local preveu**. *(§1.8)*
 
@@ -708,8 +708,8 @@ Quina naturalesa té la prevenció i extinció d'incendis als municipis de **mé
 
 **P06-MUNI-03 · 🟡 Mitjà**
 Què és la **Comissió de Govern Local de Catalunya** en matèria de PEIS?
-- A) L'òrgan **permanent de col·laboració** entre la Generalitat i les administracions locals, en el si de la qual el Govern crea una **subcomissió** amb funcions específiques.
-- B) L'òrgan consultiu i homologador dels plans municipals.
+- A) L'òrgan **permanent de col·laboració** Generalitat–ens locals, amb una **subcomissió** de PEIS.
+- B) L'òrgan consultiu i homologador dels plans municipals de protecció civil i de prevenció d'incendis.
 - C) L'òrgan de representació dels bombers dels serveis locals.
 - D) L'òrgan que aprova els plans d'actuació municipals.
 
@@ -719,10 +719,10 @@ Què és la **Comissió de Govern Local de Catalunya** en matèria de PEIS?
 
 **P06-MUNI-04 · 🔴 Avançat**
 Quins són els **drets dels bombers voluntaris** (art. 52)?
-- A) Assegurança d'accidents en acte de servei, defensa jurídica, compensacions indemnitzatòries i, per seqüeles permanents, una aportació dinerària de caràcter **exclusivament indemnitzador**.
-- B) Els mateixos drets que el personal funcionari del Cos, llevat dels retributius.
+- A) Assegurança, defensa jurídica, compensacions i, per seqüeles, una aportació **exclusivament indemnitzadora**.
+- B) Els mateixos drets que el personal funcionari del Cos, llevat dels retributius i dels de carrera professional.
 - C) Assegurança d'accidents i dret a la carrera professional horitzontal.
-- D) Defensa jurídica i dret a la integració en el Cos després de deu anys de servei.
+- D) Defensa jurídica en acte de servei i dret a la integració en el Cos després de deu anys de servei voluntari.
 
 *Solució:* **A)** — la clau de la lletra d) és **«exclusivament indemnitzador»**: no és una prestació ni una pensió. La **forma i la quantia** de les compensacions es fixen **per reglament**. *(§1.8)*
 
@@ -741,10 +741,10 @@ Qui exerceix el **comandament superior** dels bombers voluntaris de la Generalit
 
 **P06-MUNI-06 · 🔴 Avançat**
 Sota la direcció de qui actuen els **bombers d'empresa** (art. 54)?
-- A) Sota la del responsable de seguretat de la pròpia empresa, en tot cas.
+- A) Sota la del responsable de seguretat de la pròpia empresa, en tot cas i sigui quin sigui el sinistre.
 - B) Sota la del director del pla d'autoprotecció del centre.
 - C) Sota la de l'autoritat de protecció civil que correspongui.
-- D) Sota la del **Cos de Bombers de la Generalitat** si l'abast del sinistre ho requereix i aquest hi intervé o, si no, del **cos municipal**.
+- D) Sota la del **Cos de Bombers de la Generalitat** si hi intervé o, si no, del **cos municipal**.
 
 *Solució:* **D)** — actuen sota la direcció del **Cos de Bombers de la Generalitat** si l'abast del sinistre ho requereix i aquest hi intervé o, si no, del **cos municipal**. Els **mitjans i sistemes** de la seva actuació es contenen als **plans d'actuació**. *(§1.8)*
 
@@ -753,9 +753,9 @@ Sota la direcció de qui actuen els **bombers d'empresa** (art. 54)?
 **P06-MUNI-07 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre les funcions de l'**ISPC** en matèria de bombers (art. 57):
 - A) Imparteix el curs selectiu d'ingrés només als cossos de la Generalitat.
-- B) **Imparteix el curs selectiu d'ingrés** als cossos de bombers de la Generalitat **i de l'Ajuntament de Barcelona** (i, si escau, d'altres ens locals).
-- C) Aprova els plans d'estudis dels cossos locals de bombers.
-- D) Selecciona directament el personal dels SPEIS de Catalunya.
+- B) **Imparteix el curs selectiu d'ingrés** als bombers de la Generalitat **i de l'Ajuntament de Barcelona**.
+- C) Aprova els plans d'estudis dels cossos locals de bombers i n'homologa les titulacions pròpies.
+- D) Selecciona directament el personal de tots els SPEIS de Catalunya, incloent-hi els cossos locals.
 
 *Solució:* **B)** — l'ISPC **imparteix el curs selectiu d'ingrés** als cossos de bombers de la Generalitat **i de l'Ajuntament de Barcelona**. ⚠️ En canvi, l'ISPC **col·labora en la selecció** (lletra f), no la fa. Les altres funcions: cursos de **capacitació per a la promoció** · **formació permanent** del personal dels SPEIS · **expedir l'habilitació** de bomber d'empresa i impartir-ne els cursos · **homologar** els cursos d'accés a bomber d'empresa · organitzar **cursos, jornades, congressos i simposis** · promoure la **col·laboració amb institucions i centres docents** · **investigar i estudiar** en prevenció, extinció i salvaments. *(§1.8)*
 
@@ -787,10 +787,10 @@ Un municipi de 25.000 habitants vol saber quina obligació té sobre la prevenci
 
 **P06-FIN-01 · 🟡 Mitjà**
 Quins són els **recursos de finançament** dels SPEIS de la Generalitat (art. 59)?
-- A) Les dotacions dels **pressupostos de la Generalitat**, les **aportacions voluntàries de les diputacions** i altres aportacions, taxes i ingressos que la llei preveu.
+- A) Els **pressupostos de la Generalitat**, les **aportacions voluntàries de les diputacions** i altres ingressos.
 - B) Els pressupostos de la Generalitat i les contribucions especials dels municipis.
 - C) Els pressupostos de la Generalitat i les taxes per prestació de serveis, en exclusiva.
-- D) Les aportacions obligatòries de les diputacions i els ingressos per serveis prestats.
+- D) Les aportacions obligatòries de les diputacions, les taxes municipals i els ingressos per serveis prestats.
 
 *Solució:* **A)** — la clau és **«voluntàries»**: les aportacions de les diputacions no són obligatòries. ⚠️ Els **arts. 71–79** (contribucions especials, taxes i règim econòmic antic) consten **«No vigent»**. *(§1.9)*
 
@@ -798,8 +798,8 @@ Quins són els **recursos de finançament** dels SPEIS de la Generalitat (art. 5
 
 **P06-FIN-02 · 🔴 Avançat**
 Què suposa la **carrera horitzontal** dels membres del Cos (art. 58)?
-- A) La progressió automàtica de categoria per antiguitat.
-- B) El **reconeixement individualitzat del desenvolupament professional** segons un model de **competències i habilitacions operatives**.
+- A) La progressió automàtica de categoria per antiguitat, sense necessitat de cap procés selectiu.
+- B) El **reconeixement del desenvolupament professional** per **competències i habilitacions**.
 - C) El dret a canviar de destinació dins la mateixa regió d'emergències.
 - D) L'accés preferent als cursos de promoció de l'ISPC.
 
@@ -833,9 +833,9 @@ Quina situació tenen els articles **71 a 79** de la Llei 5/1994?
 
 **P06-PC-01 · 🔴 Avançat**
 Quin caràcter té la competència de la Generalitat en matèria de **protecció civil**?
-- A) És una competència **exclusiva** `[Estatut, art. 132]`, respectant la **seguretat pública** de l'Estat `[CE, art. 149.1.29]`.
+- A) És **exclusiva**, respectant la **seguretat pública** de l'Estat.
 - B) És una competència compartida amb l'Estat.
-- C) És una competència d'execució de la legislació estatal.
+- C) És una competència d'execució de la legislació bàsica estatal.
 - D) És una competència delegada per l'Estat mitjançant llei orgànica.
 
 *Solució:* **A)** — és una competència **exclusiva** de la Generalitat `[Estatut, art. 132]`, respectant la **seguretat pública** de l'Estat: abasta la **regulació, la planificació i l'execució**, i la **direcció i coordinació** dels serveis de protecció civil. La Llei 4/1997 ordena aquesta competència a Catalunya; té **77 articles** i vigència del text consolidat des del **19/05/2022**. *(§2)*
@@ -878,9 +878,9 @@ Quin dret reconeix l'article **4** de la Llei 4/1997 de protecció civil?
 **P06-PC-05 · 🔴 Avançat**
 Què estableix l'article **7** de la Llei 4/1997 i què s'hi va afegir el 2022?
 - A) El dret de participació; s'hi va afegir la consulta pública.
-- B) L'obligació d'**autoprotecció**; el **Decret llei 5/2022** hi va afegir un apartat 6 on apareix el **PROCICAT**.
+- B) L'**autoprotecció**; el **Decret llei 5/2022** hi va afegir el **PROCICAT**.
 - C) Les prestacions personals; s'hi van afegir les requisicions.
-- D) Els deures dels mitjans de comunicació; s'hi van afegir les xarxes socials.
+- D) Els deures dels mitjans de comunicació; el 2022 s'hi van afegir les xarxes socials.
 
 *Solució:* **B)** — L'art. **7** és l'**obligació d'autoprotecció**, i l'apartat **6** hi va entrar pel **Decret llei 5/2022**. És l'únic lloc del text de la llei on apareix l'acrònim **PROCICAT**. *(§2.1)*
 
@@ -924,11 +924,11 @@ Quines **tres classes de plans** de protecció civil preveu l'article 15?
 **P06-PLANS-02 · 🔴 Avançat**
 Quin pla **integra** els diversos plans territorials i especials?
 - A) El PROCICAT.
-- B) El **Pla de protecció civil de Catalunya** `[art. 16]`.
-- C) El Pla bàsic d'emergència municipal.
+- B) El **Pla de protecció civil de Catalunya**.
+- C) El Pla bàsic d'emergència municipal (PBEM).
 - D) El Mapa de protecció civil de Catalunya.
 
-*Solució:* **B)** — la pregunta oficial `81/19.1#79` reprodueix **literalment l'art. 16.2**, i la pista inequívoca és **«integra els diversos plans territorials i especials»**: cap altre pla ho fa. Conté la **previsió d'emergències**, el **catàleg de recursos** humans i materials, els **protocols d'actuació** i les **directrius per restablir els serveis i recuperar la normalitat**. *(§2.2)*
+*Solució:* **B)** — és el **Pla de protecció civil de Catalunya** `[art. 16]`. la pregunta oficial `81/19.1#79` reprodueix **literalment l'art. 16.2**, i la pista inequívoca és **«integra els diversos plans territorials i especials»**: cap altre pla ho fa. Conté la **previsió d'emergències**, el **catàleg de recursos** humans i materials, els **protocols d'actuació** i les **directrius per restablir els serveis i recuperar la normalitat**. *(§2.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -936,8 +936,8 @@ Quin pla **integra** els diversos plans territorials i especials?
 Qui **aprova** el Pla de protecció civil de Catalunya i amb quin tràmit previ?
 - A) El conseller/a d'Interior, amb informe de la Comissió de Protecció Civil.
 - B) El Parlament, per llei.
-- C) El **Govern**, a proposta del conseller/a, amb **informe previ de la Comissió de Protecció Civil**.
-- D) La Comissió de Protecció Civil de Catalunya, que després l'homologa.
+- C) El **Govern**, amb **informe previ de la Comissió de Protecció Civil**.
+- D) La Comissió de Protecció Civil de Catalunya, que després també l'homologa.
 
 *Solució:* **C)** — a més, el Govern **n'informa anualment el Parlament**. *(§2.2)*
 
@@ -946,9 +946,9 @@ Qui **aprova** el Pla de protecció civil de Catalunya i amb quin tràmit previ?
 **P06-PLANS-04 · 🔴 Avançat**
 Qui **aprova** i qui **homologa** el **Pla bàsic d'emergència municipal (PBEM)**?
 - A) L'aprova l'alcalde i l'homologa el ple.
-- B) L'aprova el Govern i l'homologa la Comissió de Protecció Civil de Catalunya.
+- B) L'aprova el Govern a proposta de l'alcalde i l'homologa la Comissió de Protecció Civil de Catalunya.
 - C) L'aprova i l'homologa el ple de la corporació municipal.
-- D) L'**aprova el ple** de la corporació municipal i l'**homologa la Comissió de Protecció Civil de Catalunya**.
+- D) L'**aprova el ple** i l'**homologa la Comissió de Protecció Civil de Catalunya**.
 
 *Solució:* **D)** — amb **informació pública** i **informe previ de la comissió municipal de PC**, si n'hi ha. 🔴 **Regla ràpida:** els plans de la **Generalitat** (PC de Catalunya, territorials supramunicipals, especials) els **aprova el Govern** amb **informe previ** de la Comissió de PC; els **municipals** els **aprova el ple** i els **homologa** la Comissió. *(§2.2)*
 
@@ -979,7 +979,7 @@ Quin pla especial cobreix el **transport de mercaderies perilloses**?
 **P06-PLANS-07 · 🔴 Avançat**
 Qui ha de **declarar formalment l'activació** d'un pla de protecció civil (art. 27)?
 - A) L'autoritat de protecció civil de l'àmbit superior.
-- B) El **director/a del pla**, pel procediment que el mateix pla estableix.
+- B) El **director/a del pla**.
 - C) El Cecat, a proposta del Departament.
 - D) La Comissió de Protecció Civil de Catalunya.
 
@@ -989,10 +989,10 @@ Qui ha de **declarar formalment l'activació** d'un pla de protecció civil (art
 
 **P06-PLANS-08 · 🔴 Avançat**
 Què han de fer els **directors dels plans d'autoprotecció** en activar-los (art. 28)?
-- A) **Comunicar-ne immediatament l'activació a l'autoritat de PC** que correspongui, i comunicar-li qualsevol sinistre o fet que provoqui o pugui provocar risc.
-- B) Sol·licitar-ne l'autorització prèvia a la Comissió de Protecció Civil.
+- A) **Comunicar-ne immediatament l'activació a l'autoritat de PC** que correspongui.
+- B) Sol·licitar-ne l'autorització prèvia a la Comissió de Protecció Civil de Catalunya.
 - C) Traslladar-ne la direcció a l'alcalde del municipi.
-- D) Comunicar-ho al Cecat en un termini màxim de 24 hores.
+- D) Comunicar-ho al Cecat en un termini màxim de 24 hores des de l'inici de l'emergència.
 
 *Solució:* **A)** — l'obligació recau en els **directors/es** o en **els subsidiaris que el pla assenyali**. **No comunicar** l'activació d'un pla al centre de coordinació superior és **infracció greu** `[art. 73.h]`. *(§2.2 · §2.5)*
 
@@ -1022,9 +1022,9 @@ Indica la resposta **INCORRECTA** sobre els plans de protecció civil:
 **P06-PLANS-11 · ⚫ Molt difícil**
 Assenyala la resposta **CORRECTA** sobre l'aprovació dels plans de protecció civil (Llei 4/1997):
 - A) El pla bàsic d'emergència municipal (PBEM) l'aprova el Govern i l'homologa la Comissió de Protecció Civil de Catalunya.
-- B) El Pla de protecció civil de Catalunya l'aprova el conseller d'Interior, que n'informa anualment el Parlament.
+- B) El Pla de protecció civil de Catalunya l'aprova el conseller d'Interior, que n'informa anualment el Parlament de Catalunya.
 - C) L'acrònim INUNCAT apareix a l'articulat de la Llei 4/1997 com a nom del pla especial d'inundacions.
-- D) Els plans especials els aprova el Govern amb informe previ de la Comissió de Protecció Civil, i el PBEM l'aprova el ple municipal i l'homologa la Comissió de Protecció Civil de Catalunya.
+- D) Els plans especials els aprova el Govern amb informe de la Comissió, i el PBEM l'aprova el ple i l'homologa la Comissió.
 
 *Solució:* **D)** — els **plans especials** (art. 18.3) els **aprova el Govern** amb **informe previ de la Comissió de PC de Catalunya**, i el **PBEM** (art. 17.2) l'**aprova el ple de la corporació** i l'**homologa la Comissió de PC de Catalunya**. Els paranys: el PBEM no l'aprova el Govern sinó el **ple**; el **Pla de PC de Catalunya** l'aprova el **Govern** a proposta del conseller (que l'**elabora**), i és el **Govern** qui n'informa anualment el Parlament; i els noms dels plans especials (INUNCAT, INFOCAT…) s'aproven per **acord de Govern** i **no surten a la llei**: l'únic acrònim que hi apareix és **PROCICAT**. *(§2.2 · §2.3)*
 
@@ -1046,7 +1046,7 @@ En quins **tres pilars** s'organitza la protecció civil a Catalunya (art. 39)?
 
 **P06-ORG-02 · 🔴 Avançat**
 Quantes **autoritats de protecció civil** preveu l'article 40 i quines són?
-- A) **Dues**: l'**alcalde o alcaldessa**, en l'àmbit municipal, i el **conseller/a competent**, en l'àmbit de Catalunya.
+- A) **Dues**: l'**alcalde o alcaldessa** i el **conseller/a competent**.
 - B) Tres: l'alcalde, el conseller i el president de la Generalitat.
 - C) Dues: el conseller competent i el director general de Protecció Civil.
 - D) Tres: l'alcalde, el president del consell comarcal i el conseller.
@@ -1057,9 +1057,9 @@ Quantes **autoritats de protecció civil** preveu l'article 40 i quines són?
 
 **P06-ORG-03 · 🔴 Avançat**
 Què és el **Cecat** i quina naturalesa jurídica té?
-- A) El **centre superior de coordinació i informació** de l'estructura de PC; **òrgan administratiu sense personalitat jurídica pròpia**, adscrit al Departament.
+- A) El **centre superior de coordinació i informació**, sense personalitat jurídica pròpia.
 - B) L'òrgan col·legiat consultiu, deliberant, coordinador i homologador superior.
-- C) Un organisme autònom adscrit al Departament d'Interior.
+- C) Un organisme autònom adscrit al Departament d'Interior, amb personalitat jurídica pròpia.
 - D) El centre de coordinació operativa d'àmbit municipal.
 
 *Solució:* **A)** `[art. 45]` — la pregunta oficial `81/19.1#70` demana el **centre superior de coordinació i informació**. ⚠️ No confondre'l amb la **Comissió de Protecció Civil de Catalunya**, ni amb el **Cecopal**, que és el **municipal**. ⚠️ La llei **no diu enlloc que el Cecat sigui «actiu 24 h»**. *(§2.3)*
@@ -1101,8 +1101,8 @@ Quin paper tenen els **municipis** en l'estructura de protecció civil (art. 47)
 
 **P06-ORG-07 · 🔴 Avançat**
 En quins municipis són preceptives les **comissions locals de protecció civil** (art. 51)?
-- A) Als de **més de 50.000 habitants**, als que tenen empreses obligades a pla d'autoprotecció i als de caràcter especial.
-- B) Als de més de 20.000 habitants i als turístics.
+- A) Als de **més de 50.000 habitants**, amb empreses obligades a autoprotecció o especials.
+- B) Als de més de 20.000 habitants i als turístics, encara que no tinguin cap PBEM aprovat.
 - C) A tots els que tinguin PBEM aprovat.
 - D) Als que disposin de Cecopal.
 
@@ -1167,8 +1167,8 @@ Què estableix l'article **41** respecte dels departaments de la Generalitat?
 
 **P06-ORG-13 · 🔴 Avançat**
 Segons l'article 43, el conseller o consellera d'Interior és:
-- A) L'**autoritat superior** de protecció civil de Catalunya, sens perjudici de la direcció del Govern.
-- B) L'òrgan col·legiat superior de direcció i coordinació de la protecció civil.
+- A) L'**autoritat superior** de protecció civil, sens perjudici del Govern.
+- B) L'òrgan col·legiat superior de direcció i coordinació de la protecció civil de Catalunya.
 - C) El director de tots els plans municipals de protecció civil.
 - D) El responsable únic, sense cap límit derivat de la legislació estatal.
 
@@ -1248,9 +1248,9 @@ Quina d'aquestes combinacions recull **només funcions delegables** de l'alcalde
 
 **P06-SANC-01 · 🔴 Avançat**
 Quina d'aquestes conductes és **infracció molt greu** (art. 72)?
-- A) No respectar les instruccions de l'autoritat de PC en activació d'un pla.
+- A) No respectar les instruccions de l'autoritat de PC durant l'activació d'un pla.
 - B) No acudir a l'ordre de mobilització el personal adscrit als plans.
-- C) **No adoptar els plans d'autoprotecció preceptius** dins els terminis, ni sotmetre'ls a aprovació i homologació.
+- C) **No adoptar els plans d'autoprotecció preceptius** dins els terminis.
 - D) No comunicar al centre de coordinació superior l'activació d'un pla.
 
 *Solució:* **C)** — les altres tres són **greus** `[art. 73.a, 73.e i 73.h]`. Les molt greus són quatre: la de la lletra a), **no modificar, actualitzar o revisar** els plans d'autoprotecció (b), **impedir o obstaculitzar la inspecció** (c) i **no complir les mesures** dictades per l'autoritat de PC en una emergència declarada, amb risc greu per a persones o béns (d). *(§2.5)*
@@ -1260,9 +1260,9 @@ Quina d'aquestes conductes és **infracció molt greu** (art. 72)?
 **P06-SANC-02 · 🔴 Avançat**
 Quan una infracció **lleu** es converteix en **greu** (art. 73.2–73.4)?
 - A) Quan afecta més d'un municipi.
-- B) Quan hi ha **reincidència** (sancionat per lleu els **2 anys anteriors**) o es comet **durant l'activació d'un pla amb perill per a la vida**.
-- C) Quan la comet un membre d'una associació de voluntaris.
-- D) Quan es repeteix dues vegades en el mateix any natural.
+- B) Per **reincidència** (lleu els **2 anys anteriors**) o si es comet durant l'activació d'un pla.
+- C) Quan la comet un membre d'una associació de voluntaris de protecció civil en servei.
+- D) Quan es repeteix dues vegades en el mateix any natural, encara que no hi hagi sanció ferma.
 
 *Solució:* **B)** — una infracció **lleu** passa a **greu** per **reincidència** —haver estat sancionat per una lleu els **2 anys anteriors**— o quan es comet **durant l'activació d'un pla**. Aquestes poden comportar, a més, la **baixa forçosa** de l'associació de voluntaris. *(§2.5)*
 
@@ -1281,9 +1281,9 @@ Quina d'aquestes és una **infracció lleu** (art. 74)?
 
 **P06-SANC-04 · 🔴 Avançat**
 Quina **mesura addicional** es pot imposar en les infraccions **molt greus** (art. 75)?
-- A) La inhabilitació temporal per a l'exercici de l'activitat.
+- A) La inhabilitació temporal del titular per a l'exercici de qualsevol activitat.
 - B) La suspensió de les llicències municipals.
-- C) La **clausura temporal** del local o centre, o la **suspensió** de les activitats de risc.
+- C) La **clausura temporal** del local o la **suspensió** de les activitats.
 - D) La publicació de la sanció al DOGC.
 
 *Solució:* **C)** — en les molt greus es pot imposar la **clausura temporal** del local o centre, o la **suspensió** de les activitats de risc. Pel que fa a les multes, les multes són **fins a 100.000.000 ptes** (molt greus), **25.000.000** (greus) i **1.000.000** (lleus), *imports originaris en pessetes que s'apliquen actualitzats*. *(§2.5)*
@@ -1315,8 +1315,8 @@ Quina d'aquestes és una **infracció greu** relacionada amb la mobilització de
 **P06-SANC-07 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre la potestat sancionadora en protecció civil:
 - A) L'alcalde d'un municipi de menys de 20.000 habitants pot sancionar fins a 10.000.000 de pessetes.
-- B) El conseller/a d'Interior pot imposar les sancions per infraccions molt greus.
-- C) La competència sancionadora es reparteix **segons l'àmbit del pla afectat**, i el **sostre** —les molt greus— correspon al **Govern**.
+- B) El conseller/a d'Interior pot imposar totes les sancions per infraccions molt greus, fins al màxim.
+- C) Es reparteix **segons l'àmbit del pla afectat**, i les molt greus les sanciona el **Govern**.
 - D) El procediment sancionador es regula íntegrament als articles 72 a 76 de la Llei 4/1997.
 
 *Solució:* **C)** — l'alcalde de **<20.000 hab.** arriba a **2.000.000** i el de **>20.000 hab.**, a **10.000.000**; el **conseller/a**, a **25.000.000**; i el **Govern**, a **100.000.000**. El **procediment** es desplega **per reglament** `[art. 77]`. *(§2.5)*

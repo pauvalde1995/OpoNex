@@ -57,8 +57,8 @@ Què agrupen els anomenats **"incendis varis"** i quin és el seu tret més cara
 **P26-ABA-02 · 🟡 Mitjà**
 Quan un incendi de vehicle deixa de tractar-se com a tal?
 - A) Quan hi ha més d'un vehicle implicat.
-- B) Quan el vehicle transporta mercaderies perilloses.
-- C) Quan, per la seva afectació en interiors o entorns amb riscos afegits, passa a considerar-se **incendi estructural o forestal**.
+- B) Quan el vehicle transporta mercaderies perilloses senyalitzades.
+- C) Quan passa a considerar-se **incendi estructural o forestal**.
 - D) Quan el vehicle està completament calcinat.
 
 *Solució:* **C)** — un incendi de vehicle és qualsevol foc no controlat que afecta un mitjà de transport terrestre autopropulsat de via rodada, **en qualsevol part** (motor, habitacle, maleter, dipòsit, càrrega). Solen ser a l'exterior, però un vehicle cremant en un **pàrquing** deixa de ser un "incendi vari" i queda **fora d'aquest manual**. *(§2.1)*
@@ -68,9 +68,9 @@ Quan un incendi de vehicle deixa de tractar-se com a tal?
 **P26-ABA-03 · 🟡 Mitjà**
 Quina diferència operativa hi ha entre vehicles **lleugers** i **pesants**?
 - A) Els lleugers no generen fums tòxics.
-- B) Els pesants cremen més lentament i no cal ERA.
+- B) Els pesants cremen més lentament i, com que són oberts, no cal l'ERA.
 - C) Els lleugers no tenen elements pressuritzats.
-- D) Els pesants tenen **més càrrega de foc**, dificultat d'accés, compartiments poc accessibles i **bateries i sistemes auxiliars addicionals** (hidràulics, elèctrics).
+- D) Els pesants tenen **més càrrega de foc** i **sistemes auxiliars**.
 
 *Solució:* **D)** — els **pesants** tenen **més càrrega de foc**, dificultat d'accés, **compartiments poc accessibles** i **bateries i sistemes auxiliars addicionals**. Els **lleugers** (turismes, furgonetes petites, motocicletes) tenen combustió ràpida pels plàstics i escumes, fums densos i tòxics, vessaments de combustible i risc d'activació d'**elements pressuritzats** (airbags, amortidors) — cosa que desmenteix «Els lleugers no tenen elements pressuritzats». *(§2.2.1)*
 
@@ -103,7 +103,7 @@ Quins riscos específics afegeixen els **vehicles especials** (agrícoles, indus
 - A) Nombre elevat de passatgers i dificultat d'evacuació de persones amb mobilitat reduïda.
 - B) Càrregues desconegudes o mal etiquetades i risc de reacció amb els agents extintors.
 - C) Combustió ràpida per plàstics i escumes, amb vessaments abundants de combustible.
-- D) **Líquids hidràulics inflamables**, **dipòsits ocults o dobles** i sistemes mecànics amb risc de **moviments sobtats**.
+- D) **Líquids hidràulics inflamables**, **dipòsits ocults** i **moviments sobtats**.
 
 *Solució:* **D)** — els vehicles especials aporten **líquids hidràulics inflamables**, **dipòsits ocults o dobles** i sistemes mecànics que poden fer **moviments sobtats**. El nombre elevat de passatgers i la mobilitat reduïda són del **transport de persones**; les càrregues desconegudes o mal etiquetades i la reacció amb agents extintors, del **transport de mercaderies**; i la combustió ràpida per plàstics i escumes, dels **vehicles lleugers**. *(§2.2.1 · §2.2.3)*
 
@@ -124,8 +124,8 @@ Quins gasos tòxics destaca el manual en un incendi de vehicle?
 
 **P26-VEH-02 · 🟡 Mitjà**
 Per què els sistemes de seguretat d'un vehicle esdevenen una amenaça en un incendi?
-- A) Perquè impedeixen l'obertura de les portes des de l'exterior.
-- B) Perquè **airbags i pretensors poden activar-se per la calor**, fins i tot si ja s'han disparat, i suspensions, cilindres i dipòsits poden fallar.
+- A) Perquè impedeixen l'obertura de les portes des de l'exterior del vehicle.
+- B) Perquè **airbags i pretensors poden activar-se per la calor**.
 - C) Perquè bloquegen l'accés al compartiment del motor.
 - D) Perquè desactiven automàticament el tallament del corrent.
 
@@ -181,8 +181,8 @@ Quins riscos afegeix l'**entorn viari** en un incendi de vehicle?
 Com s'identifica externament un vehicle de **dièsel** enfront d'un de **gasolina**?
 - A) Pel color de la matrícula.
 - B) Pel nombre de tubs d'escapament.
-- C) Perquè el dièsel no té boca de càrrega visible.
-- D) Per la boca de càrrega **ampla** i les etiquetes **B7, B10, XTL**; la gasolina té boca **estreta** i etiquetes **E5, E10, E85**.
+- C) Perquè el dièsel no té boca de càrrega visible des de l'exterior.
+- D) Dièsel: boca **ampla**, **B7**; gasolina: boca **estreta**, **E10**.
 
 *Solució:* **D)** — el **dièsel** es reconeix per la boca de càrrega **ampla** i les etiquetes **B7, B10, XTL**; la **gasolina**, per la boca **estreta** i les etiquetes **E5, E10, E85** o *unleaded*. Altres indicadors: **doble boca** i etiquetes **LPG, CNG, LNG** en els de gas, amb adhesiu a la part posterior; i inscripcions **"Hybrid", "EV", "Plug-in"** o l'**absència de tub d'escapament** en híbrids i elèctrics. Davant la sospita de combustibles alternatius, cal usar el **detector de gasos**. *(§2.6)*
 
@@ -203,8 +203,8 @@ Indica la resposta **INCORRECTA** sobre els riscos en incendis de vehicles:
 Quina posició cal evitar pel risc de **projecció i fractura de components**?
 - A) Situar-se a sobrevent del vehicle, perquè hi arriben els fragments projectats.
 - B) Situar-se a més de deu metres, perquè es perd el control visual del vehicle.
-- C) Situar-se **davant o darrere dels eixos**, i cal mantenir **distància lateral i angular**.
-- D) Situar-se en diagonal respecte al vehicle, perquè exposa tot el flanc.
+- C) **Davant o darrere dels eixos**.
+- D) En diagonal respecte al vehicle, perquè exposa tot el flanc.
 
 *Solució:* **C)** — pneumàtics, vidres i taps poden projectar-se, i per això cal mantenir **distància lateral i angular** i **no situar-se davant ni darrere dels eixos**. En la mateixa línia, els sistemes pressuritzats obliguen a **evitar el davant del capó, la porta posterior i les rodes**. L'aproximació **en diagonal i des de sobrevent** és justament la correcta. *(§2.4.1 · §2.7.1)*
 
@@ -226,7 +226,7 @@ Amb què **acaba** la sistemàtica d'intervenció davant d'un incendi de vehicle
 - A) Amb la verificació de víctimes i la priorització del seu rescat.
 - B) Amb l'establiment del perímetre i la protecció del trànsit.
 - C) Amb la valoració dels riscos segons el tipus de propulsió del vehicle.
-- D) Amb les tàctiques adaptades a cada tecnologia i la **vigilància després de l'extinció**.
+- D) Amb tàctiques per tecnologia i **vigilància posterior**.
 
 *Solució:* **D)** — la sistemàtica no es tanca amb les flames: acaba amb **tàctiques adaptades a cada tecnologia** i **vigilància posterior a l'extinció**, perquè els vehicles moderns poden **reignir** hores o dies després. Les altres fases són anteriors: aproximació segura, reconeixement inicial, valoració dels riscos segons la propulsió, perímetre i protecció del trànsit, verificació de víctimes i EPI amb ERA estricte. *(§2.3)*
 
@@ -245,8 +245,8 @@ Indica la resposta **INCORRECTA** pel que fa als riscos segons el tipus de propu
 
 **P26-VEH-13 · ⚫ Molt difícil**
 Crema un turisme amb **doble boca de càrrega** i un adhesiu **CNG** a la part posterior. Quin combustible fa servir i com s'ha d'aplicar l'aigua?
-- A) Gas natural comprimit (GNC); no s'ha d'aplicar aigua directa sobre els cilindres, perquè pot desactivar els dispositius d'alleujament de pressió, i l'aigua només s'usa per protegir les exposicions properes.
-- B) Gas natural comprimit (GNC); cal refredar els cilindres amb aigua directa per evitar-ne el trencament.
+- A) GNC; sense aigua directa als cilindres (desactiva l'alleujament de pressió), només a les exposicions.
+- B) Gas natural comprimit (GNC); cal refredar els cilindres amb aigua directa abundant per evitar-ne el trencament.
 - C) Gas liquat del petroli (GLP); cal refredar el dipòsit i, si el gas crema en torxa, no intentar apagar-la.
 - D) Gas natural liquat (GNL); cal mantenir la distància pel risc criogènic, i l'aigua directa és desaconsellada.
 
@@ -335,7 +335,7 @@ On s'han de posicionar els vehicles de bombers en un incendi en **pendent**?
 
 **P26-PROP-04 · 🔴 Avançat**
 Com s'identifica externament un vehicle de **combustible gasós** i què cal fer si hi ha sospita?
-- A) Per la **doble boca** de càrrega i les etiquetes **LPG, CNG o LNG**, i cal usar el **detector de gasos**.
+- A) Per la **doble boca** i les etiquetes **LPG o CNG**; cal el **detector de gasos**.
 - B) Per l'absència de tub d'escapament, i cal tallar el sistema d'alta tensió.
 - C) Per la boca de càrrega ampla i les etiquetes B7 o B10, i cal aplicar escuma preventiva.
 - D) Per l'adhesiu de la part davantera, i cal obrir el capó per comprovar el dipòsit.
@@ -347,9 +347,9 @@ Com s'identifica externament un vehicle de **combustible gasós** i què cal fer
 **P26-PROP-05 · 🔴 Avançat**
 Quin indicador extern delata un vehicle **híbrid o elèctric**?
 - A) La boca de càrrega estreta amb etiqueta E5, E10 o E85.
-- B) L'adhesiu de gas visible a la part posterior del vehicle.
+- B) L'adhesiu de gas visible a la part posterior del vehicle i la doble boca.
 - C) La doble boca de càrrega sota la tapa del dipòsit.
-- D) La inscripció **"Hybrid", "EV" o "Plug-in"** i l'**absència de tub d'escapament**.
+- D) La inscripció **«EV»** i l'**absència de tub d'escapament**.
 
 *Solució:* **D)** — més enllà de les inscripcions **"Hybrid", "EV" o "Plug-in"**, l'indicador decisiu és l'**absència de tub d'escapament**. La boca **estreta** amb etiquetes **E5, E10, E85** o *unleaded* és la **gasolina**, i la **doble boca** amb adhesiu posterior és dels **combustibles gasosos**. *(§2.6)*
 
@@ -358,7 +358,7 @@ Quin indicador extern delata un vehicle **híbrid o elèctric**?
 **P26-PROP-06 · 🔴 Avançat**
 Quins riscos afegeix un incendi de vehicle en un **espai confinat** com un aparcament o un túnel?
 - A) Desplaçament del vehicle, vessament del combustible cap avall i caiguda d'elements.
-- B) Alta concentració de **CO i HCN**, **deflagració per vapors inflamables** i **visibilitat reduïda**.
+- B) **CO i HCN** concentrats, **deflagració** i **poca visibilitat**.
 - C) Escorrenties de combustible, càrregues ocultes i afectació a les façanes properes.
 - D) Projecció de pneumàtics i taps, i fallada de les suspensions pneumàtiques.
 
@@ -369,7 +369,7 @@ Quins riscos afegeix un incendi de vehicle en un **espai confinat** com un aparc
 **P26-PROP-07 · ⚫ Molt difícil**
 Assenyala la resposta **CORRECTA** sobre la identificació del combustible d'un vehicle:
 - A) Una boca de càrrega estreta amb l'etiqueta E10 indica un vehicle dièsel.
-- B) Una boca de càrrega ampla amb l'etiqueta B7 indica un vehicle dièsel, i l'absència de tub d'escapament, un vehicle elèctric.
+- B) Una boca ampla amb B7 indica dièsel; sense tub d'escapament, elèctric.
 - C) Una boca de càrrega ampla amb l'etiqueta XTL indica un vehicle de gasolina.
 - D) Una doble boca de càrrega amb l'etiqueta LPG indica un vehicle híbrid endollable.
 
@@ -427,8 +427,8 @@ Per què no s'ha d'obrir el capó o les portes de cop en un incendi de vehicle d
 Què s'ha de fer si el gas d'un vehicle de **GLP** crema en forma de **torxa**?
 - A) Apagar la flama immediatament amb raig directe.
 - B) Aplicar escuma de baixa expansió sobre la sortida de gas.
-- C) **No intentar apagar-la**: refredar el dipòsit i l'entorn des de distància segura.
-- D) Tallar el subministrament obrint el compartiment del dipòsit.
+- C) **No apagar-la** i refredar el dipòsit des de lluny.
+- D) Tallar el subministrament obrint el compartiment del dipòsit amb protecció.
 
 *Solució:* **C)** — apagar la torxa deixaria el gas escapant sense cremar, formant una **atmosfera inflamable** que pot deflagrar. El que cal evitar és el **BLEVE**, i això s'aconsegueix **refredant el dipòsit**, no eliminant la flama. *(§2.7.2)*
 
@@ -438,8 +438,8 @@ Què s'ha de fer si el gas d'un vehicle de **GLP** crema en forma de **torxa**?
 Per què **no** s'ha d'aplicar aigua directa sobre els cilindres d'un vehicle de **GNC**?
 - A) Perquè l'aigua reacciona químicament amb el gas natural.
 - B) Perquè podria provocar un xoc criogènic al material.
-- C) Perquè l'aigua no té cap efecte refrigerant a aquestes pressions.
-- D) Perquè pot **desactivar els dispositius d'alleujament de pressió** (activats per temperatura) i provocar-ne el trencament.
+- C) Perquè l'aigua no té cap efecte refrigerant a aquestes pressions tan elevades.
+- D) Perquè pot **desactivar els dispositius d'alleujament de pressió**.
 
 *Solució:* **D)** — perquè pot **desactivar els dispositius d'alleujament de pressió** —activats per temperatura— i **provocar-ne el trencament**. És contraintuïtiu i per això cau: refredar el cilindre impedeix que actuï la vàlvula de seguretat que hauria d'alliberar la pressió, i el resultat és pitjor. L'aigua només s'ha de fer servir per **protegir exposicions properes**. El mateix criteri val per al **GNL**, on l'aigua directa també està desaconsellada. *(§2.7.2)*
 
@@ -447,9 +447,9 @@ Per què **no** s'ha d'aplicar aigua directa sobre els cilindres d'un vehicle de
 
 **P26-MAN-05 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre la intervenció en vehicles **elèctrics i híbrids**:
-- A) Un cop apagades les flames, la intervenció es dona per finalitzada.
-- B) Cal **refredament sostingut** de les bateries i **monitoratge de temperatura almenys una hora**, i si la bateria crema sense afectar l'entorn es pot valorar **deixar cremar** el vehicle.
-- C) L'aigua no s'ha d'utilitzar en cap cas per risc d'electrocució.
+- A) Un cop apagades les flames, la intervenció es dona per finalitzada sense vigilància.
+- B) Cal **refredament sostingut** i **monitoratge de temperatura almenys una hora**.
+- C) L'aigua no s'ha d'utilitzar en cap cas pel risc d'electrocució; només pols o CO2.
 - D) La reignició només és possible durant els primers minuts.
 
 *Solució:* **B)** — cal **refredament sostingut** de les bateries i **monitoratge de temperatura almenys una hora**; i si la bateria crema **sense afectar l'entorn**, es pot valorar **deixar cremar** el vehicle. I després, **trasllat a zona segura**. La reignició pot produir-se **hores o dies després**, de manera que donar-la per resolta en apagar les flames és l'error típic. L'aigua sí que s'usa, però amb criteri: per **protegir exposicions**. *(§2.7.2 · §2.4.2)*
@@ -461,7 +461,7 @@ Com s'actua davant d'un vehicle de **pila d'hidrogen**?
 - A) Atacant directament la flama amb raig difós per extingir-la ràpidament.
 - B) Aplicant escuma d'alta expansió sobre el dipòsit.
 - C) Ventilant l'espai amb pressió positiva abans d'aproximar-se.
-- D) Establint un **perímetre ampli**, refredant l'entorn i **sense atacar directament la flama**.
+- D) Amb un **perímetre ampli**, **sense atacar directament la flama**.
 
 *Solució:* **D)** — cal establir un **perímetre ampli**, **refredar l'entorn** i **no atacar directament la flama**: l'hidrogen combina **pressió extrema**, risc de projecció i explosió, i **flama invisible**. La lògica és la mateixa que amb el GLP en torxa: no eliminar la flama, sinó controlar l'entorn. En cas de dubte, **suport tècnic**. *(§2.7.2)*
 
@@ -483,7 +483,7 @@ On s'han de col·locar els vehicles de bombers en un incendi de vehicle a la via
 - A) Davant del vehicle afectat, per tenir-ne el control visual permanent.
 - B) Al carril contigu i en paral·lel, per no obstruir la circulació.
 - C) Tan a prop com permeti la línia de Ø25 en alta pressió.
-- D) Fora del radi de risc, **per darrere del sentit de circulació** i **en diagonal**.
+- D) Fora del radi de risc, **darrere** i **en diagonal**.
 
 *Solució:* **D)** — la col·locació és fora del radi de risc, **per darrere del sentit de circulació** i **en diagonal**, que és també la manera d'aproximar-s'hi (en diagonal i des de **sobrevent**). I si hi ha pendent, els vehicles van a la **part superior, mai per sota**, perquè el combustible vessat baixa. *(§2.6.1 · §2.7.1)*
 
@@ -560,8 +560,8 @@ Quin és el material més freqüent dels contenidors i com es comporta en un inc
 **P26-CONT-02 · 🟡 Mitjà**
 Com es comporta un contenidor de **paper i cartró** enfront d'un d'**orgànica**?
 - A) Tots dos cremen igual: el contingut no influeix en el comportament.
-- B) El de paper crema amb menys intensitat i el d'orgànica molt ràpidament.
-- C) El de paper té **alta facilitat d'ignició i combustió molt ràpida**; el d'orgànica crema amb **menys intensitat però molt fum**.
+- B) El de paper crema amb menys intensitat i el d'orgànica, molt ràpidament.
+- C) El de paper **s'encén i crema molt ràpid**; el d'orgànica fa **molt fum**.
 - D) Cap dels dos genera fum rellevant.
 
 *Solució:* **C)** — la taula per contingut: **rebuig** (combustió irregular i imprevisible, fum dens) · **orgànica** (menys intensitat, molt fum i mala visibilitat) · **envasos** (plàstics i materials lleugers, inflamabilitat molt elevada, propagació ràpida) · **paper i cartró** · **vidre** (no combustible, però pot **trencar-se per xoc tèrmic** i projectar fragments). *(§3.3)*
@@ -571,7 +571,7 @@ Com es comporta un contenidor de **paper i cartró** enfront d'un d'**orgànica*
 **P26-CONT-03 · 🟡 Mitjà**
 Quina és la causa més habitual dels incendis de contenidors i per què preocupen?
 - A) L'autocombustió de la matèria orgànica en època de calor.
-- B) Actes **incívics o vandàlics**; preocupen perquè poden **evolucionar amb rapidesa** cap a altres contenidors, vehicles o façanes.
+- B) Actes **incívics**; poden **evolucionar amb rapidesa**.
 - C) La fallada dels sistemes hidràulics dels contenidors soterrats.
 - D) Les brases dipositades pels serveis de neteja.
 
@@ -583,10 +583,10 @@ Quina és la causa més habitual dels incendis de contenidors i per què preocup
 Quina dificultat afegeixen els contenidors **soterrats i semisoterrats**?
 - A) Que el seu contingut és sempre orgànic.
 - B) Que no es poden apagar amb aigua.
-- C) Que no generen fums tòxics per estar tancats.
-- D) Que l'incendi es desenvolupa en una **estructura tancada** amb accés directe reduït, i sovint cal **elevar el contenidor amb la plataforma hidràulica**.
+- C) Que no generen fums tòxics perquè estan tancats sota terra.
+- D) Que crema en una **estructura tancada** amb poc accés.
 
-*Solució:* **D)** — l'extinció **per la bústia és poc eficaç**. A més, hi ha els riscos dels **sistemes hidràulics i elèctrics** (fallada de la plataforma, circuits actius, combustió de l'oli hidràulic) i risc d'**atrapament**. *(§3.2 · §3.4)*
+*Solució:* **D)** — l'incendi **crema** dins d'una **estructura tancada** amb **poc accés** directe, i sovint cal elevar el contenidor amb la plataforma hidràulica. l'extinció **per la bústia és poc eficaç**. A més, hi ha els riscos dels **sistemes hidràulics i elèctrics** (fallada de la plataforma, circuits actius, combustió de l'oli hidràulic) i risc d'**atrapament**. *(§3.2 · §3.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -604,9 +604,9 @@ Quins **riscos ocults** pot amagar un contenidor en flames?
 **P26-CONT-06 · 🟡 Mitjà**
 Què és el **foc en somort** en un contenidor i per què importa?
 - A) La combustió superficial ràpida dels envasos lleugers.
-- B) La combustió **lenta al fons**, que manté brases actives després de l'extinció aparent i provoca reignició si no es remou i refreda bé.
+- B) La combustió **lenta al fons**, que provoca **reignició**.
 - C) El foc que afecta només la tapa del contenidor.
-- D) La combustió del contingut orgànic sense flama visible ni risc.
+- D) La combustió del contingut orgànic sense flama visible ni cap risc.
 
 *Solució:* **B)** — el **foc en somort** és la combustió **lenta al fons** del contenidor, que manté **brases actives després de l'extinció aparent** i provoca **reignició** si no es remou i refreda bé. Per això la maniobra no acaba amb l'extinció de les flames: cal **remoure el contingut** amb eines manuals, i si no es pot rematar bé, es pot considerar **abocar el contingut a la via** per dispersar-lo. *(§3.4 · §3.6)*
 
@@ -626,7 +626,7 @@ Indica la resposta **INCORRECTA** sobre les maniobres en incendis de contenidors
 **P26-CONT-08 · 🔴 Avançat**
 Com es comporta un contenidor **metàl·lic** en un incendi?
 - A) Es fon i col·lapsa, i genera degoteig incandescent.
-- B) **Resisteix millor les flames**, però **transmet la calor a l'exterior** i es deforma.
+- B) **Resisteix millor**, però **transmet la calor** i es deforma.
 - C) No és combustible, però es trenca per xoc tèrmic i projecta fragments.
 - D) Crema amb menys intensitat, però genera molt fum i mala visibilitat.
 
@@ -648,9 +648,9 @@ Indica la resposta **INCORRECTA** pel que fa al comportament segons el contingut
 **P26-CONT-10 · 🔴 Avançat**
 Quins riscos afegeixen els contenidors **soterrats i semisoterrats**?
 - A) El degoteig de plàstic fos que encén vehicles i façanes properes.
-- B) La projecció de fragments de vidre per xoc tèrmic dins de l'estructura.
+- B) La projecció de fragments de vidre per xoc tèrmic dins de l'estructura soterrada.
 - C) L'acumulació de gasos a les zones baixes per efecte del gas pesant.
-- D) Els **sistemes hidràulics i elèctrics** (fallada de la plataforma, circuits actius, combustió de l'**oli hidràulic**) i el risc d'**atrapament**.
+- D) Els **sistemes hidràulics i elèctrics** i el risc d'**atrapament**.
 
 *Solució:* **D)** — a més de desenvolupar-se en una **estructura tancada** amb accés directe reduït, els soterrats i semisoterrats hi afegeixen els **sistemes hidràulics i elèctrics**: fallada de la plataforma, circuits actius i **combustió de l'oli hidràulic**, amb risc d'**atrapament**. Com que l'extinció per la bústia és poc eficaç, sovint cal **elevar el contenidor amb la plataforma hidràulica**. El degoteig de plàstic fos cap a elements adjacents és el problema típic dels de **superfície**. *(§3.2 · §3.4)*
 
@@ -672,7 +672,7 @@ Assenyala la resposta **CORRECTA** sobre els incendis de contenidors:
 - A) Els contenidors metàl·lics resisteixen pitjor les flames que els de plàstic i no transmeten calor a l'exterior.
 - B) L'atac es fa amb raig directe a curta distància, per arribar al fons del contenidor.
 - C) El contingut de vidre és combustible i accelera la propagació.
-- D) Els contenidors de plàstic són els més freqüents i, en cremar, fan degoteig incandescent; si no es poden rematar bé, se'n pot abocar el contingut a la via.
+- D) Els de plàstic són els més freqüents i fan degoteig incandescent; se'n pot abocar el contingut.
 
 *Solució:* **D)** — els de **plàstic (polietilè)** són els **més freqüents**, molt inflamables, i en cremar generen **degoteig incandescent** i fums densos; si el contingut no es pot rematar bé, es pot **abocar a la via** per dispersar-lo. Els paranys: els **metàl·lics** resisteixen **millor** les flames, però **transmeten calor**; l'atac es fa amb línia de 25 mm en alta pressió, a **distància prudent** i amb **raig difós**; i el **vidre** **no és combustible**, tot i que es pot trencar per xoc tèrmic i projectar fragments. *(§3.2 · §3.3 · §3.6)*
 
@@ -727,7 +727,7 @@ Un contenidor amb restes d'olis i dissolvents crema. Quin agent és l'indicat?
 **P26-URB-01 · 🟡 Mitjà**
 Per què els incendis de **pneumàtics** són especialment problemàtics?
 - A) Perquè cremen molt ràpidament i s'esgoten en pocs minuts.
-- B) Perquè el foc **penetra en profunditat** i pot durar **hores o dies**, amb fums molt tòxics (hidrocarburs, metalls pesants) i contaminació greu.
+- B) Perquè el foc **penetra en profunditat** i dura **hores o dies**.
 - C) Perquè no es poden refredar amb aigua.
 - D) Perquè només es donen en instal·lacions industrials autoritzades.
 
@@ -759,10 +759,10 @@ Com s'ataquen els incendis de **plàstics i gomes**?
 
 **P26-URB-04 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre les concentracions de material sòlid a l'exterior:
-- A) Tenen poca càrrega de foc perquè estan a l'aire lliure.
-- B) Tenen **càrrega de foc molt elevada** i risc de propagació ràpida per radiació i convecció a façanes, vehicles i vegetació; en grans acumulacions s'usen **humectants o escuma**.
+- A) Tenen poca càrrega de foc perquè estan a l'aire lliure i la calor es dissipa ràpidament.
+- B) Tenen **càrrega de foc molt elevada**; en grans acumulacions s'usen **humectants o escuma**.
 - C) Només comporten risc si contenen residus perillosos.
-- D) S'ataquen sempre amb raig tens per dispersar la pila.
+- D) S'ataquen sempre amb raig tens a curta distància per dispersar la pila i arribar al fons.
 
 *Solució:* **B)** — tenen **càrrega de foc molt elevada** i risc de propagació ràpida per **radiació i convecció** a façanes, vehicles i vegetació; en grans acumulacions calen **humectants o escuma**. Piles de fusta, mobles o runa amb residus. La maniobra base és **aigua polvoritzada o con d'atac** per reduir la intensitat. ⚠️ Recorda que aquest apartat del manual és una **síntesi operativa** i **no substitueix** els procediments específics. *(§4 · §4.1)*
 
@@ -772,7 +772,7 @@ Assenyala la resposta **CORRECTA** sobre les concentracions de material sòlid a
 Quina és la tècnica més efectiva en un incendi d'**abocador o d'escombraries**?
 - A) L'atac amb raig difós des de la màxima distància efectiva per evitar l'enfonsament.
 - B) L'aplicació d'escuma d'alta expansió per sufocar tota la superfície de la massa.
-- C) La **remoció del material** amb eines manuals o maquinària, aplicant **aigua a alta pressió als punts calents**.
+- C) La **remoció del material** amb **aigua a alta pressió als punts calents**.
 - D) L'establiment de tallafocs perimetrals i la retirada del material no cremat.
 
 *Solució:* **C)** — com que el foc **penetra en profunditat**, la tècnica més efectiva és **remoure el material** —amb eines manuals o maquinària pesada— mentre s'aplica **aigua a alta pressió als punts calents**. Si l'extinció completa és inviable, es recorre a la **combustió controlada** minimitzant els efectes. ⚠️ Cal comptar amb el **risc d'enfonsament de la massa de residus**, que afecta bombers i maquinària. *(§4.4)*
@@ -781,8 +781,8 @@ Quina és la tècnica més efectiva en un incendi d'**abocador o d'escombraries*
 
 **P26-URB-06 · 🔴 Avançat**
 Quina tàctica preveu el manual en grans acumulacions de **pneumàtics**?
-- A) **Controlar la propagació**, establir **tallafocs** i, si cal, permetre una **combustió controlada**.
-- B) Atacar amb aigua polvoritzada fins a l'extinció completa de tots els focus.
+- A) **Controlar la propagació** amb **tallafocs** i, si cal, **combustió controlada**.
+- B) Atacar amb aigua polvoritzada fins a l'extinció completa de tots els focus actius.
 - C) Remoure el material amb maquinària pesada i refredar-lo amb raig directe.
 - D) Abocar el material a una zona oberta per dispersar-lo i deixar-lo refredar.
 

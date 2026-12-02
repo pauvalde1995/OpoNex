@@ -245,10 +245,10 @@ En una reacció termita, d'on prové l'oxigen que alimenta la reacció?
 
 **P08-OXI-03 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** pel que fa a la diferència entre deflagració i detonació:
-- A) La deflagració es propaga per sobre d'1 m/s però per sota de la velocitat del so; la detonació ho fa a velocitat supersònica.
+- A) La deflagració és més lenta que el so (> 1 m/s); la detonació, supersònica.
 - B) La deflagració és supersònica i la detonació subsònica.
 - C) La deflagració genera ona de xoc d'alta energia i la detonació no.
-- D) Totes dues són subsòniques; només es diferencien per la pressió assolida.
+- D) Totes dues són subsòniques; només es diferencien per la pressió màxima assolida.
 
 *Solució:* **A)** — la deflagració és **subsònica** (> 1 m/s) i produeix pressió per expansió dels gasos, però sense ona de xoc d'alta energia. La detonació és **supersònica** i crea una ona de xoc destructiva. *(§3.1.1)*
 
@@ -360,7 +360,7 @@ Segons la classificació per reacció al foc, on s'inclouen la gasolina, el gas 
 **P08-COMB-05 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** respecte a les Euroclasses:
 - A) Classifiquen els focs segons el combustible implicat, i són la base de la norma UNE-EN 2.
-- B) Classifiquen la reacció al foc dels materials segons la norma EN 13501-1, considerant a més altres factors de seguretat.
+- B) Classifiquen la reacció al foc dels materials segons la norma EN 13501-1.
 - C) Determinen el temps de resistència al foc de les estructures en minuts.
 - D) Només s'apliquen a materials metàl·lics en construcció.
 
@@ -461,8 +461,8 @@ Quines **quatre famílies** de fonts d'ignició distingeix el manual?
 **P08-IGN-02 · 🔴 Avançat**
 Què té d'excepcional la **combustió espontània** com a font d'ignició?
 - A) Que només es dona en materials sintètics d'alta càrrega calorífica.
-- B) Que necessita una guspira mecànica inicial, per petita que sigui.
-- C) Que arriba al punt d'ignició **sense cap font externa**, per calor generada lentament pel propi material.
+- B) Que necessita una guspira mecànica inicial, per petita que sigui, per arrencar.
+- C) Que s'encén **sense cap font externa**, per calor del propi material.
 - D) Que es produeix exclusivament en atmosferes enriquides en oxigen.
 
 *Solució:* **C)** — en la combustió espontània són **materials orgànics** —teles impregnades d'oli, fenc, matèria orgànica, encenalls mal emmagatzemats— els que **generen calor lentament** per oxidació o per acció bacteriana; si aquesta calor **no es dissipa**, el material pot arribar al seu **punt d'ignició sense cap font externa**. És una font **química**, i per això l'emmagatzematge d'aquests materials és un risc en si mateix. *(§7)*
@@ -504,8 +504,8 @@ Per què la humitat elevada d'un combustible en retarda la ignició?
 
 **P08-COND-04 · 🔴 Avançat**
 En un incendi limitat per la ventilació (ILV), per què està governat el foc i quin risc comporta?
-- A) Per la disponibilitat de combustible; el risc és el flashover per càrrega de foc.
-- B) Per la disponibilitat d'oxigen; una aportació d'aire sobtada pot desencadenar una reignició violenta.
+- A) Per la disponibilitat de combustible; el risc és el flashover per l'elevada càrrega de foc.
+- B) Per l'oxigen disponible; una entrada d'aire sobtada pot provocar una reignició violenta.
 - C) Per la temperatura exterior; el risc és la dilatació de les estructures.
 - D) Per la humitat ambiental; el risc és la pèrdua de visibilitat.
 
@@ -520,7 +520,7 @@ Per què els **sòlids en pols** són un cas especialment perillós de superfíc
 - A) Perquè la pols redueix el poder calorífic del material i allarga la combustió.
 - B) Perquè la pols desplaça l'oxigen i genera atmosferes sobresaturades de combustible.
 - C) Perquè les partícules fines tenen un punt d'autoinflamació molt més baix que el material sencer.
-- D) Perquè en reduir la mida de partícula la superfície de contacte amb l'aire **augmenta exponencialment**, i la pols dispersa pot provocar una **explosió de pols**.
+- D) Perquè la superfície de contacte **augmenta exponencialment** i hi pot haver **explosió de pols**.
 
 *Solució:* **D)** — a menys mida de partícula, **més superfície de contacte** amb l'aire, i creix de manera **exponencial**: si la pols es **dispersa**, forma un núvol de partícules combustibles que davant d'una font d'ignició provoca una **explosió de pols extremadament violenta**. Els casos del manual són la **pols de fusta** de les serradores, la **farina**, el **sucre glaç** i la **pols de cereals** en sitges. El mateix principi explica que la **gasolina polvoritzada** cremi gairebé instantàniament mentre un bassal crema lentament. *(§8.2)*
 
@@ -673,7 +673,7 @@ Quins senyals fan sospitar d'un backdraft imminent?
 
 **P08-EXTR-03 · 🔴 Avançat**
 Quina és la diferència essencial entre el flashover i el backdraft?
-- A) El flashover és principalment un fenomen tèrmic; el backdraft respon a la manca d'oxigen i la posterior entrada sobtada d'aire.
+- A) El flashover és sobretot tèrmic; el backdraft, manca d'oxigen i entrada sobtada d'aire.
 - B) El flashover només es dona amb ventilació limitada i el backdraft només amb bona ventilació.
 - C) El backdraft afecta tot l'espai i el flashover només el sostre.
 - D) El flashover és una explosió i el backdraft una deflagració lenta.
@@ -721,10 +721,10 @@ Una flama taronja o groga amb molt fum negre és indicativa de:
 
 **P08-PROD-03 · 🔴 Avançat**
 Per què el **fibrociment** és un cas delicat de contaminació post-incendi?
-- A) Perquè, tot i **no ser combustible**, les altes temperatures en poden **disgregar les fibres d'amiant** en partícules molt fines que es dispersen amb el fum.
+- A) Perquè, **no sent combustible**, la calor en pot **disgregar les fibres d'amiant**.
 - B) Perquè en cremar allibera cianur d'hidrogen, com el poliuretà dels entapissats.
 - C) Perquè és el material que més contribueix a contaminar l'aigua d'extinció.
-- D) Perquè es desprèn en plaques senceres i genera risc de col·lapse de la coberta.
+- D) Perquè es desprèn en plaques senceres i genera risc de col·lapse de la coberta sobre l'equip.
 
 *Solució:* **A)** — el fibrociment de cobertes, xemeneies i dipòsits **no és combustible**, però la calor pot **disgregar-ne les fibres d'amiant** en partícules molt fines que **viatgen amb el fum**; inhalades, causen **asbestosi** i càncer. És un dels dos vessants de la contaminació post-incendi, al costat de l'**aigua d'extinció**, que en barrejar-se amb els productes de combustió es converteix en un residu altament contaminant capaç d'arribar a aqüífers, rius i clavegueram. El **cianur d'hidrogen** del **poliuretà** és un gas de la combustió, no un residu sòlid. *(§12.4 · §12.1)*
 
@@ -800,8 +800,8 @@ Assenyala la resposta **CORRECTA** respecte a la pols química ABC:
 
 **P08-AGE-05 · 🔴 Avançat**
 Quina diferència essencial hi ha entre el CO₂ i els gasos inerts (nitrogen, argó) com a agents extintors?
-- A) Cap: tots dos actuen exclusivament per sufocació i amb el mateix risc per a les persones.
-- B) El CO₂ actua per sufocació amb refredament secundari i és tòxic a concentracions extintores; els inerts actuen exclusivament per sufocació i es dissenyen a 10–12,5 % d'oxigen per permetre l'evacuació.
+- A) Cap: tots dos actuen exclusivament per sufocació i amb el mateix risc per a les persones exposades.
+- B) El CO₂ també refreda i és tòxic; els inerts només sufoquen i deixen un 10–12,5 % d'oxigen.
 - C) Els gasos inerts actuen per inhibició química i el CO₂ per refredament.
 - D) El CO₂ no és conductor però els gasos inerts sí.
 
@@ -812,7 +812,7 @@ Quina diferència essencial hi ha entre el CO₂ i els gasos inerts (nitrogen, a
 **P08-AGE-06 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** respecte a les prohibicions que afecten els agents extintors:
 - A) Els halons es van prohibir el 2025 i les escumes AFFF el 1994.
-- B) Els halons es van prohibir el 1994 pel Protocol de Montreal, i les escumes AFFF i FFFP el 4 de juliol de 2025 a la UE.
+- B) Halons prohibits el 1994 (Montreal); AFFF i FFFP, el 4 de juliol de 2025 a la UE.
 - C) Només s'han prohibit els halons; les escumes fluorades segueixen autoritzades sense restriccions.
 - D) Les prohibicions afecten la pols química ABC per la seva corrosivitat.
 

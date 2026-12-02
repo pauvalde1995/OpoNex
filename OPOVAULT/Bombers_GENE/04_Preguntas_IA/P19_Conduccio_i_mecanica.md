@@ -78,8 +78,8 @@ Indica la resposta **INCORRECTA** sobre les responsabilitats del conductor d'un 
 
 **P19-COND-04 · 🟡 Mitjà**
 Què exigeix la circulació **en comboi**?
-- A) Adaptar la velocitat al **vehicle més lent**, mantenir les distàncies i la línia de visió entre vehicles, i no fer avançaments innecessaris ni bloquejar cruïlles.
-- B) Que cada vehicle circuli a la seva velocitat òptima i es reagrupin al lloc.
+- A) Anar a la velocitat del **vehicle més lent** i mantenir distàncies i visió.
+- B) Que cada vehicle circuli a la seva velocitat òptima i es reagrupin al lloc del servei.
 - C) Que només el primer vehicle porti els senyals prioritaris activats.
 - D) Que el comboi no superi mai els tres vehicles.
 
@@ -147,9 +147,9 @@ Quin efecte pot tenir un ús **excessiu o inadequat** de les sirenes?
 **P19-SEN-04 · 🔴 Avançat**
 Què recomana el manual per als serveis amb indicis de possible **conducta d'autòlisi**?
 - A) Reforçar els senyals acústics per dissuadir la persona.
-- B) Circular sense senyals des de la sortida del parc.
-- C) Que en la **fase final del desplaçament** —si no compromet la seguretat viària— es **desactivin sirenes i llums prioritaris**, per reduir l'impacte emocional i afavorir una aproximació discreta.
-- D) Aturar el vehicle a distància i completar l'aproximació a peu, sempre.
+- B) Circular sense cap senyal prioritari des de la mateixa sortida del parc de bombers.
+- C) **Desactivar sirenes i llums** en la **fase final del desplaçament**, si és segur.
+- D) Aturar el vehicle a distància i completar l'aproximació a peu, sempre i en tots els casos.
 
 *Solució:* **C)** — el manual recomana que en la **fase final del desplaçament** —si no compromet la seguretat viària— es **desactivin sirenes i llums prioritaris**, per **reduir l'impacte sobre la persona**. El manual hi afegeix un matís que desmenteix les opcions absolutes: **sempre subordinat a l'avaluació de riscos del moment**. En la mateixa línia, cal reduir l'ús dels senyals en **zones escolars o de nit**, on poden generar alarma o confusió. *(§3.2)*
 
@@ -157,7 +157,7 @@ Què recomana el manual per als serveis amb indicis de possible **conducta d'aut
 
 **P19-SEN-05 · ⚫ Molt difícil**
 Indica la resposta **INCORRECTA** sobre la senyalització dels vehicles d'emergència:
-- A) En un servei amb indicis d'autòlisi, cal mantenir les sirenes i els llums fins a l'arribada, perquè la persona sàpiga que l'ajuda és a prop.
+- A) Amb indicis d'autòlisi, cal mantenir sirenes i llums fins a l'arribada.
 - B) Les sirenes només es poden utilitzar en serveis d'urgència i sempre de forma simultània amb la senyalització lluminosa.
 - C) Els dispositius lluminosos són de color blau i se situen a la part superior i davantera del vehicle.
 - D) La prioritat de pas només és efectiva quan el vehicle circula amb els senyals lluminosos i acústics activats alhora.
@@ -205,7 +205,7 @@ Quan s'ha d'activar la **reductora**?
 Quan s'han d'activar els **bloquejadors de diferencials**?
 - A) Un cop el vehicle ja s'ha encallat, per poder sortir-ne.
 - B) En qualsevol terreny, per millorar sempre la tracció.
-- C) **Abans d'entrar en una zona complicada**, mai quan el vehicle ja està encallat i mai sobre asfalt o terreny amb bona adherència.
+- C) **Abans d'entrar en una zona complicada**.
 - D) Només en marxa enrere.
 
 *Solució:* **C)** — s'han d'activar **abans d'entrar en una zona complicada**, **mai** amb el vehicle ja encallat i **mai** sobre asfalt o terreny amb bona adherència. Activar-los amb el vehicle encallat **podria danyar els mecanismes**, i fer-ho en terreny adherent provoca **desgast, sobreescalfament i ruptura de paliers**. És un ús **tècnic i planificat**, no una reacció. *(§4.1.3 · §5.5.2)*
@@ -214,8 +214,8 @@ Quan s'han d'activar els **bloquejadors de diferencials**?
 
 **P19-FOR-03 · 🟡 Mitjà**
 Per què el manual insisteix en la **lectura del terreny** en camins forestals?
-- A) Perquè la normativa obliga a fer un reconeixement previ a peu.
-- B) Perquè els camins són **molt canviants** (terra solta, fang, pedres, guals) amb pendents pronunciades i corbes tancades, i **és fàcil que una roda perdi contacte amb el terra**.
+- A) Perquè la normativa obliga a fer un reconeixement previ a peu abans d'entrar-hi amb el vehicle.
+- B) Perquè els camins són **molt canviants** i un vehicle gran hi pot quedar **bloquejat**.
 - C) Perquè permet calcular el consum de combustible del trajecte.
 - D) Perquè determina quin tipus de mànega s'ha de desplegar.
 
@@ -228,7 +228,7 @@ Quina tècnica de conducció es recomana en camins forestals?
 - A) Marxa curta i revolucions altes, per tenir resposta immediata.
 - B) Frenar amb el pedal en les baixades llargues, per controlar millor la velocitat.
 - C) Aturar-se a mitja pujada per valorar el terreny abans de continuar.
-- D) Suau, progressiva i anticipada: **marxa llarga amb revolucions baixes** per aprofitar la inèrcia, sense frenades ni acceleracions brusques, i **fre motor** en baixades prolongades.
+- D) Suau i anticipada: **marxa llarga, revolucions baixes** i **fre motor**.
 
 *Solució:* **D)** — el **fre motor** evita el **sobreescalfament dels frens** (per això «Frenar amb el pedal en les baixades llargues, per controlar millor la velocitat» és fals) i **no cal aturar-se a mitja pujada**, perquè després costa molt tornar a arrencar. *(§4.1.4)*
 
@@ -295,8 +295,8 @@ Per sota de quina temperatura perden gran part de l'adherència els pneumàtics 
 Quines regles s'apliquen a l'ús de **cadenes**?
 - A) Es munten al davant en vehicles pesants i permeten circular fins a 70 km/h.
 - B) Es poden deixar posades en tornar a l'asfalt, si el trajecte és curt.
-- C) Es munten un cop dins de la zona complicada, quan es nota la pèrdua d'adherència.
-- D) Al **darrere** en vehicles pesants, **no superar 40–50 km/h**, muntar-les **abans** de la zona complicada, **retirar-les en tornar a l'asfalt** i revisar-ne la tensió.
+- C) Es munten un cop dins de la zona complicada, quan es nota la pèrdua d'adherència de les rodes.
+- D) Al **darrere**, a **40–50 km/h**, **abans** de la zona i **retirar-les** a l'asfalt.
 
 *Solució:* **D)** — les regles són quatre: cadenes **al darrere** en vehicles pesants, **no superar els 40–50 km/h**, muntar-les **abans** de la zona complicada i **retirar-les** en tornar a l'asfalt. Les quatre condicions van juntes. També cal conduir suaument, ajustar la pressió dels pneumàtics i, quan es pugui, circular **sobre les roderes d'altres vehicles**. *(§4.4)*
 
@@ -337,8 +337,8 @@ On és especialment perillós el **vent lateral** per a un vehicle gran?
 
 **P19-METEO-06 · 🔴 Avançat**
 Quines regles s'apliquen a la circulació **amb cadenes**?
-- A) **No superar els 40 o 50 km/h**, col·locar-les **al darrere** en vehicles pesants i **retirar-les** en tornar a l'asfalt.
-- B) No superar els 70 km/h i col·locar-les sempre a l'eix davanter, que és el que dirigeix.
+- A) **Màxim 40–50 km/h**, **al darrere** en pesants i **retirar-les** a l'asfalt.
+- B) No superar els 70 km/h i col·locar-les sempre a l'eix davanter, que és el que dirigeix el vehicle.
 - C) Mantenir-les col·locades tot el servei, també en asfalt, per no perdre temps.
 - D) No superar els 40 km/h i col·locar-les només si la temperatura baixa de 0 °C.
 
@@ -405,9 +405,9 @@ Quina tracció és habitual en **vehicles pesants** i per què?
 
 **P19-MEC-03 · 🔴 Avançat**
 Quins són els **tres angles** que determinen la capacitat d'un vehicle per superar obstacles?
-- A) Angle d'atac (frontal), angle de sortida (posterior) i angle **ventral o de panxa**.
+- A) Angle d'atac, angle de sortida i angle **ventral**.
 - B) Angle d'inclinació, angle de gir i angle de bolcada.
-- C) Angle de pendent, angle de talús i angle de gual.
+- C) Angle de pendent, angle de talús i angle de gual màxim.
 - D) Angle de direcció, angle de càmber i angle d'avanç.
 
 *Solució:* **A)** — l'**angle d'atac** marca la capacitat d'afrontar pujades, pedres o vorades; el **de sortida**, de baixar d'un pendent sense tocar la part posterior; i el **ventral**, de superar un obstacle central (un turonet, una cresta) sense que el xassís toqui el terra. *(§5.6)*
@@ -417,7 +417,7 @@ Quins són els **tres angles** que determinen la capacitat d'un vehicle per supe
 **P19-MEC-04 · 🟡 Mitjà**
 Per a què serveix la **presa de força**?
 - A) Per augmentar el parell del motor en pendents pronunciades.
-- B) Per **aprofitar l'energia de la cadena cinemàtica per moure elements auxiliars** del camió, com la bomba d'aigua o els sistemes hidràulics.
+- B) Per **moure elements auxiliars** com la bomba d'aigua.
 - C) Per bloquejar els diferencials des de la cabina.
 - D) Per connectar la tracció total en vehicles 4x4 opcionals.
 
@@ -429,7 +429,7 @@ Per a què serveix la **presa de força**?
 Què indiquen les alertes del quadre de comandament segons el color?
 - A) Les taronges obliguen a aturar i les vermelles són informatives.
 - B) Totes les alertes obliguen a aturar el vehicle immediatament.
-- C) Les **taronges** indiquen **precaució** (revisar aviat) i les **vermelles** obliguen a **aturar el vehicle immediatament**.
+- C) **Taronja**: **precaució**; **vermella**: **aturar el vehicle**.
 - D) El color no té significat normalitzat: depèn del fabricant.
 
 *Solució:* **C)** — les **taronges** indiquen **precaució** —revisar aviat— i les **vermelles** obliguen a **aturar el vehicle immediatament**. El conductor **no ha de solucionar l'avaria** (això és del taller), però sí saber-la **detectar, descriure i actuar amb seguretat**. Símptomes d'alerta: sons estranys, vibracions o canvis en la resposta del volant, **fum de color anòmal** (blau, blanc o negre), pèrdua sobtada de potència, temperatura alta o olor de cremat. *(§5.8)*
@@ -452,7 +452,7 @@ Indica la resposta **INCORRECTA** sobre l'ús de la reductora i la tracció en u
 - A) Per passar de 2H a 4H es pot fer en marxa, a menys de 40 km/h i en línia recta.
 - B) Per passar de 4H a 4L, o a l'inrevés, cal aturar-se completament i passar per punt mort.
 - C) Per passar de 4H a 2H no cal aturar-se.
-- D) En un 4x4 permanent, es pot canviar entre marxes llargues i curtes en marxa, a menys de 40 km/h.
+- D) En un 4x4 permanent es pot canviar de llargues a curtes en marxa.
 
 *Solució:* **D)** — la falsa és la del 4x4 permanent: en aquests vehicles cal **sempre aturar-se i passar per punt mort** per canviar entre marxes llargues i curtes. Els 40 km/h en línia recta són la condició per passar de **2H a 4H**. Les altres són certes: **2H → 4H** en marxa a **menys de 40 km/h** i en **línia recta**; **4H ↔ 4L** aturat i en **punt mort**; i **4H → 2H** sense aturar-se. *(§4.1.1 · §5.4)*
 
@@ -530,8 +530,8 @@ Quins símptomes indiquen un problema al sistema de frenada?
 Quin tipus de moll és el més adequat per a **camions pesants** i quin n'és l'inconvenient?
 - A) L'helicoïdal: conducció suau, però poc adequat per a càrregues extremes.
 - B) El pneumàtic: gran adaptabilitat, però més complex i amb més manteniment.
-- C) **El de fulla (ballestes)**: molt resistent i durador, però **menys confort** (més vibracions).
-- D) Cap: els camions pesants no porten molls, només amortidors.
+- C) **El de fulla (ballestes)**: resistent, però **menys confort**.
+- D) Cap: els camions pesants no porten molls, només amortidors hidràulics.
 
 *Solució:* **C)** — el més adequat és el de **fulla o ballestes**: molt resistent i durador, però amb **menys confort** per les vibracions. Els **helicoïdals** van en vehicles mitjans o eixos davanters, i els **pneumàtics** (bosses d'aire comprimit) permeten **ajustar l'altura i la duresa** segons càrrega i terreny. Els **amortidors** controlen el moviment dels molls: sense ells el vehicle **rebotaria**. *(§5.3.2)*
 
@@ -585,10 +585,10 @@ Quines precaucions cal seguir per canviar de **4H a 4L**?
 
 **P19-TRAC-03 · 🟡 Mitjà**
 Per què és necessari el **diferencial**?
-- A) Perquè permet que les rodes dels eixos motrius girin a **diferent nombre de revolucions**, cosa necessària en corbes, on cada roda recorre una longitud diferent.
+- A) Perquè les rodes motrius girin a **diferent nombre de revolucions** a les corbes.
 - B) Perquè augmenta el parell motor a baixa velocitat.
 - C) Perquè reparteix el pes entre els dos eixos del vehicle.
-- D) Perquè permet desconnectar la tracció davantera en asfalt.
+- D) Perquè permet desconnectar la tracció davantera quan es circula per asfalt sec.
 
 *Solució:* **A)** — el **diferencial** és necessari perquè permet que les rodes dels eixos motrius girin a **diferent nombre de revolucions**, cosa imprescindible en corbes, on cada roda recorre una distància diferent. I alhora **transmet el parell motor**. El problema apareix quan una roda perd adherència: en un diferencial **no bloquejable**, tota la força hi va i el vehicle s'atura. *(§5.5 · §5.5.1)*
 
@@ -608,9 +608,9 @@ Quants diferencials poden bloquejar els vehicles pesants de la DGPEIS i amb quin
 **P19-TRAC-05 · 🔴 Avançat**
 Quina és la **seqüència lògica** de bloqueig dels diferencials i a quines velocitats?
 - A) Anterior (5 km/h) → posterior (5 km/h) → central (40 km/h).
-- B) Tots tres alhora, amb el vehicle aturat.
+- B) Tots tres alhora, amb el vehicle aturat i en punt mort.
 - C) Posterior (40 km/h) → central (5 km/h) → anterior (5 km/h).
-- D) **Central (fins a 40 km/h) → posterior (fins a 5 km/h) → anterior (fins a 5 km/h)**, sempre en línia recta.
+- D) **Central (40 km/h) → posterior (5) → anterior (5)**.
 
 *Solució:* **D)** — el central també s'anomena **longitudinal**. ⚠️ L'**anterior** té un efecte afegit: **impedeix qualsevol gir**. Si no es compleixen les condicions de velocitat i trajectòria, **millor aturar-se i bloquejar**. *(§5.5.2)*
 
@@ -632,7 +632,7 @@ En quines condicions es pot passar de **2H a 4H** i de **4H a 2H**?
 - A) Totes dues maniobres exigeixen aturar el vehicle completament i passar per punt mort.
 - B) De 2H a 4H sense aturar i a qualsevol velocitat; de 4H a 2H, aturant el vehicle.
 - C) Totes dues maniobres es poden fer en marxa i sense cap limitació de velocitat.
-- D) De **2H a 4H en marxa a menys de 40 km/h** i en línia recta; de **4H a 2H sense necessitat d'aturar**.
+- D) De **2H a 4H en marxa a <40 km/h**; de **4H a 2H sense aturar**.
 
 *Solució:* **D)** — el pas de **2H a 4H** es fa **en marxa per sota de 40 km/h** i en **línia recta**, i el de **4H a 2H** **sense necessitat d'aturar-se**. El que sí que exigeix **aturada completa i pas per punt mort** és el canvi **4H ↔ 4L**, i també el **4x4 permanent**, perquè els engranatges de la **caixa de transferència** encaixin sense danys. *(§5.4)*
 
@@ -697,10 +697,10 @@ Quina diferència hi ha entre **seguretat activa** i **seguretat passiva**?
 
 **P19-SEG-02 · 🟡 Mitjà**
 Quin paper té el **coneixement tècnic** del vehicle segons el manual?
-- A) És competència exclusiva del taller i no afecta la conducció.
+- A) És competència exclusiva del taller i no afecta en res la conducció del vehicle.
 - B) Serveix únicament per emplenar el comunicat d'avaries.
 - C) Només és rellevant en vehicles de nova generació.
-- D) Permet **actuar amb criteri davant imprevistos**, treure el màxim rendiment amb seguretat i contribuir al **manteniment preventiu i la detecció precoç d'avaries**.
+- D) Permet **actuar amb criteri davant imprevistos** i **detectar avaries aviat**.
 
 *Solució:* **D)** — el **coneixement tècnic** permet **actuar amb criteri davant imprevistos**, treure el màxim rendiment amb seguretat i contribuir al **manteniment preventiu i la detecció precoç d'avaries**. El manual recorda que la velocitat, l'estat del vehicle, les condicions meteorològiques i la fatiga poden ser decisius en un accident, i que **molts serien evitables amb anticipació i formació**. *(§1.3)*
 
@@ -719,10 +719,10 @@ Què fa el sistema **ABS** i des de quan és obligatori als vehicles nous de la 
 
 **P19-SEG-04 · 🔴 Avançat**
 Quin sistema evita **derrapatges i pèrdua de control** actuant sobre els frens de rodes concretes?
-- A) L'ABS.
+- A) L'ABS (antibloqueig de frens).
 - B) El control de tracció (ASR/TCS).
-- C) El **control d'estabilitat (ESP, ESC, VDC, VSC)**.
-- D) El retardador o intarder.
+- C) El **control d'estabilitat (ESP)**.
+- D) El retardador hidràulic o intarder.
 
 *Solució:* **C)** — actua sobre els frens de rodes concretes **i redueix la potència del motor**, corregint la trajectòria si no coincideix amb el volant. És **obligatori a la UE des del 2014**. ⚠️ No confondre'l amb el **control de tracció**, que és el que evita que les rodes **patinin en acceleracions fortes** sobre superfícies lliscants. *(§6.1)*
 
@@ -731,7 +731,7 @@ Quin sistema evita **derrapatges i pèrdua de control** actuant sobre els frens 
 **P19-SEG-05 · 🟡 Mitjà**
 Què és el sistema **eCall**?
 - A) El sistema de comunicació interna entre la cabina i la sala de coordinació.
-- B) Un avís automàtic d'emergència que, amb GPS i SIM integrada, **envia una trucada al 112** amb la posició exacta i les dades del vehicle; **obligatori a Europa des del 2018**.
+- B) Un avís automàtic que **truca al 112** amb la posició del vehicle.
 - C) L'alerta acústica de cinturó no cordat.
 - D) El registrador de dades de conducció per a l'anàlisi d'accidents.
 
@@ -754,8 +754,8 @@ Com han de quedar col·locats els **reposacaps**?
 Assenyala la resposta **CORRECTA** sobre els criteris generals de seguretat en la conducció:
 - A) El cinturó es pot descordar durant la marxa per acabar de vestir l'EPI.
 - B) El conductor pot usar taps o protectors d'oïda si la sirena és molt intensa.
-- C) L'ús del cinturó és obligatori per a **tots els ocupants durant tot el trajecte, sense excepció**; de fet, molts accidents a Bombers es produeixen en **trajectes no urgents**.
-- D) L'EPI complet s'ha de vestir sempre abans de sortir del parc, sense excepció.
+- C) El cinturó és obligatori per a **tots els ocupants durant tot el trajecte**.
+- D) L'EPI complet s'ha de vestir sempre abans de sortir del parc, sense cap excepció possible.
 
 *Solució:* **C)** — el dada dels trajectes no urgents és la que dona pes a la norma. La resta: **prohibit descordar-se el cinturó durant la marxa** · el conductor **no pot usar taps ni protectors d'oïda**, perquè ha de percebre els senyals i sorolls · i és el **cap de sortida** qui valora si cal tot l'EPI abans o es completa al lloc. *(§6.2)*
 
@@ -774,8 +774,8 @@ En quina posició s'han de mantenir les mans al volant?
 
 **P19-SEG-09 · 🟡 Mitjà**
 Què cal fer en arribar al parc després d'un servei?
-- A) Restaurar l'operativitat, garantir nivell suficient de combustible i **AdBlue** i, en vehicles de nova generació, **deixar-los endollats** a la cotxera.
-- B) Deixar el vehicle tal com està fins a la revisió diària de l'endemà.
+- A) Restaurar l'operativitat, el combustible i l'**AdBlue**, i **endollar** els nous.
+- B) Deixar el vehicle tal com està fins a la revisió diària de l'endemà al matí.
 - C) Buidar completament la cisterna per evitar corrosió.
 - D) Desconnectar la bateria per evitar descàrregues.
 
@@ -786,7 +786,7 @@ Què cal fer en arribar al parc després d'un servei?
 **P19-SEG-10 · 🔴 Avançat**
 Quina limitació concreta té el **conductor** quant a l'equip de protecció?
 - A) No pot portar casc durant el trajecte, perquè redueix el camp visual.
-- B) **No pot usar taps ni protectors d'oïda**, perquè ha de **percebre els senyals i els sorolls**.
+- B) **No pot usar taps ni protectors d'oïda**.
 - C) No pot vestir l'EPI complet abans del trajecte en cap cas.
 - D) No pot portar guants d'intervenció mentre condueix el vehicle.
 
@@ -809,7 +809,7 @@ Assenyala la resposta **CORRECTA** respecte a les dates d'obligatorietat a la UE
 Amb quines eines s'ha de preparar el **coneixement del recorregut** abans d'un servei?
 - A) Amb la informació que faciliti la sala de control durant el trajecte mateix.
 - B) Amb el navegador del vehicle, que ja prioritza la ruta més ràpida.
-- C) Amb la **cartografia** i les **fitxes de risc FOER**, definint prèviament l'itinerari **més segur i ràpid**.
+- C) Amb la **cartografia** i les **fitxes FOER**.
 - D) Amb l'experiència del conductor, que és el criteri que el manual considera decisiu.
 
 *Solució:* **C)** — el manual demana **definir prèviament l'itinerari més segur i ràpid** amb les eines operatives: la **cartografia** i les **fitxes de risc FOER**. I afegeix que cal **conèixer la ubicació del material** del vehicle i fer-ne seguiment. Noteu el matís: l'itinerari ha de ser **segur i ràpid**, no només ràpid, en coherència amb l'objectiu de **minimitzar el temps global de la intervenció** i no el del trajecte. *(§2.1 · §6.2)*

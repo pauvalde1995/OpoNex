@@ -66,10 +66,10 @@ En quines instal·lacions elèctriques podem actuar i fer talls de subministrame
 
 **P12-XAR-03 · 🟡 Mitjà**
 Segons el **REBT**, on és la frontera entre alta i baixa tensió?
-- A) A 400 V.
-- B) A 66 kV.
-- C) A 230 V.
-- D) Més d'1 kV en AC és alta tensió; menys de 1.000 V en AC, baixa tensió.
+- A) A 400 V en corrent altern.
+- B) A 66 kV en corrent altern.
+- C) A 230 V en corrent altern.
+- D) A 1 kV en corrent altern.
 
 *Solució:* **D)** — la frontera del **REBT** és **més d'1 kV en AC** per a l'alta tensió i **menys de 1.000 V en AC** per a la baixa. El REBT només estableix aquestes dues categories. Els **66 kV** del distractor «A 66 kV» són la frontera entre alta i mitja tensió, però això ja és una distinció pròpia de la **xarxa de transport i distribució**, no del reglament. *(§2.2.2)*
 
@@ -77,10 +77,10 @@ Segons el **REBT**, on és la frontera entre alta i baixa tensió?
 
 **P12-XAR-04 · 🟡 Mitjà**
 Com es classifiquen les xarxes de transport i distribució segons la tensió?
-- A) AT més de 66 kV (transport) · MT entre 1 i 66 kV (distribució primària) · BT menys de 1.000 V.
-- B) AT més de 400 kV · MT entre 66 i 10 kV · BT menys de 230 V.
-- C) AT més de 1 kV · MT entre 1 kV i 400 V · BT menys de 400 V.
-- D) AT més de 25 kV · MT entre 25 kV i 1 kV · BT menys de 1.000 V.
+- A) AT > 66 kV · MT entre 1 i 66 kV · BT < 1.000 V.
+- B) AT > 400 kV · MT entre 66 i 10 kV · BT < 230 V.
+- C) AT > 1 kV · MT entre 1 kV i 400 V · BT < 400 V.
+- D) AT > 25 kV · MT entre 25 kV i 1 kV · BT < 1.000 V.
 
 *Solució:* **A)** — la classificació és **AT per sobre de 66 kV** (transport), **MT entre 1 i 66 kV** (distribució primària) i **BT per sota de 1.000 V**. el transport pot arribar als **400.000 V**. Ara bé, el manual avisa que el voltatge frontera entre alta i mitja és **difús**: el que realment diferencia les xarxes és la seva **funció** (transport = grans quantitats a grans distàncies, operat en exclusiva per **REE**; distribució = portar-la fins al consumidor final). *(§2.2.2)*
 
@@ -88,9 +88,9 @@ Com es classifiquen les xarxes de transport i distribució segons la tensió?
 
 **P12-XAR-05 · 🟡 Mitjà**
 Quina d'aquestes característiques identifica una línia aèria de **transport** enfront d'una de distribució?
-- A) Que té els cables més junts entre si.
+- A) Que té els cables més junts entre si i aïlladors de vidre en lloc de ceràmica.
 - B) Que porta els aïlladors més curts.
-- C) Que porta cables de guarda a la part superior de la torre i, quan es creuen, sempre discorre **per sobre** de les de distribució.
+- C) Que porta **cables de guarda** a dalt i passa **per sobre** de les de distribució.
 - D) Que sempre va soterrada.
 
 *Solució:* **C)** — els **cables de guarda** (un o dos, a dalt de tot, connectats a terra) protegeixen de les descàrregues atmosfèriques; les de mitja tensió normalment **no en porten**, per raons econòmiques. ⚠️ I dues afirmacions que van al contrari del que passa: a **més tensió**, **MÉS** separació entre cables i aïlladors **més llargs**, no menys. *(§2.2.3)*
@@ -211,10 +211,10 @@ Què és la **protecció anti-illa** d'una instal·lació fotovoltaica?
 
 **P12-AUT-02 · 🟡 Mitjà**
 Què diferencia una instal·lació **aïllada** d'una d'**autoconsum**?
-- A) L'aïllada no està connectada a la xarxa principal; la d'autoconsum combina generació pròpia amb connexió a la xarxa.
+- A) L'aïllada no té connexió a la xarxa; la d'autoconsum, sí.
 - B) L'aïllada està connectada a la xarxa i la d'autoconsum no.
 - C) L'aïllada no pot tenir bateries.
-- D) La d'autoconsum no pot injectar excedents a la xarxa.
+- D) La d'autoconsum no pot injectar excedents a la xarxa en cap cas.
 
 *Solució:* **A)** — l'**aïllada** funciona de manera autònoma i depèn de les seves pròpies fonts (fotovoltaica amb acumulació, grups electrògens). L'**autoconsum** consumeix primer l'energia pròpia i complementa amb la xarxa, i pot **compensar els excedents** injectant-los (per això «La d'autoconsum no pot injectar excedents a la xarxa» és fals). *(§2.1.2 · §2.1.3)*
 
@@ -234,8 +234,8 @@ Quines tensions solen tenir les bateries d'autoconsum?
 **P12-AUT-04 · 🟡 Mitjà**
 Quin risc específic tenen els **grups electrògens fixos** en una intervenció?
 - A) Que no porten mai presa de terra.
-- B) Que només tenen protecció contra sobrecàrregues.
-- C) Que poden **arrancar automàticament** quan falla la tensió de la xarxa i tornar a posar la instal·lació en tensió sense avís.
+- B) Que només tenen protecció contra sobrecàrregues i no porten cap diferencial.
+- C) Que poden **arrancar automàticament** i posar la instal·lació en tensió.
 - D) Que funcionen en corrent continu.
 
 *Solució:* **C)** — el risc propi dels **grups electrògens fixos** és que poden **arrancar automàticament** quan falla la tensió de la xarxa i tornar a posar la instal·lació en tensió **sense avís**: encara que s'hagi desconnectat l'alimentació principal, un grup fix pot rearrancar sol. Compte de no confondre'l amb el **portàtil**, que és el que té les proteccions molt limitades —sovint només contra sobrecàrregues i **sense diferencial**. *(§2.1.3)*
@@ -246,8 +246,8 @@ Quin risc específic tenen els **grups electrògens fixos** en una intervenció?
 En una instal·lació fotovoltaica amb l'inversor aturat per la protecció anti-illa, què continua **en tensió**?
 - A) Res: la protecció anti-illa deixa tota la instal·lació sense tensió.
 - B) Només les bateries, si el sistema és híbrid.
-- C) Tota la instal·lació, tant la part DC com la AC.
-- D) Tota la part de **corrent continu** — plaques i cables fins a l'inversor — mentre hi hagi llum, encara que sigui poca.
+- C) Tota la instal·lació, tant la part DC com la AC, fins que es desconnecti l'IGA.
+- D) Tota la part de **corrent continu** (plaques i cables) mentre hi hagi llum.
 
 *Solució:* **D)** — continua en tensió tota la part de **corrent continu** —plaques i cables fins a l'inversor— **mentre hi hagi llum, encara que sigui poca**. 🔴 és un dels punts crítics del tema: l'anti-illa atura l'inversor, però **les plaques segueixen generant** i tot el tram DC roman en tensió sempre que hi arribi llum. No es pot "apagar" una placa fotovoltaica: només es pot cobrir o seccionar. *(§2.1.3)*
 
@@ -279,7 +279,7 @@ Quina afirmació sobre els grups electrògens portàtils és correcta?
 Quin d'aquests és un exemple d'instal·lació aïllada amb generadors sense acumulació?
 - A) Una autocaravana amb plaques solars i bateries.
 - B) Una fira o un esdeveniment alimentat per grups electrògens.
-- C) Un habitatge amb plaques on-grid que injecta excedents.
+- C) Un habitatge amb plaques on-grid que injecta els excedents a la xarxa.
 - D) Un vaixell amb mini-eòlica i bateries de servei.
 
 *Solució:* **B)** — les instal·lacions **amb generadors sense acumulació** es basen en **grups electrògens** que donen corrent altern sota demanda, sense bateries d'ús diari: **obres, fires i esdeveniments**. Autocaravanes, vaixells i habitatges aïllats amb bateries són **fotovoltaiques amb acumulació**; l'on-grid no és aïllada, és autoconsum. *(§2.1.2)*
@@ -313,8 +313,8 @@ Quines tensions corresponen al **metro i FGC** i a **ADIF convencional**, respec
 **P12-FER-03 · 🟡 Mitjà**
 Per què és perillós un tren amb el **pantògraf aixecat**, encara que no toquem la catenària?
 - A) Perquè pot arrancar sol en qualsevol moment.
-- B) Perquè tot tren amb un pantògraf aixecat té instal·lacions **a alta tensió** que també suposen un risc.
-- C) Perquè el pantògraf emet radiació electromagnètica perillosa.
+- B) Perquè el tren té instal·lacions **a alta tensió** actives.
+- C) Perquè el pantògraf emet radiació electromagnètica perillosa a curta distància.
 - D) Perquè descarrega les bateries del tren sobre la via.
 
 *Solució:* **B)** — el **pantògraf** és l'aparell que capta el corrent de la catenària. Mentre estigui aixecat, el corrent entra al tren i tot el seu sistema d'alta tensió és actiu: no n'hi ha prou de mantenir-se lluny del cable aeri. *(§2.1.4.1)*
@@ -323,10 +323,10 @@ Per què és perillós un tren amb el **pantògraf aixecat**, encara que no toqu
 
 **P12-FER-04 · 🔴 Avançat**
 Com podem reconèixer si un cable d'un pal de catenària és un **conductor actiu**?
-- A) Perquè va ancorat al pal amb **aïlladors**; si no en porta, és cable de terra o de comunicacions.
-- B) Pel color del recobriment.
+- A) Perquè va subjecte al pal amb **aïlladors**.
+- B) Pel color vermell del recobriment exterior del cable.
 - C) Perquè és el que va per sota de tot, just sobre la via.
-- D) Perquè emet un brunzit audible des de terra.
+- D) Perquè emet un brunzit audible des de terra quan hi passa corrent.
 
 *Solució:* **A)** — la presència d'**aïlladors** és la clau d'identificació. El **feeder** (línia d'alimentació) penja d'aïlladors i va per sobre de tot; el **conductor de terra** va fixat directament a l'estructura del pal, sense aïlladors. El distractor «Perquè és el que va per sota de tot, just sobre la via» descriu la **catenària**, que efectivament és el conjunt més baix, però l'alçada per si sola no diu si un cable està en tensió. ⚠️ En intervenció, **es tracten tots com si estiguessin en tensió** fins que la companyia ferroviària confirmi el tall i la posada a terra. *(§2.1.4.1)*
 
@@ -404,8 +404,8 @@ Quin és l'ordre correcte de les instal·lacions d'enllaç?
 Quants conductors trobem habitualment a la xarxa de distribució de **baixa tensió**?
 - A) 3: tres fases sense neutre.
 - B) 2 sempre: fase i neutre.
-- C) 6: dos circuits trifàsics.
-- D) **4**: tres fases més neutre (o només 2 si ja s'ha separat a monofàsica.)
+- C) 6: dos circuits trifàsics paral·lels.
+- D) **4**: tres fases més neutre.
 
 *Solució:* **D)** — a baixa tensió hi ha habitualment **4 conductors** —tres fases més neutre—, o només 2 si ja s'ha separat a monofàsica: a **baixa tensió** es distribueixen tres fases **més neutre**. El distractor «3: tres fases sense neutre» és el cas de la **mitja tensió**, que va en trifàsica **sense neutre** i per tant té sempre **3 cables** (o 6 si hi ha dos circuits). Saber comptar-los ajuda a distingir els cables elèctrics dels de comunicacions. *(§2.2.3 · §2.2.4)*
 
@@ -413,8 +413,8 @@ Quants conductors trobem habitualment a la xarxa de distribució de **baixa tens
 
 **P12-ENL-04 · 🟡 Mitjà**
 De quin color és el conductor de protecció (PE) i per què és imprescindible?
-- A) Blau; perquè tanca el circuit com a retorn del corrent.
-- B) **Groc i verd**; perquè és imprescindible per al correcte funcionament dels interruptors diferencials.
+- A) Blau; perquè tanca el circuit com a retorn del corrent cap al transformador.
+- B) **Groc i verd**; perquè sense ell els **diferencials** no funcionen bé.
 - C) Marró; perquè limita la potència contractada.
 - D) Negre; perquè connecta el neutre a les masses.
 
@@ -547,8 +547,8 @@ Quina d'aquestes afirmacions sobre els diferencials és correcta?
 
 **P12-PRO-07 · 🟡 Mitjà**
 Què diferencia un contacte **directe** d'un d'**indirecte**?
-- A) **Directe** = amb una part activa del circuit (una fase) · **indirecte** = amb una carcassa posada en tensió per un defecte d'aïllament.
-- B) Directe = amb una carcassa en tensió · indirecte = amb una fase.
+- A) **Directe** = amb una fase · **indirecte** = amb una carcassa en tensió per defecte.
+- B) Directe = amb una carcassa en tensió per un defecte · indirecte = amb una fase activa.
 - C) Directe = sense EPI · indirecte = amb EPI però defectuós.
 - D) Directe = en corrent altern · indirecte = en corrent continu.
 
@@ -580,7 +580,7 @@ Què **NO** fan els dispositius contra sobretensions transitòries?
 
 **P12-PRO-10 · ⚫ Molt difícil**
 Indica la resposta **INCORRECTA** sobre les proteccions elèctriques:
-- A) Un magnetotèrmic marcat C25 1P+N té 25 A de corrent nominal i corba C, i en disparar talla només la fase, deixant el neutre connectat.
+- A) Un magnetotèrmic C25 1P+N té 25 A nominals i corba C, i en disparar talla només la fase.
 - B) Quan un fusible actua queda inutilitzat i s'ha de substituir, mentre que el magnetotèrmic és reutilitzable.
 - C) El diferencial de 30 mA és l'obligatori als habitatges, i els de 100 o 300 mA es fan servir en indústries i enllumenat públic.
 - D) En un quadre hi ha d'haver com a mínim l'IGA i un diferencial, i la xarxa de distribució no porta diferencials.
@@ -591,7 +591,7 @@ Indica la resposta **INCORRECTA** sobre les proteccions elèctriques:
 
 **P12-PRO-11 · 🔴 Avançat**
 Què indica la designació C25 1P+N d'un magnetotèrmic?
-- A) 25 mA de sensibilitat, corba C i protecció de fase i neutre per separat.
+- A) 25 mA de sensibilitat, corba C i protecció de la fase i del neutre per separat.
 - B) Classe C de 25 kV, apte per a la xarxa de mitja tensió monofàsica.
 - C) Corba C, 25 A nominals, un pol protegit i tall simultani de fase i neutre.
 - D) Capacitat de 25 A de curtcircuit en un sol pol, sense tallar el neutre.
@@ -602,7 +602,7 @@ Què indica la designació C25 1P+N d'un magnetotèrmic?
 
 **P12-PRO-12 · 🔴 Avançat**
 Per què retirar un fusible sota càrrega és més perillós en corrent continu que en altern?
-- A) Perquè en continu el fusible no es fon per efecte Joule.
+- A) Perquè en continu el fusible no es fon per efecte Joule i cal estirar-lo amb força.
 - B) Perquè en altern el corrent passa per zero i l'arc s'extingeix més fàcilment.
 - C) Perquè els fusibles de continu no tenen poder de tall.
 - D) Perquè en continu la tensió sempre és més alta que en altern.
@@ -627,7 +627,7 @@ Què passa si una carcassa té un defecte d'aïllament i la instal·lació no t�
 - A) El corrent de defecte és petit i el diferencial no dispara fins que algú toca la carcassa.
 - B) El diferencial dispara immediatament, abans que ningú pugui tocar la carcassa.
 - C) Salta el magnetotèrmic per curtcircuit i la carcassa queda sense tensió.
-- D) La carcassa no es posa en tensió perquè el neutre està connectat a terra al CT.
+- D) La carcassa no es posa mai en tensió perquè el neutre ja està connectat a terra al centre de transformació.
 
 *Solució:* **A)** — sense bona presa de terra, la carcassa queda en tensió però el **corrent de defecte és molt petit i no fa disparar el diferencial**; quan una **persona la toca**, es converteix en el camí cap a terra i llavors el diferencial actua: hi ha xoc, però **limitat a uns 30 mA durant un instant**. Amb bona presa de terra, en canvi, dispara de seguida. *(§2.3.3)*
 
@@ -671,8 +671,8 @@ Què podem concloure si un **detector sense contacte** no pita?
 **P12-MES-02 · 🟡 Mitjà**
 Quina és la nostra prioritat en fer servir aparells de mesura en un servei?
 - A) Obtenir un valor de tensió el més precís possible.
-- B) Documentar la mesura per a l'informe d'intervenció.
-- C) **Detectar la presència de tensió** per protegir-nos i **verificar-ne l'absència** per poder actuar.
+- B) Obtenir un valor precís de tensió i documentar-lo per a l'informe d'intervenció.
+- C) **Detectar la presència de tensió** i **verificar-ne l'absència**.
 - D) Comprovar la potència contractada de la instal·lació.
 
 *Solució:* **C)** — el manual ho diu explícitament: *"la nostra prioritat no és fer una mesura acurada, sinó detectar la presència de tensió"*. L'electricitat no es veu, no s'olora i no se sent: els aparells de mesura són el substitut dels sentits. *(§2.4)*
@@ -705,8 +705,8 @@ Què permet fer una **pinça amperimètrica**?
 Quina diferència hi ha entre un **discriminador de tensió** i un **voltímetre**?
 - A) El discriminador no necessita tocar el conductor i el voltímetre sí.
 - B) El discriminador només serveix per a corrent continu.
-- C) El voltímetre només es pot fer servir en instal·lacions de baixa tensió.
-- D) El discriminador indica **al voltant de quins nivells** de voltatge ens trobem; el voltímetre dona un **valor precís.**
+- C) El voltímetre només es pot fer servir en instal·lacions de baixa tensió i en continu.
+- D) El discriminador indica **nivells** aproximats; el voltímetre, un **valor precís**.
 
 *Solució:* **D)** — **tots dos requereixen tocar físicament el conductor** amb les puntes de prova (per això «El discriminador no necessita tocar el conductor i el voltímetre sí» és fals): el que no cal tocar és el **detector sense contacte**. El discriminador ho mostra sobre una escala lluminosa i sol detectar també DC amb polaritat i continuïtat; el **voltímetre o multímetre** dona el valor exacte i incorpora resistència, intensitat, freqüència… Cal seleccionar-hi el tipus de corrent (AC o DC) i un **rang d'escala superior** al que s'espera mesurar. *(§2.4.3 · §2.4.4)*
 
@@ -772,9 +772,9 @@ Quin és l'**ordre correcte** de les 5 regles d'or?
 **P12-SEG-03 · 🟡 Mitjà**
 En verificar l'absència de tensió, on cal comprovar-la?
 - A) Només a les fases.
-- B) Només entre fase i neutre.
-- C) Només respecte a terra.
-- D) A **tots els conductors — fases i neutre — i respecte a terra**, havent comprovat abans que l'aparell de mesura funciona.
+- B) Només entre fase i neutre, perquè és on hi ha la tensió de servei.
+- C) Només respecte a terra, amb el detector de tensió per proximitat.
+- D) A **tots els conductors** (fases i neutre) **i respecte a terra**.
 
 *Solució:* **D)** — cal comprovar-la a **tots els conductors —fases i neutre— i respecte a terra**, havent comprovat abans que **l'aparell de mesura funciona**. Les dues coses importen: la comprovació ha de ser completa **i** cal validar prèviament l'aparell, perquè un voltímetre avariat dona una falsa absència de tensió que porta directament a l'accident. *(§2.5)*
 
@@ -782,8 +782,8 @@ En verificar l'absència de tensió, on cal comprovar-la?
 
 **P12-SEG-04 · 🟡 Mitjà**
 Quina d'aquestes afirmacions sobre els EPI davant el risc elèctric és correcta?
-- A) Els **guants d'intervenció de cuir no són aïllants**, i el casc d'intervenció pesant està certificat com a aïllant **fins a 440 V.**
-- B) Els guants de cuir aïllen correctament sempre que estiguin secs.
+- A) Els **guants de cuir no són aïllants**, i el casc pesant aïlla **fins a 440 V**.
+- B) Els guants de cuir aïllen correctament sempre que estiguin secs i sense forats.
 - C) El casc d'intervenció pesant aïlla fins a 1.000 V.
 - D) Les botes d'intervenció no aporten cap resistència addicional.
 
@@ -805,8 +805,8 @@ Per què cal mantenir distàncies de seguretat encara que no arribem a tocar la 
 **P12-SEG-06 · 🔴 Avançat**
 Per què no s'ha d'agafar la **perxa de salvament** fora de l'anell de guarda?
 - A) Perquè la perxa es pot trencar pel punt de subjecció.
-- B) Perquè es **redueixen la distància i la resistència de disseny** de l'eina.
-- C) Perquè la perxa perd la certificació dielèctrica.
+- B) Perquè es **redueixen la distància i la resistència** de disseny.
+- C) Perquè la perxa perd la certificació dielèctrica i s'ha de retirar.
 - D) Perquè el ganxo de l'extrem deixa de funcionar correctament.
 
 *Solució:* **B)** — l'**anell de guarda** delimita fins on es pot agafar el mànec. Agafar-la més enllà escurça el tram aïllant que ens separa de l'element en tensió, que és precisament allò que fa segura l'eina. El principi de fons de tot l'equipament dielèctric és el mateix: **augmentar la resistència en sèrie** del circuit que forma el nostre cos. *(§2.6.2)*
@@ -896,8 +896,8 @@ Per què en alguns edificis el distribuïdor principal ha de ser **en anell**?
 Què són les **aigües negres** i les **grises**?
 - A) Negres = piques i dutxes · grises = vàters.
 - B) Negres = pluvials · grises = residuals.
-- C) Negres = les de cobertes i terrasses · grises = les dels vàters.
-- D) **Negres = les dels vàters · grises = piques, dutxes, banyeres, cuines, rentadores i rentavaixelles.**
+- C) Negres = les de cobertes, terrasses i patis · grises = les dels vàters i les cuines.
+- D) **Negres = vàters · grises = piques, dutxes, cuines i rentadores**.
 
 *Solució:* **D)** — i les **pluvials** són les de cobertes, terrasses, patis o carrers. Segons el municipi, les xarxes poden ser **separatives** (una per a negres i grises i una altra per a pluvials), **unitàries** (totes juntes) o només per a negres i grises. *(§3.2)*
 
@@ -927,8 +927,8 @@ Quins elements inclou l'**escomesa** d'aigua d'un edifici?
 
 **P12-AIG-07 · 🟡 Mitjà**
 Quins tres elements ha d'incloure la **base** d'un muntant o ascendent?
-- A) Comptador divisionari, filtre i clau de sortida.
-- B) **Vàlvula de retenció, clau de tall de manteniment i clau de pas amb aixeta o tap de buidatge.**
+- A) Comptador divisionari, filtre i clau de sortida amb aixeta de purga.
+- B) **Vàlvula de retenció, clau de tall i clau de pas amb buidatge**.
 - C) Purgador automàtic, manòmetre i clau de pas.
 - D) Clau de tall general, filtre i comptador.
 
@@ -950,7 +950,7 @@ Què han de tenir **tots** els aparells de la instal·lació particular (aixetes
 **P12-AIG-09 · 🔴 Avançat**
 Com han d'anar els col·lectors soterrats respecte de la xarxa d'aigua potable?
 - A) **Sempre per sota**, i amb un pendent mínim del **2 %.**
-- B) Sempre per sobre, amb un pendent mínim del 2 %.
+- B) Sempre per sobre, amb un pendent mínim del 2 %, per facilitar els registres.
 - C) Al mateix nivell, separats un mínim de 20 cm.
 - D) És indiferent, sempre que vagin embeinats.
 
@@ -983,7 +983,7 @@ Quin pendent mínim han de tenir els col·lectors soterrats i cada quant cal pre
 **P12-AIG-12 · ⚫ Molt difícil**
 Indica la resposta INCORRECTA sobre l'ordre dels elements de la instal·lació d'aigua d'un edifici:
 - A) A l'armari del comptador general, el filtre va després de la clau de tall general.
-- B) Davant de cada comptador divisionari hi ha una vàlvula de retenció, i després una clau de tall.
+- B) Davant de cada comptador divisionari hi ha una retenció, i després una clau de tall.
 - C) A la base de cada muntant hi va una vàlvula de retenció, una clau de tall i una de buidatge.
 - D) A l'armari del comptador general, la vàlvula de retenció va abans de la clau de sortida.
 
@@ -1017,10 +1017,10 @@ Quina càrrega de butà conté la bombona domèstica **UD-125**?
 
 **P12-GAS-03 · 🟡 Mitjà**
 Quina afirmació sobre el gas natural és correcta?
-- A) **No és tòxic i és inodor** — se li afegeix un odoritzant per detectar fuites —, però pot causar **asfíxia si desplaça l'oxigen.**
+- A) **No és tòxic** i és **inodor**, però pot causar **asfíxia**.
 - B) És tòxic per inhalació directa, fins i tot en petites concentracions.
 - C) Té una olor característica pròpia que permet detectar-lo.
-- D) És més dens que l'aire i s'acumula arran de terra.
+- D) És més dens que l'aire i s'acumula arran de terra i als soterranis.
 
 *Solució:* **A)** — les dues meitats importen: **no és tòxic**, però **asfixia** desplaçant l'oxigen. I és **menys dens que l'aire** (per això «És més dens que l'aire i s'acumula arran de terra» és fals): en una fuita tendeix a **pujar** i acumular-se a la part alta del recinte. *(§4.2)*
 
@@ -1075,7 +1075,7 @@ Què caracteritza un aparell gasodomèstic de **circuit estanc**?
 - A) Que capta l'aire per a la combustió de l'ambient del recinte on està instal·lat.
 - B) Que no necessita cap tipus de conducte d'evacuació.
 - C) Que funciona sense cremador, per resistència elèctrica.
-- D) Que el **circuit de combustió és hermètic respecte al local**: ni l'aire d'entrada ni els fums de sortida es barregen amb l'ambient interior.
+- D) Que el **circuit de combustió és hermètic** respecte al local.
 
 *Solució:* **D)** — el **circuit estanc** té el **circuit de combustió hermètic respecte al local**: ni l'aire d'entrada ni els fums de sortida es barregen amb l'aire de l'estança, cosa que millora la seguretat i l'eficiència. Agafar l'aire del propi recinte i expulsar-hi els fums és el **circuit obert** —cuines de gas, estufes mòbils—, que per això **requereix ventilació adequada** del local. *(§4.3)*
 
@@ -1083,10 +1083,10 @@ Què caracteritza un aparell gasodomèstic de **circuit estanc**?
 
 **P12-GAS-09 · 🔴 Avançat**
 En quins aparells és obligatori el conducte d'evacuació dels gasos de combustió?
-- A) En tots els aparells de gas, sense excepció.
+- A) En tots els aparells de gas, sense excepció, també en les cuines.
 - B) Només a les cuines de gas.
-- C) **En escalfadors, calderes i en qualsevol aparell de gas de potència igual o superior a 4,7 kW.**
-- D) Només si l'aparell és de circuit estanc.
+- C) En **escalfadors, calderes** i aparells de **4,7 kW** o més.
+- D) Només si l'aparell és de circuit estanc i supera els 24 kW.
 
 *Solució:* **C)** — el llindar és **4,7 kW**. La contrapartida de tot aparell que crema gas en un local és la ventilació: les **reixetes** garanteixen la combustió correcta i eviten la formació de **monòxid de carboni (CO)**, altament tòxic — juntament amb l'explosió i l'incendi, un dels tres grans riscos d'una instal·lació de gas. *(§4.2.1 · §4.3)*
 
@@ -1096,7 +1096,7 @@ En quins aparells és obligatori el conducte d'evacuació dels gasos de combusti
 Assenyala la resposta **CORRECTA** sobre les instal·lacions de gas:
 - A) La xarxa de distribució pot operar fins a 4 bar en trams principals, i el consum domèstic es fa a uns 0,4 bar.
 - B) El polietilè és el material més habitual en les instal·lacions interiors domèstiques, perquè és lleuger i flexible.
-- C) La xarxa de transport secundari treballa entre 4 i 16 bar, i la pressió que arriba als usuaris finals ha de ser igual o inferior a 0,4 bar.
+- C) El transport secundari va entre 4 i 16 bar, i als usuaris finals hi arriba a 0,4 bar o menys.
 - D) Els conductes d'evacuació són obligatoris a partir de 4,7 kW, i les cuines de gas són aparells de circuit estanc.
 
 *Solució:* **C)** — el **transport secundari** va **entre 16 i 4 bar**, i la pressió que arriba als **usuaris finals** ha de ser **≤ 0,4 bar**. Els paranys: la distribució sí que pot arribar a **4 bar**, però el **consum domèstic** es fa a uns **0,05 bar**, no a 0,4 (aquest és el límit d'arribada); el **polietilè no es pot instal·lar a l'interior d'edificis**, i l'habitual a dins és el **coure**; i els conductes sí que són obligatoris a partir de **4,7 kW**, però les **cuines** de gas són de **circuit obert** (agafen l'aire del local). *(§4.2 · §4.2.1 · §4.3)*

@@ -89,18 +89,18 @@ Quina és la principal dificultat del **risc biològic**?
 
 **P27-INTR-05 · 🟡 Mitjà**
 Quan es va crear el **GRIT** i què en va precipitar el desplegament?
-- A) El 2020, i la irrupció de la **COVID-19** en va avançar la posada en marxa prevista per a l'1 de gener de 2021.
+- A) El 2020, avançat per la **COVID-19**.
 - B) El 1999, arran de l'accident de Tokaimura.
 - C) El 2021, després de l'accident d'IQOXE.
 - D) El 1986, arran de Txernòbil.
 
-*Solució:* **A)** — el **Grup de Recolzament en Intervencions Tecnològiques** va tenir un paper fonamental a les **residències de gent gran**, i des del 2021 dona suport diari, a distància o presencial. *(§1.3)*
+*Solució:* **A)** — el **GRIT** es va crear el **2020**, i la **COVID-19** en va **avançar** la posada en marxa prevista per a l'1 de gener de 2021. el **Grup de Recolzament en Intervencions Tecnològiques** va tenir un paper fonamental a les **residències de gent gran**, i des del 2021 dona suport diari, a distància o presencial. *(§1.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
 **P27-INTR-06 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre l'**efecte dòmino**:
-- A) Es produeix quan un primer incident desencadena **nous accidents en cadena**, per radiació tèrmica, ones de sobrepressió, projecció de fragments o fuites secundàries.
+- A) Un primer incident desencadena **nous accidents en cadena**.
 - B) Només es dona en instal·lacions nuclears.
 - C) És sinònim de propagació d'un incendi per convecció.
 - D) És un fenomen exclusivament teòric, sense mesures preventives associades.
@@ -280,7 +280,7 @@ Què transporta un vehicle amb el codi de perill **333** a la placa taronja?
 Assenyala la resposta **CORRECTA** respecte als codis de perill de la placa taronja ADR:
 - A) El 22 correspon a una matèria infecciosa.
 - B) El 539 correspon a un gas refrigerat.
-- C) El **90** és «perillosa diversa» i el **99**, «diversa transportada en calent**»**.
+- C) El **90**: «perillosa diversa»; el **99**: «diversa en calent».
 - D) El X423 és un líquid inflamable que no admet contacte amb l'aire.
 
 *Solució:* **C)** — el **90** és **perillosa diversa** i el **99**, **diversa transportada en calent**. Els altres codis van canviats a les opcions descartades: el **22** és **gas refrigerat**, el **539** un **peròxid orgànic inflamable**, el **606** la matèria **infecciosa**, i el **X423** un **sòlid** inflamable que reacciona **violentament amb l'aigua** —la **X** sempre avisa de l'aigua, no de l'aire. *(§2.2.2)*
@@ -322,7 +322,7 @@ A quin àmbit correspon cada sistema d'identificació de matèries perilloses?
 
 **P27-IDEN-15 · ⚫ Molt difícil**
 Assenyala la resposta **CORRECTA** sobre la placa taronja ADR:
-- A) Al codi de perill, una X davant indica reacció violenta amb l'aigua, la repetició d'un número indica un increment del perill, i el primer número és el perill principal.
+- A) La X indica reacció amb l'aigua, repetir un número és més perill i el primer és el principal.
 - B) El codi 333 indica un líquid inflamable que reacciona amb l'aigua desprenent gasos inflamables.
 - C) El número ONU va a la part superior de la placa i té 3 xifres.
 - D) El codi 606 indica una matèria tòxica, i el 90, una matèria perillosa transportada en calent.
@@ -412,7 +412,7 @@ En quin ordre s'executa la intervenció segons la **metodologia inversa**?
 
 **P27-VAL-03 · 🟡 Mitjà**
 Per què cal fer una **avaluació dinàmica** en un escenari NRBQ?
-- A) Perquè l'escenari és **canviant**: canvis de vent, reaccions no previstes o noves víctimes obliguen a revaluar constantment.
+- A) Perquè l'escenari és **canviant** i obliga a revaluar.
 - B) Perquè la normativa exigeix un informe cada 15 minuts.
 - C) Perquè els detectors s'han de recalibrar periòdicament.
 - D) Perquè el zonatge es fixa d'entrada i ja no es modifica.
@@ -423,8 +423,8 @@ Per què cal fer una **avaluació dinàmica** en un escenari NRBQ?
 
 **P27-VAL-04 · 🟡 Mitjà**
 Quina documentació complementària és prioritari recuperar?
-- A) L'històric d'intervencions al mateix emplaçament.
-- B) La **fitxa de seguretat (MSDS o FDS)**, els registres industrials (SEVESO), els plànols actualitzats i els contactes tècnics de l'empresa.
+- A) L'històric d'intervencions al mateix emplaçament i les denúncies.
+- B) La **fitxa de seguretat (FDS)**, el **SEVESO** i els **plànols**.
 - C) Únicament la placa ADR fotografiada.
 - D) El pla d'autoprotecció del municipi.
 
@@ -535,8 +535,8 @@ Indica la resposta **INCORRECTA** sobre les maniobres de mitigació:
 
 **P27-MAN-07 · 🟡 Mitjà**
 Què caracteritza el **transvasament** com a maniobra?
-- A) És una maniobra senzilla que qualsevol dotació pot executar amb l'equip bàsic.
-- B) És una maniobra tècnica i de **risc elevat** que **elimina el risc de la font**, i requereix conèixer el producte, sistemes de bombeig i supervisió.
+- A) És una maniobra senzilla que qualsevol dotació pot executar amb l'equip bàsic del vehicle.
+- B) És tècnica i de **risc elevat**, però **elimina el risc de la font**.
 - C) Consisteix a diluir el producte amb aigua fins a fer-lo inofensiu.
 - D) Només s'aplica a gasos liquats criogènics.
 
@@ -546,9 +546,9 @@ Què caracteritza el **transvasament** com a maniobra?
 
 **P27-MAN-08 · 🟡 Mitjà**
 Quines maniobres inclou la **contenció i reconducció** d'un vessament?
-- A) Dics de contenció amb mànegues o materials sorrencs, tap amb lones i sorra sobre un punt de dispersió, i recipients de fortuna amb manegots i lones.
+- A) **Dics de contenció**, **tap amb lones i sorra** i **recipients de fortuna**.
 - B) L'abatiment del núvol amb cortina d'aigua.
-- C) El tancament de vàlvules i claus de pas.
+- C) El tancament de vàlvules i claus de pas i el transvasament del producte.
 - D) La ventilació natural per punts alts i baixos.
 
 *Solució:* **A)** — els **dics** eviten que el líquid arribi al clavegueram o a una riera; el **tap amb lones i sorra** evita atmosferes explosives al subsòl; i el **recipient de fortuna** conté la fuita. Tallar vàlvules i claus de pas per aturar el flux és una maniobra diferent, el **tancament i aïllament**, molt freqüent en sistemes industrials i xarxes d'aigua o gas. *(§4.2.11 · §4.2.7)*
@@ -558,7 +558,7 @@ Quines maniobres inclou la **contenció i reconducció** d'un vessament?
 **P27-MAN-09 · 🟡 Mitjà**
 Com es redueix la fuita d'un **gas liquat** contingut en un contenidor malmès?
 - A) Refredant-lo amb aigua a raig directe.
-- B) Evitant-ne l'**escalfament**, cobrint el recipient amb lones perquè no absorbeixi calor de l'ambient.
+- B) Evitant-ne l'**escalfament** amb lones.
 - C) Obrint totes les vàlvules per igualar pressions.
 - D) Aplicant escuma d'alta expansió sobre la fuita.
 
@@ -571,7 +571,7 @@ En què consisteix la maniobra de **despressuritzar**?
 - A) Cobrir el vessament amb lones o escumes per limitar l'emissió de vapors.
 - B) Cobrir el recipient malmès amb lones perquè no absorbeixi calor de l'ambient.
 - C) Tallar vàlvules i claus de pas per aturar completament el flux del producte.
-- D) Reduir la pressió d'un dipòsit de gas liquat escalfat, obrint de manera controlada una **vàlvula de fase gas**.
+- D) Obrir de manera controlada una **vàlvula de fase gas**.
 
 *Solució:* **D)** — **despressuritzar** és obrir de manera **controlada** una **vàlvula de fase gas** per reduir la pressió d'un dipòsit de gas liquat sotmès a un augment de temperatura. Les altres tres són maniobres diferents: **supressió de vapors** (cobrir el vessament amb cobertura **no estanca**, lones o escumes), **reducció de la fuita** d'un gas liquat (cobrir el recipient perquè **no absorbeixi calor**) i **tancament i aïllament** (tallar vàlvules i claus de pas). *(§4.2.5 · §4.2.6 · §4.2.7 · §4.2.10)*
 
@@ -680,10 +680,10 @@ On s'ha de situar el punt de descontaminació (**ABD**) respecte del zonatge?
 
 **P27-ZON-04 · 🟡 Mitjà**
 Quins criteris determinen el **zonatge**?
-- A) La naturalesa del risc, la capacitat de detecció, les condicions ambientals (vent, pendents, drenatge), la tipologia d'espai i la morfologia del focus.
+- A) La naturalesa del risc, la detecció, les condicions ambientals i el focus.
 - B) Únicament la distància a la font.
 - C) El nombre d'efectius disponibles.
-- D) La classe ADR de la substància implicada.
+- D) La classe ADR de la substància implicada i la quantitat total transportada.
 
 *Solució:* **A)** — el determinen la **naturalesa del risc**, la **capacitat de detecció**, les **condicions ambientals** —vent, pendents, drenatge—, la **tipologia d'espai** i la **morfologia del focus**. Es delimita amb **cintes, cons, vehicles i cartelleria**. Les finalitats del zonatge són quatre: limitar l'exposició, evitar la propagació, organitzar els recursos i **assegurar el pas per la descontaminació**. *(§5.1 · §5.1.4)*
 
@@ -727,7 +727,7 @@ Quin és el primer principi general de la descontaminació?
 **P27-DESC-02 · 🟡 Mitjà**
 Quan ha d'estar operatiu el punt de descontaminació?
 - A) Un cop finalitzades les maniobres sobre la font.
-- B) **Abans d'entrar** a la zona contaminada: el primer equip que hi entri ha de tenir garantida la sortida amb descontaminació.
+- B) **Abans d'entrar** a la zona contaminada.
 - C) Quan es detecti la primera persona contaminada.
 - D) Només si la intervenció dura més de dues hores.
 
@@ -761,8 +761,8 @@ Quina limitació té la descontaminació **per encapsulament**?
 Assenyala la resposta **CORRECTA** sobre el procediment de descontaminació:
 - A) Un cop feta la descontaminació, l'accés a zona freda és automàtic.
 - B) Els vehicles i les rodes no necessiten descontaminació perquè no entren a la zona calenta.
-- C) Cal una **verificació final** amb sistemes de detecció, i **només sense contaminació** s'autoritza l'accés a zona freda o a serveis mèdics.
-- D) Les aigües contaminades es poden abocar a la xarxa de clavegueram ordinària.
+- C) Cal una **verificació final** amb detectors abans de passar a zona freda.
+- D) Les aigües contaminades es poden abocar a la xarxa de clavegueram ordinària si es dilueixen.
 
 *Solució:* **C)** — la seqüència completa és: avaluació inicial → **desvestit controlat** sota supervisió → rentat i neutralització → descontaminació d'equips i materials → gestió de residus → **verificació final**. ⚠️ **Tots els reutilitzables** de la zona calenta, **inclosos vehicles i rodes**, s'han de descontaminar o aïllar i destruir; i els residus van a l'**Agència Catalana de Residus**, amb les aigües a les **EDAR** i els materials classificats pel **Codi Europeu de Residus**. *(§5.2.2)*
 
@@ -771,8 +771,8 @@ Assenyala la resposta **CORRECTA** sobre el procediment de descontaminació:
 **P27-DESC-06 · 🔴 Avançat**
 Què exigeix la **verificació final** de la descontaminació?
 - A) La signatura del cap d'intervenció al registre de material contaminat.
-- B) Un període d'espera de 30 minuts abans de permetre l'accés a la zona freda.
-- C) Comprovar amb **sistemes de detecció** que ha estat efectiva: **només sense contaminació** s'autoritza l'accés a zona freda o a serveis mèdics.
+- B) Un període d'espera de 30 minuts abans de permetre l'accés a la zona freda o al SEM.
+- C) Comprovar-la amb **sistemes de detecció**: **només sense contaminació** es passa.
 - D) Repetir el rentat amb agents amfòters fins que desaparegui qualsevol olor.
 
 *Solució:* **C)** — la verificació final es fa amb **sistemes de detecció**, i **només si no hi ha contaminació** s'autoritza el pas a **zona freda o als serveis mèdics**. És l'última baula d'un procediment que inclou avaluació inicial, **desvestit controlat** sota supervisió, rentat i neutralització, descontaminació d'**equips i materials** —**vehicles i rodes** inclosos— i **gestió de residus** a través de l'**Agència Catalana de Residus**, amb les aigües a les **EDAR** i els materials classificats pel **Codi Europeu de Residus**. *(§5.2.2)*
@@ -827,10 +827,10 @@ Quines limitacions tenen els vestits de protecció a líquids (**antiesquitxos**
 
 **P27-EPI-02 · 🔴 Avançat**
 Quin vestit fan servir els **equips d'emergència** en atmosferes amb gasos tòxics?
-- A) El **Tipus 1 (ET), norma EN 943-2**, estanc a gasos i amb **pressió positiva**.
-- B) El tipus 1a de la norma EN 943-1.
+- A) El **Tipus 1 ET (EN 943-2)**, amb **pressió positiva**.
+- B) El tipus 1a de la norma EN 943-1, amb l'ERA a dins.
 - C) El tipus 3 de la norma EN 465.
-- D) El tipus 1c amb subministrament d'aire extern.
+- D) El tipus 1c amb subministrament d'aire extern per línia.
 
 *Solució:* **A)** — **ET** vol dir *Emergency Team*. La **pressió positiva** evita l'entrada de contaminants **en cas de fissura**, i les costures són hermètiques. Els altres encapsulats de la **EN 943-1** són per a la **indústria, no per a bombers**. *(§5.5.2)*
 
@@ -838,9 +838,9 @@ Quin vestit fan servir els **equips d'emergència** en atmosferes amb gasos tòx
 
 **P27-EPI-03 · 🔴 Avançat**
 Quina diferència hi ha entre els vestits de **Tipus 1a** i **Tipus 1b**?
-- A) El 1a és per a risc químic i el 1b per a risc biològic.
-- B) El **1a** és totalment encapsulat amb l'**ERA a dins** (molt segur, però amb limitació d'autonomia); el **1b** no és encapsulat i porta l'**ERA a fora**, cosa que permet canviar-lo sense treure's el vestit.
-- C) El 1a té pressió positiva i el 1b no.
+- A) El 1a és per a risc químic i el 1b per a risc biològic, tots dos amb l'ERA a dins del vestit.
+- B) El **1a** és encapsulat amb l'**ERA a dins**; el **1b** no ho és i porta l'**ERA a fora**.
+- C) El 1a té pressió positiva i el 1b no, però tots dos són encapsulats amb aire extern.
 - D) El 1b és el que fan servir els equips d'emergència.
 
 *Solució:* **B)** — el **1c** és l'encapsulat amb **subministrament d'aire extern**, amb ventilació interior (més confort per a jornades llargues) i una vàlvula que commuta a l'ERA si la pressió cau, però la **línia limita el moviment**. ⚠️ Cap dels tres no s'ha de confondre amb l'equip dels equips d'emergència, que ha de ser **Tipus 1 ET**. *(§5.5.2)*
@@ -861,7 +861,7 @@ Indica la resposta **INCORRECTA** pel que fa als vestits de protecció NRBQ:
 **P27-EPI-05 · ⚫ Molt difícil**
 Assenyala la resposta **CORRECTA** sobre els vestits de protecció NRBQ:
 - A) Els vestits antiesquitxos són de tipus 3 o 4 (EN 465), són estancs al gas i tenen protecció tèrmica.
-- B) Els equips d'emergència fan servir vestits de Tipus 1 ET (EN 943-2), amb pressió positiva, i en el Tipus 1b l'ERA va per fora del vestit.
+- B) Els equips d'emergència usen el Tipus 1 ET (EN 943-2), i en el 1b l'ERA va per fora.
 - C) En el Tipus 1a l'ERA va per fora del vestit, i això permet canviar-lo sense treure's el vestit.
 - D) El Tipus 1c és encapsulat, sense subministrament d'aire extern, i és el més limitat d'autonomia.
 

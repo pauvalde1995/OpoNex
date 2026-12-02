@@ -176,8 +176,8 @@ Indica la resposta **INCORRECTA** sobre les parts d'un vehicle:
 **P32-VEH-10 · ⚫ Molt difícil**
 Assenyala la resposta **CORRECTA** sobre els vehicles i els seus sistemes de seguretat:
 - A) Els vidres laminats es fragmenten en trossos petits i són els de les finestretes laterals.
-- B) L'eCall és un sistema de seguretat secundària, perquè minimitza les lesions un cop s'ha produït l'accident.
-- C) Els muntants es denominen per ordre alfabètic des del davant del vehicle i en el sentit de la marxa, i la porta posterior sol ser la via preferent d'extracció.
+- B) L'eCall és un sistema de seguretat secundària, perquè minimitza les lesions un cop s'ha produït l'accident de trànsit.
+- C) Els muntants s'anomenen per ordre alfabètic des del davant, i la porta posterior sol ser la via d'extracció.
 - D) El capó i els parafangs són elements estructurals del vehicle.
 
 *Solució:* **C)** — els **muntants** es nomenen per **ordre alfabètic** (A, B, C…) **des del davant** i en el sentit de la marxa, i la **porta posterior** sol ser la **via preferent d'extracció**. Els paranys: els **laminats** són els dels **parabrises**, i en trencar-se els fragments **queden adherits** (els que es trenquen en trossos petits són els **temperats**); l'**eCall** és **seguretat terciària**, perquè actua **després** de l'accident facilitant la resposta dels serveis d'emergència; i el **capó** i els **parafangs** **no són estructurals**. *(§2.1.1 · §2.1.4)*
@@ -191,8 +191,8 @@ Assenyala la resposta **CORRECTA** sobre els vehicles i els seus sistemes de seg
 Quina diferència bàsica hi ha entre un **autocar** i un **autobús**?
 - A) L'autocar és urbà i l'autobús, interurbà.
 - B) L'autocar està exempt de la normativa ECE R66.
-- C) L'autocar té motor posterior i l'autobús, davanter.
-- D) L'**autocar** fa recorreguts mitjans i llargs, amb passatgers **sempre asseguts** i bodegues per a equipatge; l'**autobús** és de curt recorregut, amb entrada i sortida ràpida i passatgers que poden anar **dempeus**.
+- C) L'autocar té el motor a la part posterior i l'autobús, a la part davantera.
+- D) L'**autocar**: llarg recorregut, **tothom assegut**; l'**autobús**: curt, **gent dempeus**.
 
 *Solució:* **D)** — la diferència no és de mida sinó d'**ús**, i té conseqüències directes en rescat: en un autocar les víctimes són a les butaques; en un autobús urbà poden estar projectades per tot l'habitacle. *(§2.2.2)*
 
@@ -200,9 +200,9 @@ Quina diferència bàsica hi ha entre un **autocar** i un **autobús**?
 
 **P32-BUS-02 · 🔴 Avançat**
 Quins són els **límits normatius generals** de dimensions d'un autobús?
-- A) Alçada màx. **4 m** · amplada fins a **2,55 m** (2,60 m en casos especials) · longitud entre **13,5 i 18,75 m**.
-- B) Alçada màx. 3,5 m · amplada 2,20 m · longitud 12 m.
-- C) Alçada màx. 4,5 m · amplada 3 m · longitud 20 m.
+- A) Alçada màx. **4 m** · amplada **2,55 m** · longitud **13,5–18,75 m**.
+- B) Alçada màx. 3,5 m · amplada 2,20 m · longitud fins a 12 m en tots els casos.
+- C) Alçada màx. 4,5 m · amplada 3 m · longitud fins a 20 m si és articulat.
 - D) No hi ha límits normatius: depenen del fabricant.
 
 *Solució:* **A)** — els límits són **4 m** d'alçada màxima, **2,55 m** d'amplada —**2,60 m** en casos especials— i **entre 13,5 i 18,75 m** de longitud. La longitud varia segons els eixos o si és articulat. Un autocar convencional de **55 places** pot arribar a **18 tones de PMA** (pes màxim autoritzat). Aquestes dades condicionen les **estabilitzacions**, l'accés a zones inferiors i el control de moviments no desitjats. *(§2.2.3)*
@@ -213,8 +213,8 @@ Quins són els **límits normatius generals** de dimensions d'un autobús?
 En què consisteix el **disseny estructural** d'un autobús?
 - A) En un xassís tubular únic sense divisions.
 - B) En una carrosseria autoportant obligatòria per normativa.
-- C) En el **bastidor** (esquelet inferior, amb motor, suspensió i transmissió) i la **superestructura** (habitacle de passatgers), basada en **anells rígids** perpendiculars a l'eix.
-- D) En dues meitats simètriques unides per un travesser central.
+- C) En un **bastidor** i una **superestructura** d'**anells rígids**.
+- D) En dues meitats simètriques unides per un travesser central reforçat.
 
 *Solució:* **C)** — la superestructura ha de ser rígida per **evitar la deformació de l'espai vital en bolcada**, i es forma amb perfils rectangulars (muntants i costelles). La unió pot arribar a la configuració **autoportant** (tot el vehicle una sola peça), que permet **baixar el pis** però exigeix anàlisi específica en impacte lateral o bolcada. ⚠️ Una estructura **massa rígida** pot comportar riscos sense sistemes de retenció adequats. *(§2.2.4)*
 
@@ -234,9 +234,9 @@ Què fixa la normativa **ECE R66** i des de quan és en vigor?
 **P32-BUS-05 · 🔴 Avançat**
 Quines **limitacions** té l'assaig de la normativa ECE R66?
 - A) Que només s'aplica a autocars de més de 40 places.
-- B) Que **es fa sense passatgers ni equipatge** i **no considera l'energia cinètica a alta velocitat**.
+- B) Que es fa **sense passatgers ni equipatge**.
 - C) Que no avalua la resistència del sostre.
-- D) Que només es fa sobre vehicles autoportants.
+- D) Que només es fa sobre vehicles autoportants de dos eixos.
 
 *Solució:* **B)** — les limitacions de l'assaig són que **es fa sense passatgers ni equipatge** i que **no considera l'energia cinètica a alta velocitat**: per això els fabricants milloren l'estructura per damunt del mínim normatiu amb **acer d'alta resistència, fibra de carboni o nous aliatges**. *(§2.2.6)*
 
@@ -247,7 +247,7 @@ On se situen habitualment els **accessos** d'un autobús?
 - A) A la banda esquerra, la mateixa del conductor.
 - B) Un a cada banda, per simetria.
 - C) A la part posterior exclusivament.
-- D) A la **banda dreta**, la **oposada al conductor**, normalment amb dues portes principals i de vegades una tercera adaptada a **PMR**.
+- D) A la **banda dreta**, l'**oposada al conductor**.
 
 *Solució:* **D)** — els accessos van a la **banda dreta**, la **oposada al conductor**, normalment amb **dues portes principals** i de vegades una tercera adaptada a **PMR**. En emergència es poden usar **finestres i claraboies** (atenció als sistemes d'obertura d'emergència), i cal tenir present que les **plataformes PMR** funcionen amb **mecanismes hidràulics** que poden interferir si no es desactiven. *(§2.2.5)*
 
@@ -267,9 +267,9 @@ Quins **punts cecs** pot amagar víctimes en un autocar accidentat?
 **P32-BUS-08 · 🔴 Avançat**
 Quins elements mecànics cal localitzar en un autobús accidentat?
 - A) Únicament les bateries.
-- B) Les **bateries** (de posició variable), el **polsador d'aturada del motor** (tauler o part posterior), i les **canonades de refrigeració, cables elèctrics, calderins i dipòsits de gasoil**.
+- B) Les **bateries**, el **polsador d'aturada del motor** i les **canonades** i **dipòsits**.
 - C) El pantògraf i el transformador.
-- D) El desconnector exterior de 24 V i els calderins.
+- D) El desconnector exterior de 24 V, els calderins i el sistema de basculació de la cabina.
 
 *Solució:* **B)** — cal localitzar les **bateries** —de posició variable—, el **polsador d'aturada del motor** —al tauler o a la part posterior— i les **canonades de refrigeració, carburant i oli**. Són elements de **risc en impacte o incendi**. Les **butaques** solen anar cargolades als laterals i al terra, amb cinturons de **dos o tres punts**. La disposició en compartiments amb seients enfrontats correspon als **trens**, no als autobusos. *(§2.2.7)*
 
@@ -312,7 +312,7 @@ Quina tensió té habitualment el **sistema elèctric** d'un camió?
 
 **P32-CAM-03 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre els elements específics dels camions:
-- A) La cabina és rígida i **basculant** (per accedir al motor), de vegades amb llits, i amb reforços estructurals importants.
+- A) La cabina és rígida i **basculant**, amb reforços estructurals.
 - B) Els dipòsits de combustible se situen sota la cabina i són de poca capacitat.
 - C) El sistema pneumàtic controla només la direcció assistida.
 - D) El xassís rarament es deforma perquè és massís.
@@ -335,7 +335,7 @@ Quin tipus de sistema de càrrega és el **més perillós** si transporta produc
 **P32-CAM-05 · 🔴 Avançat**
 Com s'identifica una **matèria perillosa** transportada per carretera?
 - A) Pel color de la cisterna.
-- B) Pels **pictogrames** o consultant la documentació **ADR**.
+- B) Pels **pictogrames** o l'**ADR**.
 - C) Pel nombre d'eixos del vehicle.
 - D) Pel codi de matrícula del semiremolc.
 
@@ -358,7 +358,7 @@ Assenyala la resposta **CORRECTA** sobre els riscos en la intervenció amb camio
 - A) L'energia cinètica només és rellevant a velocitats superiors a 90 km/h.
 - B) Les bolcades de semiremolc són estables un cop el vehicle ha quedat aturat.
 - C) La càrrega, si va precintada, no representa cap risc per al personal.
-- D) El **pes** fa que l'impacte sigui **molt violent fins i tot a velocitats moderades**.
+- D) El **pes** fa l'impacte **molt violent fins i tot a poca velocitat**.
 
 *Solució:* **D)** — el **pes** fa que l'impacte sigui **molt violent fins i tot a velocitats moderades**: és el primer dels quatre riscos. Els altres tres riscos són la **inestabilitat en bolcades** (sobretot semiremolcs i cisternes, amb **desplaçaments perillosos durant la intervenció**), el **risc químic** (identificar pictogrames o consultar l'**ADR**) i l'**alliberament de càrrega** desplaçada, comprimida o bolcada. *(§2.3.5)*
 
@@ -425,8 +425,8 @@ Quins són els tipus de **trens de passatgers**?
 **P32-TREN-05 · 🔴 Avançat**
 Per què les **estructures reforçades** d'un tren compliquen l'excarceració?
 - A) Perquè estan sota tensió elèctrica permanent.
-- B) Perquè només es poden tallar amb autorització del centre de control.
-- C) Perquè els marcs de portes, bastidors, sostre i sòl són **molt difícils de tallar amb cisalles convencionals**: cal buscar **punts febles** o usar **serres de tall tèrmic o discos d'abrasió**.
+- B) Perquè només es poden tallar amb l'autorització del centre de control ferroviari.
+- C) Perquè són **molt difícils de tallar amb cisalles convencionals**.
 - D) Perquè el material és d'alumini i es deforma en tallar-lo.
 
 *Solució:* **C)** — perquè els **marcs de portes, bastidors, sostre i sòl** són **molt difícils de tallar amb cisalles convencionals** i cal buscar **punts febles** o fer servir **eines de gran potència**. A més, l'accés per les **portes** sovint queda inutilitzat per deformacions, fallades elèctriques o bloquejos, i cal recórrer a **finestres d'emergència, interconnexions o tall amb eines especials**. *(§2.4.5)*
@@ -457,8 +457,8 @@ Amb què funciona la **locomotora o cap de tren**?
 
 **P32-TREN-08 · ⚫ Molt difícil**
 Indica la resposta **INCORRECTA** sobre els accidents amb camions, autobusos i trens:
-- A) La normativa ECE R66 fixa els criteris mínims de la superestructura dels autobusos en cas de bolcada, per garantir un espai de supervivència.
-- B) Si el comboi està aturat i la zona sembla segura, els bombers poden començar a treballar a la via sense esperar cap confirmació del centre de control ferroviari.
+- A) La normativa ECE R66 fixa els criteris mínims de la superestructura dels autobusos en cas de bolcada, per garantir un espai de supervivència als ocupants.
+- B) Si el comboi està aturat i la zona sembla segura, es pot treballar a la via sense la confirmació del centre de control.
 - C) El sistema elèctric dels camions sovint és de 24 V, amb bateries dobles i desconnector de bateria exterior i interior de la cabina.
 - D) Els accessos dels autobusos solen ser a la banda dreta, l'oposada al conductor.
 
@@ -503,10 +503,10 @@ Què estableix el comandament de Bombers en arribar a l'escenari?
 
 **P32-VAL-03 · 🔴 Avançat**
 Quin protocol regula la **senyalització de la zona** pel perill de **sobreaccident**?
-- A) El Protocol operatiu d'intervencions en accidents de trànsit en **vies interurbanes** entre **SEM, Bombers i CME**.
+- A) El Protocol d'accidents en **vies interurbanes** (**SEM, Bombers i CME**).
 - B) El Pla PROCICAT d'accidents viaris.
 - C) El Reglament general de circulació.
-- D) La instrucció tècnica de senyalització del Servei Català de Trànsit.
+- D) La instrucció tècnica de senyalització del Servei Català de Trànsit per a vies interurbanes.
 
 *Solució:* **A)** — el regula el **Protocol operatiu d'intervencions en accidents de trànsit en vies interurbanes** entre **SEM, Bombers i CME**. La resta de perills a detectar són: **fuites** de combustible, oli, refrigerants o líquids perillosos (línia d'autoprotecció) · **inestabilitat estructural** dels vehicles · 🔴 **coixins de seguretat no activats ("coixins vius")** · **fonts d'ignició, punts calents, risc d'explosió i risc elèctric** · **condicions ambientals**. *(§3.1)*
 
@@ -547,10 +547,10 @@ Una víctima **sense atrapament estructural**, però amb lesions que obliguen a 
 
 **P32-VAL-07 · 🔴 Avançat**
 En quins **dos únics supòsits** es fa un **alliberament d'emergència**?
-- A) Quan la víctima està inconscient o hi ha atrapament físic 2.
+- A) Quan la víctima està inconscient o hi ha un atrapament físic de tipus 2.
 - B) Quan hi ha fuita de combustible o risc elèctric.
 - C) Quan la víctima és pediàtrica o hi ha múltiples víctimes.
-- D) En **aturada cardíaca presenciada** o en **incendi no controlable** immediatament.
+- D) **Aturada cardíaca presenciada** o **incendi no controlable**.
 
 *Solució:* **D)** — els dos únics supòsits són l'**aturada cardíaca presenciada** i l'**incendi no controlable** immediatament: és el **cas extrem de l'alliberament immediat** i, si és possible, es fa amb la maniobra de **Rautek**. El **controlat** no té perill vital imminent i prioritza **no agreujar** les lesions; l'**immediat** sí que en té i prioritza el **temps**, amb les mínimes maniobres per a un espai d'extracció suficient. *(§3.2.5)*
 
@@ -559,8 +559,8 @@ En quins **dos únics supòsits** es fa un **alliberament d'emergència**?
 **P32-VAL-08 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre el **Pla d'acció de la intervenció (PAI)**:
 - A) El Pla B només es dissenya si el Pla A fracassa.
-- B) El **Pla B es preveu en paral·lel al Pla A** i s'activa davant d'un agreujament sobtat o una situació sobrevinguda que obligui a **reduir el temps** d'extracció.
-- C) El Pla A el defineix el responsable sanitari en solitari.
+- B) El **Pla B es preveu en paral·lel al Pla A** per si cal **reduir el temps**.
+- C) El Pla A el defineix el responsable sanitari en solitari, sense els bombers.
 - D) El Pla A prioritza sempre la rapidesa de l'extracció.
 
 *Solució:* **B)** — el **Pla B es preveu en paral·lel al Pla A** i s'activa davant d'un **agreujament sobtat** o d'una situació sobrevinguda que obligui a **reduir el temps d'alliberament**. El Pla B ha d'estar **preestablert i consensuat** amb tots els actuants. El **Pla A** és el prioritari quan la víctima és **estable**, i consisteix en una maniobra estructurada i progressiva amb **gran generació d'espais** (portes, muntants, sostres, seients) per facilitar l'abordatge sanitari **dins del vehicle**. El comandament de Bombers ho valora **conjuntament amb el responsable sanitari**. *(§3.3)*
@@ -627,9 +627,9 @@ A la fórmula de l'energia cinètica **Ec = ½ · m · V²**, quin és el factor
 **P32-BIO-03 · 🔴 Avançat**
 Quins són els llindars de velocitat que indiquen un impacte d'**alta energia**?
 - A) >30 km/h en tot cas.
-- B) >50 km/h amb cinturó i >30 km/h sense.
+- B) >50 km/h amb cinturó o SRI i >30 km/h sense cinturó.
 - C) >45 km/h en tot cas.
-- D) **>30 km/h sense cinturó o SRI**, o **>45 km/h amb cinturó o SRI**.
+- D) **>30 km/h sense cinturó** o **>45 km/h amb cinturó**.
 
 *Solució:* **D)** — els llindars són **més de 30 km/h sense cinturó o SRI** i **més de 45 km/h amb cinturó o SRI**. La resta d'indicadors d'alta energia són: **desplaçament del vehicle >7 m** · deformacions evidents amb **afectació de l'habitacle** · **activació de coixins** · **bolcada** lateral o total · **precipitació >3 m** · **expulsió de víctimes** · **TCE sever** amb afectació de la consciència · **fractures d'extremitats**. *(§3.2.6)*
 
@@ -648,7 +648,7 @@ Quin mecanisme lesiu produeix **fractures espiroides**?
 
 **P32-BIO-05 · ⚫ Molt difícil**
 Dos vehicles idèntics tenen un accident: el **primer** circulava a **40 km/h** i el **segon**, a **80 km/h**. Quanta energia cinètica té el segon respecte del primer, i quin és el factor més determinant de l'energia de l'impacte?
-- A) El quàdruple; la velocitat, perquè s'eleva al quadrat.
+- A) El quàdruple; la velocitat, que va al quadrat.
 - B) El doble; la velocitat, perquè s'eleva al quadrat.
 - C) El quàdruple; la massa del vehicle.
 - D) El doble; la massa del vehicle.
@@ -695,9 +695,9 @@ En quina posició s'ha d'estabilitzar un vehicle accidentat?
 **P32-EST-02 · 🔴 Avançat**
 Quan es fa una **estabilització manual d'emergència** i amb quants efectius?
 - A) Sempre en arribar, amb 2 bombers.
-- B) **Només quan la víctima està inconscient** i l'accés sanitari és urgent, amb un mínim de **4 bombers**.
+- B) **Només amb víctima inconscient**, amb un mínim de **4 bombers**.
 - C) Quan el vehicle està en bolcada lateral, amb 3 bombers.
-- D) Quan no es disposa de tacs ni cunyes, amb els efectius disponibles.
+- D) Quan no es disposa de tacs ni cunyes, amb tots els efectius disponibles.
 
 *Solució:* **B)** — l'**estabilització manual d'emergència** es fa **només quan la víctima està inconscient** i l'accés sanitari és urgent, i exigeix un mínim de **4 bombers**. Consisteix a **neutralitzar els amortidors** actuant sobre els **ponts de roda** en vehicles en ordre de marxa. En bolcada lateral cal evitar el desplaçament **cap a la banda del sostre** i vigilar els **punts calents dels baixos**. *(§4.1.1)*
 
@@ -707,8 +707,8 @@ Quan es fa una **estabilització manual d'emergència** i amb quants efectius?
 Quants punts té una **estabilització primària completa** en ordre de marxa?
 - A) 3 punts.
 - B) 4 punts.
-- C) **5 punts**, incloent-hi la **cinquena falca** als baixos posteriors.
-- D) 6 punts, un per muntant.
+- C) **5 punts**.
+- D) 6 punts.
 
 *Solució:* **C)** — la **mínima** és de **3 punts** (normalment vehicles B), la **intermèdia** de **4** (vehicles B, o A quan **no** es preveu extracció posterior) i la **completa** de **5**, recomanada per a **cotxes A amb extracció posterior**. ⚠️ La cinquena falca **no s'ha de recolzar en elements tous** com els para-xocs. *(§4.1.2)*
 
@@ -716,10 +716,10 @@ Quants punts té una **estabilització primària completa** en ordre de marxa?
 
 **P32-EST-04 · 🔴 Avançat**
 Com s'estabilitza un vehicle en **bolcada lateral**?
-- A) Amb cunyes als travessers longitudinals i sota els muntants A.
+- A) Amb cunyes als travessers longitudinals i sota els muntants A, deixant lliure la banda del sostre.
 - B) Amb l'estabilització manual d'emergència, que hi és suficient.
 - C) Únicament amb coixins pneumàtics.
-- D) Amb **falques a la banda del sostre** i, sempre que es pugui, **sota els muntants** (especialment el **muntant B**), completant amb cunyes a la banda de les rodes, sota les taloneres.
+- D) Amb **falques a la banda del sostre** i **sota els muntants** (sobretot el **muntant B**).
 
 *Solució:* **D)** — en **bolcada lateral** s'estabilitza amb **falques a la banda del sostre** i, sempre que es pugui, **sota els muntants** —especialment el **muntant B**—, completant amb cunyes a la part inferior. És una posició **molt inestable**: si es pot, cal optar per l'**estabilització secundària**. Compte amb els **punts calents** en treballar sota les taloneres. El vehicle completament invertit sobre el sostre és la **bolcada total**, on el **propi pes** ja estabilitza la posició. *(§4.1.2)*
 
@@ -820,7 +820,7 @@ En què consisteix el desmunt parcial amb **serra de sabre** en ordre de marxa (
 - A) A tallar el sostre en diagonal des del muntant A fins al C.
 - B) A retirar el sostre sencer amb dos talls transversals.
 - C) A abatre el sostre cap al terra tallant sota el travesser longitudinal.
-- D) A fer **dos talls propers i paral·lels als travessers longitudinals**, aixecant el sostre cap a davant o darrere.
+- D) A fer **dos talls paral·lels als travessers longitudinals**.
 
 *Solució:* **D)** — consisteix a fer **dos talls propers i paral·lels als travessers longitudinals**, aixecant el sostre **cap a davant o darrere**. ⚠️ les maniobres amb serra són **sorolloses, generen vibracions i deixen cantells vius** que cal protegir. Abatre el sostre **cap al terra** amb eines hidràuliques sobre els muntants o serra de sabre horitzontal és una maniobra diferent: el **desmunt lateral de sostre en bolcada lateral**. *(§4.2.4)*
 
@@ -874,10 +874,10 @@ Per a quin atrapament **NO** serveix el **desplaçament de volant i columna de d
 
 **P32-EXC-03 · 🔴 Avançat**
 En quin cas es fa un **desplaçament de muntant B** i què cal per executar-lo?
-- A) En impactes frontals; s'estira el muntant amb un tràctel.
+- A) En impactes frontals amb atrapament de cames; s'estira el muntant amb un tràctel ancorat a un arbre.
 - B) En bolcada lateral; s'abat el muntant cap al terra.
-- C) En impactes laterals amb col·lapse del muntant B i atrapament de les **extremitats superiors**; s'empeny amb un **pistó hidràulic** recolzat en el **muntant B oposat, la talonera contrària o el túnel central**.
-- D) En qualsevol atrapament físic 2, com a primera maniobra.
+- C) En impactes laterals; s'empeny amb un **pistó hidràulic** recolzat al **muntant B oposat** o al túnel.
+- D) En qualsevol atrapament físic 2, com a primera maniobra abans d'obrir les portes del vehicle.
 
 *Solució:* **C)** — l'objectiu és **recuperar l'espai vital**. El punt de recolzament és el que fa la maniobra possible: sense un punt sòlid, el pistó no empeny el muntant sinó que desplaça el vehicle. *(§4.3)*
 
@@ -898,7 +898,7 @@ Quan s'aplica el **desplaçament de sostre**?
 Assenyala la resposta **CORRECTA** sobre les **maniobres complementàries**:
 - A) El tall de pedals és preferible al desplaçament, perquè és més ràpid.
 - B) L'abatiment de seient només es pot fer amb mitjans manuals.
-- C) El tall de volant es fa a la zona del conductor per guanyar espai, **evitant interferències amb els peus**.
+- C) El tall de volant guanya espai **evitant interferències amb els peus**.
 - D) L'elevació de sostre amb separador només serveix en vehicles en bolcada.
 
 *Solució:* **C)** — el **tall de volant** es fa a la zona del conductor per guanyar espai, **evitant interferències amb els peus**. De la resta de maniobres complementàries: al **desplaçament o tall de pedals** cal **evitar el tall si és possible**, perquè redueix riscos; l'**abatiment de seient (catalana)** es fa amb **cisalla o separador** quan el respatller no s'abat de manera convencional; i l'**elevació de sostre amb separador (tenda)** recupera espai en un sostre col·lapsat o crea una **obertura d'extracció urgent** (berlines, pel forat de la lluna posterior). *(§4.4)*
@@ -908,9 +908,9 @@ Assenyala la resposta **CORRECTA** sobre les **maniobres complementàries**:
 **P32-EXC-06 · 🟡 Mitjà**
 Quan s'utilitza el **desplaçament o tall del seient**?
 - A) Quan la víctima ocupa una plaça posterior.
-- B) Quan cal ampliar espai davanter **ràpidament** en un atrapament físic 2 i **no hi ha temps** per a un desplaçament de davantal complet.
+- B) Quan cal espai davanter **ràpidament** i **no hi ha temps** per a més.
 - C) Sempre abans del desplaçament de volant.
-- D) Quan el seient impedeix l'accés del sanitari a l'habitacle.
+- D) Quan el seient impedeix l'accés del sanitari a l'habitacle del vehicle.
 
 *Solució:* **B)** — la clau és el **factor temps**: és la versió ràpida de la generació d'espai davanter. *(§4.4)*
 
@@ -933,8 +933,8 @@ Quina parella d'atrapament i maniobra d'excarceració és correcta?
 Quina és la **primera actuació** en matèria de seguretat en un accident de mobilitat?
 - A) Estabilitzar els vehicles implicats.
 - B) Desconnectar les bateries.
-- C) **Delimitar físicament l'escenari** amb senyalització visual (cons, balises, llums rotatives, vehicles de protecció).
-- D) Instal·lar la línia d'aigua d'autoprotecció.
+- C) **Delimitar físicament l'escenari** amb senyalització.
+- D) Instal·lar la línia d'aigua d'autoprotecció a la vora.
 
 *Solució:* **C)** — la primera actuació és **delimitar físicament l'escenari** amb senyalització visual —cons, balises, llums rotatives, vehicles de protecció—: es fa segons la **zonificació operativa** (com a mínim la **zona calenta o d'autoprotecció**) i redueix **atropellaments, interferències i intrusions**. *(§5.1)*
 
@@ -987,9 +987,9 @@ Quines mesures redueixen el risc d'**atropellament** en l'accés a l'escenari?
 **P32-SEG-06 · 🔴 Avançat**
 Què estableix el manual sobre la **comunicació i el control emocional** del personal?
 - A) Que cal derivar sistemàticament tot el personal a suport psicològic després de cada intervenció.
-- B) Que cal **mantenir la calma i seguir les prioritats assistencials i les ordres del comandament**, i que davant de situacions d'alt impacte emocional (nens ferits, víctimes conegudes, múltiples morts) cal **professionalitat i suport psicològic si cal**.
+- B) Que cal **mantenir la calma**, seguir **les ordres del comandament** i rebre **suport psicològic si cal**.
 - C) Que el control emocional és responsabilitat exclusiva del comandament.
-- D) Que en cas d'impacte emocional el bomber s'ha de retirar immediatament de la intervenció.
+- D) Que en cas d'impacte emocional el bomber s'ha de retirar immediatament de la intervenció i del parc.
 
 *Solució:* **B)** — el manual demana **mantenir la calma i seguir les prioritats assistencials i les ordres del comandament**, i preveu **suport psicològic posterior** davant de situacions d'alt impacte emocional. La **gestió proactiva dels perills** segueix la mateixa lògica: contenir, neutralitzar o aïllar fuites, incendi, risc elèctric o col·lapse **abans que generin un incident secundari**. *(§5.1 · §5.2)*
 

@@ -157,7 +157,7 @@ Quantes cares de l'estructura ha d'incloure la valoració inicial?
 
 **P24-VAL-02 · 🟡 Mitjà**
 Per què és rellevant el **nombre de plantes** d'un edifici en la valoració inicial?
-- A) Perquè com més plantes, més **potencial de propagació vertical** (façana, escales, celoberts) i més nombre potencial de víctimes.
+- A) Per més **propagació vertical** i més víctimes potencials.
 - B) Perquè determina el tipus de sistema estructural de l'edifici.
 - C) Perquè condiciona el color del fum que en sortirà.
 - D) Perquè fixa el cabal operatiu mínim de la instal·lació.
@@ -250,7 +250,7 @@ Què indica un fum **negre o negre fosc**?
 - A) Vapor d'aigua o fase de control i extinció.
 - B) Combustió de materials orgànics amb ventilació parcial.
 - C) Un foc incipient que tot just comença.
-- D) Combustió incompleta de plàstics i sintètics, sovint amb deficiència d'oxigen (incendi **no ventilat**).
+- D) **Combustió incompleta**, incendi **no ventilat**.
 
 *Solució:* **D)** — l'escala de colors: **negre** = combustió incompleta de sintètics i petroquímics, no ventilat · **gris fosc** = orgànics (mobles, fusta), **infraventilat** · **gris clar o blanc** = depèn de si és **dens i fred** (vapor d'aigua, extinció) o **calent i turbulent** (foc que comença). *(§3.3.1)*
 
@@ -270,8 +270,8 @@ Què suggereix un fum que surt **a gran velocitat, turbulent i en capes**?
 **P24-FUM-04 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre la lectura del fum:
 - A) Un fum blanc sempre indica que l'incendi està controlat.
-- B) El fum lleuger i transparent només apareix en incendis molt desenvolupats.
-- C) El fum que surt per esquerdes, marcs de portes o teulades evidencia una **pressió interna elevada**.
+- B) El fum lleuger i transparent només apareix en incendis molt desenvolupats i ventilats.
+- C) El fum per esquerdes o marcs de portes indica **pressió interna elevada**.
 - D) El color del fum no aporta informació sobre els materials implicats.
 
 *Solució:* **C)** — el fum que surt per **esquerdes, marcs de portes o teulades** evidencia una **pressió interna elevada**. I el punt de sortida indica la ubicació aproximada del focus o la ruta del fum. El fum blanc pot ser tant vapor d'aigua (extinció) com un foc **que tot just comença** si és calent i turbulent, per això «Un fum blanc sempre indica que l'incendi està controlat» és fals; i el **lleuger i transparent** és propi d'un foc incipient, allunyat o ja extingit. *(§3.3.1 · §3.3.2 · §3.3.4)*
@@ -282,8 +282,8 @@ Assenyala la resposta **CORRECTA** sobre la lectura del fum:
 Assenyala la resposta **CORRECTA** sobre la lectura del fum:
 - A) Un fum blanc, calent i turbulent indica vapor d'aigua d'una fase de control o extinció.
 - B) Un fum molt dens i opac indica un foc incipient o allunyat, amb poc risc de flashover.
-- C) Un fum negre indica una combustió incompleta, sovint d'un incendi no ventilat, i un fum gris fosc, materials orgànics amb ventilació parcial o infraventilat.
-- D) Un fum que surt lent i suau indica una alta pressió interna i és un presagi de flashover.
+- C) El negre indica combustió incompleta (no ventilat), i el gris fosc, orgànics infraventilats.
+- D) Un fum que surt lent i suau indica una alta pressió interna i és un presagi clar de flashover.
 
 *Solució:* **C)** — el **negre** indica **combustió incompleta** (plàstics, sintètics), sovint amb **deficiència d'oxigen**, i el **gris fosc**, materials **orgànics** (mobles, fusta) amb ventilació **parcial o infraventilat**. Els paranys: el fum blanc és vapor d'aigua quan és **dens i fred**; si és **calent i turbulent**, és un foc que **tot just comença**; el fum **molt dens i opac** indica molt combustible i poca ventilació, amb **més** risc de backdraft o flashover; i la sortida **lenta i suau** és de **baixa pressió**: el presagi de flashover és la sortida **a gran velocitat i turbulenta**. *(§3.3.1 · §3.3.2 · §3.3.3)*
 
@@ -348,9 +348,9 @@ Què són els **incendis envoltants** i què els facilita?
 
 **P24-PROP-03 · 🟡 Mitjà**
 En què consisteix la propagació per **degoteig**?
-- A) En la caiguda d'aigua d'extinció que arrossega brases als pisos inferiors.
+- A) En la caiguda d'aigua d'extinció que arrossega brases cap als pisos inferiors.
 - B) En la condensació dels fums calents sobre superfícies fredes.
-- C) En materials inflamats (plàstics, cautxú, PVC) que **es fonen i degoten incandescents** sobre pisos inferiors, iniciant nous focus.
+- C) En materials que **es fonen i degoten incandescents** a pisos inferiors.
 - D) En la propagació lenta a través de juntes i escletxes del forjat.
 
 *Solució:* **C)** — la propagació per **degoteig** es produeix quan materials inflamats —plàstics, cautxú, PVC— **es fonen i degoten incandescents** sobre pisos inferiors, iniciant **nous focus**. És un fenomen **menys habitual però molt perillós**, perquè trenca la lògica que el foc puja: aquí baixa. El material també pot caure per **forats estructurals**. *(§3.4.3)*
@@ -383,7 +383,7 @@ Quin risc té l'acumulació de fums en espais tancats?
 Indica la resposta INCORRECTA sobre els mecanismes de propagació:
 - A) La radiació pot inflamar superfícies properes sense que hi hagi contacte amb la flama.
 - B) Les façanes ventilades afavoreixen els incendis envoltants, de fora cap a dins.
-- C) El degoteig és propagació per convecció dels gasos calents cap a les plantes superiors.
+- C) El degoteig és convecció dels gasos calents cap a les plantes superiors.
 - D) Els buits tècnics i els falsos sostres poden originar focus secundaris inesperats.
 
 *Solució:* **C)** — és falsa perquè el **degoteig** és **conducció vertical descendent**: materials que es fonen i cauen incandescents sobre els **pisos inferiors**. La convecció cap amunt és la propagació per **fums calents**. La resta és literal: la **radiació** sense contacte, les **façanes ventilades** i els **buits tècnics i falsos sostres**. *(§3.4)*
@@ -418,7 +418,7 @@ Quin cabal genèric s'atribueix a una línia de **25 mm** i a una de **45 mm**?
 Què és el **cabal operatiu**?
 - A) El cabal màxim que pot subministrar la bomba del vehicle.
 - B) El cabal nominal de la llança a 6 bar.
-- C) La quantitat **mínima** d'aigua per minut per controlar o extingir l'incendi **garantint la seguretat**.
+- C) L'aigua **mínima** per minut per extingir **amb seguretat**.
 - D) La suma dels cabals de totes les línies desplegades.
 
 *Solució:* **C)** — el matís de "garantint la seguretat" vol dir poder respondre a un **comportament extrem sobtat**, com un infraventilat en trencar-se una finestra. Depèn de l'etapa de l'incendi, les dimensions, la càrrega de foc, la distància i la longitud de línia. *(§4.1.3)*
@@ -428,9 +428,9 @@ Què és el **cabal operatiu**?
 **P24-EXT-04 · 🟡 Mitjà**
 Quin problema genera un cabal **excessiu** injustificat?
 - A) Cap: com més aigua, més seguretat.
-- B) Només un consum d'aigua més alt.
+- B) Només un consum d'aigua més alt del necessari.
 - C) Que baixa la pressió a la llança.
-- D) Que pot saturar l'espai (**efecte pistó**), generar danys i dificultar la maniobrabilitat.
+- D) Que pot provocar **efecte pistó** i danys.
 
 *Solució:* **D)** — un cabal **excessiu** pot **saturar l'espai (efecte pistó)**, generar danys i **dificultar la maniobrabilitat**. I l'error contrari és igual de greu: un cabal **insuficient** fa l'extinció ineficaç i **no refreda els gasos**. Per això el concepte clau és el cabal **operatiu**, ni per sota ni per sobre. *(§4.1.3)*
 
@@ -460,8 +460,8 @@ Quina durada han de tenir les pulsacions de llança en **espais petits o passadi
 
 **P24-EXT-07 · 🟡 Mitjà**
 En què consisteix la **maniobra transicional**?
-- A) En el pas ordenat d'una maniobra defensiva a una d'ofensiva un cop controlat el focus.
-- B) En un atac **ofensiu exterior** directe a nivell de terra **abans d'entrar**, per reduir la temperatura i l'energia del motor de l'incendi.
+- A) En el pas ordenat d'una maniobra defensiva a una d'ofensiva un cop controlat el focus principal.
+- B) En un atac **ofensiu exterior** **abans d'entrar**, per reduir l'energia.
 - C) En el relleu del binomi d'atac per un altre sense interrompre l'extinció.
 - D) En l'atac des d'autoescala amb canó mentre es prepara l'entrada.
 
@@ -605,9 +605,9 @@ Quina és la condició indispensable abans d'aplicar **ventilació per pressió 
 
 **P24-VENT-03 · 🟡 Mitjà**
 Quin avantatge té la **ventilació per pressió negativa (VPN)**?
-- A) Que permet ventilar sense identificar cap obertura de sortida.
+- A) Que permet ventilar sense identificar cap obertura de sortida de fums.
 - B) Que augmenta la potència de l'incendi de manera controlada.
-- C) Que no hi ha risc de dispersió a locals no afectats, i funciona bé amb gasos més pesants que l'aire; s'usa en soterranis.
+- C) Que **no dispersa fum a locals no afectats** i va bé en soterranis.
 - D) Que no requereix cap mitjà mecànic ni hidràulic.
 
 *Solució:* **C)** — l'avantatge de la **VPN** és que **no hi ha risc de dispersió a locals no afectats** i que funciona bé amb **gasos més pesants que l'aire**, de manera que s'usa en **soterranis**. La VPN **extreu** els fums creant un diferencial de pressions, amb els mitjans situats **dins**, prop de l'obertura de sortida. És simple, ràpida i amb pocs riscos induïts. *(§4.4.4)*
@@ -619,7 +619,7 @@ Quines precaucions cal tenir en la **ventilació natural**?
 - A) Obrir simultàniament a diverses façanes per accelerar l'evacuació de fums.
 - B) Obrir sempre abans que l'equip interior entri, per millorar-los la visibilitat.
 - C) Fer-la només quan l'incendi ja estigui extingit del tot.
-- D) Coordinar-la amb l'equip interior, **no obrir simultàniament a diverses façanes** i confirmar que la sortida de fums no afecta una altra part de l'estructura.
+- D) Coordinar-la amb l'equip interior i **no obrir alhora a diverses façanes**.
 
 *Solució:* **D)** — obrir a diverses façanes alhora **trencaria el flux**. Es fa amb atac interior actiu o imminent, i mai "per curiositat". *(§4.4.1)*
 
@@ -627,8 +627,8 @@ Quines precaucions cal tenir en la **ventilació natural**?
 
 **P24-VENT-05 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre la ventilació en incendis estructurals:
-- A) Ha d'estar **subordinada a l'extinció i autoritzada pel cap d'intervenció**; en cas de dubte, esperar o aplicar antiventilació.
-- B) És sempre la primera maniobra que cal executar en arribar.
+- A) Ha d'estar **subordinada a l'extinció i autoritzada pel cap d'intervenció**.
+- B) És sempre la primera maniobra que cal executar en arribar, per millorar la visibilitat.
 - C) Una ventilació mal coordinada només endarrereix l'extinció, sense altres conseqüències.
 - D) La ventilació natural i la VPP es poden aplicar simultàniament sense coordinació.
 
@@ -706,8 +706,8 @@ Quin és l'ordre de prioritat de la recerca segons la probabilitat de supervivè
 
 **P24-RES-04 · 🟡 Mitjà**
 Com es manté l'orientació durant una recerca amb visibilitat reduïda?
-- A) Amb contacte físic o visual amb parets, marcs, baranes o línies d'aigua; en entorns grans, amb una **línia guia** o una mànega pressuritzada.
-- B) Memoritzant el recorregut abans d'entrar i comptant els passos.
+- A) Amb contacte amb parets o línies d'aigua, o amb una **línia guia** en grans espais.
+- B) Memoritzant el recorregut abans d'entrar i comptant els passos de cada tram recorregut.
 - C) Amb el GPS del terminal de comunicacions.
 - D) Deixant marques de guix a les portes revisades.
 
@@ -731,7 +731,7 @@ En què consisteix la tècnica de la **paret de referència** (paret guia)?
 - A) A marcar amb pintura la paret per on s'ha entrat.
 - B) A desplegar una corda fixada a la paret d'accés.
 - C) A avançar sempre en paral·lel a la línia d'aigua principal.
-- D) A que un membre del binomi mantingui **sempre contacte amb una paret**, fent un recorregut circular o en quadrícula.
+- D) Que un membre del binomi toqui **sempre una paret**.
 
 *Solució:* **D)** — la **paret de referència** consisteix a mantenir **sempre contacte amb una paret** amb un membre del binomi, fent un recorregut **circular o en quadrícula**. Garanteix que l'espai es recorre de manera **sistemàtica** i que es pot desfer el camí. Es complementa amb la **revisió perimetral o paret dreta/esquerra**, mantenint una **direcció de gir constant**. *(§4.3.6 · §4.3.7)*
 
@@ -752,7 +752,7 @@ Quins són els punts habituals de refugi que cal revisar en una recerca?
 Indica la resposta **INCORRECTA** sobre les recomanacions d'actuació en la recerca:
 - A) Amb incendi actiu i sense víctimes conegudes, cal prioritzar la recerca del **motor de l'incendi**.
 - B) Cal mantenir les portes tancades, perquè confina l'incendi i protegeix les zones no afectades.
-- C) Les escales plenes de fum es poden revisar en qualsevol moment, ja que són la via d'evacuació prioritària.
+- C) Les escales plenes de fum es poden revisar en qualsevol moment, com a via d'evacuació.
 - D) La ventilació defensiva millora la visibilitat i la temperatura si és viable.
 
 *Solució:* **C)** — abans de revisar les escales plenes de fum (que funcionen com a **xemeneies verticals**) **cal tenir el control de l'incendi**. Ho recull una màxima del decàleg: *deixar l'incendi enrere sense controlar pot ser perillós; **deixar-lo a sota pot ser mortal***. *(§4.3.8 · §5.8)*
@@ -818,10 +818,10 @@ Quin radi de **zona calenta** s'estableix en habitatges o edificis convencionals
 
 **P24-SEG-02 · 🟡 Mitjà**
 Per què cal mantenir una **zona lliure davant de la façana A**?
-- A) Per emplaçar-hi amb seguretat els vehicles —especialment les **AEA**—, permetre salvaments o accés vertical i protegir les vies d'evacuació.
+- A) Per emplaçar-hi els vehicles —sobretot les **AEA**— i permetre salvaments.
 - B) Per situar-hi el punt de triatge sanitari.
 - C) Per acumular-hi el material retirat de l'interior.
-- D) Per delimitar la zona freda de la zona tèbia.
+- D) Per delimitar la zona freda de la zona tèbia i situar-hi el punt de control.
 
 *Solució:* **A)** — amb les **autoescales** es procura treballar en les **dues façanes pròximes al foc**. La zona **no s'ha de bloquejar** amb vehicles ni personal no essencial: és un error freqüent que després impedeix un salvament per façana. *(§5.2.1)*
 
@@ -864,8 +864,8 @@ Quina norma s'ha de mantenir sobre el treball en **binomi**?
 Quin doble paper tenen els sistemes de protecció activa de l'edifici en un incendi estructural?
 - A) Cap: sempre s'han de desactivar en arribar.
 - B) Només serveixen per confirmar la ubicació del focus.
-- C) Substitueixen la instal·lació de la línia d'atac.
-- D) Cal supervisar-los (BIE, ruixadors, hidrants interiors) i alhora **es poden aprofitar com a suport**.
+- C) Substitueixen la instal·lació de la línia d'atac a l'interior.
+- D) Cal **supervisar-los** i alhora **aprofitar-los com a suport**.
 
 *Solució:* **D)** — el doble paper és que cal **supervisar-los** —BIE, ruixadors, hidrants interiors— i que alhora **es poden aprofitar com a suport**. Igual que cal controlar l'**escomesa d'aigua** per poder tallar-la en cas de trencament de canonades o inundació. Una **BIE** pot ser, de fet, el punt de subministrament de la línia d'extinció interior. *(§4.5.2 · §4.1.4)*
 
@@ -873,20 +873,20 @@ Quin doble paper tenen els sistemes de protecció activa de l'edifici en un ince
 
 **P24-SEG-07 · 🟡 Mitjà**
 Què és el **CACE** i per què és fonamental?
-- A) El control d'accessos i control d'ERA: es registra qui entra a la zona calenta, amb hora, binomi, zona i objectiu.
+- A) El control d'accessos i d'ERA: qui entra a la zona calenta, quan i on.
 - B) El codi d'alerta per col·lapse estructural.
 - C) El càlcul de cabal per a l'extinció.
-- D) El comitè d'anàlisi de causes de l'emergència.
+- D) El comitè d'anàlisi de causes de l'emergència, que es reuneix després.
 
-*Solució:* **A)** — el registre és el que permet gestionar el **relleu** i actuar davant una **pèrdua de contacte o rescat d'intervinents**. Ho diu el decàleg: *la seguretat comença sabent on són els intervinents*. Es fa amb fitxes, pissarres o aplicacions digitals. *(§5.3 · §5.8)*
+*Solució:* **A)** — el **CACE** és el **control** d'**accessos** i d'**ERA**: registra qui **entra** a la **zona calenta**, amb hora, binomi, zona i objectiu. el registre és el que permet gestionar el **relleu** i actuar davant una **pèrdua de contacte o rescat d'intervinents**. Ho diu el decàleg: *la seguretat comença sabent on són els intervinents*. Es fa amb fitxes, pissarres o aplicacions digitals. *(§5.3 · §5.8)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
 **P24-SEG-08 · 🟡 Mitjà**
 Quines són, en ordre, les fases de la **tècnica d'entrada segura**?
 - A) Obertura total, valoració, entrada i ventilació.
-- B) Avaluació de la porta → obertura parcial amb pols d'aigua → tancament i valoració → entrada tancant la porta al darrere.
-- C) Entrada ràpida, refredament del sostre i obertura de la finestra oposada.
+- B) Avaluar la porta → obrir amb pols → tancar i valorar → entrar tancant.
+- C) Entrada ràpida, refredament del sostre i obertura de la finestra oposada per ventilar.
 - D) Ventilació prèvia, entrada i tancament.
 
 *Solució:* **B)** — a l'**avaluació de la porta** es mira la sortida de fum per les escletxes, la temperatura i la presència de flama, valorant el risc de **backdraft o flashover** si el fum és fosc, dens i "bategant". Si en obrir el comportament és agressiu, es **tanca, es refreda i s'espera**. *(§5.7.2)*
@@ -918,9 +918,9 @@ Quin patró de llança correspon a fer de **pantalla** entre l'incendi i el bino
 **P24-SEG-11 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** segons el decàleg de la intervenció en incendis estructurals:
 - A) L'absència de fum indica sempre absència d'incendi.
-- B) El rescat de les víctimes ha de ser sempre la primera acció a executar.
-- C) Qualsevol obertura que es practiqui és ventilar, i cal identificar si l'incendi està limitat per **combustible** o per **ventilació**.
-- D) Un cop desplegada la línia, el cabal ja no condiciona la seguretat del binomi.
+- B) El rescat de les víctimes ha de ser sempre la primera acció a executar, abans de controlar l'incendi.
+- C) Qualsevol obertura és **ventilar**, i cal saber si està limitat per **combustible** o per **ventilació**.
+- D) Un cop desplegada la línia d'atac, el cabal ja no condiciona la seguretat del binomi a l'interior.
 
 *Solució:* **C)** — **qualsevol obertura que es practiqui és ventilar**, i cal **identificar si l'incendi està limitat per combustible o per ventilació**. El decàleg ho remarca: *qualsevol obertura que practiquis és ventilar*. També desmenteix explícitament «L'absència de fum indica sempre absència d'incendi» (*l'absència de fum no indica absència d'incendi*) i «El rescat de les víctimes ha de ser sempre la primera acció a executar»: les persones són la prioritat, **però el rescat potser no ha de ser la primera acció a executar** — de vegades cal posar aigua al motor de l'incendi primer. *(§5.8)*
 

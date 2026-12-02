@@ -90,9 +90,9 @@ Què és l'esforç de **flexió**?
 **P15-EST-05 · 🟡 Mitjà**
 Què és el **vinclament** i de què depèn principalment?
 - A) De la humitat del material; afecta sobretot la fusta.
-- B) És la deformació lateral sobtada d'un element llarg sotmès a compressió, i depèn de la seva esveltesa.
+- B) La deformació lateral d'un element comprimit; depèn de l'**esveltesa**.
 - C) És el gir d'un element sotmès a torsió, i depèn de la seva secció.
-- D) És la fissuració d'un element sotmès a tracció, i depèn del recobriment.
+- D) És la fissuració d'un element sotmès a tracció, i depèn del recobriment del ferro.
 
 *Solució:* **B)** — l'**esveltesa** és la relació llargada-secció. Afecta sobretot **pilars, parets altes, barres de jàssera i elements en gelosia**. 🔴 La calor o qualsevol reducció de secció **augmenta molt el risc de vinclament**: és un mecanisme de fallada típic en incendi. *(§2.4.6)*
 
@@ -100,8 +100,8 @@ Què és el **vinclament** i de què depèn principalment?
 
 **P15-EST-06 · 🟡 Mitjà**
 On cal vigilar especialment l'esforç **tallant**?
-- A) A la zona propera als recolzaments, en mènsules i en unions cargolades o amb perns.
-- B) Al centre de la llum de les bigues.
+- A) A prop dels recolzaments, en mènsules i en unions.
+- B) Al centre de la llum de les bigues i les jàsseres.
 - C) A la part superior dels pilars.
 - D) A la clau dels arcs i les voltes.
 
@@ -134,8 +134,8 @@ Indica la resposta **INCORRECTA** pel que fa als esforços estructurals:
 **P15-EST-09 · 🟡 Mitjà**
 Quina diferència hi ha entre **acció**, **reacció** i **esforç**?
 - A) Són tres noms per a la mateixa força segons qui la mesura.
-- B) L'acció és la força externa, la reacció és la resposta als punts de recolzament i l'esforç és la reacció interna dins del material.
-- C) L'acció és interna, la reacció és externa i l'esforç és la suma de les dues.
+- B) Acció: força externa · reacció: resposta als recolzaments · esforç: reacció interna.
+- C) L'acció és interna, la reacció és externa i l'esforç és la suma de totes dues al recolzament.
 - D) L'acció actua en repòs i la reacció i l'esforç només en moviment.
 
 *Solució:* **B)** — la cadena és aquesta: una **acció** externa (pes, vent, impacte) genera **reaccions** als recolzaments i unions, i dins del material apareixen **esforços** que hi resisteixen. Les reaccions depenen del **tipus d'unió** (recolzada, articulada, encastada). *(§2.2 · §2.3 · §2.4)*
@@ -144,8 +144,8 @@ Quina diferència hi ha entre **acció**, **reacció** i **esforç**?
 
 **P15-EST-10 · 🔴 Avançat**
 Segons el principi de l'estabilitat, quina és la seqüència correcta quan una estructura es va degradant?
-- A) Els esforços generen deformacions; si superen certs límits apareixen **lesions**, indicador d'una **patologia estructural**; i si la deformació arriba al límit de resistència, es produeix el **col·lapse**.
-- B) Primer apareix el col·lapse local, després la lesió i finalment la deformació.
+- A) Esforços → deformacions → **lesions** (**patologia estructural**) → **col·lapse**.
+- B) Primer apareix el col·lapse local, després la lesió i finalment la deformació general.
 - C) La patologia apareix abans que cap deformació sigui mesurable.
 - D) Qualsevol deformació és ja per definició una lesió estructural.
 
@@ -300,9 +300,9 @@ En quins formats habituals trobem l'acer a la construcció?
 
 **P15-MAT-05 · 🟡 Mitjà**
 Assenyala la resposta **CORRECTA** respecte a la fusta com a material de construcció:
-- A) Té una mala relació resistència-pes, cosa que en limita l'ús estructural.
+- A) Té una mala relació resistència-pes, cosa que en limita molt l'ús estructural.
 - B) Només es fa servir en construccions tradicionals, no en modernes.
-- C) Destaca per la seva bona relació resistència-pes i es fa servir en jàsseres, bigues, pilars i parets.
+- C) Té bona relació resistència-pes i s'usa en bigues, pilars i parets.
 - D) Resisteix malament la tracció i la flexió.
 
 *Solució:* **C)** — la fusta té una **bona relació resistència-pes** i és present tant en construcció tradicional com moderna (fusta **laminada** per a grans llums). Resisteix bé **tracció, flexió, torsió i tallant**, per això «Resisteix malament la tracció i la flexió» és fals. Formats: serrada, laminada i taulers. *(§3.4 · §2.4)*
@@ -311,10 +311,10 @@ Assenyala la resposta **CORRECTA** respecte a la fusta com a material de constru
 
 **P15-MAT-06 · 🟡 Mitjà**
 Quina és la funció dels materials d'**aïllament** i en quins formats es presenten?
-- A) Impedir el pas de l'aigua; es presenten en rotllos de PVC i làmines bituminoses.
+- A) Impedir el pas de l'aigua; es presenten en rotllos de PVC i en làmines bituminoses.
 - B) Aportar resistència mecànica als tancaments; es presenten en plaques rígides.
 - C) Segellar les juntes entre peces ceràmiques; es presenten en pols.
-- D) Reduir la transmissió de calor o so; en rotllos i plaques, grànuls a granel o en sacs, i líquids projectats.
+- D) Reduir la transmissió de **calor o so**; en rotllos, plaques, grànuls o projectats.
 
 *Solució:* **D)** — la funció dels **aïllaments** és **reduir la transmissió de calor o de so**, i es presenten en **rotllos i plaques**, **grànuls a granel o en sacs** i **líquids projectats**. Poden ser minerals (llana de roca o de vidre), sintètics (escumes PU, plaques XPS i EPS), naturals (cotó, llana), a granel (cel·lulosa, arlita) o projectats (perlita, vermiculita). Impedir el pas de l'**aigua** amb rotllos de PVC i làmines bituminoses és feina de les **làmines impermeabilitzants**, que són una família diferent. *(§3.6 · §3.7)*
 
@@ -323,7 +323,7 @@ Quina és la funció dels materials d'**aïllament** i en quins formats es prese
 **P15-MAT-07 · 🟡 Mitjà**
 Per què és útil saber "llegir" una paret des de l'exterior?
 - A) Perquè permet saber l'any exacte de construcció de l'edifici.
-- B) Perquè el gruix indica si és un envà lleuger, una paret de 15 cm o un mur de 30 cm o més, i això informa de la seva capacitat portant.
+- B) Perquè el **gruix** indica la seva **capacitat portant**.
 - C) Perquè el color de l'arrebossat indica el tipus de conglomerant.
 - D) Perquè permet saber si l'edifici té fonaments superficials o profunds.
 
@@ -467,9 +467,9 @@ Quan s'utilitza una **llosa de fonamentació**?
 
 **P15-FON-04 · 🟡 Mitjà**
 Què són els **pilots** o **micropilots** i quan es fan servir?
-- A) Elements cilíndrics clavats o perforats al subsòl, per transmetre les càrregues a capes més profundes i resistents quan el terreny superficial és feble.
+- A) Elements clavats al subsòl que porten les càrregues a **capes més profundes i resistents**.
 - B) Barres d'acer que armen l'interior de les sabates.
-- C) Puntals provisionals que sostenen l'estructura durant l'obra.
+- C) Puntals provisionals que sostenen l'estructura durant l'obra fins que el formigó adorm.
 - D) Peces prefabricades que uneixen el fonament amb el pilar.
 
 *Solució:* **A)** — poden ser de **formigó, acer o fusta**. La idea és **saltar-se** la capa superficial inestable i buscar terreny competent en profunditat. *(§4.1.5)*
@@ -478,9 +478,9 @@ Què són els **pilots** o **micropilots** i quan es fan servir?
 
 **P15-FON-05 · 🟡 Mitjà**
 Quina funció fan els **encepats** i les **bigues de lligam**?
-- A) Impermeabilitzar el fonament contra la humitat del terreny.
+- A) Impermeabilitzar el fonament contra la humitat del terreny i el nivell freàtic.
 - B) Substituir els pilars a la planta soterrani.
-- C) Unir diverses sabates o pilots entre si, millorant la rigidesa global i compensant moviments del terreny i esforços horitzontals.
+- C) **Unir diverses sabates o pilots** i millorar la **rigidesa global**.
 - D) Repartir les càrregues de la coberta cap a les façanes.
 
 *Solució:* **C)** — **uneixen diverses sabates o pilots entre si**, millorant la **rigidesa global** i compensant moviments del terreny i esforços horitzontals: són elements de **lligat**: no aporten superfície de recolzament nova, sinó que fan treballar el conjunt de fonaments **solidàriament**. *(§4.1.4)*
@@ -489,10 +489,10 @@ Quina funció fan els **encepats** i les **bigues de lligam**?
 
 **P15-FON-06 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre els murs de contenció i les pantalles:
-- A) Són fonaments verticals per retenir terres o sostenir soterranis, i les pantalles contínues també poden actuar com a elements portants.
+- A) Retenen terres, i les pantalles contínues també poden ser portants.
 - B) Són sempre elements no estructurals, sense capacitat portant.
 - C) Només es poden fer servir en terrenys horitzontals.
-- D) Es classifiquen com a fonaments superficials, igual que les sabates.
+- D) Es classifiquen com a fonaments superficials, igual que les sabates aïllades.
 
 *Solució:* **A)** — el matís que cal retenir és el **doble paper**: contenen terres **i**, en el cas de les pantalles contínues, poden **portar càrrega vertical**. Per això «Són sempre elements no estructurals, sense capacitat portant» és fals. S'empren precisament quan cal retenir terres, sostenir soterranis o treballar en **terrenys inclinats**, cosa que desmenteix «Només es poden fer servir en terrenys horitzontals». *(§4.1.6)*
 
@@ -579,8 +579,8 @@ Quina és la funció principal d'una **pantalla estructural**?
 
 **P15-VER-04 · 🟡 Mitjà**
 Quin risc específic presenten les **pilastres**?
-- A) Que concentren tota la càrrega de la coberta.
-- B) Que poden estar degradades o desenganxades del mur, i confiar en la seva funció pot donar una **falsa sensació de seguretat**.
+- A) Que concentren tota la càrrega de la coberta i dels forjats superiors.
+- B) Que poden estar degradades i donar una **falsa sensació de seguretat**.
 - C) Que sempre són l'element portant principal de la façana.
 - D) Que no es poden reforçar mai.
 
@@ -601,10 +601,10 @@ Indica la resposta **INCORRECTA** sobre els murs de càrrega:
 
 **P15-VER-06 · 🔴 Avançat**
 Per què la fallada d'un element vertical és més greu que la d'un element horitzontal?
-- A) Perquè els elements verticals condueixen les càrregues fins als fonaments i la seva fallada pot comprometre de manera **immediata** l'estabilitat de tota l'estructura.
-- B) Perquè els elements verticals són sempre de formigó armat.
+- A) Perquè porten les càrregues als fonaments i la fallada és **immediata** per a tot.
+- B) Perquè els elements verticals són sempre de formigó armat i no avisen abans de trencar-se.
 - C) Perquè els elements horitzontals no suporten cap càrrega.
-- D) Perquè els elements verticals no es poden apuntalar.
+- D) Perquè els elements verticals no es poden apuntalar ni reforçar durant una intervenció.
 
 *Solució:* **A)** — perquè els elements verticals **condueixen les càrregues fins als fonaments** i la seva fallada pot comprometre de manera **immediata** diversos nivells. Els verticals recullen les càrregues dels forjats, jàsseres i cobertes i les **baixen**. Un forjat que cedeix afecta una planta; un pilar o mur que cedeix se'n pot endur diverses. Enllaça amb el **principi de jerarquia estructural**: com més avall és un element, més càrrega acumula. *(§4.2 · §5.3)*
 
@@ -613,9 +613,9 @@ Per què la fallada d'un element vertical és més greu que la d'un element hori
 **P15-VER-07 · ⚫ Molt difícil**
 Assenyala la resposta **CORRECTA** sobre els elements estructurals:
 - A) Els murs de càrrega tenen gruixos de 20 a 60 cm, i en el sistema porticat les parets exteriors continuen sent portants.
-- B) Com més avall se situa un element en la jerarquia estructural, més càrrega acumula, i les jàsseres agrupen les càrregues de les bigues secundàries.
+- B) Com més avall és un element, més càrrega acumula, i les jàsseres agrupen les bigues secundàries.
 - C) Les pantalles estructurals són murs de formigó armat més gruixuts que els murs de càrrega tradicionals, i resisteixen sobretot esforços verticals.
-- D) Les lloses de formigó tenen biguetes diferenciades, i esquerdes visibles hi poden indicar sobrecàrrega.
+- D) Les lloses de formigó tenen biguetes diferenciades, i les esquerdes visibles hi poden indicar sobrecàrrega o corrosió.
 
 *Solució:* **B)** — les càrregues baixen **de dalt a baix**, i **com més avall** és l'element, **més càrrega acumula** i més greu pot ser el seu col·lapse; les **jàsseres** són les bigues principals que **agrupen les bigues secundàries**. Els paranys: els murs de càrrega sí que fan **20–60 cm**, però en el **sistema porticat** les parets **ja no tenen funció estructural**; les **pantalles** són **més esveltes** que els murs tradicionals i resisteixen sobretot **esforços horitzontals** (vent, sismes); i les **lloses** són plaques contínues **sense biguetes diferenciades**, encara que és cert que les esquerdes poden indicar sobrecàrrega. *(§4.2.1 · §4.2.3 · §4.3.3 · §4.3.4 · §5.3 · §5.4.1)*
 
@@ -681,7 +681,7 @@ Quins són els tres grans tipus de **forjat** segons el material?
 **P15-HOR-02 · 🟡 Mitjà**
 Quin comportament té un **forjat de fusta** davant d'un incendi?
 - A) Es comporta millor que el metall perquè no es dilata.
-- B) Té una vulnerabilitat **alta**, amb deformació i fallada ràpida si el foc avança pel sostre o pels envans.
+- B) Vulnerabilitat **alta**, amb **fallada ràpida**.
 - C) No es veu afectat mentre no s'assoleixin els 600 °C.
 - D) Es comporta com el formigó armat si té prou secció.
 
@@ -702,10 +702,10 @@ Quin és el risc característic d'un **forjat metàl·lic** en un incendi?
 
 **P15-HOR-04 · 🟡 Mitjà**
 Com es comporta al foc un **forjat de formigó armat**?
-- A) Té bon comportament si el recobriment del ferro és suficient, però pot fallar per pèrdua de capacitat de l'armadura interna.
+- A) Bé si el **recobriment** és suficient; si no, falla l'**armadura**.
 - B) És totalment immune al foc en qualsevol circumstància.
 - C) Es comporta pitjor que el forjat de fusta.
-- D) Falla sempre per dilatació dels revoltons ceràmics.
+- D) Falla sempre per dilatació dels revoltons ceràmics del forjat.
 
 *Solució:* **A)** — la clau és el **recobriment**: el formigó protegeix l'acer interior de la temperatura. Si el recobriment és insuficient o ha saltat, l'armadura s'escalfa, perd capacitat i el forjat cedeix. La mateixa lògica val per a les **lloses de formigó**. *(§4.3.1 · §4.3.4)*
 
@@ -713,9 +713,9 @@ Com es comporta al foc un **forjat de formigó armat**?
 
 **P15-HOR-05 · 🟡 Mitjà**
 Quina diferència hi ha entre una **biga** i una **jàssera**?
-- A) La biga és de formigó i la jàssera sempre d'acer.
+- A) La biga és de formigó i la jàssera sempre d'acer laminat.
 - B) La jàssera és horitzontal i la biga inclinada.
-- C) La **jàssera** és una biga principal, de **major cantell i capacitat**, que agrupa les càrregues de diverses bigues secundàries.
+- C) La **jàssera** és la biga principal que **agrupa bigues**.
 - D) Són sinònims: dos noms per al mateix element.
 
 *Solució:* **C)** — la jerarquia és: biguetes → **bigues** → **jàsseres** → pilars o murs → fonaments. ⚠️ Si falla una jàssera pot provocar un **col·lapse progressiu de diversos trams de forjat**; el risc és especialment alt en incendi quan són **metàl·liques no protegides**. *(§4.3.2 · §4.3.3 · §5.3)*
@@ -724,8 +724,8 @@ Quina diferència hi ha entre una **biga** i una **jàssera**?
 
 **P15-HOR-06 · 🟡 Mitjà**
 Què caracteritza una **llosa de formigó** enfront d'un forjat de biguetes?
-- A) Que és més lleugera i flexible.
-- B) Que és plana i contínua, **sense biguetes diferenciades**, amb gran rigidesa i capacitat portant.
+- A) Que és més lleugera i flexible que un forjat de biguetes.
+- B) Que és plana i contínua, **sense biguetes diferenciades**.
 - C) Que no necessita armadura d'acer.
 - D) Que només es fa servir en cobertes.
 
@@ -736,8 +736,8 @@ Què caracteritza una **llosa de formigó** enfront d'un forjat de biguetes?
 **P15-HOR-07 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre els elements **no estructurals**:
 - A) Com que no aporten estabilitat, la seva caiguda no representa cap perill per als intervinents.
-- B) Els envans i els falsos sostres es consideren elements estructurals de segon ordre.
-- C) Poden col·lapsar sense afectar l'estructura principal, però suposen un perill per a intervinents i víctimes i poden **ocultar patologies estructurals**.
+- B) Els envans i els falsos sostres es consideren elements estructurals de segon ordre, com les bigues.
+- C) Poden caure sense afectar l'estructura, però són un **perill** i poden **ocultar patologies**.
 - D) Les façanes són sempre elements estructurals.
 
 *Solució:* **C)** — els elements **no estructurals** poden **col·lapsar sense afectar l'estructura principal**, però suposen un **perill per a intervinents i víctimes** i poden **ocultar patologies**. El doble matís és el que cau: **no** sostenen càrregues, però **sí** que maten, i a més **amaguen** el que passa a darrere. Els tancaments (façanes sense funció portadora, cobertes, soleres), les divisions interiors (envans, falsos sostres) i els revestiments hi entren tots. Distingir-los dels estructurals és el primer que ha de fer un bomber en arribar. *(§4.4)*
@@ -891,10 +891,10 @@ Quin avantatge té la **fusta** enfront de l'acer en els pòrtics de grans llums
 
 **P15-SIS-09 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre el comportament dels sistemes constructius:
-- A) El sistema de murs de càrrega **no tolera bé l'eliminació o degradació de cap element portador**, i en el porticat la **unió entre pilars i forjats** és l'element clau de l'estabilitat global.
+- A) Els murs de càrrega **no toleren perdre cap element portador**; al porticat, la clau és la **unió pilar-forjat**.
 - B) En el sistema tradicional només les parets interiors tenen funció portant.
 - C) En el sistema porticat el punt crític són els envans de compartimentació.
-- D) En els pòrtics prefabricats de formigó les unions no són rellevants perquè el material és molt robust.
+- D) En els pòrtics prefabricats de formigó les unions no són rellevants perquè el material és molt robust i pesant.
 
 *Solució:* **A)** — el sistema de **murs de càrrega** **no tolera bé l'eliminació o degradació de cap element portador** —qualsevol tall o buit al mur el compromet—, i en el **porticat** l'element clau de l'estabilitat global és la **unió entre pilars i forjats**. Cada sistema té el seu **punt feble propi**, i encertar-lo és el que canvia la maniobra: al **tradicional** són les parets **exteriors i interiors** que fan de portants, no només les interiors; al **porticat** els **envans no tenen funció estructural**; i als **pòrtics prefabricats** el punt crític són precisament les **unions i els recolzaments**, i no deixen de ser-ho per la robustesa del material. *(§5.5.1 · §5.5.2 · §5.5.3)*
 
@@ -904,8 +904,8 @@ Assenyala la resposta **CORRECTA** sobre el comportament dels sistemes construct
 Què pot desencadenar la pèrdua d'un **únic** element en una estructura de grans llums?
 - A) Únicament la caiguda del tancament de façana.
 - B) Cap conseqüència, perquè els pòrtics són redundants entre si.
-- C) El **col·lapse total de la coberta**, especialment en estructures metàl·liques.
-- D) Una deformació local sense afectació de la resta de l'estructura.
+- C) El **col·lapse total de la coberta**.
+- D) Una deformació local sense afectació de la resta.
 
 *Solució:* **C)** — pot desencadenar el **col·lapse total de la coberta**, especialment en **estructures metàl·liques**: n'hi ha prou amb un pilar, una jàssera o una **unió**. En els sistemes de grans llums no hi ha camins alternatius per a les càrregues, i per això l'estabilitat es confia a la **trava**: unions rígides i **creus de Sant Andreu**. Cada sistema la garanteix de manera diferent, i identificar-la és part del reconeixement. *(§5.4.2)*
 
@@ -927,7 +927,7 @@ Indica la resposta **INCORRECTA** sobre els sistemes constructius:
 - A) Els sistemes de llums petites cobreixen entre 4 i 8 m, i els de grans llums, més de 8 m sense pilars intermedis.
 - B) El sistema porticat és el més habitual a partir dels anys 70, i les seves parets no tenen funció estructural.
 - C) En els pòrtics metàl·lics l'acer perd resistència molt ràpidament en un incendi, mentre que la fusta té un comportament més previsible.
-- D) Els pòrtics prefabricats de formigó tenen bona resistència al foc, i el que menys cal vigilar-hi són les unions, que en són el punt més robust.
+- D) Als pòrtics prefabricats de formigó, les unions són el punt més robust i cal vigilar-les menys.
 
 *Solució:* **D)** — la falsa és la de les unions: els pòrtics prefabricats de formigó sí que tenen **bona resistència al foc**, però el seu pes elevat fa que la fallada d'un **punt crític** —els **recolzaments o les unions**— pugui provocar **col·lapses molt greus**; les unions són precisament el que **més** cal vigilar. Les altres són certes: llums petites de **4–8 m** i grans llums de **més de 8 m** sense pilars intermedis; el **porticat** s'estén a partir dels **anys 70** i les parets hi són **tancaments**; i l'**acer** perd resistència **molt de pressa** (col·lapses sobtats), mentre que la **fusta** és **més previsible**. *(§5.4.1 · §5.4.2 · §5.5.3)*
 

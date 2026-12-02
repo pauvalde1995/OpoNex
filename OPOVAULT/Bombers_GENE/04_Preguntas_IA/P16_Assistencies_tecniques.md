@@ -81,7 +81,7 @@ Què inclou explícitament la **carta de serveis** del Cos de Bombers pel que fa
 **P16-ANI-04 · 🔴 Avançat**
 Quin és el **primer** dels passos previs abans de tenir contacte amb un animal?
 - A) Controlar l'ambient apagant sirenes i parlant en veu baixa.
-- B) **Explorar les alternatives sense contacte directe**: localitzar el propietari, confinar l'animal o demanar suport especialitzat.
+- B) **Explorar les alternatives sense contacte directe**.
 - C) Valorar la força i el pes de l'animal abans de qualsevol captura.
 - D) Protegir-se amb EPI resistent i preparar la higiene posterior.
 
@@ -93,7 +93,7 @@ Quin és el **primer** dels passos previs abans de tenir contacte amb un animal?
 Quin recurs de **captura física** correspon als animals **petits** i quin als **mamífers mitjans o rèptils grans**?
 - A) Xarxes de niló per als petits i tovalloles per als mitjans.
 - B) Guants gruixuts per als petits i salabres per als mitjans.
-- C) **Salabres** per als petits i **llaços** per als mamífers mitjans o rèptils grans.
+- C) **Salabres** per als petits i **llaços** per als mitjans.
 - D) Llaços per als petits i xarxes de niló per als mitjans.
 
 *Solució:* **C)** — dins de la captura física, els **salabres** són per als **animals petits** i els **llaços** per als **mamífers mitjans o rèptils grans**. Els **guants gruixuts** serveixen per evitar mossegades, les **tovalloles** per **reduir l'estrès visual** i les **xarxes de niló** completen el conjunt. L'elecció depèn de l'espècie, la mida, el comportament i l'entorn. *(§2.3)*
@@ -139,7 +139,7 @@ Quin és el principal perill en intervencions amb **suids i òvids** en grup?
 Com cal aproximar-se a un **èquid o bòvid** i què no s'ha de fer mai?
 - A) Frontalment i a poc a poc; mai tapar-li els ulls.
 - B) Per darrere, per no entrar en el seu camp visual; mai fer servir travons.
-- C) **Pel lateral**, fora de l'angle cec i sense moviments ràpids; **mai arrossegar-lo per les extremitats posteriors**.
+- C) **Pel lateral**; **mai arrossegar-lo per les potes posteriors**.
 - D) Per darrere i amb rapidesa, per immobilitzar-lo abans que reaccioni.
 
 *Solució:* **C)** — el risc principal són les **coces** (els cavalls principalment cap enrere; els bovins també de forma lateral), i els èquids també poden **mossegar**. Es pot reduir l'estrès **tapant els ulls** o amb **travons** (cordes que subjecten una extremitat), i per immobilitzar o aixecar cal **eslingues ben col·locades**: una mala posició provoca **lesions internes**. *(§2.4.4)*
@@ -149,9 +149,9 @@ Com cal aproximar-se a un **èquid o bòvid** i què no s'ha de fer mai?
 **P16-FAUNA-05 · 🟡 Mitjà**
 Com s'ha d'actuar davant d'un **mamífer salvatge**?
 - A) Capturar-lo sempre, per evitar que torni a aparèixer.
-- B) Oferir-li una **via de fugida** i **evitar la captura si no hi ha risc immediat**; si cal actuar, mantenir el **control visual**, **no donar-li l'esquena** i ser un **mínim de dues persones**.
+- B) Oferir-li una **via de fugida** i **evitar la captura si no hi ha risc immediat**.
 - C) Aproximar-se per darrere per no ser vist.
-- D) Utilitzar sempre captura química, sigui quina sigui la mida.
+- D) Utilitzar sempre la captura química, sigui quina sigui la mida o l'espècie de l'animal.
 
 *Solució:* **B)** — cal oferir-li una **via de fugida** i **evitar la captura si no hi ha risc immediat**; si s'ha d'actuar, mantenir el **control visual**, **no donar-li l'esquena** i treballar amb un **mínim de dues persones**. L'escala d'eines: **petits** salabres, xarxes i guants · **mitjans** xarxes i immobilització física · **grans o perillosos** només **captura química amb teleanestèsia** sota supervisió veterinària. *(§2.4.5)*
 
@@ -170,8 +170,8 @@ Com s'ha de subjectar una **au de mida gran**?
 
 **P16-FAUNA-07 · 🔴 Avançat**
 Com s'han de manipular els **quelonis** i els **sauris**?
-- A) Els quelonis pels **costats de la closca**, evitant la boca; els sauris **per darrere de les extremitats anteriors**, controlant la cua.
-- B) Els quelonis per la part posterior de la closca; els sauris per la cua.
+- A) Quelonis pels **costats de la closca**; sauris **per darrere de les potes davanteres**.
+- B) Els quelonis per la part posterior de la closca; els sauris per la cua, ben subjectada.
 - C) Tots dos amb ganxos o pinces, com les serps.
 - D) Tots dos pel coll, per evitar la mossegada.
 
@@ -227,8 +227,8 @@ Com s'ha d'agafar un **gat** que es deixa manipular?
 Per a què serveixen els **travons** i quin risc comporta col·locar malament una **eslinga** en un èquid o bòvid?
 - A) Els travons tapen els ulls per reduir l'estrès; una eslinga mal posada dificulta l'aixecada.
 - B) Els travons immobilitzen el cap; una eslinga mal posada pot provocar una luxació del coll.
-- C) Els travons són **cordes que subjecten una extremitat**; una eslinga mal col·locada provoca **lesions internes**.
-- D) Els travons substitueixen les eslingues en animals de menys de 300 kg.
+- C) Subjecten **una extremitat**; l'eslinga mal posada fa **lesions internes**.
+- D) Els travons substitueixen les eslingues en animals de menys de 300 kg de pes.
 
 *Solució:* **C)** — els **travons** són **cordes que subjecten una extremitat** i, com tapar els ulls, serveixen per **reduir l'estrès** de l'animal. Les **eslingues** són per immobilitzar o aixecar, i han d'anar **ben col·locades**, perquè una mala posició **provoca lesions internes**. El risc principal d'aquests animals són les **coces** —els cavalls sobretot **cap enrere**, els bovins també **de forma lateral**—, cal aproximar-se **pel lateral** fora de l'angle cec, i **mai arrossegar-los per les extremitats posteriors**. *(§2.4.4)*
 
@@ -236,7 +236,7 @@ Per a què serveixen els **travons** i quin risc comporta col·locar malament un
 
 **P16-FAUNA-13 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** respecte a les situacions d'emergència veterinària:
-- A) En un **cop de calor** cal baixar la temperatura amb **ruixats d'aigua**, **ombra** i **hidratació progressiva**, fins al relleu veterinari.
+- A) En un **cop de calor**: **ruixats d'aigua**, **ombra** i **hidratació progressiva**.
 - B) En un rescat aquàtic el risc principal és la deshidratació, i cal hidratar l'animal de seguida.
 - C) En un animal atrapat cal mobilitzar-lo com més aviat millor per treure'l de la zona de risc.
 - D) En un rescat en altura es pot moure l'animal amb arnès sense comprovar-ne abans l'estat.
@@ -247,7 +247,7 @@ Assenyala la resposta **CORRECTA** respecte a les situacions d'emergència veter
 
 **P16-FAUNA-14 · ⚫ Molt difícil**
 Assenyala la resposta **CORRECTA** sobre la intervenció amb animals domèstics i de granja:
-- A) Un gos amb lladruc agut i repetitiu està insegur i nerviós: cal no acorralar-lo i deixar-li una via d'escapament.
+- A) Un gos amb lladruc agut i repetitiu està insegur: cal no acorralar-lo i deixar-li sortida.
 - B) Un gos amb lladruc greu i mantingut està insegur: cal deixar-li una via d'escapament i evitar la fermesa.
 - C) Amb un gat, la tècnica preferent és el llaç, i un cop subjectat es pot agafar pel plec del clatell.
 - D) Els cavalls donen coces sobretot de forma lateral, i per això cal aproximar-s'hi per darrere.
@@ -339,10 +339,10 @@ De quin material fan el niu les **vespes** i quina forma té?
 Assenyala la resposta **CORRECTA** sobre la **vespa asiàtica (Vespa velutina)**:
 - A) És una espècie autòctona protegida.
 - B) És més petita que la vespa comuna i de color clar.
-- C) Fa nius petits i discrets, sempre arran de terra.
-- D) És una espècie **invasora**, més gran, fosca amb franges grogues, que **depreda abelles**; fa nius grans i esfèrics en **zones altes** i té un comportament **molt defensiu**.
+- C) Fa nius petits i discrets, sempre arran de terra o en forats.
+- D) És **invasora**, **depreda abelles** i fa nius en **zones altes**.
 
-*Solució:* **D)** — l'afectació a l'apicultura és el motiu pel qual preocupa especialment. El **risc és elevat** en les intervencions per aquest comportament defensiu. *(§2.4.8)*
+*Solució:* **D)** — la **vespa asiàtica** és **invasora**, **depreda abelles** i fa nius grans i esfèrics en **zones altes**, amb un comportament molt defensiu. l'afectació a l'apicultura és el motiu pel qual preocupa especialment. El **risc és elevat** en les intervencions per aquest comportament defensiu. *(§2.4.8)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -360,9 +360,9 @@ Quin EPI addicional s'afegeix en **intervencions apícoles de risc elevat**?
 **P16-HIM-05 · 🔴 Avançat**
 Com és el niu de les **abelles (Apis mellifera)** i quin comportament tenen?
 - A) De fibres vegetals mastegades i en forma de bola, i són poc agressives.
-- B) Gran, esfèric i en zones altes, amb comportament molt defensiu.
+- B) Gran, esfèric i en zones altes, amb un comportament molt defensiu.
 - C) De cel·lulosa i en forma de mitja taronja, i són més agressives que les vespes.
-- D) **Ruscs de cera amb cel·les hexagonals**, i **normalment no són agressives** tret que es vegi amenaçat el rusc.
+- D) **Ruscs de cera hexagonals**; **normalment no són agressives**.
 
 *Solució:* **D)** — les abelles són insectes **foscos amb pilositat fina**, fan **pol·linització**, viuen en **ruscs de cera amb cel·les hexagonals** i **normalment no són agressives** si no es veu amenaçat el rusc; per això el criteri operatiu prioritza **preservar-ne les colònies** pel seu valor ecològic. Els nius de **fibres vegetals mastegades (cel·lulosa)** en **bola o mitja taronja** són de les **vespes**, i els **grans, esfèrics i en zones altes** amb comportament **molt defensiu**, de la **Vespa velutina**. *(§2.4.8)*
 
@@ -371,7 +371,7 @@ Com és el niu de les **abelles (Apis mellifera)** i quin comportament tenen?
 **P16-HIM-06 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** respecte a la intervenció amb himenòpters:
 - A) S'intervé en tots els eixams detectats, perquè qualsevol colònia implica risc per a tercers.
-- B) Un **eixam en una propietat privada sense afectació greu** es **deriva a serveis apícoles especialitzats**.
+- B) Un **eixam en una propietat privada sense afectació greu** es **deriva**.
 - C) Les vespes fan mel, i per això el criteri prioritza preservar-ne els nius.
 - D) La Vespa velutina és autòctona i la seva presència no altera el criteri d'intervenció.
 
@@ -384,7 +384,7 @@ Indica la resposta **INCORRECTA** sobre la intervenció amb himenòpters:
 - A) Les abelles viuen en ruscs de cera amb cel·les hexagonals i normalment no són agressives, tret que vegin amenaçat el rusc.
 - B) Les vespes fan nius de fibres vegetals mastegades i són més agressives que les abelles.
 - C) La vespa asiàtica és una espècie invasora, fa nius grans i esfèrics en zones altes i té un comportament molt defensiu.
-- D) S'intervé davant qualsevol colònia detectada, encara que no hi hagi risc immediat, i en les intervencions apícoles de risc elevat s'hi afegeix l'ERA.
+- D) S'intervé davant qualsevol colònia detectada, encara que no hi hagi risc immediat.
 
 *Solució:* **D)** — la falsa és el criteri d'intervenció: només s'intervé **quan hi ha risc immediat per a persones o béns** en espais amb afectació a tercers, prioritzant la **preservació de les colònies d'abelles**. El que sí que és cert és que, en risc elevat, s'afegeix l'**ERA**. Les altres són certes: les **abelles** fan **ruscs de cera** de cel·les **hexagonals** i normalment **no són agressives**; les **vespes** fan nius de **cel·lulosa** i són **més agressives**; i la **vespa asiàtica** és **invasora**, amb nius **grans i esfèrics en zones altes** i un comportament **molt defensiu**. *(§2.4.8 · §2.6.1)*
 
@@ -416,10 +416,10 @@ Quina funció fa el **fre de cadena** d'una motoserra?
 
 **P16-MOTO-02 · 🟡 Mitjà**
 Quins tipus de motoserra distingeix el manual i per a què serveix cadascun?
-- A) **Estàndard** (ús general, tala i trossejament d'arbres mitjans), **compactes o d'arboricultura** (lleugeres, per a altura o espais reduïts) i de **gran espasa** (troncs de gran diàmetre).
+- A) **Estàndard**, **compactes o d'arboricultura** i de **gran espasa**.
 - B) Manuals, semiautomàtiques i automàtiques.
 - C) De poda, de tala i de desbrossament.
-- D) Lleugeres, mitjanes i pesants, segons el pes de l'eina.
+- D) Lleugeres, mitjanes i pesants, segons el pes de l'eina i el motor.
 
 *Solució:* **A)** — el manual distingeix l'**estàndard** (ús general, tala i trossejament d'arbres mitjans), les **compactes o d'arboricultura** (lleugeres, per a altura o espais reduïts) i les **de gran potència** (arbres de gran diàmetre). Pel que fa al motor: les de **benzina** són per a treballs intensius sense accés a electricitat, i les **elèctriques o de bateria** per a entorns urbans o interiors (**baix soroll, sense emissions**). Els models de benzina porten **dos dipòsits**: combustible i **oli de cadena** (que lubrica i evita el sobreescalfament, i també hi és a les elèctriques). *(§3.2.1)*
 
@@ -428,8 +428,8 @@ Quins tipus de motoserra distingeix el manual i per a què serveix cadascun?
 **P16-MOTO-03 · 🔴 Avançat**
 Quines tres mesures van marcades a l'**espasa** d'una motoserra?
 - A) Longitud total, pes i potència del motor.
-- B) Diàmetre màxim de tall, velocitat de cadena i consum.
-- C) El **pas de cadena** (distància entre tres reblons dividida per 2), la **longitud o nombre de dents** i l'**amplada de la baula motriu** (galga o espessor).
+- B) El diàmetre màxim de tall, la velocitat de cadena i el consum d'oli.
+- C) El **pas de cadena**, la **longitud** i l'**amplada de la baula motriu**.
 - D) El nombre de dents, l'angle d'esmolat i el tipus d'oli.
 
 *Solució:* **C)** — la cadena ha d'estar **ben tensada i esmolada**. Sobre l'espasa: **curta** = més precisió · **llarga** = troncs de gran diàmetre. *(§3.2.1)*
@@ -438,10 +438,10 @@ Quines tres mesures van marcades a l'**espasa** d'una motoserra?
 
 **P16-MOTO-04 · 🔴 Avançat**
 Quins perímetres defineixen les **zones de risc A i B** en un tall d'arbre?
-- A) A: dues vegades l'alçada de l'arbre · B: 5 metres.
+- A) A: dues vegades l'alçada de l'arbre · B: radi mínim de 5 metres.
 - B) A: l'alçada de l'arbre · B: 3 metres.
-- C) A: tres vegades l'alçada de l'arbre · B: 1 metre.
-- D) **A: dues vegades i mitja l'alçada de l'arbre** (perill de caiguda, impedint el pas de vianants i vehicles) · **B: radi mínim de 2 metres** al voltant de l'operador, on no hi pot haver **ningú, ni altres bombers**.
+- C) A: tres vegades l'alçada de l'arbre · B: radi mínim d'1 metre.
+- D) A: **dues vegades i mitja l'alçada** · B: radi mínim de **2 metres**.
 
 *Solució:* **D)** — la **zona A** és un perímetre de **dues vegades i mitja l'alçada de l'arbre** —perill de caiguda, impedint el pas de vianants i vehicles— i la **zona B**, un radi mínim de **2 metres** al voltant de l'operador, on **no hi pot haver ningú**, ni altres bombers. Totes dues formen part de la delimitació de l'**AGO** d'autoprotecció, amb perímetre senyalitzat, planificant la **direcció de caiguda** i les **vies de fugida**. *(§3.3)*
 
@@ -506,8 +506,8 @@ S'ha de tallar un arbre de 16 m. Quins perímetres de les zones de risc A i B ca
 
 **P16-TALL-01 · 🔴 Avançat**
 Com es fa el tall d'un arbre sencer?
-- A) Un sol tall horitzontal a la base, des del costat oposat a la caiguda.
-- B) Primer un **tall en forma de falca** (talls 1 i 2) que marca la **direcció de caiguda**, i després, des de la part oposada (tall 3), deixant uns centímetres sense tallar que facin de **frontissa**.
+- A) Un sol tall horitzontal a la base, des del costat oposat a la direcció de caiguda prevista.
+- B) Un **tall en falca** que marca la **direcció de caiguda** i un tall oposat que deixa **frontissa**.
 - C) Tres talls paral·lels des del mateix costat.
 - D) Un tall vertical descendent seguit d'un d'ascendent.
 
@@ -562,7 +562,7 @@ Què cal fer abans d'iniciar un tall a prop de **línies elèctriques**?
 **P16-TALL-06 · 🔴 Avançat**
 En quin ordre s'han de fer els talls en una branca amb **un sol punt de recolzament**?
 - A) Primer el superior i després l'inferior, igual que amb dos punts de recolzament.
-- B) Primer l'**inferior** i després el **superior**, al contrari que amb dos punts de recolzament.
+- B) Primer l'**inferior** i després el **superior**.
 - C) Indistintament, perquè amb un sol punt de recolzament no hi ha risc de pinçament.
 - D) Sempre un únic tall vertical a l'alçada del punt de recolzament.
 
@@ -629,8 +629,8 @@ En quins dos casos es pot accedir legalment a un domicili **sense consentiment**
 
 **P16-PORT-02 · 🟡 Mitjà**
 Quina diferència hi ha entre una porta **blindada** i una **cuirassada**?
-- A) La blindada és de metall massís i la cuirassada, de fusta amb reforços.
-- B) La **blindada** és de fusta massissa amb **reforços metàl·lics puntuals** i premarc parcialment metàl·lic; la **cuirassada** té estructura interior **totalment metàl·lica**, amb premarc i marc metàl·lics de gran resistència.
+- A) La blindada és de metall massís i la cuirassada, de fusta massissa amb reforços puntuals.
+- B) La **blindada** té **reforços metàl·lics puntuals**; la **cuirassada** és **totalment metàl·lica**.
 - C) Es diferencien només pel tipus de pany que munten.
 - D) La cuirassada només s'instal·la en locals comercials.
 
@@ -652,8 +652,8 @@ Quin tipus d'obertura correspon a una situació de **rescat** (persona atrapada 
 **P16-PORT-04 · 🔴 Avançat**
 Quina eina i quin criteri operatiu corresponen a una porta **cuirassada**?
 - A) Radiografia, palanca o mall: estructura molt feble.
-- B) Palanca gran, escamotejadora o ariet: buscar punts febles.
-- C) **Serra o talladora, o accés alternatiu**: alta resistència, i **evitar la porta com a via primària** si és possible.
+- B) Palanca gran, escamotejadora o ariet: buscar els punts febles.
+- C) **Serra o talladora, o accés alternatiu**.
 - D) Palanca i mall: accés raonablement fàcil.
 
 *Solució:* **C)** — a la **cuirassada** li corresponen **serra o talladora**, o bé **accés alternatiu**: té alta resistència i el criteri és **evitar la porta com a via primària** si és possible. La taula és orientativa: la tria definitiva depèn de l'equipament, la configuració concreta i la urgència. Les altres opcions són **fullola**, **blindada** i **fusta massissa**. *(§4.4)*
@@ -662,8 +662,8 @@ Quina eina i quin criteri operatiu corresponen a una porta **cuirassada**?
 
 **P16-PORT-05 · 🟡 Mitjà**
 Quina diferència hi ha entre panys **encastats** i **sobreposats**?
-- A) Els encastats van integrats dins del perfil de la porta (només se'n veuen l'escut, el forat del bombí i el pestell); els **sobreposats** van per la cara **interior** i són visibles com una **caixa metàl·lica**.
-- B) Els encastats van per la cara interior i els sobreposats, per l'exterior.
+- A) Els encastats van dins del perfil de la porta; els **sobreposats**, a la cara **interior**.
+- B) Els encastats van per la cara interior i els sobreposats, per l'exterior de la porta.
 - C) Els encastats només s'instal·len en portes cuirassades.
 - D) Els sobreposats són sempre electrònics.
 
@@ -674,8 +674,8 @@ Quina diferència hi ha entre panys **encastats** i **sobreposats**?
 **P16-PORT-06 · 🔴 Avançat**
 Quins **altres sistemes de bloqueig** poden dificultar l'accés, més enllà del pany?
 - A) Només el forrellat interior i la porta de doble fulla amb pestells interns.
-- B) Exclusivament els tancaments electrònics o intel·ligents dels habitatges nous.
-- C) **Cadena de seguretat, forrellat o baldó interior, barra de seguretat, tancament electrònic i sistema doble** (porta + reixa).
+- B) Exclusivament els tancaments electrònics o intel·ligents dels habitatges de construcció nova.
+- C) **Cadena, forrellat, barra, tancament electrònic i sistema doble**.
 - D) Els reforços metàl·lics puntuals del premarc de les portes blindades.
 
 *Solució:* **C)** — el manual avisa que **no totes les dificultats són al pany**: hi ha **cadena de seguretat**, **forrellat o baldó interior**, **barra de seguretat** per dins, **tancament electrònic o intel·ligent**, **sistema doble** (porta més reixa) i **porta de doble fulla amb pestells interns**. Els **reforços metàl·lics puntuals** no són un sistema de bloqueig, sinó el que defineix una porta **blindada** enfront d'una **cuirassada**, que és **totalment metàl·lica**. *(§4.3 · §4.3.1 · §4.3.2)*
@@ -686,8 +686,8 @@ Quins **altres sistemes de bloqueig** poden dificultar l'accés, més enllà del
 Què s'ha de confirmar en la **valoració prèvia** abans d'obrir una porta?
 - A) Que la propietat ha autoritzat per escrit l'obertura i el tipus d'eina a emprar.
 - B) Que hi ha presència policial al lloc, requisit imprescindible en tots els casos.
-- C) Que l'habitatge no té sistema doble de porta i reixa, cosa que impediria l'accés.
-- D) Que hi ha **risc imminent o necessitat justificada**, el **tipus de porta i pany**, i si l'obertura serà **destructiva o no**.
+- C) Que l'habitatge no té sistema doble de porta i reixa, cosa que impediria qualsevol accés.
+- D) Que hi ha **risc imminent**, el **tipus de porta i pany** i si serà **destructiva**.
 
 *Solució:* **D)** — abans d'obrir cal confirmar que hi ha **risc imminent o necessitat justificada**, **determinar el tipus de porta i de pany** i **decidir si l'obertura serà destructiva o no destructiva**, valorant també les **opcions d'entrada** alternatives (finestres o balcons amb escales o ràpels) segons la urgència i la seguretat. La **presència policial** és una **recomanació en cas de dubte**, no un requisit en tots els casos, i l'actuació s'ha de **documentar sempre**, especialment si no hi ha policia. *(§4.1 · §4.2)*
 
@@ -720,8 +720,8 @@ Una persona inconscient és darrere una porta cuirassada i hi ha un balcó acces
 **P16-ALT-01 · 🔴 Avançat**
 En quines condicions es pot desconnectar una **alarma antirobatori**?
 - A) Sempre que el titular no sigui localitzable.
-- B) Quan la central de l'empresa de seguretat ho autoritzi telefònicament.
-- C) **Només a requeriment i sota la responsabilitat de la policia competent, amb la seva presència.**
+- B) Quan la central de l'empresa de seguretat ho autoritzi per telèfon.
+- C) **Només a requeriment de la policia i amb la seva presència**.
 - D) Quan hagin transcorregut més de 30 minuts des de l'activació.
 
 *Solució:* **C)** — **només a requeriment i sota la responsabilitat de la policia competent, amb la seva presència**: la intervenció sobre una alarma té implicacions legals perquè és un **sistema privat de seguretat**. A petició de la policia es pot: **tallar el cable de l'altaveu exterior**, **anul·lar el fusible d'alimentació** o **desconnectar la bateria de la central**. *(§5.1)*
@@ -754,7 +754,7 @@ Quin és l'objectiu de la **retirada d'elements perillosos** i el sanejament de 
 Assenyala la resposta **CORRECTA** sobre l'ús d'**absorbents** en la neteja de calçada:
 - A) L'absorbent neutralitza químicament el producte vessat.
 - B) Un cop aplicat, l'absorbent es pot escombrar cap al clavegueram.
-- C) Retenen el líquid, però la barreja absorbent-contaminant **manté el mateix potencial contaminant** i s'ha de recollir i gestionar correctament.
+- C) Retenen el líquid, però **mantenen el potencial contaminant**.
 - D) Només s'utilitzen amb combustibles, mai amb àcids o pintures.
 
 *Solució:* **C)** — els absorbents **retenen el líquid**, però la barreja absorbent-contaminant **manté el mateix potencial contaminant** i s'ha de **recollir i gestionar correctament**. És la tècnica més habitual per al **control inicial**. Els dos riscos d'un vessament a la via són la **seguretat viària** (paviment extremadament lliscant) i la **contaminació ambiental** (la pluja o el drenatge pot arrossegar additius i compostos tòxics). Amb àcids, pintures o inflamables el procediment és **anàleg**, cosa que desmenteix «Només s'utilitzen amb combustibles, mai amb àcids o pintures». ⚠️ Els **grans vessaments** ja queden dins de les intervencions amb risc **NRBQ**. *(§5.3)*
@@ -774,8 +774,8 @@ De quins dos elements es compon una alarma?
 
 **P16-ALT-06 · 🔴 Avançat**
 Quines actuacions es poden fer sobre una **alarma antirobatori accidental** a petició de la policia?
-- A) Substituir el mecanisme detector per un de nou, deixant constància a l'informe.
-- B) **Tallar el cable de l'altaveu exterior**, **anul·lar el fusible d'alimentació** o **desconnectar la bateria de la central**.
+- A) Substituir el mecanisme detector per un de nou, deixant-ne constància a l'informe d'intervenció.
+- B) **Tallar el cable de l'altaveu**, **treure el fusible** o **desconnectar la bateria**.
 - C) Qualsevol actuació sobre el sistema, un cop la propietat ha estat informada.
 - D) Només desconnectar el senyal cap a la central receptora, mai l'avís acústic.
 

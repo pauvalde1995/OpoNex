@@ -187,7 +187,7 @@ Indica la resposta **INCORRECTA** pel que fa als títols de la Constitució:
 **P01-CE-14 · ⚫ Molt difícil**
 Assenyala la resposta **CORRECTA** respecte a l'estructura de la Constitució i de l'Estatut:
 - A) La Constitució té 10 títols i 169 articles, amb 9 disposicions addicionals i 4 de transitòries.
-- B) L'Estatut té 7 títols i 223 articles, i el seu títol IV és el de les competències, mentre que el títol IV de la Constitució és el del Govern i l'Administració.
+- B) L'Estatut té 7 títols i 223 articles; el seu títol IV són les competències, i el de la CE, el Govern.
 - C) A la Constitució, els drets que tenen la protecció màxima són els de la secció 2a del capítol II del títol I, arts. 30–38.
 - D) A l'Estatut, el Poder Judicial a Catalunya ocupa el títol II, just després dels drets i deures.
 
@@ -210,7 +210,7 @@ Quants articles té el títol I de la Constitució i quants el títol VIII?
 
 **P01-TP-01 · 🔴 Avançat**
 Quines **garanties jurídiques** garanteix la Constitució a l'article 9.3?
-- A) Legalitat, jerarquia normativa, publicitat de les normes, **irretroactivitat de les disposicions sancionadores no favorables o restrictives de drets individuals**, seguretat jurídica, responsabilitat i interdicció de l'arbitrarietat dels poders públics.
+- A) Legalitat, jerarquia, publicitat, **irretroactivitat de les sancionadores no favorables** i interdicció de l'arbitrarietat.
 - B) Legalitat, jerarquia normativa, publicitat, irretroactivitat de les disposicions sancionadores no favorables o restrictives de drets **col·lectius**, seguretat jurídica i responsabilitat.
 - C) Legalitat, jerarquia, publicitat, **retroactivitat** de les disposicions favorables, seguretat jurídica i interdicció de l'arbitrarietat.
 - D) Legalitat, eficàcia, jerarquia, coordinació, seguretat jurídica i responsabilitat.
@@ -233,8 +233,8 @@ Com es constitueix Espanya segons l'**article 1** de la Constitució?
 **P01-TP-03 · 🟡 Mitjà**
 Què estableix l'**article 2** de la Constitució?
 - A) L'oficialitat del castellà i de les altres llengües espanyoles.
-- B) La subjecció dels ciutadans i els poders públics a la Constitució.
-- C) El fonament en la **indissoluble unitat de la Nació espanyola** i el **dret a l'autonomia** de les nacionalitats i regions.
+- B) La subjecció dels ciutadans i dels poders públics a la Constitució i a la resta de l'ordenament.
+- C) La **indissoluble unitat de la Nació** i el **dret a l'autonomia**.
 - D) La regulació dels partits polítics com a expressió del pluralisme.
 
 *Solució:* **C)** — l'**art. 2** fonamenta la Constitució en la **indissoluble unitat de la Nació espanyola** i hi reconeix i garanteix el **dret a l'autonomia** de les nacionalitats i regions que la integren, i la solidaritat entre totes. L'**oficialitat del castellà i de les altres llengües espanyoles** és l'**art. 3**; la **subjecció dels ciutadans i els poders públics a la Constitució**, l'**art. 9**; i la regulació dels **partits polítics** com a expressió del pluralisme, l'**art. 6**. *(§2.1)*
@@ -254,10 +254,10 @@ Quin article de la Constitució regula els **sindicats de treballadors i les ass
 
 **P01-TP-05 · 🟡 Mitjà**
 Què diu l'**article 3** de la Constitució sobre les llengües?
-- A) Que el castellà i el català són oficials a Catalunya per mandat constitucional directe.
+- A) Que el castellà i el català són oficials a Catalunya per mandat constitucional directe i exprés.
 - B) Que totes les llengües espanyoles són oficials a tot el territori de l'Estat.
 - C) Que la llengua oficial de cada comunitat autònoma la determina una llei orgànica.
-- D) Que el **castellà** és la llengua espanyola oficial de l'Estat i que les altres llengües són oficials a les comunitats **segons els seus Estatuts**.
+- D) Que el **castellà** és oficial de l'Estat i les altres ho són **segons els seus Estatuts**.
 
 *Solució:* **D)** — és el precepte que connecta amb el règim lingüístic de Catalunya, desplegat a l'**art. 6 de l'Estatut** i a la Llei 1/1998. *(§2.1)*
 
@@ -309,10 +309,10 @@ Segons l'article 1 de la Constitució, on resideix la **sobirania nacional** i q
 
 **P01-TP-10 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** respecte a les garanties de l'article 9.3 de la Constitució:
-- A) **Garanteix la irretroactivitat de les disposicions sancionadores no favorables o restrictives de drets individuals.**
+- A) **La irretroactivitat de les sancionadores no favorables o restrictives de drets individuals**.
 - B) Garanteix la retroactivitat de les disposicions sancionadores favorables.
 - C) Garanteix la irretroactivitat de totes les disposicions sancionadores.
-- D) Garanteix la irretroactivitat de les disposicions restrictives de drets col·lectius.
+- D) Garanteix la irretroactivitat de totes les disposicions restrictives de drets col·lectius i socials.
 
 *Solució:* **A)** — Literal de l'art. 9.3. 🔴 Dues paraules decideixen: **«no favorables»** (no totes) i **«individuals»** (no col·lectius). Que les sancionadores favorables siguin retroactives és cert en dret, però **no ho diu l'art. 9.3**. *(§2.1)*
 
@@ -479,8 +479,8 @@ Quins són els **principis d'actuació** de l'Administració pública segons l'a
 **P01-ADM-02 · 🔴 Avançat**
 Quina diferència hi ha entre **descentralització** i **desconcentració**?
 - A) La descentralització és territorial i la desconcentració, funcional.
-- B) La descentralització és el traspàs a **un altre ens** i la desconcentració, el traspàs **dins del mateix ens**.
-- C) La descentralització la decideix el Govern i la desconcentració, cada departament.
+- B) La descentralització traspassa a **un altre ens**; la desconcentració, **dins del mateix ens**.
+- C) La descentralització la decideix el Govern per decret i la desconcentració, cada departament per ordre.
 - D) Són sinònims: la Constitució els enumera per èmfasi.
 
 *Solució:* **B)** — la **descentralització** és el traspàs a **un altre ens** i la **desconcentració**, el traspàs **dins del mateix ens**. És una de les confusions que el tribunal explota dins de la llista dels cinc principis. *(§3)*
@@ -555,10 +555,10 @@ Segons l'article 105 de la Constitució, què regularà la llei?
 
 **P01-ADM-09 · 🔴 Avançat**
 A més de l'accés a la funció pública, què més regula la llei segons l'article 103.3 de la Constitució?
-- A) El procediment administratiu i l'accés als arxius i registres.
+- A) El procediment administratiu, l'accés als arxius i registres i l'audiència dels ciutadans.
 - B) La responsabilitat patrimonial de l'Administració i el control judicial.
-- C) **L'estatut dels funcionaris públics, l'exercici del dret a sindicació, el sistema d'incompatibilitats i les garanties d'imparcialitat.**
-- D) L'organització dels departaments i la jerarquia de càrrecs.
+- C) **L'estatut dels funcionaris, la sindicació, les incompatibilitats i la imparcialitat**.
+- D) L'organització dels departaments ministerials i la jerarquia dels càrrecs de l'Administració.
 
 *Solució:* **C)** — L'art. **103.3** encarrega a la llei quatre coses més enllà del **mèrit i la capacitat**: **estatut dels funcionaris, dret a sindicació, incompatibilitats i garanties d'imparcialitat** → enllaça amb el T2. El **procediment i els arxius** són l'art. **105** i la **responsabilitat patrimonial**, el **106**. *(§3)*
 
@@ -590,7 +590,7 @@ Quina parella de principi i norma on apareix és correcta?
 
 **P01-EST-01 · 🟡 Mitjà**
 Quina norma és l'Estatut d'autonomia de Catalunya vigent?
-- A) La **Llei orgànica 6/2006, de 19 de juliol**, de reforma de l'Estatut d'autonomia de Catalunya.
+- A) La **Llei orgànica 6/2006**, de 19 de juliol.
 - B) La Llei orgànica 4/1979, de 18 de desembre.
 - C) La Llei 5/2006, de 19 de juliol.
 - D) El Decret legislatiu 2/2003.
@@ -601,10 +601,10 @@ Quina norma és l'Estatut d'autonomia de Catalunya vigent?
 
 **P01-EST-02 · 🔴 Avançat**
 Quants títols i articles té l'Estatut d'autonomia de Catalunya?
-- A) 6 títols i 223 articles.
-- B) 7 títols (a més del preliminar) i **223 articles**.
+- A) 6 títols (més el preliminar) i 223 articles.
+- B) 7 títols (més el preliminar) i **223 articles**.
 - C) 7 títols i 169 articles.
-- D) 8 títols i 232 articles.
+- D) 8 títols (més el preliminar) i 232 articles.
 
 *Solució:* **B)** — l'estructura: **preliminar** (1–14) · **I** Drets, deures i principis rectors (15–54) · **II** De les institucions (55–94) · **III** Del Poder Judicial a Catalunya (95–109) · **IV** De les competències (110–173) · **V** Relacions institucionals (174–200) · **VI** Del finançament (201–221) · **VII** De la reforma (222–223). *(§4)*
 
@@ -656,8 +656,8 @@ Quants **títols** té l'Estatut d'autonomia de Catalunya, sense comptar el prel
 
 **P01-EST-07 · 🔴 Avançat**
 Quin efecte va tenir la **STC 31/2010** sobre l'Estatut d'autonomia de Catalunya?
-- A) El va derogar íntegrament i va obligar a aprovar-ne un de nou.
-- B) **En va declarar inconstitucionals diversos preceptes i en va reinterpretar d'altres.**
+- A) El va derogar íntegrament i va obligar a aprovar-ne un de nou per llei orgànica al cap d'un any.
+- B) **En va declarar inconstitucionals diversos preceptes i en va reinterpretar d'altres**.
 - C) En va suspendre l'aplicació fins a la seva reforma.
 - D) En va validar el text sense cap objecció.
 
@@ -681,9 +681,9 @@ Indica la resposta INCORRECTA sobre l'estructura de l'Estatut d'autonomia:
 **P01-GEN-01 · 🔴 Avançat**
 Per qui està **integrada la Generalitat** segons l'article 2 de l'Estatut?
 - A) Pel Parlament, el President i el Govern, exclusivament.
-- B) Pel **Parlament, la Presidència de la Generalitat, el Govern i les altres institucions** que estableix el capítol V del títol II.
+- B) Pel **Parlament, la Presidència, el Govern i les altres institucions** del capítol V.
 - C) Pel Parlament, el Govern i els ens locals de Catalunya.
-- D) Pel Parlament, el Govern, el Consell de Garanties Estatutàries i el Síndic de Greuges.
+- D) Pel Parlament, el Govern, el Consell de Garanties Estatutàries i el Síndic de Greuges, exclusivament.
 
 *Solució:* **B)** — és la pregunta oficial `81/19.1#49`. ⚠️ El matís que decideix: l'apartat **3** hi afegeix els **municipis, les vegueries, les comarques** i els altres ens locals com a part del **sistema institucional**, **sens perjudici de la seva autonomia**. Una opció que digui «només el Parlament, el President i el Govern» ignora les **altres institucions** i els **ens locals**. *(§5)*
 
@@ -746,10 +746,10 @@ Quin article de l'Estatut recull els **símbols** de Catalunya i quins són?
 
 **P01-GEN-07 · 🔴 Avançat**
 Segons l'article 2.3 de l'Estatut, quins ens **també integren el sistema institucional** de la Generalitat?
-- A) **Els municipis, les vegueries, les comarques i els altres ens locals que les lleis determinin.**
+- A) **Els municipis, les vegueries, les comarques i els altres ens locals**.
 - B) Només les diputacions provincials.
 - C) Les vegueries i les comarques, però no els municipis.
-- D) Els consorcis i les entitats del sector públic de la Generalitat.
+- D) Els consorcis, les fundacions i les entitats del sector públic de la Generalitat.
 
 *Solució:* **A)** — també integren el sistema institucional **els municipis, les vegueries, les comarques i els altres ens locals que les lleis determinin** `[art. 2.3]`. 🔴 L'apartat **2.3** hi afegeix els **ens locals** com a part del sistema institucional, com a ens en què la Generalitat s'organitza territorialment i **sens perjudici de la seva autonomia**. És el matís que fa fallar les opcions que només citen Parlament, Presidència i Govern. *(§5)*
 
@@ -803,10 +803,10 @@ Quantes persones componen el **Parlament de Catalunya** segons l'Estatut?
 
 **P01-INST-03 · 🔴 Avançat**
 Amb quina antelació convoca el **President** les eleccions al Parlament i quan se celebren?
-- A) **15 dies abans** d'acabar la legislatura; se celebren **entre 40 i 60 dies** després de la convocatòria.
-- B) 30 dies abans; se celebren entre 40 i 60 dies després.
+- A) **15 dies abans**; se celebren **entre 40 i 60 dies** després.
+- B) 30 dies abans d'acabar la legislatura; se celebren entre 40 i 60 dies després.
 - C) 15 dies abans; se celebren entre 30 i 45 dies després.
-- D) 60 dies abans; se celebren als 54 dies de la convocatòria.
+- D) 60 dies abans d'acabar la legislatura; se celebren als 54 dies de la convocatòria.
 
 *Solució:* **A)** — el President les convoca **15 dies abans** d'acabar la legislatura, i se celebren **entre 40 i 60 dies** després de la convocatòria. Pel que fa al funcionament, el Parlament funciona en **Ple** i en **Comissions**, i té una **Diputació Permanent** que vetlla pels seus poders **quan no està reunit o ha estat dissolt**. *(§6.1)*
 
@@ -814,10 +814,10 @@ Amb quina antelació convoca el **President** les eleccions al Parlament i quan 
 
 **P01-INST-04 · 🔴 Avançat**
 Què passa si passats **2 mesos** des de la primera votació d'investidura ningú és investit President?
-- A) El Parlament **queda dissolt automàticament** i es convoquen eleccions.
+- A) El Parlament **queda dissolt automàticament**.
 - B) El candidat més votat és nomenat President en funcions.
 - C) El Rei nomena President el cap de la llista més votada.
-- D) S'obre un nou termini de dos mesos per a noves votacions.
+- D) S'obre un nou termini de dos mesos per a noves votacions d'investidura al Parlament.
 
 *Solució:* **A)** — passats **2 mesos** des de la primera votació sense investidura, el Parlament **queda dissolt automàticament** i es convoquen eleccions. El **President** té la **més alta representació** de la Generalitat, **dirigeix l'acció del Govern** i té la **representació ordinària de l'Estat** a Catalunya; és elegit **pel Parlament d'entre els seus membres** i **nomenat pel Rei**. *(§6.2)*
 
@@ -837,8 +837,8 @@ Quina és la composició del **Govern** de la Generalitat?
 **P01-INST-06 · 🔴 Avançat**
 Quins són els **òrgans consultius** del Govern segons l'article 72 de l'Estatut?
 - A) El Consell de Garanties Estatutàries i el Consell de l'Audiovisual.
-- B) La **Comissió Jurídica Assessora** i el **Consell de Treball, Econòmic i Social**.
-- C) La Comissió Jurídica Assessora i el Síndic de Greuges.
+- B) La **Comissió Jurídica Assessora** i el **CTESC**.
+- C) La Comissió Jurídica Assessora i el Síndic de Greuges de Catalunya.
 - D) La Sindicatura de Comptes i el Consell de Treball, Econòmic i Social.
 
 *Solució:* **B)** — els **òrgans consultius** del Govern són la **Comissió Jurídica Assessora** —l'**alt òrgan consultiu**— i el **Consell de Treball, Econòmic i Social**, que ho és en **matèries socioeconòmiques**. El **Consell de Garanties Estatutàries**, el **Consell de l'Audiovisual**, el **Síndic de Greuges** i la **Sindicatura de Comptes** són institucions del **capítol V** («altres institucions»), no òrgans consultius del Govern. *(§6.3)*
@@ -847,9 +847,9 @@ Quins són els **òrgans consultius** del Govern segons l'article 72 de l'Estatu
 
 **P01-INST-07 · 🔴 Avançat**
 Com es compon el **Consell de Garanties Estatutàries**?
-- A) Membres nomenats pel Parlament per majoria de 3/5, en la seva totalitat.
+- A) Membres nomenats pel Parlament per majoria de 3/5, en la seva totalitat, entre juristes de prestigi.
 - B) Membres nomenats pel Govern entre juristes de reconegut prestigi.
-- C) Membres **nomenats pel President** entre juristes: **2/3 a proposta del Parlament** (majoria de **3/5**) i **1/3 a proposta del Govern**.
+- C) Juristes **nomenats pel President**: **2/3 a proposta del Parlament** i **1/3 del Govern**.
 - D) Nou membres designats pel Tribunal Superior de Justícia de Catalunya.
 
 *Solució:* **C)** — **dictamina** sobre projectes de reforma de l'Estatut, projectes i proposicions de llei, decrets llei i decrets legislatius, **abans** de la seva aprovació. Segons la seva llei reguladora: **9 membres, 9 anys**. *(§6.4)*
@@ -859,9 +859,9 @@ Com es compon el **Consell de Garanties Estatutàries**?
 **P01-INST-08 · 🔴 Avançat**
 Quin àmbit **supervisa** el Síndic de Greuges?
 - A) L'Administració de la Generalitat, exclusivament.
-- B) L'Administració de la Generalitat i l'Administració **local** de Catalunya, col·laborant amb el **Defensor del Poble**.
+- B) La Generalitat i l'Administració **local**, col·laborant amb el **Defensor del Poble**.
 - C) L'Administració de la Generalitat i la de l'Estat a Catalunya.
-- D) Totes les administracions públiques i les empreses concessionàries de serveis.
+- D) Totes les administracions públiques i les empreses concessionàries de serveis públics de Catalunya.
 
 *Solució:* **B)** — **defensa els drets i les llibertats** davant l'Administració, és **elegit pel Parlament per majoria de 3/5** i té un mandat de **9 anys** segons la seva llei. *(§6.5)*
 
@@ -869,10 +869,10 @@ Quin àmbit **supervisa** el Síndic de Greuges?
 
 **P01-INST-09 · 🔴 Avançat**
 Què és la **Sindicatura de Comptes** i de qui depèn?
-- A) L'**òrgan fiscalitzador extern** dels comptes, la gestió econòmica i el control d'eficiència de la Generalitat, els ens locals i el sector públic català; **depèn orgànicament del Parlament**.
-- B) L'òrgan de control intern de la despesa del Govern, dependent del Departament d'Economia.
+- A) L'**òrgan fiscalitzador extern** dels comptes del sector públic català; **depèn del Parlament**.
+- B) L'òrgan de control intern de la despesa del Govern, dependent del Departament d'Economia i Hisenda.
 - C) La delegació catalana del Tribunal de Comptes.
-- D) L'òrgan consultiu del Govern en matèria econòmica i pressupostària.
+- D) L'òrgan consultiu del Govern en matèria econòmica i pressupostària, adscrit a la Presidència.
 
 *Solució:* **A)** — la **Sindicatura de Comptes** és l'**òrgan fiscalitzador extern** dels comptes, la gestió econòmica i el control d'eficiència de la Generalitat i dels ens locals, i **depèn del Parlament**. **Coopera amb el Tribunal de Comptes**. Els **síndics** els **designa el Parlament** (3/5) i **trien entre ells el Síndic Major**; segons la llei reguladora, **7 síndics, 6 anys**. *(§6.6)*
 
@@ -881,9 +881,9 @@ Què és la **Sindicatura de Comptes** i de qui depèn?
 **P01-INST-10 · 🟡 Mitjà**
 Què és el **Consell de l'Audiovisual de Catalunya**?
 - A) L'òrgan de govern dels mitjans públics de la Generalitat.
-- B) La comissió parlamentària de control dels mitjans audiovisuals.
+- B) La comissió parlamentària de control dels mitjans audiovisuals públics i privats de Catalunya.
 - C) L'òrgan consultiu del Govern en matèria de comunicació.
-- D) L'**autoritat reguladora independent** en l'àmbit de la comunicació audiovisual **pública i privada**, que actua amb **plena independència del Govern**.
+- D) L'**autoritat reguladora independent** de l'audiovisual **públic i privat**.
 
 *Solució:* **D)** — el **CAC** és l'**autoritat reguladora independent** en l'àmbit de la comunicació audiovisual **pública i privada**, i actua amb **plena independència** del Govern. És una de les quatre institucions del **capítol V** del títol II, juntament amb el CGE, el Síndic i la Sindicatura. *(§6.7)*
 
@@ -902,10 +902,10 @@ Quin capítol del títol II de l'Estatut regula **el Govern local**?
 
 **P01-INST-12 · 🟡 Mitjà**
 Quines funcions exerceix el **Parlament de Catalunya**?
-- A) La **potestat legislativa**, l'**aprovació dels pressupostos** de la Generalitat i el **control i impuls** de l'acció de govern.
+- A) La **potestat legislativa**, els **pressupostos** i el **control i impuls** del Govern.
 - B) La potestat legislativa i reglamentària de la Generalitat.
 - C) La potestat legislativa i la designació dels membres del Govern.
-- D) La potestat legislativa i el control jurisdiccional de l'Administració.
+- D) La potestat legislativa i el control jurisdiccional de l'Administració de la Generalitat.
 
 *Solució:* **A)** — **representa el poble de Catalunya** i és **inviolable**. La **potestat reglamentària** és del **Govern** (art. 68), no del Parlament. *(§6.1 · §6.3)*
 
@@ -957,9 +957,9 @@ Com s'elegeix el President o Presidenta de la Generalitat?
 
 **P01-INST-17 · 🔴 Avançat**
 Quines són les tres funcions que l'Estatut atribueix al President o Presidenta de la Generalitat?
-- A) Dirigir l'acció del Govern, exercir la potestat reglamentària i aprovar els pressupostos.
+- A) Dirigir l'acció del Govern, exercir la potestat reglamentària i aprovar els pressupostos de la Generalitat.
 - B) Representar el poble de Catalunya, dirigir el Govern i nomenar els alts càrrecs.
-- C) **Tenir la més alta representació de la Generalitat, dirigir l'acció del Govern i tenir la representació ordinària de l'Estat a Catalunya.**
+- C) **Més alta representació de la Generalitat, direcció del Govern i representació ordinària de l'Estat**.
 - D) Dirigir l'acció del Govern, controlar-ne l'acció i dissoldre el Parlament.
 
 *Solució:* **C)** — Les tres de l'**art. 67**. 🔴 La que sorprèn i cau és la **representació ordinària de l'Estat a Catalunya**. La **potestat reglamentària** és del **Govern** (art. 68) i **aprovar els pressupostos**, del **Parlament**. *(§6.2)*
@@ -969,8 +969,8 @@ Quines són les tres funcions que l'Estatut atribueix al President o Presidenta 
 **P01-INST-18 · 🟡 Mitjà**
 Què és el Govern de la Generalitat segons l'Estatut i quines potestats exerceix?
 - A) L'Administració ordinària; exerceix la funció executiva.
-- B) L'òrgan que dirigeix l'acció política i exerceix la potestat legislativa delegada.
-- C) **L'òrgan superior col·legiat que dirigeix la política i l'Administració de la Generalitat; exerceix la funció executiva i la potestat reglamentària.**
+- B) L'òrgan que dirigeix l'acció política i exerceix la potestat legislativa delegada pel Parlament.
+- C) **L'òrgan superior col·legiat; exerceix la funció executiva i la potestat reglamentària**.
 - D) El sistema institucional de l'autogovern; exerceix la potestat reglamentària.
 
 *Solució:* **C)** — Art. **68**: **òrgan superior col·legiat**, amb la **funció executiva** i la **potestat reglamentària**. La **potestat legislativa** és del **Parlament**, i el **sistema institucional** és la definició de la **Generalitat** (art. 2.1). *(§6.3)*
@@ -1001,9 +1001,9 @@ Indica la resposta **INCORRECTA** sobre les «altres institucions» de la Genera
 
 **P01-INST-21 · 🔴 Avançat**
 Sobre quines normes **dictamina** el Consell de Garanties Estatutàries, i en quin moment?
-- A) Sobre les lleis ja aprovades, a instància del Parlament.
-- B) **Sobre projectes de reforma de l'Estatut, projectes i proposicions de llei, decrets llei i decrets legislatius, abans de la seva aprovació.**
-- C) Sobre qualsevol disposició de la Generalitat, un cop publicada al DOGC.
+- A) Sobre les lleis ja aprovades pel Parlament, a instància de dues desenes de diputats o del Govern.
+- B) **Sobre projectes de llei, decrets llei i decrets legislatius, abans de la seva aprovació**.
+- C) Sobre qualsevol disposició de la Generalitat, un cop publicada al DOGC i a instància d'una minoria.
 - D) Sobre els reglaments del Govern, abans de la seva entrada en vigor.
 
 *Solució:* **B)** — Dictamina **abans de l'aprovació** —és un control **previ**— i sobre reformes de l'Estatut, projectes i proposicions de llei, decrets llei i decrets legislatius. Que actuï sobre normes **ja aprovades** és el parany: això seria el **Tribunal Constitucional**. *(§6.4)*
@@ -1080,10 +1080,10 @@ El President convoca les eleccions al Parlament el 15 de juny. Quin és el prime
 
 **P01-COMP-01 · 🔴 Avançat**
 Quin tipus de competència té la Generalitat en matèria d'**emergències i protecció civil** (art. 132)?
-- A) **Exclusiva**: regulació, planificació i execució, i **direcció i coordinació dels serveis de PC, inclosos els de prevenció i extinció d'incendis**, respectant la **seguretat pública** de l'Estat.
-- B) Compartida amb l'Estat, dins de les bases que aquest fixi.
+- A) **Exclusiva**, incloent-hi els **serveis de prevenció i extinció d'incendis**, respectant la **seguretat pública** de l'Estat.
+- B) Compartida amb l'Estat: la Generalitat legisla i executa dins de les bases que fixi l'Estat, incloent-hi el salvament marítim.
 - C) Executiva: només l'execució de la legislació estatal.
-- D) Exclusiva i sense cap límit derivat de la competència estatal.
+- D) Exclusiva i sense cap límit derivat de la competència estatal, incloent-hi la seguretat nuclear i el salvament marítim.
 
 *Solució:* **A)** — és la pregunta oficial `81/24#49`, i els paranys documentats són «salvament marítim» i «seguretat nuclear». *(§7)*
 
@@ -1092,9 +1092,9 @@ Quin tipus de competència té la Generalitat en matèria d'**emergències i pro
 **P01-COMP-02 · 🔴 Avançat**
 Què implica una competència **compartida** (art. 111)?
 - A) Que la Generalitat té íntegrament les potestats legislativa, reglamentària i executiva.
-- B) Que la Generalitat exerceix la potestat legislativa i reglamentària **dins de les bases que fixa l'Estat**.
+- B) Que la Generalitat legisla i reglamenta **dins de les bases que fixa l'Estat**.
 - C) Que la Generalitat només té la funció executiva.
-- D) Que l'Estat i la Generalitat legislen alternativament sobre la mateixa matèria.
+- D) Que l'Estat i la Generalitat legislen alternativament sobre la mateixa matèria, segons el període.
 
 *Solució:* **B)** — en la competència **compartida** (art. 111) la Generalitat exerceix la potestat **legislativa i reglamentària**, però **dins de les bases que fixa l'Estat**: les bases són el límit. Tenir **íntegrament** les potestats legislativa, reglamentària i executiva és l'**exclusiva** (art. 110), on el dret català s'aplica **amb preferència**; i tenir **només la funció executiva** és l'**executiva** (art. 112), que hi inclou la potestat reglamentària **d'organització** de la pròpia administració. *(§7)*
 
@@ -1113,10 +1113,10 @@ Quin límit té la competència de la Generalitat en **seguretat pública** (art
 
 **P01-COMP-04 · 🔴 Avançat**
 Com es reparteix la competència sobre **funció pública** (art. 136)?
-- A) És íntegrament exclusiva de la Generalitat.
+- A) És íntegrament exclusiva de la Generalitat, tant el règim estatutari com les situacions i els drets.
 - B) És íntegrament compartida amb l'Estat.
-- C) És **exclusiva** sobre el **règim estatutari** del personal (lletra a) i **compartida** sobre els **principis, l'adquisició i pèrdua de la condició, les situacions i els drets** (lletra b).
-- D) És executiva: la Generalitat només aplica la legislació bàsica estatal.
+- C) **Exclusiva** sobre el **règim estatutari** del personal i **compartida** sobre les **situacions i els drets**.
+- D) És executiva: la Generalitat només aplica la legislació bàsica estatal sobre el personal al seu servei.
 
 *Solució:* **C)** — la lletra b) està subjecta a les **bases estatals**. És l'article que connecta amb el règim de funció pública de T2. *(§7)*
 
@@ -1247,8 +1247,8 @@ Qui determina el **nombre, la denominació i les competències** dels departamen
 
 **P01-ORG-03 · 🔴 Avançat**
 Segons quins principis actua l'Administració de la Generalitat (art. 71 de l'Estatut)?
-- A) Eficàcia, jerarquia, descentralització, desconcentració i coordinació.
-- B) **Coordinació i transversalitat, transparència, i desconcentració i descentralització** en el territori.
+- A) Eficàcia, jerarquia, descentralització, desconcentració i coordinació, com diu l'art. 103 CE.
+- B) **Coordinació i transversalitat, transparència, desconcentració i descentralització**.
 - C) Legalitat, objectivitat, eficiència i proximitat.
 - D) Jerarquia, transparència, participació i proximitat.
 
@@ -1282,8 +1282,8 @@ Quina condició té l'Administració de la Generalitat segons l'article 71 de l'
 Assenyala la resposta **CORRECTA** sobre l'organització de l'Administració de la Generalitat:
 - A) El subdirector general és un alt càrrec de designació política.
 - B) El delegat territorial té rang de subdirector general.
-- C) L'**estructura del Departament d'Interior i Seguretat Pública** la fixa el **Decret 12/2023**.
-- D) La Comissió Jurídica Assessora és un òrgan actiu de l'Administració.
+- C) L'**estructura del Departament d'Interior** la fixa el **Decret 12/2023**.
+- D) La Comissió Jurídica Assessora és un òrgan actiu de l'Administració de la Generalitat.
 
 *Solució:* **C)** — l'**estructura del Departament d'Interior i Seguretat Pública** la fixa el **Decret 12/2023**. Les altres tres afirmacions tenen el dato desplaçat: el **subdirector general** és **funcionari de carrera**; el **delegat territorial** té rang de **director general**; i la **Comissió Jurídica Assessora** és un òrgan **consultiu**. *(§8)*
 
@@ -1302,9 +1302,9 @@ Indica la resposta **INCORRECTA** sobre l'Administració de la Generalitat:
 **P01-ORG-08 · 🔴 Avançat**
 Quina naturalesa té el **secretari o secretària general** d'un departament?
 - A) Funcionari de carrera, com el subdirector general.
-- B) **Alt càrrec de designació política, i cap superior del personal del departament.**
+- B) **Alt càrrec polític i cap superior del personal del departament**.
 - C) Òrgan superior, al mateix nivell que el conseller.
-- D) Comandament funcionarial amb rang de director general.
+- D) Comandament funcionarial amb rang de director general i cap de tots els serveis.
 
 *Solució:* **B)** — 🔴 És **polític**, tot i que el nom soni a cos tècnic: alt càrrec i **cap superior del personal** del departament, sota el conseller. La frontera amb els funcionaris cau **entre director general i subdirector general**. *(§8)*
 

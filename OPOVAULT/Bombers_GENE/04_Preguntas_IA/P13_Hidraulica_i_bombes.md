@@ -756,8 +756,8 @@ Quina forma té la corba pressió/cabal d'una bomba **volumètrica**?
 
 **P13-BOM-07 · 🔴 Avançat**
 Què és el **punt de funcionament** d'una instal·lació?
-- A) La intersecció entre la corba característica de la bomba i la corba resistent de la instal·lació.
-- B) La pressió màxima que dona la bomba amb les sortides tancades.
+- A) On es creuen la corba de la bomba i la corba resistent de la instal·lació.
+- B) La pressió màxima que dona la bomba amb totes les sortides de la instal·lació tancades.
 - C) El cabal màxim que pot donar la bomba.
 - D) El punt del circuit on comença la cavitació.
 
@@ -923,10 +923,10 @@ Quina limitació tenen els **monitors portàtils**?
 
 **P13-INS-09 · 🔴 Avançat**
 En les llances d'escuma, què diferencia la **baixa** de la **mitja expansió**?
-- A) La baixa incorpora més aire i genera molt més volum d'escuma.
+- A) La baixa incorpora més aire i genera molt més volum d'escuma, però arriba bastant més a prop.
 - B) La mitja té més distància de projecció que la baixa.
 - C) La baixa només es pot fer servir amb mànegues de 70 mm.
-- D) La baixa incorpora poc aire, arriba més lluny i s'adhereix bé a superfícies verticals; la mitja incorpora més aire i fa molt més volum, però arriba menys lluny.
+- D) La baixa incorpora poc aire i arriba més lluny; la mitja fa més volum però arriba menys.
 
 *Solució:* **D)** — per la mànega arriba l'**escumant** (aigua + escumogen) i és a la mateixa llança on s'hi afegeix l'**aire** que genera l'escuma; el **grau d'expansió** és justament la quantitat d'aire incorporada. La **baixa** en porta poca: més distància de projecció (encara que menys que amb aigua sola) i bona adherència vertical. La **mitja** en porta més: molt més volum, menys abast. Atribuir **més volum** a la baixa o **més abast** a la mitja és invertir exactament les dues característiques. ⚠️ Per obtenir escuma de qualitat cal treballar amb la **pressió d'entrada recomanada pel fabricant**, que és el que condiciona la correcta incorporació d'aire. *(§6.3.5)*
 

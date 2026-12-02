@@ -102,7 +102,7 @@ Quin recurs sol ser el **primer a arribar i avaluar** en entorns de difícil acc
 On té les seves seus el **GRAE**?
 - A) Muntanya a Lleida i Vic; subaquàtic a Cerdanyola.
 - B) Muntanya a Cerdanyola i Valls; subaquàtic a Olot i la Seu d'Urgell.
-- C) **Muntanya** a **Cerdanyola, Olot, la Seu d'Urgell i Valls**; **subaquàtic** a **Cerdanyola**.
+- C) Muntanya: **Cerdanyola, Olot, la Seu i Valls**; subaquàtic: **Cerdanyola**.
 - D) Muntanya a Cerdanyola, Olot i Vic; subaquàtic a Lleida.
 
 *Solució:* **C)** — el **GRAE muntanya** té quatre seus —**Cerdanyola, Olot, la Seu d'Urgell i Valls**— i treballa amb el servei d'helicòpters; el **GRAE subaquàtic** en té una, **Cerdanyola**. ⚠️ **Lleida i Vic** són les dues seus fixes del **GRCR**, el grup caní, consolidades el **2022**: és el creuament de seus més fàcil de confondre. *(§1.4 · §1.5)*
@@ -168,9 +168,9 @@ Quin problema de comunicacions caracteritza el medi natural terrestre?
 
 **P31-MEDI-02 · 🔴 Avançat**
 Per què la **meteorologia** és un factor crític en aquest medi?
-- A) Perquè determina el nombre d'efectius que cal mobilitzar.
+- A) Perquè determina el nombre d'efectius que cal mobilitzar i la durada dels relleus.
 - B) Perquè impedeix l'ús de qualsevol mitjà terrestre.
-- C) Per la seva **variabilitat sobtada**, que obliga a monitoritzar la previsió, adaptar l'estratègia i estar preparats per a una **retirada tàctica**.
+- C) Per la seva **variabilitat sobtada**, que pot obligar a una **retirada tàctica**.
 - D) Perquè condiciona exclusivament l'ús de l'helicòpter.
 
 *Solució:* **C)** — per la seva **variabilitat sobtada**, que obliga a monitoritzar la previsió, adaptar l'estratègia i estar preparats per a una **retirada tàctica**. Cada fenomen té el seu efecte: **boira** (redueix visibilitat i mitjans aeris) · **pluja intensa** (relliscades, esllavissades, camins convertits en torrents) · **pedregades** · **neu i glaç** (allaus, cornises; calen grampons, piolets, esquís) · **vent fort** (comunicació, caiguda d'arbres, limita l'helicòpter) · **calor extrema** (cops de calor, deshidratació). *(§2.1.2)*
@@ -180,8 +180,8 @@ Per què la **meteorologia** és un factor crític en aquest medi?
 **P31-MEDI-03 · 🔴 Avançat**
 Per què la **logística d'accés i evacuació** és prioritària des del primer moment?
 - A) Perquè determina el cost econòmic de la intervenció.
-- B) Perquè condiciona el **temps**, el **material transportable**, la **capacitat d'evacuació** i els **relleus**.
-- C) Perquè la normativa exigeix planificar-la abans de sortir del parc.
+- B) Perquè condiciona el **temps**, el **material**, l'**evacuació** i els **relleus**.
+- C) Perquè la normativa exigeix planificar-la per escrit abans de sortir del parc.
 - D) Perquè només l'helicòpter permet accedir a aquests entorns.
 
 *Solució:* **B)** — perquè condiciona el **temps**, el **material transportable**, la **capacitat d'evacuació** i els **relleus**: cal preveure **diverses opcions d'accés i vies d'escapament**, perquè **el retorn amb víctima immobilitzada és molt més lent** que l'aproximació. Els tipus d'accés: pistes forestals (4x4), aproximació a peu, helicòpter (condicionat per meteorologia, **orto i ocàs**, visibilitat i zona segura) i mitjans especialitzats (quad, moto de neu, animals de càrrega). *(§2.1.3)*
@@ -236,8 +236,8 @@ Quins són els **quatre grans tipus** d'intervenció en el medi natural terrestr
 
 **P31-TIPUS-02 · 🟡 Mitjà**
 Quina diferència hi ha entre **guiatge** i **acompanyament**?
-- A) El guiatge el fa el GRAE i l'acompanyament, una dotació ordinària.
-- B) El **guiatge** dirigeix la persona perduda **remotament** fins a un lloc segur; l'**acompanyament** activa un recurs de Bombers **sense maniobres tècniques** de rescat.
+- A) El guiatge el fa el GRAE amb helicòpter i l'acompanyament, una dotació ordinària a peu.
+- B) El **guiatge** dirigeix la persona **remotament**; l'**acompanyament** hi envia un recurs.
 - C) El guiatge es fa de dia i l'acompanyament, de nit.
 - D) Són sinònims: dues formes de dir el mateix.
 
@@ -249,8 +249,8 @@ Quina diferència hi ha entre **guiatge** i **acompanyament**?
 Quin dispositiu s'utilitza per localitzar víctimes d'**allaus**?
 - A) El geòfon.
 - B) La càmera d'inspecció.
-- C) El **DVA (Dispositiu Víctimes d'Allaus)**, amb sondes, pales i gossos.
-- D) El detector de senyal de telefonia mòbil.
+- C) El **DVA**, amb sondes, pales i gossos.
+- D) El detector de senyal de telefonia mòbil, amb sondes i pales.
 
 *Solució:* **C)** — s'utilitza el **DVA (Dispositiu Víctimes d'Allaus)**, amb **sondes, pales i gossos**: els rescats en **condicions hivernals** exigeixen també saber **interpretar el mantell nival** i progressar amb **esquís, grampons i piolets**. *(§2.2.1)*
 
@@ -280,10 +280,10 @@ Què caracteritza les **recerques de persones** respecte de la resta d'intervenc
 
 **P31-TIPUS-06 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre els rescats en **barrancs i coves**:
-- A) Els de barranc combinen dificultats orogràfiques amb **riscos hídrics** (arrossegament, hipotèrmia); els de cova afegeixen absència de llum, **temperatura baixa i alta humitat**, estretors, pous verticals i risc d'inundació.
-- B) Els de barranc no requereixen material específic si el cabal és baix.
+- A) Els de barranc afegeixen **riscos hídrics**; els de cova, foscor, **temperatura baixa i alta humitat**.
+- B) Els de barranc no requereixen material específic si el cabal és baix i l'aigua no és freda.
 - C) Els de cova tenen temperatura alta i baixa humitat.
-- D) Tots dos es resolen amb les mateixes tècniques que un rescat en paret.
+- D) Tots dos es resolen amb les mateixes tècniques que un rescat en paret, amb material d'escalada.
 
 *Solució:* **A)** — els rescats de **barranc** combinen dificultats orogràfiques amb **riscos hídrics** —arrossegament, hipotèrmia—, i els de **cova** hi afegeixen l'**absència de llum**, els espais estrets i les comunicacions nul·les. Els de barranc exigeixen **barranquisme i neoprens**; els de cova, **espeleorescat** i **comunicacions alternatives**, perquè la ràdio convencional no hi arriba. *(§2.2.1)*
 
@@ -327,8 +327,8 @@ Indica la resposta INCORRECTA sobre els rescats en coves:
 **P31-VAL-01 · 🟡 Mitjà**
 Quina informació clau cal extreure en la **recepció de l'avís**?
 - A) Únicament les coordenades exactes de la víctima.
-- B) Ubicació aproximada i **últim punt d'albirament**, nombre i estat de víctimes, mecanisme de l'accident, mitjà de comunicació disponible, previsió meteorològica i horari i accessibilitat.
-- C) El nom i les dades personals de la persona afectada.
+- B) Ubicació i **últim punt d'albirament**, víctimes, mecanisme, comunicació i meteorologia.
+- C) El nom, l'edat i les dades personals de la persona afectada i dels seus familiars directes.
 - D) La titularitat del terreny on s'ha produït l'incident.
 
 *Solució:* **B)** — l'**últim punt d'albirament (UPA)** apareix ja aquí, i és el concepte que després estructura tota la recerca. *(§3.1)*
@@ -337,9 +337,9 @@ Quina informació clau cal extreure en la **recepció de l'avís**?
 
 **P31-VAL-02 · 🟡 Mitjà**
 Què inclou el **reconeixement i la valoració inicial**?
-- A) L'exploració a peu de tota l'àrea abans de definir sectors.
+- A) L'exploració a peu de tota l'àrea abans de definir sectors, amb tot el personal disponible.
 - B) Únicament la consulta de la cartografia disponible.
-- C) Observació des de **punts elevats o mitjans aeris**, consulta de mapes i GPS, contacte amb **coneixedors del terreny** (guardes de refugi) i establir un **interlocutor proper** a la persona perduda.
+- C) Observació des de **punts elevats o mitjans aeris**, mapes, GPS i **coneixedors del terreny**.
 - D) L'espera de l'arribada del GRAE abans de qualsevol valoració.
 
 *Solució:* **C)** — inclou l'observació des de **punts elevats o mitjans aeris**, la consulta de **mapes i GPS**, el contacte amb **coneixedors del terreny** —guardes de refugi— i la valoració dels **accessos**. És un reconeixement **dinàmic**: es va actualitzant amb la informació que arriba. *(§3.2)*
@@ -349,9 +349,9 @@ Què inclou el **reconeixement i la valoració inicial**?
 **P31-VAL-03 · 🔴 Avançat**
 Per què cal disposar sempre d'una **ruta alternativa (pla B)**?
 - A) Perquè ho exigeix el protocol d'evacuació d'emergència.
-- B) Perquè l'avaluació de riscos és **contínua** i pot obligar a reforçar l'equipament, adaptar la tàctica, **reduir el personal exposat** o **suspendre l'actuació**.
+- B) Perquè l'avaluació de riscos és **contínua** i pot obligar a **suspendre l'actuació**.
 - C) Perquè les rutes principals solen estar tancades a l'hivern.
-- D) Perquè el pla A el fixa la sala de control sense conèixer el terreny.
+- D) Perquè el pla A el fixa la sala de control sense conèixer el terreny ni la meteorologia.
 
 *Solució:* **B)** — l'avaluació contínua té en compte les condicions del terreny, la meteorologia, l'**exposició** (perill de caiguda), el **temps d'intervenció i de llum** i la **fatiga dels equips**. El pla B ha d'incloure **punts de comunicació, zones segures i llocs d'atenció sanitària**. *(§3.3)*
 
@@ -375,7 +375,7 @@ Què és un **ancoratge** i de quins tipus pot ser?
 - A) La corda tensada entre dos punts per travessar un obstacle.
 - B) El dispositiu de frenada que controla la velocitat de descens.
 - C) El sistema de bloquejadors que permet ascendir per una corda fixa.
-- D) El punt de connexió entre la corda i l'entorn: **natural** (arbres, blocs de roca) o **artificial** (pitons, parabolts, espits o ancoratges mòbils com **friends o tascons**).
+- D) El punt de connexió corda–entorn: **natural** o **artificial**.
 
 *Solució:* **D)** — un **ancoratge** és el **punt de connexió entre la corda i l'entorn**, i pot ser **natural** —arbres, blocs de roca— o **artificial** —pitons, parabolts, espits o ancoratges mòbils com friends i tascons. Ha de ser **robust, fiable i adequat**. Les altres tres respostes descriuen elements del **ràpel**, de l'**ascens per corda fixa** i de la **tirolina**, que són maniobres i no punts de connexió. *(§4.2.1)*
 
@@ -395,7 +395,7 @@ Què permet un sistema de **politges (polispast)**?
 **P31-CORD-04 · 🟡 Mitjà**
 En què consisteix l'**assegurament de la víctima**?
 - A) A immobilitzar-la amb collaret cervical i matalàs de buit.
-- B) A **connectar-la amb cordes, arnesos i sistemes d'unió segurs** a un punt d'assegurament, la llitera o un rescatador, evitant caigudes accidentals.
+- B) A **connectar-la amb cordes i arnesos** a un punt segur.
 - C) A protegir-la tèrmicament mentre s'espera l'evacuació.
 - D) A instal·lar un passamans perquè s'hi pugui desplaçar sola.
 
@@ -405,8 +405,8 @@ En què consisteix l'**assegurament de la víctima**?
 
 **P31-CORD-05 · 🟡 Mitjà**
 Què comprèn la **valoració primària i la immobilització** de la víctima?
-- A) Avaluació ràpida de **consciència, via aèria, respiració, circulació i hemorràgies**, i immobilització amb **collaret cervical, fèrules i matalassos de buit**.
-- B) L'exploració completa de cap a peus abans de qualsevol mobilització.
+- A) Avaluar **consciència, via aèria, respiració i circulació**, i immobilitzar amb **collaret i fèrules**.
+- B) L'exploració completa de cap a peus abans de qualsevol mobilització, i el trasllat sense immobilitzar.
 - C) L'espera del GEM abans de fer cap valoració.
 - D) La presa de constants vitals cada cinc minuts durant el trasllat.
 
@@ -448,10 +448,10 @@ Què cal preparar per a una **evacuació per aire**?
 > **PAU** — ⬜ pendent · Feedback:
 **P31-CORD-09 · 🔴 Avançat**
 Quan s'utilitza el **transport manual en terreny irregular**?
-- A) Sempre que la víctima no pugui caminar pels seus mitjans.
+- A) Sempre que la víctima no pugui caminar pels seus propis mitjans.
 - B) Quan la distància fins al vehicle sigui inferior a 500 metres.
 - C) Quan el terreny impedeix l'ús de l'helicòpter.
-- D) **On no és possible l'ús de mitjans mecànics**, amb tècniques de càrrega (braços, espatlla, cadira improvisada) o mitjans auxiliars (lliteres, lliteres amb roda, mantes, pals).
+- D) **On no és possible l'ús de mitjans mecànics**.
 
 *Solució:* **D)** — s'utilitza **allà on no és possible l'ús de mitjans mecànics**, amb tècniques de càrrega —braços, espatlla, cadira improvisada— o mitjans auxiliars com lliteres. No és una alternativa que es tria per comoditat, sinó el recurs quan no n'hi ha cap de mecànic; per això exigeix **relleus de portadors** en trajectes llargs. *(§4.3.2)*
 
@@ -460,9 +460,9 @@ Quan s'utilitza el **transport manual en terreny irregular**?
 **P31-CORD-10 · 🔴 Avançat**
 Quin material identifica la maniobra de **tirolina**?
 - A) Un dispositiu de frenada que controla la velocitat de descens.
-- B) Una **politja** que llisca sobre una o més cordes **fortament tensionades**.
+- B) Una **politja** sobre cordes **fortament tensionades**.
 - C) Bloquejadors de puny, pedal i arnès.
-- D) Mosquetons i bagues d'ancoratge entre dos punts fixos.
+- D) Mosquetons i bagues d'ancoratge entre dos punts fixos separats.
 
 *Solució:* **B)** — la **tirolina** transporta persones, material o víctimes entre dos punts separats per un obstacle —un riu, un barranc— fent lliscar una **politja** sobre cordes **fortament tensionades**. Cada maniobra té el seu material identificador: el **dispositiu de frenada** és del **ràpel**, els **bloquejadors (puny), pedal i arnès** són de l'**ascens per corda fixa**, i els **mosquetons i bagues** són del **passamans**. *(§4.2.2 · §4.2.4 · §4.2.5 · §4.2.8)*
 
@@ -472,8 +472,8 @@ Quin material identifica la maniobra de **tirolina**?
 Assenyala la resposta **CORRECTA** respecte a assegurar i immobilitzar una víctima:
 - A) Totes dues maniobres busquen el mateix: evitar que la víctima es desplaci.
 - B) Assegurar és competència del GEM i immobilitzar, del GRAE.
-- C) **Assegurar** evita la **caiguda**; **immobilitzar** evita l'**agreujament de les lesions**.
-- D) Immobilitzar sempre precedeix assegurar, en qualsevol maniobra vertical.
+- C) **Assegurar** evita la **caiguda**; **immobilitzar**, l'**agreujament de lesions**.
+- D) Immobilitzar sempre precedeix assegurar, en qualsevol maniobra vertical o horitzontal.
 
 *Solució:* **C)** — són dues coses diferents i no es poden intercanviar. **Assegurar** és connectar la víctima amb cordes, arnesos i sistemes d'unió segurs a un punt d'assegurament, la llitera o un rescatador, i el que evita és la **caiguda accidental**. **Immobilitzar** —collaret, fèrules, matalàs de buit— forma part de la valoració primària i el que evita és l'**agreujament de les lesions**. *(§4.2.6 · §4.3)*
 
@@ -529,8 +529,8 @@ Cal treure una víctima d'un fons de barranc fins al camí de dalt, amb una llit
 Com és la **recerca extensiva** i quan s'utilitza?
 - A) Exploració minuciosa dels vorals i zones fosques dels camins.
 - B) Batuda exhaustiva de tota l'àrea d'un sector.
-- C) Primera batuda **ràpida i àmplia** aprofitant vies transitables, per localitzar persones que podrien estar **en moviment**; és la forma més habitual d'iniciar una recerca.
-- D) Tancament progressiu d'una àrea des del perímetre cap a l'interior.
+- C) Una primera batuda **ràpida i àmplia** per localitzar persones **en moviment**.
+- D) Tancament progressiu d'una àrea des del perímetre cap a l'interior, amb molt de personal.
 
 *Solució:* **C)** — la **extensiva** és la primera batuda **ràpida i àmplia** aprofitant vies transitables, per localitzar persones que podrien estar **en moviment**, i és la que necessita **menys personal**. S'aplica les **primeres hores**, dona **gran cobertura i velocitat** i té **baixa necessitat de personal**. De nit s'hi afegeixen elements **visuals o acústics**. *(§5.1)*
 
@@ -550,9 +550,9 @@ Quina hipòtesi de treball comparteixen la recerca **intensiva per línies natur
 **P31-REC-03 · 🔴 Avançat**
 Com avança un equip en la recerca **per sectors**?
 - A) En fila índia, seguint el camí principal.
-- B) **En paral·lel, alineat i separat regularment**, marcant els extrems amb cintes i **solapant els sectors**.
+- B) **En paral·lel i alineat**, **solapant els sectors**.
 - C) Des del centre del sector cap a l'exterior, en espiral.
-- D) Cada membre de manera autònoma, cobrint la zona que consideri.
+- D) Cada membre de manera autònoma, cobrint la zona que consideri més probable.
 
 *Solució:* **B)** — precisa **molt de personal** i té **baixa velocitat**, però el **grau de minuciositat és molt alt**. El **solapament** és el que evita deixar franges sense revisar entre sectors. *(§5.2.2)*
 
@@ -572,9 +572,9 @@ Quan s'aplica la recerca **per contenció**?
 **P31-REC-05 · 🔴 Avançat**
 Quin avantatge tenen els **drons** sobre l'helicòpter en una recerca?
 - A) Que tenen més autonomia de vol.
-- B) Que **poden treballar de nit**, i porten càmeres òptiques i tèrmiques i dispositius de localització de mòbils.
+- B) Que **poden treballar de nit** amb càmeres tèrmiques.
 - C) Que poden evacuar la víctima un cop localitzada.
-- D) Que no depenen de les condicions meteorològiques.
+- D) Que no depenen de les condicions meteorològiques ni del vent.
 
 *Solució:* **B)** — l'avantatge del **dron** és que **pot treballar de nit**, i que porta **càmeres òptiques i tèrmiques** i dispositius de localització de mòbils. Són indicats per a **zones de difícil accés**. L'**helicòpter** rastreja àrees obertes o corredors en recerques **extensives diürnes**; en intensives, depèn de la visibilitat. *(§5.5)*
 
@@ -582,10 +582,10 @@ Quin avantatge tenen els **drons** sobre l'helicòpter en una recerca?
 
 **P31-REC-06 · 🔴 Avançat**
 Quina diferència hi ha entre **rastreig** i **venteig** en la recerca canina?
-- A) El rastreig serveix per a persones vives i el venteig per a difunts.
+- A) El rastreig serveix per a persones vives i el venteig, per localitzar persones difuntes.
 - B) El rastreig es fa de dia i el venteig de nit.
-- C) El rastreig el fan gossos de raça gran i el venteig, gossos petits.
-- D) El **rastreig** segueix el recorregut a partir de les partícules d'olor **al terra**, i necessita una **mostra d'olor**; el **venteig** detecta l'olor humana **dispersa a l'aire** dins d'un escenari.
+- C) El rastreig el fan gossos de raça gran i el venteig, gossos petits que entren a les escletxes.
+- D) El **rastreig** segueix l'olor **al terra**; el **venteig**, l'olor **dispersa a l'aire**.
 
 *Solució:* **D)** — el **rastreig** exigeix a més **preservar l'últim punt d'albirament** de contaminacions, i el **venteig** requereix la zona **al més lliure possible de persones**. El venteig s'usa en grans àrees, allaus i medi aquàtic. *(§5.6.1 · §5.6.2)*
 
@@ -593,8 +593,8 @@ Quina diferència hi ha entre **rastreig** i **venteig** en la recerca canina?
 
 **P31-REC-07 · 🟡 Mitjà**
 Què és la recerca de **punts probables**?
-- A) La revisió d'**ubicacions concretes** on és probable que la persona s'hi dirigeixi o hi romangui (masies, cases de colònies, punts habituals).
-- B) La revisió dels punts on s'ha detectat senyal de telefonia.
+- A) La revisió d'**ubicacions concretes** on és probable que vagi o es quedi.
+- B) La revisió dels punts on s'ha detectat senyal de telefonia de la persona.
 - C) L'exploració dels sectors amb més densitat de vegetació.
 - D) La comprovació dels punts d'aigua propers a l'UPA.
 
@@ -606,7 +606,7 @@ Què és la recerca de **punts probables**?
 Assenyala la resposta **CORRECTA** sobre les característiques dels mètodes de recerca:
 - A) La recerca extensiva requereix molt de personal i té una velocitat baixa.
 - B) La recerca intensiva per sectors té un grau de minuciositat baix però una velocitat molt alta.
-- C) La recerca de punts probables té baixa necessitat de personal, velocitat mitjana i alta efectivitat nocturna.
+- C) La de punts probables té poca necessitat de personal i alta efectivitat nocturna.
 - D) La recerca per contenció s'aplica quan la persona es considera estàtica.
 
 *Solució:* **C)** — les altres tres inverteixen les característiques: l'**extensiva** té **baixa** necessitat de personal i **gran velocitat**; la **intensiva per sectors** precisa **molt de personal**, té **baixa velocitat** i una minuciositat **molt alta**; i la **contenció** s'aplica a persones **en moviment**, per evitar que surtin de l'àrea. *(§5.1 · §5.2.2 · §5.3 · §5.4)*
@@ -627,8 +627,8 @@ Indica la resposta **INCORRECTA** pel que fa a la comparativa dels mètodes de r
 **P31-REC-10 · 🔴 Avançat**
 Quin requisit operatiu té el **rastreig** i quin el **venteig**?
 - A) Tots dos necessiten una mostra d'olor de la persona desapareguda.
-- B) El **rastreig** necessita **mostra d'olor** i **preservar l'UPA**; el **venteig**, la zona **al més lliure possible de persones**.
-- C) El rastreig necessita la zona lliure de persones; el venteig, una mostra d'olor.
+- B) Rastreig: **mostra d'olor** i **preservar l'UPA**; venteig: zona **lliure de persones**.
+- C) El rastreig necessita la zona lliure de persones; el venteig, una mostra d'olor de la persona.
 - D) Cap dels dos té requisits previs: depèn només de l'ensinistrament del gos.
 
 *Solució:* **B)** — en el **rastreig** el gos segueix les partícules d'olor **al terra** i als elements de contacte, i per això li cal una **mostra d'olor** (roba, objectes) i que l'**últim punt d'albirament** estigui **preservat de contaminacions**. En el **venteig** el gos detecta l'olor humana **dispersa a l'aire** dins d'un escenari —grans àrees, allaus, aquàtics—, i el que necessita és que la zona estigui **al més lliure possible de persones**. *(§5.6.1 · §5.6.2)*
@@ -694,8 +694,8 @@ Quina parella de mètode de recerca i característica és correcta?
 
 **P31-UPA-01 · 🔴 Avançat**
 Què és l'**UPA** i per què s'ha de protegir immediatament?
-- A) La Unitat de Primera Aproximació, que fa el reconeixement inicial.
-- B) L'**Últim Punt d'Albirament**: el darrer lloc amb constància confirmada de la persona; s'ha de protegir per evitar la **contaminació del rastre**, especialment per a les unitats canines.
+- A) La Unitat de Primera Aproximació, que fa el reconeixement inicial del terreny.
+- B) L'**Últim Punt d'Albirament**; cal evitar la **contaminació del rastre**.
 - C) L'Àrea de Prioritat Alta dins del sector de recerca.
 - D) El punt on s'estableix el centre de comandament.
 
@@ -707,8 +707,8 @@ Què és l'**UPA** i per què s'ha de protegir immediatament?
 Com es defineix l'**àrea de recerca**?
 - A) A partir del centre de comandament, en un radi fix de 5 km.
 - B) Segons els límits administratius del municipi.
-- C) A partir de l'**UPA**, amb sectors prioritaris per **cercles concèntrics**, eixos de mobilitat o zones d'interès, considerant la **distància recorreguda segons el temps**.
-- D) Segons la zona que indiquin els familiars de la persona desapareguda.
+- C) A partir de l'**UPA**, per **cercles concèntrics** i segons el **temps** transcorregut.
+- D) Segons la zona que indiquin els familiars i els coneixedors del terreny on es va perdre.
 
 *Solució:* **C)** — l'àrea es defineix **a partir de l'UPA**, amb sectors prioritaris per **cercles concèntrics**, eixos de mobilitat o zones d'interès, i considerant la **distància recorreguda segons el temps**. També es tenen en compte les **característiques de la persona**, les condicions i les direccions de desplaçament. Cada equip rep després **un sector amb instruccions clares**: metodologia, marcatge, canals i retorn d'informació. *(§6.3 · §6.4)*
 
@@ -730,7 +730,7 @@ On s'ha d'establir el **Centre de Comandament** en una recerca?
 - A) Sobre l'UPA mateix, per centralitzar-hi tota la informació.
 - B) Al centre geomètric de l'àrea de recerca definida.
 - C) Al parc de bombers més proper, per garantir les comunicacions.
-- D) **Proper a la zona però allunyat de l'UPA**, per **no contaminar el rastre**.
+- D) **A prop de la zona però lluny de l'UPA**.
 
 *Solució:* **D)** — el Centre de Comandament va **proper a la zona però allunyat de l'UPA**, amb cobertura de comunicacions i sistemes de registre. El motiu és el mateix que obliga a **protegir l'UPA immediatament**: evitar la **contaminació del rastre**, especialment per a les **unitats canines**, cosa que exigeix **evitar el pas d'efectius** i **senyalitzar-lo**. L'**àrea de recerca** sí que es defineix **a partir de l'UPA**, per **cercles concèntrics**. *(§6.1 · §6.2 · §6.3)*
 
@@ -739,7 +739,7 @@ On s'ha d'establir el **Centre de Comandament** en una recerca?
 **P31-UPA-05 · ⚫ Molt difícil**
 Assenyala la resposta **CORRECTA** sobre l'organització d'una recerca i l'ús del grup caní:
 - A) El Centre de Comandament s'ha d'instal·lar just a l'Últim Punt d'Albirament (UPA), per tenir-lo controlat.
-- B) Per al rastreig cal una mostra d'olor i preservar l'UPA de contaminacions, i per al venteig cal la zona al més lliure possible de persones.
+- B) El rastreig necessita mostra d'olor i preservar l'UPA; el venteig, la zona lliure de persones.
 - C) En el rastreig, el gos detecta l'olor humana dispersa a l'aire, i en el venteig segueix les partícules d'olor del terra.
 - D) L'àrea de recerca es defineix a partir de la ubicació del Centre de Comandament, amb cercles concèntrics.
 
@@ -784,10 +784,10 @@ En què es basen els **principis de seguretat** d'aquest àmbit?
 
 **P31-SEG-02 · 🔴 Avançat**
 Indica la resposta **INCORRECTA** sobre la gestió de cordes i ancoratges:
-- A) Els ancoratges han de ser **certificats i verificats**: sòlids, redundants i testejats.
+- A) Els ancoratges han de ser **certificats i verificats**: sòlids, redundants i testejats abans de carregar-los.
 - B) Cal **separar les cordes de treball i les de seguretat**.
 - C) Les cordes han d'estar lliures de nusos, talls i abrasions.
-- D) Una corda amb una abrasió superficial es pot seguir utilitzant si es marca amb cinta.
+- D) Una corda amb una abrasió superficial es pot seguir fent servir si es marca.
 
 *Solució:* **D)** — el manual no admet aquesta excepció: les cordes han d'estar **sense nusos, talls ni abrasions**. Els altres pilars de la seguretat són la **zonificació** (freda, tèbia, calenta) i el **control visual i auditiu**. *(§7.1)*
 
@@ -808,8 +808,8 @@ Quin EPI individual exigeix aquest àmbit?
 Assenyala la resposta **CORRECTA** sobre el **protocol d'evacuació d'emergència del propi equip**:
 - A) S'activa només si el ferit és un comandament.
 - B) Consisteix a esperar l'arribada d'un equip extern especialitzat.
-- C) Exigeix la **identificació prèvia de punts segurs i rutes d'escapament**, comunicació immediata amb el comandament (incloent-hi mitjans aeris), material per a l'evacuació assistida i primers auxilis.
-- D) Es planifica un cop s'ha produït l'incident, segons les circumstàncies.
+- C) Exigeix la **identificació prèvia de punts segurs i rutes d'escapament** i comunicació amb el comandament.
+- D) Es planifica un cop s'ha produït l'incident, segons les circumstàncies i els mitjans aeris disponibles.
 
 *Solució:* **C)** — el protocol exigeix la **identificació prèvia de punts segurs i rutes d'escapament**, **comunicació immediata amb el comandament** —incloent-hi mitjans aeris— i **recomptes de personal**. La clau és que sigui **activable ràpidament**, i això només és possible si s'ha preparat **abans**. El manual ho tanca amb una frase que val per a tot el tema: *la seguretat no és un requisit paral·lel a l'operativitat: n'és la base indispensable*. *(§7.4)*
 
@@ -828,9 +828,9 @@ Per què la **fatiga** es considera un factor de risc?
 
 **P31-SEG-06 · 🔴 Avançat**
 Quines són les **mesures col·lectives** de seguretat en aquest àmbit?
-- A) L'EPI complet, l'ancoratge personal i la revisió prèvia del material.
+- A) L'EPI complet de cada rescatador, l'ancoratge personal i la revisió prèvia del material individual.
 - B) La gestió de torns, pauses, hidratació i alimentació de l'equip.
-- C) La **planificació**, la **zonificació**, els **protocols de comunicació**, les **línies de vida**, els **passamans** i els **ancoratges redundants**.
+- C) **Planificació**, **zonificació**, **comunicacions**, **línies de vida** i **ancoratges redundants**.
 - D) Els punts de reunió i les rutes d'escapament definits pel comandament.
 
 *Solució:* **C)** — les **col·lectives** són **planificació, zonificació, protocols de comunicació, línies de vida, passamans i ancoratges redundants**, i hi va unida una condició: que **tothom conegui les maniobres i els rols abans de començar**. L'**EPI** (casc, arnès complet, guants, botes, roba, ulleres, frontal i **ràdio personal**), l'**ancoratge personal** en posició exposada i la revisió del material són les mesures **individuals**; i la gestió de torns i pauses és el **control de la fatiga**. *(§7.2 · §7.3)*

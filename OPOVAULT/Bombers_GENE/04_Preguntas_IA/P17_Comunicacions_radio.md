@@ -55,8 +55,8 @@ Quins són els **principis bàsics** de la comunicació en emergències?
 **P17-FON-02 · 🟡 Mitjà**
 Quines **particularitats** té la comunicació per ràdio respecte de la presencial?
 - A) Garanteix que el missatge arribi sempre íntegre.
-- B) Permet transmetre més informació en menys temps.
-- C) No hi ha comunicació visual, la informació pot ser escoltada per tercers, **només un emissor pot parlar alhora** i el canal és un **recurs compartit**.
+- B) Permet transmetre més informació en menys temps i garanteix que el missatge arribi íntegre.
+- C) No hi ha comunicació visual, **només un pot parlar alhora** i el canal és **compartit**.
 - D) Elimina la necessitat de confirmar la recepció.
 
 *Solució:* **C)** — les particularitats són que **no hi ha comunicació visual**, que la informació **pot ser escoltada per tercers**, que **només un emissor pot parlar alhora** i que el **canal és compartit**. De cada particularitat en surt una exigència: ser més **explícits i precisos**, mantenir la **professionalitat**, **evitar interferències** i ser **breu i rellevant**. *(§2.2)*
@@ -87,9 +87,9 @@ Quines són les **cinc característiques** d'una bona comunicació operativa?
 
 **P17-FON-05 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre l'evolució de les comunicacions operatives:
-- A) Els sistemes SIG han substituït la ràdio com a eina fonamental.
+- A) Els sistemes SIG han substituït la ràdio com a eina fonamental en les intervencions.
 - B) La ràdio analògica continua sent l'estàndard actual del Cos.
-- C) Les eines **SIG complementen** les comunicacions i **alliberen capacitat del canal**, però **la ràdio continua sent l'eina fonamental** per la seva robustesa i independència tecnològica.
+- C) Les eines **SIG complementen** la ràdio, que **continua sent l'eina fonamental**.
 - D) Amb la digitalització, la comunicació per ràdio ha passat a ser un sistema de reserva.
 
 *Solució:* **C)** — les eines **SIG complementen** les comunicacions i **alliberen capacitat del canal**, però **la ràdio continua sent l'eina fonamental**. L'evolució ha anat d'analògic amb cobertura limitada a sistemes digitals **TETRA**. Ho va demostrar l'**apagada tecnològica de l'abril de 2025**: quan altres sistemes fallen, la ràdio segueix. *(§1.2)*
@@ -166,10 +166,10 @@ Quin és l'ordre de **prioritat dels missatges**?
 
 **P17-TEC-03 · 🟡 Mitjà**
 Què implica l'**ús disciplinat i responsable** de la xarxa?
-- A) Emetre sempre que es tingui informació, per no perdre-la.
+- A) Emetre sempre que es tingui informació, per no perdre-la ni retardar-la.
 - B) Deixar el canal obert per no perdre transmissions.
 - C) Comunicar-se només amb la sala de control.
-- D) Mantenir **escolta activa** del canal, **esperar que finalitzin les transmissions en curs** abans de parlar, **no interrompre un missatge** (tret que sigui prioritari o crític) i parlar **només quan sigui necessari**.
+- D) **Escolta activa**, **esperar** el final de les transmissions i **no interrompre**.
 
 *Solució:* **D)** — implica mantenir **escolta activa** del canal, **esperar que finalitzin les transmissions en curs** abans de parlar i **no interrompre** ni ocupar el canal innecessàriament. Va lligat a la **comunicació orientada a l'operativa**: pensar abans de parlar (què vull dir, qui ho ha de rebre, és rellevant **ara**?), usar llenguatge funcional, **seleccionar** només la informació útil i respectar la jerarquia comunicativa. *(§2.3 · §2.6.3 · §2.6.4)*
 
@@ -188,10 +188,10 @@ Per què cal substituir el "sí" i el "no" per **"afirmatiu"** i **"negatiu"**?
 
 **P17-TEC-05 · 🟡 Mitjà**
 Quan es considera **completa** una comunicació?
-- A) Quan l'emissor ha acabat el missatge amb {CANVI}.
+- A) Quan l'emissor l'ha tancada amb {CANVI}.
 - B) Quan la sala de control l'ha registrada.
 - C) Quan s'ha emès pel canal correcte.
-- D) Quan el **receptor la confirma**: amb **confirmació simple** ("Rebut per…") o, en comunicacions crítiques, amb **confirmació d'ordre o maniobra** ("Rebut, iniciem maniobra d'extinció").
+- D) Quan el **receptor la confirma**.
 
 *Solució:* **D)** — *cap comunicació està completa sense la confirmació del receptor*. En ordres i comunicacions crítiques és recomanable que el receptor **repeteixi un breu resum** del missatge. *(§2.6.6 · §3.3)*
 
@@ -278,10 +278,10 @@ Quant de temps ha d'esperar un emissor que no rep resposta abans de repetir el m
 
 **P17-ESTR-04 · 🔴 Avançat**
 Què significa que una comunicació es rebi **"cinc sobre cinc"**?
-- A) Que s'ha rebut en el cinquè intent.
+- A) Que s'ha rebut al cinquè intent de crida.
 - B) Que la comunicació ha durat cinc segons.
 - C) Que hi ha cinc unitats escoltant el canal.
-- D) Que es rep **perfectament intel·ligible** (fort i clar, màxima claredat) dins l'escala de qualitat del senyal d'1 a 5.
+- D) Que es rep **perfectament intel·ligible**.
 
 *Solució:* **D)** — l'escala completa: **1** inintel·ligible · **2** intel·ligible de manera **intermitent** · **3** intel·ligible **amb dificultat** · **4** intel·ligible · **5** perfectament intel·ligible. S'usa en la **comprovació d'emissora**, a l'inici de guàrdia, abans de sortir o en cas de dubte. *(§3.5.5)*
 
@@ -311,7 +311,7 @@ Qui pot ordenar el **silenci de ràdio** i què implica?
 
 **P17-ESTR-07 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** respecte a l'escala de qualitat del senyal:
-- A) El valor **3** vol dir **intel·ligible amb dificultat**, és a dir que s'entén amb esforç.
+- A) El **3** vol dir **intel·ligible amb dificultat**.
 - B) El valor 1 vol dir intel·ligible de manera intermitent.
 - C) El valor 2 vol dir que el senyal és inintel·ligible.
 - D) El valor 4 vol dir perfectament intel·ligible, fort i clar.
@@ -393,7 +393,7 @@ Quin avantatge té el **canal en mode directe** en una intervenció ordinària?
 - A) Que arriba a tot el territori sense repetidors.
 - B) Que permet enviar la posició GPS a la sala de control.
 - C) Que té prioritat sobre el canal d'agrupació.
-- D) Que permet comunicar-se **sense passar per repetidors ni sales de control**, cosa que **agilita les comunicacions i evita saturar el canal de xarxa**.
+- D) Que comunica **sense repetidors ni sales de control**.
 
 *Solució:* **D)** — l'avantatge és que permet comunicar-se **sense passar per repetidors ni sales de control**, cosa que **agilita les comunicacions i evita saturar la xarxa**. S'usa per a la coordinació dins d'un equip, amb el comandament directe i per a transmissions **ràpides i tàctiques** (interiors o zones sense cobertura). En intervencions concretes també s'activen **grups especials**: canal d'enllaç amb **aeronaus** d'extinció o salvament i canal de coordinació amb unitats **marítimes (Salvament Marítim)**, segons protocols i **autorització del comandament**. *(§4.2 · §4.2.2 · §4.2.3 · §5.3.7)*
 
@@ -401,10 +401,10 @@ Quin avantatge té el **canal en mode directe** en una intervenció ordinària?
 
 **P17-CANAL-04 · 🔴 Avançat**
 Quins **quatre canals** organitzen les comunicacions en una **gran emergència**?
-- A) Canal d'agrupació, canal directe, canal aeri i canal marítim.
-- B) **Canal de trànsit**, **canal del servei** (general o de comandament), **canal del sector** i **canal directe**.
-- C) Canal de comandament, canal logístic, canal sanitari i canal d'ordre.
-- D) Canal principal, canal de reserva, canal d'emergència i canal de dades.
+- A) Agrupació, directe, aeri i marítim.
+- B) **Trànsit**, **servei**, **sector** i **directe**.
+- C) Comandament, logístic, sanitari i d'ordre.
+- D) Principal, reserva, emergència i dades.
 
 *Solució:* **B)** — el **de trànsit** el gestiona la SCT o el Punt de trànsit i serveix per **descongestionar el canal de servei**; el **del servei** és la **"columna vertebral" del comandament operatiu**; el **del sector** evita saturar el general; i el **directe** és per proximitat, sense repetidors, amb abast molt limitat i ideal per a maniobres. *(§4.3.1 · §4.3.2 · §4.3.3 · §4.3.4)*
 
@@ -412,10 +412,10 @@ Quins **quatre canals** organitzen les comunicacions en una **gran emergència**
 
 **P17-CANAL-05 · 🟡 Mitjà**
 Amb qui ha de poder comunicar-se cadascú segons l'estructura del pla de comunicacions?
-- A) Els **comandaments**, amb els equips sota la seva responsabilitat directa i amb el seu comandament **immediatament superior**; els **equips**, entre els seus membres, amb el seu cap d'equip i amb **altres equips pròxims**.
-- B) Tothom amb tothom, per garantir la màxima informació compartida.
+- A) **Comandaments**: amb els seus equips i el **superior immediat**; **equips**: entre ells.
+- B) Tothom amb tothom, per garantir que la informació arriba a totes les unitats alhora.
 - C) Únicament amb la Sala de Control Territorial.
-- D) Només amb el cap d'intervenció, que redistribueix la informació.
+- D) Només amb el cap d'intervenció, que redistribueix tota la informació a la resta.
 
 *Solució:* **A)** — els **comandaments** s'han de poder comunicar amb els **equips sota la seva responsabilitat directa** i amb el seu **comandament immediatament superior**. És l'aplicació pràctica del principi **+1/−1**: cadascú comunica amb qui té **relació directa**. Tots els partícips són **igual i directament responsables** de mantenir el procés de comunicacions funcional. *(§4 · §4.1.1 · §2.6.1)*
 
@@ -423,10 +423,10 @@ Amb qui ha de poder comunicar-se cadascú segons l'estructura del pla de comunic
 
 **P17-CANAL-06 · 🔴 Avançat**
 Per què el **canvi de canal** és un moment crític?
-- A) Perquè el terminal necessita reiniciar-se i queda inoperatiu uns segons.
+- A) Perquè el terminal necessita reiniciar-se i queda inoperatiu uns quants segons.
 - B) Perquè es perden els missatges SDS pendents.
 - C) Perquè cal autorització de la Sala de Control per a cada canvi.
-- D) Perquè una unitat que **no ha canviat de canal pot quedar aïllada**, sense rebre ordres ni poder demanar ajuda: el risc no és només tècnic, sinó **operatiu i de seguretat**.
+- D) Perquè una unitat que **no ha canviat de canal pot quedar aïllada**.
 
 *Solució:* **D)** — per això cal emetre un missatge **clar i repetit** amb el nou canal i el seu ús, que el **responsable de cada grup confirmi** que totes les seves unitats han fet el canvi, i que tothom el faci **sense dilació**. *(§4.4)*
 
@@ -437,7 +437,7 @@ Quin és el **canal principal** en una **gran emergència** i qui l'utilitza?
 - A) El canal de trànsit, que fan servir totes les unitats mentre dura l'emergència.
 - B) El canal del sector, perquè és on es fa la feina operativa real.
 - C) El canal directe, perquè garanteix la comunicació sense dependre de la xarxa.
-- D) El **canal del servei** —o canal general o de comandament—, del **cap d'intervenció i el CCA**.
+- D) El **canal del servei**, del **cap d'intervenció i el CCA**.
 
 *Solució:* **D)** — en una gran emergència el canal principal és el **canal del servei**, també dit **general o de comandament**, i és el del **cap d'intervenció i el CCA**. Els altres tres tenen funcions pròpies: el **canal de trànsit** és per a les unitats **que es desplacen**, el **canal del sector** per a l'operativa de cada sector i el **canal directe** per a la comunicació **per proximitat**. En una intervenció **habitual**, en canvi, el principal és el **canal de treball d'agrupació**. *(§4.2 · §4.3)*
 
@@ -503,8 +503,8 @@ Sobre quina tecnologia es basa la xarxa **RESCAT**?
 **P17-RESC-02 · 🟡 Mitjà**
 Quines característiques diferencien la xarxa RESCAT de la telefonia mòbil?
 - A) Que és gratuïta per als cossos operatius.
-- B) Que té més amplada de banda i permet vídeo en temps real.
-- C) **No es veu afectada per la saturació** de les xarxes mòbils, disposa de **sistemes d'alimentació alternatius**, permet **localitzar terminals i vehicles** i té una **cobertura més extensa**.
+- B) Que té més amplada de banda i permet enviar vídeo en temps real a la sala de control.
+- C) **No se satura** com les mòbils, té **alimentació alternativa** i **localitza terminals**.
 - D) Que només funciona en zones urbanes amb repetidor pròxim.
 
 *Solució:* **C)** — la diferencien que **no es veu afectada per la saturació** de les xarxes mòbils, que disposa de **sistemes d'alimentació alternatius** i que permet **localització i comunicació de grup**. És una xarxa **resistent, estable i pensada per a escenaris crítics**, i **exclusiva per a serveis d'emergència i seguretat a Catalunya**, gestionada per la Generalitat. *(§5.1)*
@@ -527,7 +527,7 @@ Indica la resposta **INCORRECTA** sobre les comunicacions dels transceptors de l
 - A) La trucada individual és privada entre dos transceptors i, mentre està activa, l'emissora no rep les comunicacions del canal operatiu.
 - B) Els missatges curts (SDS) permeten enviar textos de fins a 120 caràcters entre terminals.
 - C) Amb un missatge d'estat, prement la tecla 0 s'envia l'última posició GPS pròpia.
-- D) La trucada telefònica només la poden iniciar terminals amb permisos especials i, durant la trucada, l'emissora continua rebent els missatges del canal.
+- D) La trucada telefònica exigeix permisos especials, i mentre dura es continua rebent el canal.
 
 *Solució:* **D)** — la falsa és la segona part: la trucada telefònica sí que només la poden iniciar **terminals amb permisos especials**, però, igual que la individual, **durant la trucada no es reben missatges del canal**. Per això cal evitar-les durant la maniobra. Les altres són certes: la **trucada individual** és **privada** i aïlla el terminal del canal; els **SDS** arriben a **120 caràcters**; i la **tecla 0** envia la posició ("POSICIO"). *(§5.3.3 · §5.3.4 · §5.3.5 · §5.3.6 · §5.5)*
 
@@ -572,7 +572,7 @@ Quin abast té el **mode directe** i quina limitació important comporta?
 Quin advertiment important comporta mantenir una **trucada individual** activa?
 - A) Que consumeix el doble de bateria.
 - B) Que queda enregistrada automàticament a la sala de control.
-- C) Que **no es reben les comunicacions del canal operatiu** mentre dura.
+- C) Que **no es rep el canal operatiu**.
 - D) Que bloqueja el canal per a la resta d'unitats.
 
 *Solució:* **C)** — el mateix passa amb la **trucada telefònica** (entre un transceptor i un telèfon fix o mòbil). D'aquí la recomanació operativa: **evitar trucades individuals o telefòniques durant la maniobra**, perquè **aïllen el terminal** de les comunicacions de grup; només en calma, coordinades i autoritzades. *(§5.3.3 · §5.3.4 · §5.5)*
@@ -594,7 +594,7 @@ Quina longitud màxima té un missatge **SDS**?
 Quina limitació té la **trucada d'emergència en mode directe**?
 - A) Que només la poden iniciar els comandaments.
 - B) Que no interromp les altres comunicacions del canal.
-- C) Que **no arriba a la sala de control** ni activa serveis centralitzats.
+- C) Que **no arriba a la sala de control**.
 - D) Que requereix confirmació prèvia de la SCT.
 
 *Solució:* **C)** — la limitació és que **no arriba a la sala de control** ni activa serveis centralitzats. És de màxima prioritat **dins del canal directe** i qui la inicia **sempre pot reprendre la paraula**, però es queda a la zona. En **mode xarxa**, en canvi, la trucada d'emergència **pot interrompre qualsevol altra comunicació** del canal (per exemple, un bomber ferit activant un **codi vermell**). *(§5.3.2 · §5.3.8)*
@@ -603,9 +603,9 @@ Quina limitació té la **trucada d'emergència en mode directe**?
 
 **P17-MODE-05 · 🟡 Mitjà**
 Com es determina la **prioritat** en una trucada de canal?
-- A) Per l'**ordre de pulsació** o pels **permisos del terminal**: diferents nivells de comandament tenen diferent prioritat.
+- A) Per l'**ordre de pulsació** o pels **permisos del terminal**.
 - B) Per ordre alfabètic dels indicatius.
-- C) Per la proximitat al repetidor.
+- C) Per la proximitat al repetidor i la qualitat del senyal rebut.
 - D) Per la càrrega de bateria del terminal.
 
 *Solució:* **A)** — la prioritat la determina l'**ordre de pulsació** o els **permisos del terminal**: diferents nivells de comandament tenen **diferent prioritat**. A la trucada de canal **només un pot parlar alhora** i la resta escolten. ⚠️ Si una emissora **està fora del canal actiu, no rebrà el missatge**: és exactament el risc de la migració de canals mal feta. *(§5.3.1 · §4.4)*
@@ -625,7 +625,7 @@ Com s'envia un **missatge d'estat** i què fa la **tecla 0** de l'emissora?
 
 **P17-MODE-07 · ⚫ Molt difícil**
 Un equip treballa en **mode directe** dins d'un soterrani, i un bomber activa la **trucada d'emergència**. Què passa?
-- A) Té la màxima prioritat dins del canal directe i qui l'ha iniciat sempre pot reprendre la paraula, però l'emergència no arriba a la sala de control.
+- A) Té màxima prioritat al canal directe i qui la inicia recupera la paraula, però no arriba a la sala.
 - B) Té la màxima prioritat dins del canal directe i, a més, arriba a la sala de control amb la posició GPS del bomber.
 - C) Interromp les comunicacions del canal directe i envia automàticament la posició GPS, encara que no arribi a la sala de control.
 - D) Només funciona si hi ha una antena repetidora (TBS) a l'abast, perquè la trucada d'emergència és una funció del mode xarxa.
@@ -671,9 +671,9 @@ Un bomber vol enviar la seva posició a la sala. Quina combinació és correcta?
 
 **P17-AVAN-01 · 🔴 Avançat**
 Quina diferència fonamental hi ha entre el **Pont ràdio** i el **Mode repetidor**?
-- A) El pont amplia l'abast del mode directe i el repetidor connecta amb la xarxa.
-- B) El pont només funciona en exteriors i el repetidor en interiors.
-- C) El **pont** connecta un transceptor en **mode directe** amb un canal en **mode xarxa** i **no pot participar** en la conversa (només retransmet); el **repetidor** amplia l'abast **dins del mode directe** i **sí pot parlar i escoltar**.
+- A) El pont amplia l'abast del mode directe i el repetidor connecta el canal directe amb la xarxa.
+- B) El pont només funciona en exteriors i el repetidor en interiors, i tots dos poden parlar.
+- C) El **pont** enllaça **mode directe** i **mode xarxa** però **no pot parlar**; el **repetidor** sí.
 - D) Cap: són dos noms per a la mateixa funcionalitat.
 
 *Solució:* **C)** — totes dues s'han d'activar en transceptors concrets i **només un terminal per zona** les pot usar alhora; a més, **no es poden combinar** en un mateix canal. El **repetidor** és molt útil en intervencions forestals, interiors de grans estructures, túnels o entorns remots (per exemple, un terminal en un punt elevat en un rescat de muntanya). *(§5.4.1 · §5.4.2)*
@@ -705,7 +705,7 @@ Quines aplicacions incorpora l'emissora segons el manual?
 **P17-AVAN-04 · 🔴 Avançat**
 Quina limitació comparteixen el **Pont ràdio** i el **Mode repetidor**?
 - A) Que tots dos exigeixen autorització prèvia de la sala de control per activar-se.
-- B) Que només hi pot haver **un terminal per canal i zona**, i **no es poden combinar** al mateix canal.
+- B) **Un sol terminal per canal i zona**, i **no es poden combinar**.
 - C) Que tots dos deixen el terminal que els allotja fora de la conversa.
 - D) Que tots dos redueixen l'abast del mode directe per sota dels 500 metres.
 
@@ -761,12 +761,12 @@ Quin marcador indica que un missatge va **dirigit a totes les unitats del canal*
 
 **P17-MARC-03 · 🔴 Avançat**
 Quina diferència hi ha entre **{INFORME DE PROGRÉS}** i **{INFORME DE SITUACIÓ}**?
-- A) El de progrés informa de l'avanç d'**una tasca** i el de situació, de **l'estat de l'incident**.
+- A) El de progrés parla d'**una tasca**; el de situació, de **l'incident**.
 - B) El de progrés el passa la unitat i el de situació, la sala de control.
 - C) El de progrés és periòdic i el de situació només es passa al final.
 - D) Són sinònims: dues formes de dir el mateix.
 
-*Solució:* **A)** — exemples del manual: *"Passo informe de progrés; la línia d'aigua ha arribat a la carena"* enfront de *"Passo informe de situació; incendi estabilitzat"*. *(Annex 1)*
+*Solució:* **A)** — el **de progrés** informa de l'avanç d'**una tasca** i el **de situació**, de l'estat de **l'incident**. exemples del manual: *"Passo informe de progrés; la línia d'aigua ha arribat a la carena"* enfront de *"Passo informe de situació; incendi estabilitzat"*. *(Annex 1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -797,7 +797,7 @@ Indica la resposta **INCORRECTA** sobre els marcadors estàndard:
 - A) **{PRIORITARI}** indica un missatge urgent que ha de ser escoltat immediatament.
 - B) **{CODI VERMELL}** comunica un aspecte crític de seguretat de l'emissor.
 - C) **{AVALUANT}** indica informació pendent de confirmació.
-- D) **{SENSE NOVETAT}** indica que la unitat ha finalitzat el servei i torna al parc.
+- D) **{SENSE NOVETAT}** indica que la unitat ha acabat i torna al parc.
 
 *Solució:* **D)** — **{SENSE NOVETAT}** vol dir que **no hi ha canvis ni incidències** (*"Revisat tot el perímetre, sense novetat"*). El fi d'una acció o servei és **{FINALITZAT}**, i el retorn de la unitat es comunicaria d'una altra manera. *(Annex 1)*
 
@@ -805,7 +805,7 @@ Indica la resposta **INCORRECTA** sobre els marcadors estàndard:
 
 **P17-MARC-07 · 🔴 Avançat**
 Quina diferència hi ha entre **{REPETEIXI}** i **{RECEPCIÓ NEGATIVA}**?
-- A) **{REPETEIXI}** demana repetir un **missatge no entès**; **{RECEPCIÓ NEGATIVA}** informa que el missatge anterior **no s'ha rebut ni entès**.
+- A) **{REPETEIXI}** demana repetir; **{RECEPCIÓ NEGATIVA}** diu que **no s'ha rebut ni entès**.
 - B) {REPETEIXI} el fa servir qui emet i {RECEPCIÓ NEGATIVA} qui rep, però volen dir el mateix.
 - C) {REPETEIXI} és per a missatges de veu i {RECEPCIÓ NEGATIVA} per als missatges SDS.
 - D) {REPETEIXI} denega una petició i {RECEPCIÓ NEGATIVA} confirma una resposta negativa.
@@ -818,8 +818,8 @@ Quina diferència hi ha entre **{REPETEIXI}** i **{RECEPCIÓ NEGATIVA}**?
 Assenyala la resposta **CORRECTA** respecte als marcadors **{SENSE NOVETAT}** i **{FINALITZAT}**:
 - A) Tots dos tanquen el servei, i {FINALITZAT} només s'usa per ràdio amb la sala de control.
 - B) {SENSE NOVETAT} tanca el servei i {FINALITZAT} informa que no hi ha canvis.
-- C) {SENSE NOVETAT} equival a {CONFIRMADA} i {FINALITZAT} a {CANVI I TALLO}.
-- D) **{SENSE NOVETAT}** informa que **no hi ha canvis ni incidències**; **{FINALITZAT}** marca el **fi d'una acció, servei o alerta**.
+- C) {SENSE NOVETAT} equival a {CONFIRMADA} i {FINALITZAT} equival a {CANVI I TALLO}.
+- D) **{SENSE NOVETAT}**: **cap canvi**; **{FINALITZAT}**: **fi d'una acció o servei**.
 
 *Solució:* **D)** — **{SENSE NOVETAT}** és un informe d'estat: no hi ha canvis ni incidències («Revisat tot el perímetre, sense novetat»). **{FINALITZAT}** tanca: és el **fi d'una acció, servei o alerta** («Foc extingit. Servei finalitzat»). Qui tanca **la conversa** sense esperar resposta és **{CANVI I TALLO}**, i **{CONFIRMADA}** diu que una acció **ja està completa**: són quatre coses diferents. *(Annex 1)*
 
@@ -827,7 +827,7 @@ Assenyala la resposta **CORRECTA** respecte als marcadors **{SENSE NOVETAT}** i 
 
 **P17-MARC-09 · 🔴 Avançat**
 Què comunica el marcador **{CODI VERMELL}**?
-- A) Un **aspecte crític de seguretat de l'emissor**, com un bomber desaparegut.
+- A) Un **aspecte crític de seguretat de l'emissor**.
 - B) L'ordre de limitar les comunicacions només a l'operatiu de l'incident.
 - C) Que el missatge és urgent i ha de ser escoltat immediatament.
 - D) Que s'ha activat un parc o una unitat per a una nova actuació.
@@ -850,9 +850,9 @@ Assenyala la resposta **CORRECTA** respecte als codis de l'annex 2:
 **P17-MARC-11 · 🔴 Avançat**
 Indica la resposta **INCORRECTA** pel que fa als marcadors d'informació:
 - A) **{AVALUANT}** indica informació **pendent de confirmació**.
-- B) **{VISUAL}** confirma que s'ha localitzat alguna cosa **visualment**.
+- B) **{VISUAL}** confirma que s'ha localitzat alguna cosa **visualment** sobre el terreny.
 - C) **{CONFIRMADA}** confirma que una acció **ja està completa**.
-- D) **{ATENT}** indica que el missatge va dirigit a **totes les unitats del canal**.
+- D) **{ATENT}** s'adreça a **totes les unitats del canal**.
 
 *Solució:* **D)** — **{ATENT}** demana l'**atenció d'una unitat** concreta («Atent 10.40 per Delta 0»). El marcador per dirigir-se a **totes les unitats del canal** és **{A TOTA LA MALLA}**. Els altres tres són correctes i formen la tríada d'informació: **{AVALUANT}** (pendent de confirmar), **{VISUAL}** (localitzat visualment) i **{CONFIRMADA}** (acció completa). *(Annex 1)*
 
@@ -861,7 +861,7 @@ Indica la resposta **INCORRECTA** pel que fa als marcadors d'informació:
 **P17-MARC-12 · ⚫ Molt difícil**
 Assenyala la resposta **CORRECTA** sobre l'estructura de les comunicacions per ràdio:
 - A) L'encapçalament anomena primer l'emissor i després el receptor, i el primer missatge es tanca amb {CANVI}.
-- B) L'encapçalament anomena primer el receptor i després l'emissor, i en aquest primer missatge no cal el marcador {CANVI}.
+- B) L'encapçalament diu primer el receptor i després l'emissor, sense {CANVI}.
 - C) Si l'emissor no rep resposta, ha d'esperar 10 segons abans de repetir el missatge.
 - D) En una comprovació d'emissora, "es rep quatre sobre cinc" vol dir que el missatge s'entén amb dificultat.
 

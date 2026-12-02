@@ -58,8 +58,8 @@ En quin any es va crear el **GRAF** i arran de quin fet?
 Quina és la **paradoxa de l'extinció**?
 - A) Que com més recursos d'extinció hi ha, més incendis es declaren.
 - B) Que els incendis petits causen més danys totals que els grans.
-- C) Que com més eficaços som apagant, més combustible s'acumula i els pocs incendis que s'escapen són cada cop **més intensos i destructius**.
-- D) Que els mitjans aeris redueixen l'eficàcia dels equips terrestres.
+- C) Com més apaguem, més combustible s'acumula i els que s'escapen són **més intensos**.
+- D) Que els mitjans aeris redueixen l'eficàcia dels equips terrestres quan hi coincideixen.
 
 *Solució:* **C)** — la **paradoxa de l'extinció** és que com més eficaços som apagant, **més combustible s'acumula**, i els pocs incendis que s'escapen són cada cop **més intensos i difícils**. Les xifres que la sostenen: el **99 % dels incendis afecten menys de 10 ha**, però els grans incendis són responsables de **més del 90 % de la superfície cremada total**. *(§1.3)*
 
@@ -78,10 +78,10 @@ Quin fet va donar lloc a la creació de les **ADF** i en quin any?
 
 **P25-HIST-04 · 🔴 Avançat**
 Què caracteritza els incendis de **sisena generació**?
-- A) La continuïtat del combustible, que es resol amb tallafocs i sectorització.
+- A) La continuïtat del combustible, que es resol amb tallafocs, sectorització i mitjans aeris.
 - B) La interfície urbana-forestal com a problema dominant.
 - C) La simultaneïtat de diversos grans incendis alhora.
-- D) Que són extremadament intensos, amb **dinàmica pròpia** ràpida i poc previsible, i poden superar qualsevol capacitat de resposta.
+- D) Són molt intensos, amb **dinàmica pròpia**, i superen la capacitat de resposta.
 
 *Solució:* **D)** — els de **sisena generació** són extremadament intensos, amb **dinàmica pròpia** ràpida i poc previsible, i **poden superar qualsevol capacitat de resposta**. Són els d'**a partir de 2016**, i la clau davant seu ja no és l'extinció sinó la **prevenció, l'adaptació del territori i la resiliència**. Les altres opcions són la primera, la quarta i la cinquena generació. *(§1.4)*
 
@@ -168,8 +168,8 @@ Des d'on es determinen el **flanc dret** i el **flanc esquerre**?
 
 **P25-PARTS-03 · 🟡 Mitjà**
 Assenyala la resposta **CORRECTA** sobre la **cua** i l'**eix de propagació**:
-- A) La cua és la part posterior i generalment la menys activa, i és l'únic lloc on —en incendis de baixa intensitat— es pot plantejar un **atac directe segur**; l'eix de propagació és la línia que uneix el punt d'inici amb el cap.
-- B) La cua és la part que avança més ràpid en direcció contrària al vent.
+- A) La cua és la part menys activa, on es pot plantejar un **atac directe segur**.
+- B) La cua és la part que avança més ràpid en direcció contrària al vent dominant.
 - C) L'eix de propagació uneix els dos flancs per la seva part més ampla.
 - D) La cua no cal controlar-la un cop superada pel front.
 
@@ -280,8 +280,8 @@ A partir de quina superfície es considera un **gran incendi forestal (GIF)**?
 
 **P25-TIPUS-02 · 🟡 Mitjà**
 Què caracteritza un incendi **agrícola**?
-- A) Alta velocitat de propagació, intensitat baixa o mitjana però gran superfície potencial, molt sensible al vent i font freqüent de **focus secundaris**.
-- B) Alta càrrega de combustible i comportament convectiu.
+- A) Propagació ràpida, molt sensible al vent i amb **focus secundaris**.
+- B) Alta càrrega de combustible i comportament convectiu, amb pirocúmuls.
 - C) Propagació lenta i persistent sota la superfície.
 - D) Afectació prioritària d'habitatges i estructures.
 
@@ -292,7 +292,7 @@ Què caracteritza un incendi **agrícola**?
 **P25-TIPUS-03 · 🟡 Mitjà**
 Què caracteritza un incendi d'**interfície urbà-forestal (IUF)**?
 - A) Que afecta espais verds dins de nuclis urbans, com parcs i solars.
-- B) Que es dona a la franja de transició entre zona forestal i àrea habitada, amb **doble prioritat**: controlar la propagació i protegir persones i estructures.
+- B) Es dona entre bosc i zona habitada, amb **doble prioritat**.
 - C) Que afecta zones de cultiu i restes agrícoles.
 - D) Que només es produeix en urbanitzacions amb franja perimetral executada.
 
@@ -436,10 +436,10 @@ Quina forma té típicament un **foc de vent**?
 
 **P25-PATR-04 · 🔴 Avançat**
 Què és l'**indraft** en un foc convectiu?
-- A) El desplom de la columna amb vents descendents.
+- A) El desplom de la columna convectiva amb vents descendents i ràfegues.
 - B) La projecció de brases a llarga distància.
 - C) La inversió tèrmica que atrapa el fum a la vall.
-- D) Els vents d'aspiració cap al pirocúmul, que **acceleren el front proporcionalment a l'alçada** de la columna.
+- D) Els vents d'aspiració cap al **pirocúmul**, que **acceleren el front**.
 
 *Solució:* **D)** — l'**indraft** són els **vents d'aspiració cap al pirocúmul**, que **acceleren el front proporcionalment a l'alçada** de la columna. Al **foc convectiu** l'acumulació de combustible és tal que el foc **genera el seu propi microclima**, amb fenòmens de **piroconvecció**: **pirocúmuls** i **pirocumulonimbus**. El **desplom de columna** amb forts vents **descendents** és l'altre fenomen del pirocumulonimbus —el **downdraft**—, que amplia el perímetre **de forma sobtada i en qualsevol direcció**. *(§3.1.3)*
 
@@ -458,8 +458,8 @@ Quin risc principal comporta una **tempesta propera** a un incendi forestal?
 
 **P25-PATR-06 · 🔴 Avançat**
 Per què és important identificar el **patró de propagació**?
-- A) Perquè cada patró té un **risc principal diferent** i condiciona la maniobra: acceleració sobtada en vessant (topogràfic), focus secundaris (de vent), col·lapse de columna (convectiu) i canvi sobtat de direcció (tempesta).
-- B) Perquè determina el nombre de sectors en què cal dividir l'incendi.
+- A) Perquè cada patró té un **risc principal diferent** que condiciona la maniobra.
+- B) Perquè determina el nombre de sectors en què cal dividir l'incendi i els recursos.
 - C) Perquè fixa el cabal mínim de la línia d'aigua.
 - D) Perquè permet calcular la superfície final que cremarà.
 
@@ -561,7 +561,7 @@ Un foc es troba a la base d'un pendent, en un vessant orientat al sud a les 12 h
 Assenyala la resposta **CORRECTA** sobre el procés de valoració en 5 passos del CPS:
 - A) El primer pas és determinar l'alineació actual, abans d'identificar la tipologia d'incendi.
 - B) Els punts de canvi d'alineació només poden ser "a pitjor".
-- C) Cal localitzar els **punts de canvi d'alineació** —a millor o a pitjor— per planificar on actuar, on replegar-se i quina finestra d'actuació hi ha.
+- C) Cal localitzar els **punts de canvi d'alineació**, a millor o a pitjor.
 - D) El sistema serveix per descriure el comportament passat, no per anticipar-ne el futur.
 
 *Solució:* **C)** — un canvi **a millor** (menys pendent, més ombra, protegit del vent) és una **oportunitat**; un canvi **a pitjor** (més exposició solar, pendent positiu, vent frontal) és un **punt crític**. L'ordre correcte comença per **identificar la tipologia** (A és fals), i tota la gràcia del sistema és **anticipar**: observar el comportament amb unes condicions permet predir què passarà en una zona similar (una altra carena a 3/3). *(§3.3.3)*
@@ -715,10 +715,10 @@ Qui pot executar maniobres de **foc tècnic**?
 
 **P25-EXT-07 · 🔴 Avançat**
 Què és un **contrafoc** i per què és una maniobra de risc?
-- A) Encendre un nou front que avanci **contra l'incendi principal**; competeixen pel mateix combustible i, en trobar-se, les columnes es neutralitzen. És de risc per les altes intensitats, perquè **sacrifica el terreny entre fronts** i perquè té finestres d'actuació molt petites.
-- B) Encendre el combustible entre un ancoratge i el front per confinar el foc.
+- A) Encendre un front **contra l'incendi principal**; és de risc perquè **sacrifica el terreny entre fronts**.
+- B) Encendre el combustible entre un ancoratge i el front per confinar el foc; és de risc pel vent canviant.
 - C) Eliminar amb foc el combustible per transformar un perímetre irregular en una línia recta.
-- D) Cremar la zona ja afectada per evitar represes.
+- D) Cremar la zona ja afectada per evitar represes; és de risc per les brases que poden saltar la línia.
 
 *Solució:* **A)** — el **contrafoc** és encendre un nou front que avanci **contra l'incendi principal**: competeixen pel mateix combustible i, en trobar-se, les columnes es neutralitzen. És de risc per les **altes intensitats**, perquè **sacrifica el terreny entre fronts** i perquè té **finestres d'actuació molt petites**. Les altres dues maniobres de foc tècnic són la **crema d'eixamplament** —encendre el combustible entre un ancoratge i el front, per extinció per **manca de material**— i la **definició de perímetre**, que transforma un perímetre irregular en una línia recta. El **contrafoc** és el de més complexitat i risc dels tres. *(§4.2.2)*
 
@@ -727,7 +727,7 @@ Què és un **contrafoc** i per què és una maniobra de risc?
 **P25-EXT-08 · 🟡 Mitjà**
 Quina diferència hi ha entre **retardants** i **escumògens**?
 - A) Els retardants són de curta durada i els escumògens mantenen l'eficàcia després d'evaporar-se.
-- B) Els retardants (**fosfats amònics**) mantenen part de l'eficàcia **fins i tot després de l'evaporació**; els escumògens tenen efecte de **curta durada**.
+- B) Els retardants actuen **fins i tot evaporats**; els escumògens, **poc temps**.
 - C) Tots dos actuen només per refredament.
 - D) Els escumògens només es poden aplicar des de mitjans aeris.
 
@@ -808,17 +808,17 @@ Què caracteritza l'etapa de **rereguarda**?
 - A) És l'etapa més ràpida, i acaba quan s'estabilitza el front.
 - B) Consisteix a obrir línies de defensa amb maquinària pesada.
 - C) Només s'aplica als grans incendis forestals.
-- D) Assegura que el foc no es reactivi i extingeix les brases latents; pot durar **hores o dies**, amb **patrulles mòbils** al llarg del perímetre.
+- D) Evita que el foc es reactivi; pot durar **hores o dies**.
 
-*Solució:* **D)** — finalitza quan l'incendi **es dona per extingit**. Les patrulles han de tenir **capacitat de resposta immediata**. És l'última de les tres etapes: atac → remat → rereguarda. *(§4.4.3)*
+*Solució:* **D)** — la **rereguarda** **evita** que el **foc** es **reactivi** i extingeix les brases latents; pot durar **hores o dies**, amb patrulles mòbils al llarg del perímetre. finalitza quan l'incendi **es dona per extingit**. Les patrulles han de tenir **capacitat de resposta immediata**. És l'última de les tres etapes: atac → remat → rereguarda. *(§4.4.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
 **P25-ETAP-04 · 🟡 Mitjà**
 Què diferencia les **etapes d'extinció** de les **fases** d'un incendi forestal?
-- A) Les etapes descriuen l'estat del foc i les fases el que fan els equips.
+- A) Les etapes descriuen l'estat del foc i les fases el que fan els equips d'extinció.
 - B) Són el mateix concepte amb dues denominacions.
-- C) Les etapes descriuen **què fan els equips**; les **fases** (Pla **INFOCAT**) descriuen **com es troba el foc** i el grau de perillositat.
+- C) Les etapes: **què fan els equips**; les **fases** (INFOCAT): **com és el foc**.
 - D) Les fases només s'apliquen als grans incendis forestals.
 
 *Solució:* **C)** — les tres **etapes** són atac, remat i rereguarda; les **fases** del Pla **INFOCAT** són quatre i reflecteixen el grau de perillositat i la situació operativa. Dir que les **etapes** descriuen l'estat del foc i les **fases** el que fan els equips és exactament a l'inrevés. *(§4.4 · §4.5)*
@@ -851,8 +851,8 @@ Què significen les sigles **LACES**?
 
 **P25-SEG-02 · 🟡 Mitjà**
 Com va evolucionar la lletra **A** del protocol LACES i per què?
-- A) D'"Aigua" a "Ancoratge", per prioritzar el subministrament.
-- B) D'"Ancoratge" a **"Ancoratge i Awareness"** (consciència de situació), després de diversos accidents.
+- A) D'«Aigua» a «Ancoratge», per prioritzar el subministrament.
+- B) D'«Ancoratge» a **«Ancoratge i Awareness»**.
 - C) D'"Awareness" a "Ancoratge", per simplificar el protocol.
 - D) No ha canviat mai des de la seva formulació original.
 
@@ -876,7 +876,7 @@ Què és un **punt d'ancoratge**?
 - A) El punt on s'estaciona el vehicle de comandament.
 - B) El lloc on es concentren els mitjans aeris per carregar aigua.
 - C) El punt d'inici de l'incendi.
-- D) Un punt **que el foc no pugui superar** (carreteres, tallafocs, rius, zones ja cremades), des d'on comença tota maniobra.
+- D) Un punt **que el foc no pugui superar**.
 
 *Solució:* **D)** — un **punt d'ancoratge** és un punt **que el foc no pugui superar** —carreteres, tallafocs, rius, zones ja cremades—, i és des d'on comença tota maniobra. Treballar sense ancoratge vol dir treballar amb el foc podent envoltar la línia. La maquinària pesada, en obrir línies fins a **sòl mineral**, crea precisament aquests punts d'ancoratge per a maniobres posteriors. *(§5.4 · §4.2.1)*
 
@@ -885,7 +885,7 @@ Què és un **punt d'ancoratge**?
 **P25-SEG-05 · 🟡 Mitjà**
 Quina funció té el **Lookout** (guaita)?
 - A) Coordinar les descàrregues dels mitjans aeris.
-- B) Ser **observador permanent** del front, la columna, l'equip i la zona segura, i avisar de qualsevol canvi.
+- B) Ser **observador permanent** i avisar de canvis.
 - C) Dirigir la maniobra d'extinció des del vehicle de comandament.
 - D) Controlar l'entrada i sortida de personal de la zona calenta.
 
@@ -895,9 +895,9 @@ Quina funció té el **Lookout** (guaita)?
 
 **P25-SEG-06 · 🔴 Avançat**
 En la maniobra d'autoprotecció per atrapament d'autobomba, com s'ha d'emplaçar el vehicle?
-- A) Amb la cabina de cara al front i la línia despressuritzada.
+- A) Amb la cabina de cara al front i la línia despressuritzada per estalviar aigua.
 - B) Perpendicular al front, amb la dotació fora del vehicle.
-- C) Amb la **cabina a l'ombra del foc**, orientació de **45° a 60°** respecte al front i **línia de 25 mm pressuritzada**.
+- C) **Cabina a l'ombra del foc**, a **45°–60°** i **línia pressuritzada**.
 - D) Al punt més alt disponible, per tenir visibilitat del front.
 
 *Solució:* **C)** — a més: la llança a la **zona d'ombra**, materials que obstaculitzin el pas d'aire calent per sota, i la dotació **es manté a la cabina** activant els **ruixadors** quan s'acosta el front. És la **situació 2**; la **1** és la prevenció al parc i en moviment, i la **3** és la fase crítica de sortida del vehicle. *(§5.5)*

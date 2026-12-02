@@ -67,8 +67,8 @@ En quina **categoria** d'EPI entren els equips contra temperatures extremes?
 
 **P20-CAT-03 · 🟡 Mitjà**
 Quina diferència hi ha entre la **categoria** i el **pictograma** d'un EPI?
-- A) La categoria l'assigna el fabricant i el pictograma, l'organisme certificador.
-- B) La **categoria** defineix el **nivell de gravetat** del risc i el **pictograma** especifica la **funció concreta** de protecció (tèrmica, química, contra impactes, elèctrica…).
+- A) La categoria l'assigna el fabricant i el pictograma, l'organisme certificador notificat.
+- B) La **categoria** indica la **gravetat** del risc; el **pictograma**, la **funció**.
 - C) La categoria és obligatòria i el pictograma, opcional.
 - D) Són el mateix concepte amb dues formes de representació.
 
@@ -78,10 +78,10 @@ Quina diferència hi ha entre la **categoria** i el **pictograma** d'un EPI?
 
 **P20-CAT-04 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre l'elecció i l'ús dels EPI:
-- A) El nivell mínim de protecció el fixa la normativa i no es pot modificar en cap cas.
+- A) El nivell mínim de protecció el fixa la normativa i no es pot modificar en cap cas ni circumstància.
 - B) L'elecció depèn únicament del tipus de servei al qual se surt.
-- C) El nivell mínim el pot **adaptar el cap d'intervenció** segons l'avaluació de riscos, i la seguretat és una **corresponsabilitat compartida**: cada bomber ha de conèixer les prestacions i limitacions dels seus EPI.
-- D) La responsabilitat sobre l'estat de l'EPI recau exclusivament en el cap de torn.
+- C) El nivell mínim el pot **adaptar el cap d'intervenció**, i la seguretat és **corresponsabilitat**.
+- D) La responsabilitat sobre l'estat de l'EPI recau exclusivament en el cap de torn del parc de bombers.
 
 *Solució:* **C)** — l'elecció es basa en la **freqüència i magnitud del risc**, el **nivell d'exposició** i les **característiques de l'operació**. La corresponsabilitat és el fil que travessa tot el tema. *(§1)*
 
@@ -269,9 +269,9 @@ Com s'han de mantenir els **guants pesants** d'intervenció?
 
 **P20-PECES-04 · 🔴 Avançat**
 Què indiquen els pictogrames **"F"**, **"P"** i **"A"** de les botes d'intervenció?
-- A) Fabricació, Protecció i Aïllament.
+- A) Fabricació, Protecció i Aïllament tèrmic.
 - B) Flexibilitat, Permeabilitat i Adherència.
-- C) **Resistència al foc**, **plantilla anti-perforació** i **antiestàtica**.
+- C) **Foc**, **anti-perforació** i **antiestàtica**.
 - D) Forestal, Pesant i Aquàtic, segons el tipus d'intervenció.
 
 *Solució:* **C)** — les botes d'intervenció de **cuir** són de pell vacuna hidròfuga amb **membrana impermeable i transpirable (GORE-TEX o similar)** i sola resistent a hidrocarburs, abrasió i lliscament. Les **forestals i de trekking** són més lleugeres i flexibles, amb gran adherència i **puntera i plantilla anti-perforació de menor robustesa**. *(§2.3.4)*
@@ -282,7 +282,7 @@ Què indiquen els pictogrames **"F"**, **"P"** i **"A"** de les botes d'interven
 Què caracteritza el **casc pesant** d'intervenció estructural?
 - A) És ventilat i preparat per a protecció auditiva i frontals de llum.
 - B) És de termoplàstics de poliamida reforçada amb fibra de vidre, amb ulleres panoràmiques.
-- C) És **tancat i envoltant** (cap, cara, coll i orelles), amb **pantalla facial ampla** i **clatellera ignífuga**, i és **compatible amb ERA**.
+- C) És **tancat i envoltant**, amb **pantalla facial ampla** i **clatellera ignífuga**.
 - D) Protegeix de cops i calor radiant moderada, però no de flames intenses.
 
 *Solució:* **C)** — el casc pesant és **tancat i envoltant** —protegeix cap, cara, coll i orelles—, té **pantalla facial ampla** i **clatellera ignífuga** de Nomex o aluminitzat, gran resistència tèrmica i **compatibilitat amb l'ERA**, a canvi de ser més pesat i robust. Ser **ventilat**, de **poliamida reforçada amb fibra de vidre** i **no suportar flames intenses** són trets del casc **lleuger**, el de forestal i rescat tècnic. *(§2.3.1)*
@@ -292,9 +292,9 @@ Què caracteritza el **casc pesant** d'intervenció estructural?
 **P20-PECES-06 · 🔴 Avançat**
 Què distingeix les **botes d'intervenció** de cuir de les **forestals i de trekking**?
 - A) Les d'intervenció són més lleugeres i flexibles, amb sola de gran adherència.
-- B) Les d'intervenció porten **membrana impermeable i transpirable** i **sola resistent a hidrocarburs**, abrasió i lliscament.
+- B) Les d'intervenció porten **membrana impermeable** i **sola resistent a hidrocarburs**.
 - C) Les forestals són les úniques que porten plantilla anti-perforació.
-- D) Les forestals són les que tenen protecció tèrmica elevada per a flames directes.
+- D) Les forestals són les que tenen protecció tèrmica elevada per a flames directes i brases.
 
 *Solució:* **B)** — les botes d'intervenció són de **pell vacuna hidròfuga** amb **membrana impermeable i transpirable** (GORE-TEX o similar), **sola resistent a hidrocarburs, abrasió i lliscament** i **protecció tèrmica elevada**, per a incendis urbans i industrials. Les **forestals i de trekking** busquen comoditat, lleugeresa i transpiració per a jornades llargues, amb sola de **gran adherència** i protecció tèrmica suficient **contra brases**; poden portar puntera i plantilla anti-perforació, però de **menor robustesa**. *(§2.3.4)*
 
@@ -305,7 +305,7 @@ Com es componen el **vestit pesant** i el **vestit lleuger** d'intervenció?
 - A) Tots dos són de jaquetó i sobrepantaló, i es diferencien només pel teixit.
 - B) El pesant és de jaqueta i pantaló de PBI; el lleuger, de jaquetó i sobrepantaló de 3 capes.
 - C) El pesant és de 3 capes i el lleuger de 2, totes dues amb barrera impermeable.
-- D) El pesant és **jaquetó + sobrepantaló de 3 capes**; el lleuger, **jaqueta + pantaló de teixit ignífug lleuger**.
+- D) Pesant: **jaquetó + sobrepantaló de 3 capes**; lleuger: **jaqueta + pantaló**.
 
 *Solució:* **D)** — el **pesant** és **jaquetó + sobrepantaló de 3 capes**, amb barreres **tèrmica i impermeable**, coll alt, punys i solapes ignífugues i bandes reflectants: màxima seguretat a canvi de pes i poca transpirabilitat, i és **categoria III**. El **lleuger** és **jaqueta + pantaló** de teixit ignífug lleuger —PBI, Nomex—, **categoria II**, i protegeix de flames directes **breus**, brases i calor radiant moderada, sense arribar a la protecció tèrmica del pesant. *(§2.3.2)*
 
@@ -338,9 +338,9 @@ Quins tres nivells d'EPI es distingeixen al Cos de Bombers?
 **P20-NIV-02 · 🟡 Mitjà**
 Per a quin tipus d'intervencions és l'**EPI lleuger**?
 - A) Per a incendis estructurals en espais confinats.
-- B) Per a intervencions on predomina la **mobilitat i la rapidesa**: incendis forestals, assistències tècniques o rescats en entorns urbans.
+- B) Per a intervencions de **mobilitat i rapidesa**.
 - C) Exclusivament per a rescats en medi aquàtic.
-- D) Per a qualsevol intervenció de menys d'una hora de durada.
+- D) Per a qualsevol intervenció de menys d'una hora.
 
 *Solució:* **B)** — l'**EPI lleuger** és per a intervencions on predomina la **mobilitat i la rapidesa**: incendis forestals, assistències tècniques o rescats en entorns urbans. Protegeix davant riscos mecànics moderats, radiació solar, cops lleugers i exposicions tèrmiques **puntuals**, **sense comprometre el moviment ni provocar excés de calor**. L'**EPI pesant** és el d'alt risc tèrmic (incendis estructurals): més voluminós i **menys transpirable**. *(§2.4.1 · §2.4.2)*
 
@@ -359,10 +359,10 @@ Davant de quins riscos protegeix l'**EPI aquàtic**?
 
 **P20-NIV-04 · 🔴 Avançat**
 Quins dos factors determinen la **permeabilitat** dels vestits de protecció química?
-- A) L'**estat d'agregació** del producte (sòlid, líquid, gas) i la **forma en què s'aplica** (esquitx, esprai, a pressió).
+- A) L'**estat d'agregació** del producte i la **forma en què s'aplica**.
 - B) La categoria de l'EPI i la seva norma EN.
 - C) El gruix del teixit i el nombre de capes.
-- D) La temperatura ambient i el temps d'exposició previst.
+- D) La temperatura ambient i el temps d'exposició previst a la intervenció.
 
 *Solució:* **A)** — i tots dos **determinen els pictogrames del tipus de vestit**. És l'exemple més clar de per què el pictograma aporta informació que la categoria no dona. *(§2.4.4)*
 
@@ -383,7 +383,7 @@ Quins complements corresponen al **risc per vies aèries**?
 Quins complements corresponen al **risc biològic**?
 - A) Guants dielèctrics i botes, catifes aïllants i eines amb aïllament homologat.
 - B) Vestits de protecció química encapsulats, ERA i màscares filtrants.
-- C) **Guants d'un sol ús**, ulleres o pantalles facials, màscares filtrants i **granotes o bates impermeables**.
+- C) **Guants d'un sol ús**, pantalla facial, màscara i **bata impermeable**.
 - D) Roba tèrmica o aïllant, peces d'alta visibilitat i impermeables.
 
 *Solució:* **C)** — el risc biològic —sang, fluids, animals morts, aigües residuals, epidèmies— es cobreix amb **guants d'un sol ús**, ulleres o pantalles facials, màscares filtrants i **granotes o bates impermeables**. Els guants dielèctrics i les catifes aïllants són del risc **elèctric**; els vestits químics encapsulats, del risc **químic**; i la roba tèrmica amb peces d'alta visibilitat, del risc **mediambiental i meteorològic**. *(§2.4.4)*
@@ -393,7 +393,7 @@ Quins complements corresponen al **risc biològic**?
 **P20-NIV-07 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** respecte als nivells d'EPI i els seus complements:
 - A) Els tres nivells d'EPI són equips tancats, als quals no s'hi pot afegir cap complement.
-- B) Els **tres nivells** són **lleuger, pesant i aquàtic**, i **s'hi poden afegir complements** segons el risc.
+- B) Són **lleuger, pesant i aquàtic**, i admeten **complements**.
 - C) L'EPI pesant és el previst per als rescats en entorns urbans.
 - D) L'EPI aquàtic protegeix de l'ofegament, però no de la hipotèrmia.
 
@@ -438,10 +438,10 @@ Quina funció fa el **reductor de pressió (manoreductor)**?
 
 **P20-ERA-03 · 🔴 Avançat**
 A quines pressions salten els avisos d'un ERA i què indica cadascun?
-- A) 200 bars sortida · 100 bars reserva · 50 bars alarma final.
+- A) 200 sortida · 100 reserva · 50 alarma final contínua.
 - B) 150 bars meitat · 75 bars sortida · 30 bars reserva.
-- C) **170 bars** meitat del temps de treball · **110 bars** iniciar sortida de la zona calenta · **60 bars** alarma de reserva (so continu).
-- D) 170 bars reserva · 110 bars meitat · 60 bars sortida.
+- C) **170** meitat · **110** iniciar sortida · **60** reserva.
+- D) 170 reserva · 110 meitat del temps · 60 iniciar sortida.
 
 *Solució:* **C)** — l'alarma de reserva s'activa aproximadament al **25 % de la capacitat** (60 bars en ampolles de 300), i el so és **continu fins als 0 bars**. Els avisos de 170 i 110 són "bip-bip" i "bip-bip + bip-bip" respectivament. *(§3.2)*
 
@@ -450,8 +450,8 @@ A quines pressions salten els avisos d'un ERA i què indica cadascun?
 **P20-ERA-04 · 🔴 Avançat**
 Com funciona l'**alarma d'immobilitat ("home mort")**?
 - A) S'activa quan el bomber prem manualment un polsador d'emergència.
-- B) S'activa quan no detecta moviment durant **30 segons**; si en els **10 segons** següents tampoc en detecta, l'alarma **queda fixada** i només es desactiva manualment.
-- C) S'activa als 60 segons sense moviment i es desactiva sola en reprendre'l.
+- B) Salta als **30 s** sense moviment i, si en **10 s** més no n'hi ha, **queda fixada**.
+- C) S'activa als 60 segons sense moviment i es desactiva sola en reprendre el moviment.
 - D) S'activa quan la pressió baixa dels 60 bars.
 
 *Solució:* **B)** — el detall que cau és el **doble temporitzador** i que, un cop fixada, **només es desactiva manualment**: està pensat perquè un bomber inconscient no deixi de sonar. *(§3.2)*
@@ -471,10 +471,10 @@ Per què cada bomber ha d'identificar els components de l'ERA **visual i tàctil
 
 **P20-ERA-06 · 🟡 Mitjà**
 Per a què serveix la **caputxa de rescat** i quina limitació té?
-- A) Per protegir el bomber en atmosferes tòxiques durant tota la intervenció.
+- A) Per protegir el bomber en atmosferes tòxiques durant tota la intervenció si falla l'ERA.
 - B) Per filtrar l'aire ambient sense necessitat de connexió.
 - C) Per substituir la màscara facial si aquesta falla.
-- D) Per a l'**evacuació de víctimes** en atmosferes amb fum o manca d'oxigen; **no és per a ús prolongat** i comparteix el subministrament amb l'ERA del bomber, cosa que **redueix el temps disponible**.
+- D) Per **evacuar víctimes**; **no és per a ús prolongat** i **redueix l'autonomia**.
 
 *Solució:* **D)** — la **caputxa de rescat** serveix per a l'**evacuació de víctimes** en atmosferes amb fum o manca d'oxigen, i la seva limitació és que **no és per a ús prolongat** i que **comparteix el subministrament amb l'ERA del bomber**. Protegeix ràpidament una persona **sense ERA**, connectada a l'ERA d'un bomber. Com que l'aire es reparteix entre dos, cal **planificar amb rigor l'entrada, la col·locació i la sortida immediata**. *(§3.5)*
 
@@ -482,7 +482,7 @@ Per a què serveix la **caputxa de rescat** i quina limitació té?
 
 **P20-ERA-07 · 🔴 Avançat**
 Què ha de garantir la **màscara facial** d'un ERA?
-- A) Un **segellament complet** al voltant de la cara, amb **visor panoràmic antientelament**.
+- A) Un **segellament complet** i un **visor antientelament**.
 - B) La conversió de l'alta pressió de l'ampolla en pressió de treball segura.
 - C) El subministrament d'aire a demanda en el moment de la inspiració.
 - D) La distribució del pes de l'ampolla a l'esquena i les espatlles.
@@ -496,7 +496,7 @@ En quins escenaris és **obligatori** l'ús de l'ERA, i quin abast té la seva s
 - A) Només en incendis estructurals confinats, i és una mesura de seguretat individual.
 - B) En qualsevol intervenció amb fum visible, i és una mesura de seguretat individual.
 - C) Quan els detectors confirmen dèficit d'oxigen, i és una mesura de seguretat col·lectiva.
-- D) En **incendis, fuites químiques, atmosferes explosives o espais confinats**, i és part de la **seguretat col·lectiva**.
+- D) En **incendis, fuites químiques, atmosferes explosives o espais confinats**; és **col·lectiva**.
 
 *Solució:* **D)** — el manual fa l'ERA **obligatori** en **incendis, fuites químiques, atmosferes explosives i espais confinats**, i hi insisteix que és una part clau de la **seguretat col·lectiva, no només individual**: el company depèn que cadascú el porti i el controli bé. No cal esperar la confirmació d'un detector ni que el fum sigui visible. *(§3.1)*
 
@@ -504,8 +504,8 @@ En quins escenaris és **obligatori** l'ús de l'ERA, i quin abast té la seva s
 
 **P20-ERA-09 · ⚫ Molt difícil**
 Assenyala la resposta **CORRECTA** sobre els avisos i les alarmes de l'ERA:
-- A) A 110 bar sona un doble "bip-bip" que indica que cal iniciar la sortida, i l'alarma d'immobilitat s'activa als 30 segons sense moviment i queda fixada si en 10 segons més tampoc no n'hi ha.
-- B) A 170 bar sona un "bip-bip" que indica que cal iniciar la sortida, i l'alarma d'immobilitat s'activa als 30 segons sense moviment.
+- A) A 110 bar, doble «bip-bip» de sortida; la d'immobilitat salta als 30 s i es fixa 10 s després.
+- B) A 170 bar sona un «bip-bip» que indica que cal iniciar la sortida, i l'alarma d'immobilitat s'activa als 30 segons sense cap moviment.
 - C) A 60 bar comença un so continu que indica la meitat del temps de treball, i l'alarma d'immobilitat queda fixada als 30 segons.
 - D) A 110 bar sona un doble "bip-bip" que indica que cal iniciar la sortida, i l'alarma d'immobilitat s'activa als 10 segons sense moviment i queda fixada als 30 segons més.
 
@@ -550,10 +550,10 @@ De què depèn el **consum personal** d'aire d'un bomber?
 
 **P20-CONS-02 · 🔴 Avançat**
 Com es determina el **consum personal** amb el procediment del manual?
-- A) Consultant les taules del fabricant segons el pes i l'alçada del bomber.
+- A) Consultant les taules del fabricant segons el pes, l'alçada i l'edat del bomber.
 - B) Dividint la capacitat de l'ampolla per l'autonomia nominal de l'equip.
 - C) Mesurant la freqüència respiratòria en repòs i multiplicant-la per 3.
-- D) Carregant l'ERA a pressió màxima, anotant la **pressió inicial**, fent una activitat controlada un **temps fix** (p. ex. 5 min), anotant la **pressió final** i calculant el consum.
+- D) Mesurant la **pressió inicial i final** després d'una activitat d'un **temps fix**.
 
 *Solució:* **D)** — el procediment és: carregar l'ERA a **pressió màxima**, anotar la **pressió inicial**, fer una **activitat controlada un temps fix** (per exemple 5 minuts), anotar la **pressió final** i **calcular el consum**. Són cinc passos i el resultat és **personal i mesurat**, no estimat. *(§3.4.1)*
 
@@ -561,10 +561,10 @@ Com es determina el **consum personal** amb el procediment del manual?
 
 **P20-CONS-03 · 🔴 Avançat**
 Com es calcula la **capacitat total d'aire** d'una ampolla i quina part se'n considera reserva?
-- A) Multiplicant la **pressió de càrrega per la capacitat volumètrica**; la reserva és aproximadament el **25 %**.
+- A) **Pressió de càrrega × capacitat volumètrica**; reserva, el **25 %**.
 - B) Sumant la pressió i el volum; la reserva és el 10 %.
 - C) Dividint la pressió pel volum; la reserva és el 50 %.
-- D) La capacitat la fixa el fabricant i no es calcula; no hi ha reserva normativa.
+- D) La capacitat la fixa el fabricant i no es calcula; no hi ha cap reserva normativa.
 
 *Solució:* **A)** — la capacitat total es calcula **multiplicant la pressió de càrrega per la capacitat volumètrica**, i se'n reserva aproximadament el **25 %**. Exemple del manual: una ampolla de **6,8 litres a 300 bars**. La **reserva no s'ha d'utilitzar per a la feina**: ha de permetre una **sortida segura**. L'**autonomia operativa** és la **capacitat útil dividida pel consum personal**. *(§3.4.2 · §3.4.3)*
 
@@ -573,8 +573,8 @@ Com es calcula la **capacitat total d'aire** d'una ampolla i quina part se'n con
 **P20-CONS-04 · 🟡 Mitjà**
 En què consisteix el mètode operatiu d'**autocontrol d'autonomia**?
 - A) A comprovar la pressió només en entrar i en sortir de la zona calenta.
-- B) A delegar el control de l'aire al responsable del punt de control d'accés.
-- C) A comprovar la pressió en **punts clau** (entrada, canvi de planta, accés a víctima), relacionar el temps transcorregut amb el consum i **planificar la tornada per no entrar en reserva dins la zona calenta**.
+- B) A delegar el control de l'aire al responsable del punt de control d'accés a la zona calenta.
+- C) Comprovar la pressió en **punts clau** per **no entrar en reserva dins la zona calenta**.
 - D) A calcular l'autonomia abans d'entrar i no tornar a mirar el manòmetre.
 
 *Solució:* **C)** — la clau és el propòsit: **no entrar en reserva dins de la zona calenta**. La reserva és el marge per sortir, no per treballar. *(§3.4.4)*
@@ -675,7 +675,7 @@ Quines **proves funcionals** exigeixen els equips actius?
 Quines condicions exigeix l'**emmagatzematge** dels EPI?
 - A) Emmagatzemar-los sempre dins del vehicle per tenir-los disponibles de manera immediata.
 - B) Deixar-los a l'aire lliure perquè s'oregin del tot abans de desar-los.
-- C) Controlar **temperatura, ventilació i protecció**, evitant el **sol, la humitat** i els **productes químics**.
+- C) **Temperatura, ventilació i protecció**, sense **sol ni humitat**.
 - D) Desar-los en bosses tancades al vestidor, encara que no estiguin del tot secs.
 
 *Solució:* **C)** — l'**emmagatzematge adequat** demana **temperatura, ventilació i protecció**, i **evitar el sol, la humitat i els productes químics**. Va de la mà dels altres tres criteris generals de manteniment: **neteja i higiene** (nets i secs després de cada ús), **inspecció visual** de desgasts, trencaments, cremades o deformacions, i **proves funcionals** dels equips actius. *(§4.1.2)*
@@ -708,9 +708,9 @@ Assenyala la resposta CORRECTA sobre la revisió diària de l'EPI:
 
 **P20-CONT-01 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre els contaminants als EPI:
-- A) Un cop apagat l'incendi, els contaminants dels EPI deixen de ser actius.
-- B) Els EPI queden impregnats de **contaminants químics i partícules tòxiques** invisibles i **actius durant dies o setmanes**, i els bombers tenen un **risc més alt de malalties respiratòries i alguns tipus de càncer**.
-- C) Només cal revisar l'EPI si la intervenció ha estat especialment exigent.
+- A) Un cop apagat l'incendi, els contaminants dels EPI deixen de ser actius al cap de poques hores.
+- B) Queden impregnats de **contaminants** que segueixen **actius durant dies o setmanes**.
+- C) Només cal revisar l'EPI si la intervenció ha estat especialment exigent o de llarga durada.
 - D) La contaminació dels EPI només afecta el propi usuari.
 
 *Solució:* **B)** — el manual desmenteix expressament les altres tres: el fum i les partícules poden **alliberar-se de nou hores després**, contaminant el parc, els vehicles i **l'ambient familiar** (per això «La contaminació dels EPI només afecta el propi usuari» és falsa), i cada EPI s'ha de revisar **just en finalitzar cada actuació**, **fins i tot en intervencions poc exigents** (per això «Només cal revisar l'EPI si la intervenció ha estat especialment exigent» ho és). *(§4.2.1)*
@@ -731,7 +731,7 @@ Què vol dir que cada bomber ha de **trencar la cadena de transmissió**?
 **P20-CONT-03 · 🔴 Avançat**
 Quins dos tipus d'indicadors determinen el **tipus de gestió** d'un EPI contaminat?
 - A) La categoria de l'EPI i la seva norma EN.
-- B) L'estat aparent (**indicadors sensorials**) i el perfil toxicològic i l'escenari d'exposició (**indicadors tècnics**).
+- B) **Indicadors sensorials** i **indicadors tècnics**.
 - C) El temps d'exposició i el nombre d'intervencions acumulades.
 - D) La disponibilitat de mitjans al parc i el torn de guàrdia.
 
@@ -741,10 +741,10 @@ Quins dos tipus d'indicadors determinen el **tipus de gestió** d'un EPI contami
 
 **P20-CONT-04 · 🔴 Avançat**
 Quan cal recórrer a la **gestió avançada o fora de parc**?
-- A) Sempre que l'EPI hagi estat en contacte amb fum.
+- A) Sempre que l'EPI hagi estat en contacte amb fum, sigui quina sigui la intervenció.
 - B) Quan la intervenció ha durat més de quatre hores.
 - C) Únicament quan ho ordena el cap de torn.
-- D) Quan calen **maquinària o coneixements específics** que no hi ha al parc, o per a contaminants especialment perillosos o sense sistema de neteja previst.
+- D) Quan calen **maquinària o coneixements específics** que no hi ha al parc.
 
 *Solució:* **D)** — cal recórrer-hi quan calen **maquinària o coneixements específics** que no hi ha al parc, o per a **contaminants especialment perillosos** o sense sistema de neteja previst. Exemples: contaminacions importants de **màscares, jaqueta i sobrepantalons estructurals**. La necessitat pot venir de quatre motius: l'**estat de l'equip**, la **manca de mitjans**, les **instruccions del fabricant** o els **riscos de la manipulació** durant el manteniment. La **gestió a parc** es fa a la **zona bruta**. *(§4.2.3 · §4.2.4)*
 

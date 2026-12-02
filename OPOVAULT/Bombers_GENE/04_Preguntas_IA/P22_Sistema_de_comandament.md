@@ -78,9 +78,9 @@ Per què el manual recomana gestionar també els **incidents senzills** sota els
 
 **P22-ICS-04 · 🟡 Mitjà**
 Com es defineix el **SISCOM**?
-- A) El protocol de comunicacions per ràdio entre les sales de coordinació.
+- A) El protocol de comunicacions per ràdio entre les sales de coordinació i les unitats desplegades.
 - B) El pla d'acció que elabora el cap d'intervenció per a cada incident.
-- C) El **model organitzatiu dels recursos de resposta** a una intervenció, integrats en una estructura jeràrquica i comuna, que inclou personal, procediments, instal·lacions i equipaments.
+- C) El **model organitzatiu dels recursos de resposta**, en una estructura jeràrquica comuna.
 - D) El catàleg de recursos mobilitzables del Cos de Bombers.
 
 *Solució:* **C)** — el SISCOM es defineix com el **model organitzatiu dels recursos de resposta** a una intervenció, integrats en una **estructura jeràrquica i comuna** que inclou **personal, procediments, instal·lacions i equipaments**. Permet donar resposta a **tot tipus d'incidents**, dels més senzills als més complexos, i el manual hi afegeix un argument important: gestionar els senzills sota els seus principis ajuda a **mantenir les habilitats** per a les emergències a gran escala. El pla que elabora el cap d'intervenció per a cada incident és el **PAI**, que és una altra cosa. *(§2 · §4.3)*
@@ -160,7 +160,7 @@ Què han de garantir les **comunicacions integrades**?
 - A) Que totes les transmissions quedin enregistrades per a l'informe posterior.
 - B) Que només els comandaments puguin emetre per ràdio.
 - C) Que cada agència mantingui els seus canals sense interferències.
-- D) La comunicació **fiable i efectiva** entre unitats i amb els seus comandaments, i la **interoperabilitat** amb altres organismes o cossos que treballin sota el cap de la intervenció.
+- D) Comunicació **fiable i efectiva** i **interoperabilitat** amb altres cossos.
 
 *Solució:* **D)** — han de garantir la comunicació **fiable i efectiva** entre unitats i amb els seus comandaments, i la **interoperabilitat** amb altres organismes o cossos que treballin sota el cap de la intervenció. Es garanteixen amb un sistema de telecomunicacions, un **pla de comunicacions** i criteris d'ús unificats. El manual ho resumeix així: *de la mateixa manera que cada incident requereix un **Pla d'Acció**, també necessita un **Pla de comunicacions***. *(§3.2)*
 
@@ -171,7 +171,7 @@ Quin paral·lelisme estableix el manual entre el Pla d'Acció i les comunicacion
 - A) Que tots dos els elabora l'àrea de Planificació i els aprova el cap d'intervenció.
 - B) Que tots dos només es despleguen a partir del nivell de sector de la intervenció.
 - C) Que tots dos han de ser revisats en cada relleu de comandament que es produeixi.
-- D) Que **cada incident requereix un Pla de comunicacions**, igual com requereix un Pla d'Acció.
+- D) Que cada incident requereix un Pla de comunicacions, com un Pla d'Acció.
 
 *Solució:* **D)** — el manual ho diu així: de la mateixa manera que cada incident requereix un **Pla d'Acció**, també necessita un **Pla de comunicacions**. Les comunicacions es garanteixen amb un sistema de telecomunicacions, aquest pla i **criteris d'ús unificats**, i han d'assegurar la comunicació fiable entre unitats i els seus comandaments i la **interoperabilitat** amb altres organismes que treballin sota el cap de la intervenció. *(§3.2 · §4.3)*
 
@@ -236,8 +236,8 @@ Des d'on gestionen la resposta els comandaments de les diferents agències en un
 
 **P22-COM-06 · 🔴 Avançat**
 Quina diferència hi ha entre **comandament integrat** i **comandament unificat**?
-- A) L'integrat s'aplica a incidents petits i l'unificat als grans, dins d'una mateixa agència.
-- B) A l'**integrat** diverses agències operen conjuntament **sense afectar l'autoritat de cadascuna**, sota la direcció del comandament responsable; a l'**unificat**, en grans emergències amb **territoris limítrofs**, les agències **comparteixen l'autoritat** i les decisions estratègiques.
+- A) L'integrat s'aplica a incidents petits i l'unificat als grans, dins d'una mateixa agència i amb un sol comandament.
+- B) A l'**integrat** cada agència conserva l'autoritat; a l'**unificat** (**territoris limítrofs**) la **comparteixen**.
 - C) L'integrat el dirigeix Protecció Civil i l'unificat, Bombers.
 - D) Són sinònims: dos noms per a la mateixa figura.
 
@@ -248,9 +248,9 @@ Quina diferència hi ha entre **comandament integrat** i **comandament unificat*
 **P22-COM-07 · 🔴 Avançat**
 Segons el **Decret 276/2016**, qui ha de comandar els serveis en situacions d'emergència?
 - A) El cap del parc de bombers de referència de la zona del sinistre.
-- B) Un **cap d'intervenció**, que serà el **màxim comandament de la guàrdia present al lloc**.
+- B) Un **cap d'intervenció**: el **màxim comandament de la guàrdia present**.
 - C) El comandament de la regió d'emergències on es produeix el sinistre.
-- D) El responsable de l'àrea d'Operacions que designi la sala de control.
+- D) El responsable de l'àrea d'Operacions que designi la sala de control regional.
 
 *Solució:* **B)** — el Decret ho diu literalment: *"tots els serveis en situacions d'emergència han de ser comandats per un cap d'intervenció, que serà el màxim comandament de la guàrdia present al lloc del sinistre i determinarà i dirigirà les accions operatives..."*. És la norma que recull el **comandament únic**, el **principi essencial** del SISCOM, i el que compta és ser el màxim comandament **de la guàrdia i present al lloc**, no el càrrec orgànic. *(§4.1)*
 
@@ -261,7 +261,7 @@ Assenyala la resposta **CORRECTA** pel que fa a què permet el **comandament ún
 - A) Que la responsabilitat màxima es reparteixi entre els caps de sector desplegats sobre el terreny.
 - B) Que cada agència present elabori el seu propi Pla d'Acció per a la part de l'incident que li toca.
 - C) Que el comandament es faci visible a partir del moment en què l'incident supera la baixa complexitat.
-- D) Un comandament **directe i visible des de l'inici**, la màxima responsabilitat en una **única persona** i un **únic Pla d'Acció**.
+- D) Un comandament visible des de l'inici, en una única persona i amb un únic Pla d'Acció.
 
 *Solució:* **D)** — el comandament únic es defineix com la concentració en un únic comandament de la **responsabilitat i autoritat** per planificar, dirigir i coordinar una intervenció, i això és exactament el que permet. Que **cada agència mantingui la seva autoritat** és el **comandament integrat**, i encara allà **tots comparteixen un sol Pla d'Acció**. *(§4.1 · §4.1.2)*
 
@@ -293,7 +293,7 @@ En quin supòsit s'aplica el **comandament unificat**?
 Quin model de comandament correspon a cadascun d'aquests casos? **(1)** Bombers, SEM i Mossos treballen en un accident de trànsit greu, sota la direcció del comandament responsable i compartint un Pla d'Acció des del Centre de Comandament Avançat. **(2)** Un gran incendi afecta Catalunya i un territori limítrof, i les agències dels dos territoris han de compartir l'autoritat i les decisions estratègiques.
 - A) (1) Comandament unificat; (2) comandament integrat.
 - B) (1) Comandament únic; (2) comandament integrat, des del Centre de Comandament Avançat.
-- C) (1) Comandament integrat; (2) comandament unificat, des del Centre de Comandament Avançat.
+- C) (1) Comandament integrat; (2) comandament unificat, des del Centre de Comandament Avançat del sector.
 - D) (1) Comandament integrat; (2) comandament unificat, des del Centre de Comandament Unificat.
 
 *Solució:* **D)** — quan **diverses agències** operen conjuntament **sota la direcció del comandament responsable** i comparteixen un Pla d'Acció des del **Centre de Comandament Avançat**, és **comandament integrat**. En **grans emergències amb afectació de territoris limítrofs**, en què les agències **comparteixen l'autoritat**, és **comandament unificat**, i s'hi envia un alt comandament al **Centre de Comandament Unificat**. Els paranys: intercanviar els dos models; i situar el comandament unificat al CCA, que és el lloc del comandament integrat. *(§4.1.2 · §4.1.3)*
@@ -439,7 +439,7 @@ Quina diferència hi ha entre **cadena de comandament** i **línia de comandamen
 - A) La cadena ordena la circulació de la informació i la línia ordena la transmissió de les ordres.
 - B) La cadena només s'aplica a partir del nivell de sector; la línia s'aplica des del nivell d'equip.
 - C) La cadena la fixa el cap d'intervenció a cada incident; la línia ve fixada pel Decret 276/2016.
-- D) La cadena crea una **línia ordenada d'autoritat** cap avall; la línia fa que cada entitat respongui davant d'**un únic comandament**.
+- D) La cadena ordena l'autoritat cap avall; la línia fixa **un únic comandament** per entitat.
 
 *Solució:* **D)** — són les dues cares del mateix principi: la **cadena** mira cap avall (cada comandament dirigeix únicament els equips, maniobres, grup, sector o zona a càrrec seu, i així evita la confusió en la comunicació d'ordres i informes) i la **línia** mira cap amunt (cada entitat rep les ordres d'un sol comandament, n'és responsable i l'informa). Juntes són el **"+1/−1"**. *(§4.2)*
 
@@ -460,7 +460,7 @@ Quin document defineix el **PAI** i amb quin criteri de risc s'elabora?
 Com s'ha d'ajustar el **tram de control** segons l'evolució de l'incident?
 - A) Es manté fix entre tres i cinc línies de comunicació en qualsevol circumstància.
 - B) S'amplia en incidents d'evolució ràpida i es redueix quan la situació s'estabilitza.
-- C) Es **redueix al mínim** si l'incident és ràpid o complex, i es pot **ampliar** si és estable.
+- C) Es redueix al mínim si és ràpid o complex, i es pot ampliar si és estable.
 - D) El determina la distància de les unitats i no admet cap ajust durant la intervenció.
 
 *Solució:* **C)** — la regla és mantenir-lo **tan curt i simple com sigui possible**: en un incident d'**evolució ràpida o complex** cal **reduir-lo al mínim**, i en una situació **estable** es pot **ampliar**. El rang habitual de **tres a cinc** línies de comunicació directes és el cas general, no un valor fix, i la **distància de les unitats** és només un dels factors que hi influeixen, al costat del tipus d'incident, el risc i els factors de seguretat. *(§4.6)*
@@ -481,7 +481,7 @@ Indica la resposta **INCORRECTA** sobre els principis d'organització del comand
 **P22-PRIN-13 · ⚫ Molt difícil**
 Indica la resposta **INCORRECTA** sobre els principis de comandament del SISCOM:
 - A) El comandament únic és el principi essencial del SISCOM i està recollit al Decret 276/2016, de 19 de juliol.
-- B) El tram de control es manté normalment entre tres i cinc línies de comunicació directes, i en un incident d'evolució ràpida o complex cal ampliar-lo.
+- B) El tram de control es manté entre tres i cinc línies, i si l'incident és ràpid o complex cal ampliar-lo.
 - C) En l'estructura modular, només es despleguen les posicions necessàries, i el cap d'intervenció assumeix les funcions no desplegades.
 - D) La cadena de comandament no ha d'impedir que el personal es comuniqui directament entre si per demanar o compartir informació.
 
@@ -559,8 +559,8 @@ Quina àrea funcional **executa el PAI**?
 
 **P22-FUNC-03 · 🟡 Mitjà**
 Quines funcions té l'àrea de **Planificació**?
-- A) Instal·lacions, avituallament, transport, subministraments i manteniment.
-- B) **Recopilar, avaluar i difondre la informació operativa**; mantenir les dades de la situació actual i prevista i l'estat dels recursos; **preparar i documentar el PAI** i els mapes.
+- A) Instal·lacions, avituallament, transport, subministraments i manteniment dels recursos.
+- B) Recopilar i difondre la informació operativa, i preparar i documentar el PAI.
 - C) Establir l'estratègia i les prioritats de la intervenció.
 - D) Dirigir els recursos operatius sobre el terreny.
 
@@ -582,7 +582,7 @@ Quines àrees funcionals formen l'àrea de **Suport**?
 **P22-FUNC-05 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre el desplegament de funcions:
 - A) Cada àrea funcional ha de tenir sempre una persona diferent al capdavant.
-- B) En incidents quotidians de poca complexitat (**SISCOM 1**), **totes les funcions les pot assumir una sola persona: el cap d'intervenció**.
+- B) En el **SISCOM 1**, totes les funcions les pot assumir el cap d'intervenció.
 - C) La delegació de funcions la decideix la sala de coordinació segons el tipus de servei.
 - D) L'àrea de Suport només es desplega en emergències d'interès nacional.
 
@@ -625,7 +625,7 @@ Assenyala la resposta **CORRECTA** respecte a les àrees funcionals del SISCOM:
 
 **P22-FUNC-09 · ⚫ Molt difícil**
 Dins de l'estructura del SISCOM, quina àrea funcional **executa** el PAI, quina el **prepara i documenta**, i quina àrea de l'ICS **no s'ha implementat** a Bombers?
-- A) Operacions l'executa; Planificació el prepara i documenta; Finances i administració no s'ha implementat.
+- A) Operacions l'executa; Planificació el documenta; Finances i administració no s'ha implementat.
 - B) Planificació l'executa; Operacions el prepara i documenta; Logística no s'ha implementat.
 - C) Operacions l'executa; Comandament el prepara i documenta; Finances i administració no s'ha implementat.
 - D) Operacions l'executa; Planificació el prepara i documenta; Suport no s'ha implementat.
@@ -704,8 +704,8 @@ Entorn de què s'organitza un **grup**?
 
 **P22-ORG-04 · 🔴 Avançat**
 Quin és l'ordre jeràrquic correcte de l'organització dels recursos?
-- A) Equip → grup → maniobra → zona → sector → àrees funcionals → Comandament.
-- B) **Equip → maniobra → grup → sector → zona → àrees funcionals → Comandament de la Intervenció.**
+- A) Equip → grup → maniobra → zona → sector → àrees funcionals → Comandament de la Intervenció.
+- B) Equip → maniobra → grup → sector → zona → àrees funcionals → Comandament.
 - C) Maniobra → equip → sector → grup → zona → Comandament.
 - D) Equip → sector → grup → zona → maniobra → Comandament.
 
@@ -761,7 +761,7 @@ Què és una **tasca** dins de l'organització dels recursos?
 Què són les **àrees funcionals** dins de la jerarquia de recursos de la intervenció?
 - A) El nivell immediatament superior a l'equip, format per diversos equips amb tasques específiques.
 - B) L'entitat més alta del SISCOM, responsable de les decisions estratègiques i la gestió global.
-- C) L'organització **més alta de les funcions principals**, just per sota del Comandament de la Intervenció.
+- C) L'organització més alta de les funcions principals, sota el Comandament.
 - D) Les zones en què es divideix l'incident, cada una de les quals inclou diversos sectors geogràfics.
 
 *Solució:* **C)** — a la jerarquia de recursos, les **àrees funcionals** són l'organització més alta de les funcions principals —operacions, planificació i logística— i queden just per sota de l'entitat més alta de totes, que és el **Comandament de la Intervenció**. El nivell format per diversos equips entorn d'una maniobra és el **grup**, i la que **inclou diversos sectors** és la **zona**. *(§6)*

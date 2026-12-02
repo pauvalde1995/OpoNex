@@ -56,8 +56,8 @@ Segons el protocol **APCAT**, a partir de quines xifres es considera un **IMV**?
 
 **P29-IMV-02 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre les característiques d'un IMV:
-- A) Afecta una regió sencera i implica el col·lapse de les estructures socials.
-- B) Es dona en un **entorn geogràfic limitat**, amb les **estructures socials i assistencials en normalitat**, i amb el **risc descontrolat o mal definit** en el moment inicial.
+- A) Afecta una regió sencera i implica el col·lapse de les estructures socials i assistencials.
+- B) Un **entorn geogràfic limitat**, amb **estructures en normalitat** i **risc mal definit**.
 - C) Requereix sempre la declaració d'emergència d'interès nacional.
 - D) Es caracteritza perquè el risc ja està controlat quan arriben els equips.
 
@@ -90,9 +90,9 @@ En quin tipus d'IMV **assumeix el lideratge el cos policial**?
 **P29-IMV-05 · 🟡 Mitjà**
 Quins factors afegits condicionen la resposta a un IMV?
 - A) Únicament el nombre total de víctimes.
-- B) La distància al parc de bombers més proper.
+- B) La distància al parc de bombers més proper i el nombre de dotacions disponibles a la zona.
 - C) L'hora d'activació del protocol APCAT.
-- D) La **franja horària i la meteorologia**, el **perfil de les víctimes** (infants, gent gran, mobilitat reduïda), la possibilitat de **més d'un escenari actiu** i les **implicacions emocionals i mediàtiques**.
+- D) L'**horari i la meteorologia**, el **perfil de les víctimes** i **més d'un escenari actiu**.
 
 *Solució:* **D)** — la possibilitat de **més d'un escenari actiu** apunta a l'**atac coordinat**. El manual demana una **mirada flexible i adaptativa**: cada incident és únic. El que tenen en comú tots els tipus d'IMV és que hi ha **moltes persones afectades en un espai i temps concrets** que fan **insuficient la resposta habitual**. *(§1.5 · §1.7)*
 
@@ -100,8 +100,8 @@ Quins factors afegits condicionen la resposta a un IMV?
 
 **P29-IMV-06 · 🟡 Mitjà**
 Quines funcions té el Cos de Bombers en un IMV, més enllà del rescat?
-- A) Garantir la seguretat estructural i operativa, fer la valoració inicial, **liderar la cèl·lula d'avaluació**, establir el **zonatge** i decidir la ubicació del **CCA**.
-- B) Dirigir el triatge avançat i l'evacuació hospitalària.
+- A) Valoració inicial, **liderar la cèl·lula d'avaluació**, el **zonatge** i ubicar el **CCA**.
+- B) Dirigir el triatge avançat, l'evacuació hospitalària i la distribució de víctimes per centres.
 - C) Assumir la filiació de totes les víctimes.
 - D) Coordinar la distribució de víctimes entre hospitals.
 
@@ -201,10 +201,10 @@ Què significa la sigla **START**?
 
 **P29-TRIA-03 · 🔴 Avançat**
 Qui pot aplicar el triatge i en quin nivell el fan els bombers?
-- A) Personal **sanitari o no sanitari format**, i els bombers hi apliquen el **triatge bàsic**.
+- A) Personal **sanitari o no sanitari format**; els bombers fan el **triatge bàsic**.
 - B) Exclusivament personal sanitari del SEM, en qualsevol dels nivells.
 - C) Els bombers només poden etiquetar les víctimes, mai classificar-les.
-- D) Qualsevol intervinent present, sense necessitat de formació prèvia específica.
+- D) Qualsevol intervinent present, sense necessitat de formació prèvia específica en triatge.
 
 *Solució:* **A)** — el triatge es fa **en fases** i el pot aplicar personal **sanitari o no sanitari format**; els bombers, com a primeres unitats a arribar, hi apliquen el **triatge bàsic** amb el mètode **START**. El **triatge avançat** amb el sistema **META** sí que és responsabilitat del **personal mèdic**, ja a l'Àrea Sanitària. *(§2.1 · §2.3)*
 
@@ -225,9 +225,9 @@ Quant de temps s'ha de dedicar com a **màxim** a cada víctima en el triatge ST
 
 **P29-START-02 · 🔴 Avançat**
 Quines **dues úniques maniobres salvadores** es poden fer durant el triatge?
-- A) **Obrir la via aèria** i **controlar una hemorràgia externa greu**.
+- A) **Obrir la via aèria** i **controlar una hemorràgia greu**.
 - B) Iniciar RCP i col·locar la posició lateral de seguretat.
-- C) Immobilitzar la columna cervical i administrar oxigen.
+- C) Immobilitzar la columna cervical i administrar oxigen a alt flux.
 - D) Comprovar el pols i prendre la freqüència respiratòria.
 
 *Solució:* **A)** — les dues úniques maniobres salvadores són **obrir la via aèria** i **controlar una hemorràgia externa greu**. La lògica és que el triatge **no és assistència**: qualsevol maniobra addicional aturaria la classificació i perjudicaria la resta de víctimes. ⚠️ Regla d'or: **en cas de dubte, es classifica amb el color de prioritat superior**, per evitar infravaloracions. *(§2.2.1)*
@@ -269,7 +269,7 @@ Quin és el llindar de **freqüència respiratòria** que classifica una víctim
 
 **P29-START-06 · 🔴 Avançat**
 Quin paràmetre de perfusió recomana el manual i per què?
-- A) El **pols radial**, perquè és **més objectiu** que el reompliment capil·lar.
+- A) El **pols radial**, perquè és **més objectiu**.
 - B) El reompliment capil·lar, perquè és més ràpid de comprovar.
 - C) La coloració de la pell, perquè no requereix contacte.
 - D) La pressió arterial, perquè és la mesura més fiable.
@@ -302,10 +302,10 @@ Un home conscient respira a **36 rpm**, té pols radial i respon amb dificultat.
 
 **P29-START-09 · 🔴 Avançat**
 Una dona conscient respira a **24 rpm** i **no se li palpa el pols al canell**. Quin color li correspon?
-- A) Verd, perquè està conscient.
+- A) Verd, perquè està conscient i respira.
 - B) Groc, perquè la freqüència respiratòria és normal.
 - C) Negre, per absència de pols.
-- D) **Vermell**, per **perfusió deficient**, indicativa de xoc.
+- D) **Vermell**, per **perfusió deficient**.
 
 *Solució:* **D)** — l'absència de **pols radial** és criteri directe de vermell, encara que la FR sigui normal i la víctima estigui conscient. El **negre** exigeix **absència de respiració** després d'obrir la via aèria, no absència de pols radial. *(§2.2.2 · §2.4)*
 
@@ -381,7 +381,7 @@ En una víctima amb FR de 28 rpm i pols radial, no es pot determinar amb clareda
 Assenyala la resposta **CORRECTA** respecte als codis de color del triatge:
 - A) El vermell són les víctimes amb lesions incompatibles amb la vida.
 - B) El groc són les víctimes amb lesions lleus que poden rebre atenció ambulatòria.
-- C) El **negre** són les víctimes **sense senyals vitals O amb lesions incompatibles amb la vida**.
+- C) El **negre**: **sense senyals vitals O amb lesions incompatibles**.
 - D) El verd són les víctimes crítiques que requereixen assistència immediata.
 
 *Solució:* **C)** — el **negre (prioritat 4)** cobreix **dos supòsits**, i n'hi ha prou amb un: **sense senyals vitals** o amb **lesions incompatibles amb la vida**. La resta: **vermell (1)** són les **crítiques però amb possibilitat de supervivència** amb assistència immediata; **groc (2)**, greus que poden **esperar un temps limitat**; i **verd (3)**, lesions **lleus**, que poden esperar o rebre atenció ambulatòria. *(§2.2.3)*
@@ -458,8 +458,8 @@ Què és el sistema **META** i qui n'és responsable?
 
 **P29-MET-02 · 🔴 Avançat**
 Com es classifiquen els mètodes de triatge segons la seva operativitat?
-- A) **Funcionals** (només funcions vitals: START, CareFlight) · **basats en lesions** (TSI, RTS) · **mixtos** (SALT).
-- B) Bàsics, avançats i hospitalaris.
+- A) **Funcionals**, **basats en lesions** i **mixtos**.
+- B) Bàsics, avançats i hospitalaris de referència.
 - C) Prehospitalaris, hospitalaris i de catàstrofe.
 - D) Individuals, col·lectius i massius.
 
@@ -472,7 +472,7 @@ Indica la resposta **INCORRECTA** sobre la comparació de mètodes de triatge:
 - A) El **START** és molt ràpid i senzill, però pot sobrevalorar o infravalorar.
 - B) El **SALT** és més complet i estructurat, però més lent i tècnic.
 - C) El **CareFlight** és molt ràpid, però **no valora l'estat mental**.
-- D) El **TSI/RTS** és el més recomanable per al triatge inicial extrahospitalari per la seva precisió.
+- D) El **TSI/RTS** és el més recomanable per al triatge inicial a l'escenari.
 
 *Solució:* **D)** — el **TSI/RTS** té alta precisió mèdica, però **requereix dades clíniques i temps**: el seu àmbit són els **hospitals i el triatge avançat**, no la primera intervenció. A Catalunya s'usa principalment el **START**, i el professional **s'adapta al sistema del comandament mèdic**. *(§2.5.2)*
 
@@ -480,7 +480,7 @@ Indica la resposta **INCORRECTA** sobre la comparació de mètodes de triatge:
 
 **P29-MET-04 · 🔴 Avançat**
 Quina diferència de fons hi ha entre el **START** i el **META**?
-- A) El META té en compte **diagnòstics mèdics i necessitats terapèutiques**, i decideix l'**ordre i la destinació** de l'evacuació.
+- A) El META té en compte **diagnòstics** i decideix l'**ordre i la destinació**.
 - B) El META només valora funcions vitals bàsiques, però amb llindars més estrictes.
 - C) El META l'apliquen els bombers a l'escenari i el START el personal mèdic a l'Àrea Sanitària.
 - D) El META substitueix el START des del primer contacte amb la víctima.
@@ -539,7 +539,7 @@ Qui activa el **protocol APCAT** i amb quin criteri?
 Qui forma la **cèl·lula d'avaluació** i quina és la seva durada?
 - A) Els comandaments dels cinc grups actuants, durant tota la intervenció.
 - B) Els caps de Bombers i SEM, fins a l'arribada del CCA mòbil.
-- C) **Tres figures** —un representant del **SEM**, un dels **Bombers** i un dels **Mossos** (o policia local)—, i **actua només en la fase inicial**.
+- C) **SEM, Bombers i Mossos**; només a la **fase inicial**.
 - D) Un únic comandament designat per la sala de control, fins al final del servei.
 
 *Solució:* **C)** — la formen **tres figures** —un representant del **SEM**, un dels **Bombers** i un dels **Mossos** o policia local— i **actua només en la fase inicial**. Les seves funcions: valorar l'escenari, definir el **Pla d'acció** i les prioritats, establir criteris de seguretat i **preparar la instal·lació del CCA**. Després és **rellevada pels comandaments naturals**, que es coordinen al CCA — del qual la cèl·lula és la **continuació natural**. *(§3.2 · §3.6)*
@@ -548,10 +548,10 @@ Qui forma la **cèl·lula d'avaluació** i quina és la seva durada?
 
 **P29-ORG-03 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre el **comandament operatiu** segons l'APCAT:
-- A) Recau sempre en els Bombers, com a operatiu de referència.
-- B) Recau en **Mossos** quan hi ha **presumpte il·lícit penal** i risc afegit, i en **Bombers** en la resta de situacions amb risc; en tot cas, **no equival a lideratge total**, sinó a un **model de comandament integrat**.
+- A) Recau sempre en els Bombers, com a operatiu de referència, i la resta de cossos s'hi subordinen.
+- B) Recau en **Mossos** si hi ha **il·lícit penal** i en **Bombers** en la resta: és **comandament integrat**.
 - C) El determina el SEM segons el nombre de víctimes.
-- D) Recau en qui arriba primer al lloc, fins al final de la intervenció.
+- D) Recau en qui arriba primer al lloc, i el manté fins al final de la intervenció sense cap relleu.
 
 *Solució:* **B)** — el comandament operatiu recau en **Mossos** quan hi ha **presumpte il·lícit penal** i risc afegit, i en **Bombers** en la resta de situacions amb risc. Quan lidera la policia, és **ella qui determina quan pot intervenir la resta**. El matís final és el que fa la pregunta: comandament operatiu **no** és comandament únic sobre tothom. *(§3.3)*
 
@@ -584,17 +584,17 @@ Què és el **Centre de Comandament Avançat (CCA)** en un IMV?
 - A) La zona on s'agrupen les víctimes per rebre la primera valoració i ser evacuades.
 - B) L'estructura de tres figures que fa la primera valoració conjunta de l'escenari.
 - C) El primer cercle de seguretat que delimiten els Mossos al voltant de l'incident.
-- D) El **punt de trobada dels comandaments** de tots els cossos, i la **continuació natural de la cèl·lula d'avaluació**.
+- D) El **punt de trobada dels comandaments** de tots els cossos.
 
-*Solució:* **D)** — al CCA s'hi troben els comandaments de **Bombers, SEM, Mossos, policies locals i Protecció Civil**: és la **continuació natural de la cèl·lula d'avaluació**, ara amb els **caps operatius** de cada servei, i és on es coordinen les actuacions i es prenen les decisions estratègiques. L'espai on s'agrupen les víctimes és l'**Àrea Sanitària**, i l'estructura de **tres figures** és la **cèl·lula d'avaluació**, que només actua en la fase inicial. *(§3.2 · §3.5 · §3.6)*
+*Solució:* **D)** — el **CCA** és el **punt de trobada dels comandaments** de **tots els cossos**. al CCA s'hi troben els comandaments de **Bombers, SEM, Mossos, policies locals i Protecció Civil**: és la **continuació natural de la cèl·lula d'avaluació**, ara amb els **caps operatius** de cada servei, i és on es coordinen les actuacions i es prenen les decisions estratègiques. L'espai on s'agrupen les víctimes és l'**Àrea Sanitària**, i l'estructura de **tres figures** és la **cèl·lula d'avaluació**, que només actua en la fase inicial. *(§3.2 · §3.5 · §3.6)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
 **P29-ORG-07 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** respecte a la **cèl·lula d'avaluació**:
-- A) La formen els caps operatius de cada servei i es manté activa tota la intervenció.
+- A) La formen els caps operatius de cada servei i es manté activa durant tota la intervenció.
 - B) La lidera el SEM, perquè la primera valoració és essencialment sanitària.
-- C) Entre les seves funcions hi ha **definir el Pla d'acció i les prioritats** i **preparar la instal·lació del CCA**.
+- C) Defineix el **Pla d'acció i les prioritats** i **prepara el CCA**.
 - D) És l'encarregada de fer el triatge avançat de les víctimes que hi arriben.
 
 *Solució:* **C)** — la cèl·lula d'avaluació **valora l'escenari**, **defineix el Pla d'acció i les prioritats**, **estableix els criteris de seguretat** i **prepara la instal·lació del CCA**. La formen **tres figures** —un representant del **SEM**, un dels **Bombers** i un dels **Mossos** o policia local—, els **bombers la lideren**, i **actua només en la fase inicial**: després la rellevan els comandaments naturals, que es coordinen al CCA. El triatge avançat és del personal mèdic amb el sistema **META**. *(§1.3 · §3.2)*
@@ -604,7 +604,7 @@ Assenyala la resposta **CORRECTA** respecte a la **cèl·lula d'avaluació**:
 **P29-ORG-08 · 🔴 Avançat**
 Com es distribueixen les víctimes entre hospitals i qui ho decideix?
 - A) Totes al centre de referència més proper, per no dispersar la informació clínica.
-- B) Es **reparteixen** entre hospitals **comarcals o bàsics, de referència i d'alta tecnologia**, i ho decideix el **SEM**.
+- B) Es **reparteixen** entre hospitals de diversos nivells, i ho decideix el **SEM**.
 - C) Les distribueix el comandament del CCA segons la capacitat de les ambulàncies disponibles.
 - D) Es traslladen per ordre d'arribada a l'Àrea Sanitària, independentment del color.
 
@@ -649,7 +649,7 @@ Quin és l'ordre d'evacuació de les víctimes i qui decideix la distribució ho
 
 **P29-ZONA-01 · 🔴 Avançat**
 A quines zones de Bombers equival el **primer cercle de seguretat** dels Mossos?
-- A) A la **zona calenta i la tèbia** (zona de risc immediat i mitjà), amb accés fortament restringit i controlat.
+- A) A la **zona calenta i la tèbia**.
 - B) Només a la zona calenta.
 - C) A la zona freda.
 - D) A tot l'AGO, incloent-hi la zona freda.
@@ -683,7 +683,7 @@ Quin requisit d'accés ha de complir l'**Àrea Sanitària**?
 **P29-ZONA-04 · ⚫ Molt difícil**
 Com es correspon el zonatge de Bombers amb els cercles de seguretat dels Mossos en un IMV?
 - A) El primer cercle és només la zona calenta, i el segon cercle engloba les zones tèbia i freda.
-- B) El primer cercle engloba les zones calenta i tèbia, i el segon cercle és la zona freda, on s'instal·len l'Àrea Sanitària i el CCA.
+- B) El primer cercle són les zones calenta i tèbia; el segon, la freda, amb l'Àrea Sanitària i el CCA.
 - C) El primer cercle engloba les zones calenta i tèbia, i el segon és la zona freda, però el CCA s'instal·la dins del primer cercle.
 - D) El primer cercle és la zona freda, i el segon cercle engloba les zones calenta i tèbia.
 
@@ -697,8 +697,8 @@ Com es correspon el zonatge de Bombers amb els cercles de seguretat dels Mossos 
 Què diu el manual sobre la relació entre **seguretat i rapidesa** en un IMV?
 - A) Que en un IMV la rapidesa ha de prevaler sobre la seguretat.
 - B) Que la valoració de seguretat correspon exclusivament als Mossos.
-- C) Que la seguretat només s'aplica un cop classificades totes les víctimes.
-- D) Que **actuar amb seguretat no és opcional ni incompatible amb la rapidesa**: una intervenció ordenada evita que l'incident empitjori o generi noves víctimes entre els equips.
+- C) Que la seguretat només s'aplica un cop classificades totes les víctimes de l'escenari.
+- D) Que la **seguretat no és opcional ni incompatible amb la rapidesa**.
 
 *Solució:* **D)** — el manual diu que **actuar amb seguretat no és opcional ni incompatible amb la rapidesa**: una intervenció **ordenada** evita que l'incident empitjori o generi **noves víctimes entre els equips**. Els IMV solen ser **inestables**, amb **múltiples riscos simultanis**. L'**avaluació inicial del risc** ha de ser ràpida però rigorosa, i **no és estàtica**: cal seguiment constant durant tota la intervenció. *(§4 · §4.1)*
 
@@ -741,7 +741,7 @@ Quin equipament exigeix l'accés a la **zona calenta** en un IMV?
 Què preveu el manual sobre el **desgast físic i emocional** en un IMV?
 - A) Que és un efecte inevitable que es gestiona un cop acabat el servei.
 - B) Que només afecta el personal sanitari, per contacte directe amb les víctimes.
-- C) Que cal fer **relleus i garantir descans**, oferir **suport psicològic**, crear **espais de descompressió** i donar informació clara.
+- C) **Relleus i descans**, **suport psicològic** i **espais de descompressió**.
 - D) Que es resol amb la rotació ordinària de torns.
 
 *Solució:* **C)** — els IMV tenen un fort impacte psicològic (víctimes mortals, infants, violència), i el manual és explícit: **l'atenció post-incident és una part essencial de la seguretat**, no un afegit. *(§4.4)*

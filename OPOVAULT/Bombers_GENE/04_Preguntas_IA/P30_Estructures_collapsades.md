@@ -72,7 +72,7 @@ Quines unitats formen part dels equips **USAR** a Catalunya?
 - A) Exclusivament els Bombers de la Generalitat.
 - B) Únicament la UME i els bombers municipals.
 - C) Els equips certificats per INSARAG, tots de titularitat estatal.
-- D) Unitats dels **Bombers de la Generalitat**, grups de la **UME**, **serveis municipals** i equips de suport amb **gossos i personal mèdic**.
+- D) **Bombers de la Generalitat**, la **UME**, **serveis municipals** i suport.
 
 *Solució:* **D)** — a Catalunya en formen part unitats dels **Bombers de la Generalitat**, grups de la **UME**, **serveis municipals** i equips de suport amb **gossos i personal mèdic**. Són dispositius especialitzats en **recerca i rescat en entorns urbans col·lapsats**. INSARAG promou un sistema **modular, escalable i autosuficient**, i els seus principis també s'apliquen a escala **nacional i regional**, no només internacional. *(§1.3.2 · §1.3.3)*
 
@@ -91,9 +91,9 @@ Amb quins estàndards internacionals ha de ser compatible la resposta davant un 
 
 **P30-ORG-05 · 🟡 Mitjà**
 Quan es va constituir el **GREC** i quin és el seu paper?
-- A) El 2010, com a equip d'intervenció directa en ensorraments.
-- B) El 2021, com a **subàmbit de la guàrdia de suport**: bombers amb **titulacions tècniques** que ajuden el comandament en la presa de decisions davant patologies i col·lapses.
-- C) El 2021, com a substitut dels equips USAR a Catalunya.
+- A) El 2010, com a equip d'intervenció directa en ensorraments d'edificis.
+- B) El 2021, com a **subàmbit de la guàrdia de suport** amb bombers tècnics.
+- C) El 2021, com a substitut dels equips USAR a Catalunya i de la UME.
 - D) El 2025, en certificar-se com a equip STRAC.
 
 *Solució:* **B)** — el **GREC** es va constituir el **2021** com a **subàmbit de la guàrdia de suport**, i el formen bombers amb **titulacions tècniques** que ajuden el comandament a decidir davant patologies i col·lapses estructurals, amb suport **a distància o presencial**. Actuacions destacades: nau incendiada i col·lapsada de **Badalona (2020)**, incendi de **Pont de Vilomara (2022)** i inundacions d'**Armènia (2024)** dins del Mecanisme Europeu. El **2025** és una altra data: la del començament de la seva **certificació com a equip STRAC**. *(§1.3.1)*
@@ -114,8 +114,8 @@ Quins casos van portar la comunitat internacional a crear l'**INSARAG**?
 **P30-ORG-07 · 🔴 Avançat**
 Quin perfil té el personal del **GREC** i en quin procés de certificació està?
 - A) Bombers de la unitat USAR pesada, en procés de validació INSARAG des del 2021.
-- B) Personal tècnic extern al Cos, acreditat pel sistema OSOCC de Nacions Unides.
-- C) Bombers amb **titulacions tècniques**, i des del **2025** en certificació com a equip **STRAC**.
+- B) Personal tècnic extern al Cos, acreditat pel sistema OSOCC de les Nacions Unides.
+- C) Bombers amb **titulacions tècniques**; des del **2025**, en certificació **STRAC**.
 - D) Bombers de la guàrdia d'intervenció, ja certificats com a equip mitjà des del 2021.
 
 *Solució:* **C)** — el GREC el formen bombers amb **titulacions tècniques** que ajuden el comandament a decidir davant patologies i col·lapses, amb suport **a distància o presencial**. Es va constituir el **2021** com a subàmbit de la **guàrdia de suport**, i el **2025** ha començat la certificació com a equip **STRAC** per al **Mecanisme Europeu de Protecció Civil**. *(§1.3.1)*
@@ -127,7 +127,7 @@ Assenyala la resposta **CORRECTA** respecte als objectius de l'**INSARAG**:
 - A) Desplegar directament els seus propis equips de rescat al país afectat.
 - B) Assumir el comandament de la intervenció mentre durin les operacions de recerca.
 - C) Limitar els seus principis a l'àmbit internacional, sense aplicació nacional ni regional.
-- D) **Validar els equips USAR** amb processos de classificació i promoure un sistema **modular, escalable i autosuficient**.
+- D) **Validar els equips USAR** i promoure un sistema **modular i escalable**.
 
 *Solució:* **D)** — l'INSARAG estableix protocols per als equips **USAR**, millora la **interoperabilitat** entre països, **valida els equips** amb processos de classificació i promou un sistema **modular, escalable i autosuficient**. És una xarxa de coordinació, no una agència operativa: els equips certificats actuen de forma **autònoma** i es coordinen pel sistema **OSOCC** de l'ONU. I els seus principis **també s'apliquen** a escala nacional i regional. *(§1.2 · §1.3.2)*
 
@@ -182,9 +182,9 @@ Sobre què orienta la classificació del tipus de col·lapse?
 **P30-COL-03 · 🔴 Avançat**
 Per què el manual considera el **col·lapse parcial** especialment perillós?
 - A) Perquè sempre afecta els elements portants principals.
-- B) Perquè hi ha més probabilitat d'atrapament que en un col·lapse total.
+- B) Perquè hi ha més probabilitat d'atrapament que en un col·lapse total de l'edifici.
 - C) Perquè impedeix qualsevol tipus d'apuntalament.
-- D) Perquè és molt freqüent i **pot passar desapercebut**, amb alt risc de col·lapse secundari si els elements restants han quedat inestables.
+- D) Perquè és freqüent, **pot passar desapercebut** i hi ha **col·lapse secundari**.
 
 *Solució:* **D)** — perquè és **molt freqüent** i **pot passar desapercebut**, amb **alt risc de col·lapse secundari** si els elements restants han quedat inestables. La resta de l'estructura **roman aparentment estable**, i aquest "aparentment" és el problema. Cal observació acurada de l'estat dels elements **no col·lapsats**, la disposició de la runa i les **esquerdes**. *(§2.1.2)*
 
@@ -192,10 +192,10 @@ Per què el manual considera el **col·lapse parcial** especialment perillós?
 
 **P30-COL-04 · 🔴 Avançat**
 Quins són els **signes premonitoris** d'un col·lapse secundari?
-- A) **Caiguda de pols, sorolls secs, moviments de runa i canvis en les esquerdes.**
+- A) **Caiguda de pols, sorolls secs i canvis en les esquerdes**.
 - B) L'augment de la temperatura ambient a la zona de treball.
 - C) L'aparició d'humitats als paraments verticals.
-- D) La deformació lenta i visible dels puntals col·locats.
+- D) La deformació lenta i visible dels puntals ja col·locats.
 
 *Solució:* **A)** — els signes premonitoris són **caiguda de pols, sorolls secs, moviments de runa i canvis en les esquerdes**. El col·lapse secundari és **sobtat i imprevisible**, i és habitual en edificacions antigues (murs de càrrega, bigues de fusta). La resposta són la **detecció precoç**, el **sanejament d'elements inestables** i els **apuntalaments**. *(§2.1.3)*
 
@@ -204,8 +204,8 @@ Quins són els **signes premonitoris** d'un col·lapse secundari?
 **P30-COL-05 · 🟡 Mitjà**
 Què caracteritza un **col·lapse total**?
 - A) Que afecta només la coberta de l'edifici.
-- B) Que la fallida afecta la **totalitat** de l'edifici o l'estructura principal, amb gran part reduïda a runa i **elevada probabilitat d'atrapament**.
-- C) Que es produeix sempre de manera progressiva i anunciada.
+- B) Afecta la **totalitat** de l'estructura, amb **molt risc d'atrapament**.
+- C) Que es produeix sempre de manera progressiva i anunciada per signes previs.
 - D) Que no admet la recerca amb mitjans instrumentals.
 
 *Solució:* **B)** — el **col·lapse total** afecta la **totalitat** de l'edifici o de l'estructura principal, amb gran part **reduïda a runa** i **elevada probabilitat d'atrapament**. Sol associar-se a **alta intensitat**: incendis prolongats, explosions, sobrecàrregues o terratrèmols. El **risc és extrem** per la dificultat d'identificar **espais vitals** i l'elevada inestabilitat: cal preveure sempre **col·lapses secundaris** durant el desenrunament. *(§2.1.1)*
@@ -214,7 +214,7 @@ Què caracteritza un **col·lapse total**?
 
 **P30-COL-06 · 🔴 Avançat**
 Quines causes pot tenir un col·lapse estructural?
-- A) **Humanes** (reformes mal executades, falta de manteniment, incendis, explosions) o **naturals**, i sovint una **combinació** de totes dues.
+- A) **Humanes** o **naturals**, i sovint una **combinació** de totes dues.
 - B) Només naturals, perquè les humanes es consideren sinistres i no col·lapses.
 - C) Només humanes, ja que els fenòmens naturals entren en l'àmbit de la protecció civil.
 - D) Exclusivament la superació del límit elàstic per sobrecàrrega d'ús de l'edifici.
@@ -237,7 +237,7 @@ Indica la resposta **INCORRECTA** pel que fa als tipus de col·lapse:
 **P30-COL-08 · ⚫ Molt difícil**
 Assenyala la resposta **CORRECTA** sobre la seguretat i l'organització en estructures col·lapsades:
 - A) Els vehicles s'han de situar a una distància mínima d'una edificació no afectada i, en carrers amb pendent, per sota de l'edificació afectada.
-- B) Els vehicles s'han de situar a una distància mínima de dues edificacions no afectades i, en carrers amb pendent, per sobre de l'edificació afectada.
+- B) Vehicles a dues edificacions no afectades de distància i, amb pendent, per sobre.
 - C) L'equip SOS pot fer altres funcions operatives mentre no hi hagi cap membre atrapat.
 - D) El GREC es va constituir el 2020 i està format per personal mèdic que valora l'estat de les víctimes.
 
@@ -249,9 +249,9 @@ Assenyala la resposta **CORRECTA** sobre la seguretat i l'organització en estru
 
 **P30-REC-01 · 🟡 Mitjà**
 Què ha de determinar la **valoració tècnica inicial** abans de qualsevol intervenció?
-- A) El nombre d'efectius necessaris i el temps estimat de rescat.
+- A) El nombre d'efectius necessaris i el temps estimat de rescat de cada víctima.
 - B) La titularitat de l'immoble i la companyia asseguradora.
-- C) Si és **segur accedir**, quins són els **riscos immediats**, els **punts d'entrada, rutes i zones d'evacuació**, i les **zones a evitar i els potencials refugis**.
+- C) Si és **segur accedir**, els **riscos immediats** i els **punts d'entrada**.
 - D) La classificació INSARAG de l'equip que ha d'intervenir.
 
 *Solució:* **C)** — ha de ser **sistemàtica i subordinada a la seguretat**. És el pas previ a tot: sense aquesta valoració no s'inicia cap fase de recerca. *(§3)*
@@ -282,9 +282,9 @@ En què consisteix la maniobra de **crida i escolta**?
 
 **P30-REC-04 · 🔴 Avançat**
 Quina diferència hi ha entre un **geòfon** i una **càmera** de recerca?
-- A) El geòfon detecta **vibracions o sorolls**; la càmera s'introdueix per forats o esquerdes per **localitzar visualment** la víctima i valorar-ne la posició i l'estat.
+- A) El geòfon detecta **vibracions o sorolls**; la càmera **localitza visualment**.
 - B) El geòfon és per a exteriors i la càmera per a interiors.
-- C) El geòfon detecta calor corporal i la càmera, moviment.
+- C) El geòfon detecta la calor corporal i la càmera, el moviment dins la runa.
 - D) Tots dos fan la mateixa funció amb tecnologies diferents.
 
 *Solució:* **A)** — tots dos són **recerca instrumentalitzada**, que es fa **un cop completada la recerca física** i en **silenci i estabilitat**. Els geòfons exigeixen un entorn **sense sorolls externs**: els equips es retiren i aturen l'activitat. La càmera, a més, permet **planificar l'extracció o l'apuntalament**. *(§3.2)*
@@ -328,7 +328,7 @@ Quins **patrons sistemàtics** segueix la recerca física?
 Quan s'aplica la recerca **instrumentalitzada** amb geòfons i càmeres?
 - A) Simultàniament a la recerca física, per guanyar temps en els primers minuts.
 - B) Abans de la recerca física, per decidir si és segur accedir a l'estructura.
-- C) Un cop **completada la recerca física**, i en condicions de **silenci i estabilitat**.
+- C) Un cop **feta la recerca física**, amb **silenci i estabilitat**.
 - D) Només si la recerca canina ha donat un resultat positiu previ.
 
 *Solució:* **C)** — la instrumentalitzada arriba **un cop completada la recerca física** i exigeix **silenci i estabilitat**: els **geòfons** detecten vibracions o sorolls i necessiten un entorn sense sorolls externs, de manera que els equips **es retiren i aturen l'activitat**. Les **càmeres** s'introdueixen per forats o esquerdes per localitzar visualment la víctima, valorar-ne la posició i l'estat i planificar l'extracció o l'apuntalament. *(§3.1 · §3.2)*
@@ -337,7 +337,7 @@ Quan s'aplica la recerca **instrumentalitzada** amb geòfons i càmeres?
 
 **P30-REC-09 · 🔴 Avançat**
 Quines condicions milloren l'eficàcia de la recerca física?
-- A) **Màxim silenci**, **reduir el nombre d'intervinents** a la zona calenta, **no moure runa** innecessàriament i vigilar els col·lapses secundaris.
+- A) **Màxim silenci**, **pocs intervinents** i **no moure runa** innecessàriament.
 - B) Il·luminar intensament la zona i augmentar el nombre d'intervinents per cobrir més superfície.
 - C) Retirar la runa superficial de manera sistemàtica abans de començar l'escolta.
 - D) Treballar sempre amb geòfons de suport per confirmar el que detecten els sentits.
@@ -372,9 +372,9 @@ Quin és l'ordre correcte de les fases de localització de víctimes?
 
 **P30-APUN-01 · 🔴 Avançat**
 Quins són els dos límits tècnics bàsics dels apuntalaments segons Bombers de la Generalitat?
-- A) Distància màxima de 2 m entre puntals i resistència de 500 kg per puntal.
-- B) Distància màxima d'1,5 m i resistència de 2.000 kg.
-- C) **La distància entre puntals no pot superar el metre** i un puntal té una **resistència màxima de 1.000 kg**.
+- A) Màxim 2 m entre puntals i 500 kg per puntal.
+- B) Màxim 1,5 m entre puntals i 2.000 kg per puntal.
+- C) **Màxim 1 m entre puntals** i **1.000 kg per puntal**.
 - D) No hi ha límits fixos: depenen del tipus d'element apuntalat.
 
 *Solució:* **C)** — els dos límits són que **la distància entre puntals no pot superar el metre** i que un puntal té una **resistència màxima de 1.000 kg**. Entre els altres criteris: entrar en càrrega de manera **uniforme** evitant vibracions · **no intentar restituir** la posició de l'element danyat · mantenir una **via d'escapament neta** · personal i temps **imprescindibles** dins la zona · i que el conjunt generi un **pla de descàrrega estable**. *(§4)*
@@ -438,7 +438,7 @@ Com ha d'entrar en càrrega un apuntalament i quin resultat ha de donar el conju
 
 **P30-APUN-07 · 🔴 Avançat**
 Quins components té un apuntalament **inclinat**?
-- A) **Tornapuntes**, **punts d'ancoratge ferms** a la base i a la zona superior, i **falques**.
+- A) **Tornapuntes**, **ancoratges ferms** i **falques**.
 - B) Sotapont, puntals regulables i jaç de taulons a la base.
 - C) Taulons d'estampada i plaques de repartiment contra el mur.
 - D) Línies de vida, arnesos i falques de contenció lateral.
@@ -451,7 +451,7 @@ Quins components té un apuntalament **inclinat**?
 Indica la resposta **INCORRECTA** pel que fa als tipus d'apuntalament:
 - A) El vertical és el més habitual i transmet les càrregues cap avall.
 - B) L'inclinat treballa en tracció i compressió diagonal i pot substituir parcialment un element.
-- C) L'**horitzontal trasllada les càrregues cap avall** per estampar els murs que han perdut resistència.
+- C) L'horitzontal trasllada les càrregues cap avall per estampar els murs.
 - D) La distància entre puntals no pot superar el metre i cada puntal resisteix com a màxim 1.000 kg.
 
 *Solució:* **C)** — l'**horitzontal NO trasllada càrregues cap avall**: treballa en **empenta lateral**. Serveix per **estampar o sostenir murs** que han perdut resistència des de l'exterior, per assegurar parets de contenció i excavacions des de l'interior i per assegurar **murs mitgers**, i exigeix **contacte ferm** amb els suports i **revisió constant** de l'estabilitat. Qui transmet la càrrega cap avall és el **vertical**. *(§4 · §4.1–§4.3)*
@@ -519,7 +519,7 @@ Com es marca el punt on s'ha detectat una víctima?
 Quan es considera que una zona està **"Clear"**?
 - A) Quan s'ha completat la recerca física, encara que falti la instrumentalitzada.
 - B) Quan s'han retirat totes les víctimes vives.
-- C) Quan **totes les línies "L" o "D" estan ratllades**: zona revisada sense víctimes ni indicis.
+- C) Quan **totes les línies «L» o «D» estan ratllades**.
 - D) Quan s'han col·locat tots els apuntalaments previstos.
 
 *Solució:* **C)** — la senyalització **s'actualitza a mesura que avança el rescat**: per exemple, de **"L-2" a "L-1"** en rescatar-ne una. És una **nomenclatura internacionalment establerta** per garantir un llenguatge comú entre equips. *(§5)*
@@ -542,7 +542,7 @@ Què es fa amb la marca d'una víctima a mesura que avança el rescat?
 - A) Es manté intacta fins al final de la intervenció, com a registre del punt inicial.
 - B) Es substitueix la "V" per una "X" quan s'extreu la primera víctima del punt.
 - C) Només s'actualitza si el nombre de víctimes detectades augmenta.
-- D) **S'actualitza**: en rescatar una víctima viva, per exemple, es passa de **"L-2" a "L-1"**.
+- D) **S'actualitza**: per exemple, de **«L-2» a «L-1»**.
 
 *Solució:* **D)** — la marca és **viva**: s'actualitza a mesura que avança el rescat, de manera que en extreure una víctima viva **"L-2" passa a "L-1"**. Quan **totes les línies "L" o "D" estan ratllades**, la zona queda revisada i es considera **"Clear"**. La **"X"** pertany a la senyalització de **seguretat** i significa **prohibit el pas**. *(§5)*
 
@@ -551,7 +551,7 @@ Què es fa amb la marca d'una víctima a mesura que avança el rescat?
 **P30-SENY-05 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** respecte a la senyalització en un escenari de col·lapse:
 - A) La "V" marca una víctima ja confirmada i localitzada amb precisió.
-- B) La **"L-n"** indica el nombre de víctimes **vives** confirmades i la **"D-n"**, el de **mortes**.
+- B) **«L-n»** són víctimes **vives** confirmades i **«D-n»**, **mortes**.
 - C) El color verd delimita les zones de perill i el vermell, les rutes transitables.
 - D) "Clear" significa que s'han extret totes les víctimes localitzades a la zona.
 
@@ -597,7 +597,7 @@ Quina parella de senyal i significat és correcta?
 **P30-SEG-01 · 🔴 Avançat**
 On s'han d'emplaçar els vehicles en un col·lapse estructural?
 - A) El més a prop possible de l'edifici, per escurçar els desplaçaments.
-- B) A **distància mínima de dues edificacions no afectades**, i en carrers amb pendent, **per sobre** de l'edificació afectada.
+- B) A **dues edificacions** de distància i, amb pendent, **per sobre**.
 - C) A la vorera oposada, sigui quina sigui la distància.
 - D) Per sota de l'edificació, per aprofitar la gravetat en l'evacuació.
 
@@ -609,8 +609,8 @@ On s'han d'emplaçar els vehicles en un col·lapse estructural?
 Quina funció té l'**equip SOS**?
 - A) Vigilar contínuament l'estat de l'estructura i els moviments de runa.
 - B) Coordinar-se amb el guia caní durant el venteig.
-- C) Registrar la presència de tot el personal a la zona calenta.
-- D) Estar **preparat per intervenir si un membre queda atrapat**, ben equipat i amb accés ràpid a eines i rutes, **sense cap altra funció operativa**.
+- C) Registrar l'entrada i la sortida de tot el personal que treballa a la zona calenta.
+- D) Estar **preparat per intervenir si algú queda atrapat**, **sense cap altra funció**.
 
 *Solució:* **D)** — el "sense cap altra funció operativa" és la clau: si l'equip SOS està fent feina, no és equip SOS. Vigilar contínuament l'estat de l'estructura és la **guaita**, una figura diferent, que a més ha de tenir accés als **senyals acústics** i comunicació directa. *(§6.1)*
 
@@ -620,7 +620,7 @@ Quina funció té l'**equip SOS**?
 Què signifiquen els **senyals acústics de seguretat**?
 - A) 3 tocs curts = socors · 1 toc llarg = evacuació · tocs repetitius = reprendre.
 - B) 1 toc llarg = evacuació · 3 tocs curts = aturada · 2 tocs = socors.
-- C) **3 tocs curts = evacuació immediata** · **1 toc llarg = aturada** de totes les operacions mantenint posicions · **1 toc llarg + 1 curt = reprendre** · **tocs curts repetitius = socors**.
+- C) **3 curts = evacuació** · **1 llarg = aturada** · 1 llarg + 1 curt = reprendre.
 - D) No hi ha codi establert: cada equip fixa el seu.
 
 *Solució:* **C)** — es poden emetre amb **xiulet, sirena o martell metàl·lic**, i **tots els intervinents els han de conèixer**. Confondre l'evacuació amb l'aturada és exactament el que el codi vol evitar. *(§6.5)*
@@ -651,7 +651,7 @@ Quina protecció respiratòria exigeix un escenari de col·lapse?
 
 **P30-SEG-06 · 🔴 Avançat**
 Què significa la **A** del protocol **LACES** en aquest tema?
-- A) **Ancoratge**: un **punt d'entrada controlat i identificable**, per a la traçabilitat i el registre.
+- A) **Ancoratge**: un **punt d'entrada controlat**.
 - B) Awareness: la consciència de situació compartida per tot l'equip.
 - C) Alerta: el sistema d'avís acústic davant col·lapse secundari.
 - D) Accés: la ruta de penetració més curta fins a la víctima.
@@ -662,9 +662,9 @@ Què significa la **A** del protocol **LACES** en aquest tema?
 
 **P30-SEG-07 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre les zones de **refugi** (la S del LACES):
-- A) Substitueixen l'evacuació quan aquesta no és possible.
+- A) Substitueixen l'evacuació quan aquesta no és possible o és massa lenta.
 - B) Han de situar-se fora del perímetre de seguretat.
-- C) Són zones **relativament estables** dins l'escenari, protegides d'un col·lapse secundari i **accessibles en pocs segons**, però **no substitueixen l'evacuació**.
+- C) Són zones **relativament estables** però **no substitueixen l'evacuació**.
 - D) Només poden ser vehicles blindats.
 
 *Solució:* **C)** — les **zones de refugi** són zones **relativament estables** dins l'escenari, **protegides d'un col·lapse secundari** i **accessibles en pocs segons**. Poden ser espais reforçats amb apuntalaments, racons protegits o vehicles blindats (per això «Només poden ser vehicles blindats» és massa restrictiva). El matís de la darrera frase és el que fa la pregunta: **el refugi és un recurs de darrera instància**, no una alternativa a sortir. *(§6.4)*
@@ -676,7 +676,7 @@ Indica la resposta **INCORRECTA** sobre els riscos específics d'un col·lapse:
 - A) Els col·lapses secundaris els poden provocar vibracions d'eines, passos o maquinària, i també la pluja.
 - B) Cal monitorar l'aire amb detectors abans d'entrar (CO, CO₂, metà, dèficit d'oxigen, pols i amiant).
 - C) Les acumulacions d'aigua afebleixen els fonaments i augmenten el risc de relliscades i electrocució.
-- D) **Un cop apagat l'incendi que ha causat el col·lapse, ja no hi ha risc de nova ignició** en retirar elements.
+- D) Un cop apagat l'incendi del col·lapse, ja no hi ha risc de nova ignició.
 
 *Solució:* **D)** — és fals que un cop apagat l'incendi **ja no hi hagi risc de nova ignició**: el manual adverteix precisament dels **incendis latents**: punts calents sota la runa, fuites de gas o combustibles atrapats **que poden inflamar-se en retirar elements**. Per això cal **detecció tèrmica prèvia** i tenir extintors i línies preparades. *(§6.6)*
 
@@ -695,7 +695,7 @@ Quins protocols s'apliquen a la població afectada?
 
 **P30-SEG-10 · 🔴 Avançat**
 Quina és la funció de la **guaita** en un escenari de col·lapse?
-- A) Vigilar **contínuament** l'estat de l'estructura i els moviments de runa, amb accés a **senyals acústics** i comunicació directa.
+- A) Vigilar **contínuament** l'estructura i la runa, amb **senyals acústics**.
 - B) Intervenir immediatament si un membre de l'equip queda atrapat sota la runa.
 - C) Portar el registre de presència de tot el personal que entra a la zona calenta.
 - D) Dirigir el perímetre de seguretat i el desallotjament preventiu dels edificis adjacents.
@@ -708,7 +708,7 @@ Quina és la funció de la **guaita** en un escenari de col·lapse?
 Assenyala la resposta **CORRECTA** respecte al protocol **LACES**:
 - A) L'ancoratge és el punt on es fixen les línies de vida dels equips que treballen en alçada.
 - B) L'escapament consisteix a improvisar la sortida més ràpida en el moment en què soni l'alarma.
-- C) Qualsevol **trencament de les comunicacions** és un **factor de risc greu**, i les rutes d'escapament han d'estar **planificades i senyalitzades**.
+- C) Un **trencament de les comunicacions** és un **risc greu**.
 - D) El refugi substitueix l'evacuació quan es confirma un col·lapse secundari imminent.
 
 *Solució:* **C)** — les **comunicacions** del LACES han de ser **actives i contínues** —per ràdio o visuals—, i qualsevol **trencament** és un **factor de risc greu**; l'**escapament** són rutes **planificades i senyalitzades**, ràpides, lliures d'obstacles i **conegudes per tothom**, mai improvisades. L'**ancoratge**, en aquest protocol, és el **punt d'entrada controlat i identificable** que permet la traçabilitat i el registre. I el **refugi** —la S— **no substitueix l'evacuació**. *(§6.4)*

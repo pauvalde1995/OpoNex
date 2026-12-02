@@ -68,9 +68,9 @@ Quina fase inclou els **simulacres**, els protocols i els sistemes d'alerta prim
 **P21-CICL-03 · 🟡 Mitjà**
 Quina diferència hi ha entre les actuacions **estructurals** i **no estructurals** de la fase de reducció del risc?
 - A) Les estructurals afecten edificis i les no estructurals, persones.
-- B) Les estructurals són el reforç d'estructures vulnerables i les barreres; les **no estructurals** són la regulació urbanística i la gestió del territori.
+- B) Estructurals: reforços i barreres; **no estructurals**: urbanisme i gestió del territori.
 - C) Les estructurals són permanents i les no estructurals, temporals.
-- D) Les estructurals les fa l'Estat i les no estructurals, els municipis.
+- D) Les estructurals les fa l'Estat i les no estructurals, els municipis afectats pel risc.
 
 *Solució:* **B)** — les **estructurals** són el reforç d'estructures vulnerables i les barreres; les **no estructurals**, la regulació urbanística, la planificació i la sensibilització. La fase de **reducció** és **proactiva i preventiva**, amb efectes a **llarg termini**, i respon a: *què pot passar? amb quina probabilitat? quines conseqüències? qui resultaria afectat?* *(§1.1.1)*
 
@@ -81,7 +81,7 @@ Què caracteritza la fase de **resposta**?
 - A) És la fase més llarga del cicle i la que menys recursos consumeix.
 - B) Comença abans que es produeixi l'emergència, amb els sistemes d'alerta.
 - C) Consisteix a restablir la normalitat i reparar danys.
-- D) Comença quan es produeix l'emergència i és la **fase més visible**: alerta i evacuació, rescat, assistència sanitària urgent, confinament, extinció i gestió de talls de serveis.
+- D) Comença amb l'emergència i és la **fase més visible**.
 
 *Solució:* **D)** — respon a *què passa exactament? quines són les prioritats immediates?*, i inclou també la comunicació d'instruccions i la coordinació entre grups i administracions. Restablir els serveis i tornar a la normalitat és la fase de **recuperació**, posterior. *(§1.1.3)*
 
@@ -89,9 +89,9 @@ Què caracteritza la fase de **resposta**?
 
 **P21-CICL-05 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre la fase de **recuperació**:
-- A) L'objectiu és **tornar exactament a l'estat anterior** a l'emergència.
+- A) L'objectiu és **tornar exactament a l'estat anterior** a l'emergència, i res més.
 - B) Comença abans que s'acabi la fase de resposta, per guanyar temps.
-- C) L'objectiu no és només tornar a l'estat anterior, sinó **reconstruir amb millores** i **millorar la resiliència**; inclou **avaluar l'actuació** per actualitzar els plans.
+- C) Busca **reconstruir amb millores** i **més resiliència**, i **avaluar l'actuació**.
 - D) Es limita a la reconstrucció d'infraestructures danyades.
 
 *Solució:* **C)** — comença un cop superada la situació crítica i inclou reconstrucció, assistència i suport psicosocial, gestió d'ajuts i rehabilitació del medi. La **resiliència** és la capacitat de resistir, absorbir, adaptar-se i recuperar-se **sortint-ne enfortits**. *(§1.1.4 · §1.2)*
@@ -159,7 +159,7 @@ Com es defineix tècnicament el **risc**?
 Sobre quins components es pot actuar quan **no es pot eliminar el perill** (per exemple, en fenòmens naturals)?
 - A) Sobre cap: si el perill existeix, el risc és inevitable.
 - B) Només sobre la freqüència del fenomen.
-- C) Sobre l'**exposició** (evitar persones o infraestructures en zones perilloses) i la **vulnerabilitat** (fer que allò exposat sigui més resistent).
+- C) Sobre l'**exposició** i la **vulnerabilitat**.
 - D) Únicament sobre la percepció social del risc.
 
 *Solució:* **C)** — el **perill** és la probabilitat que es produeixi el fenomen; la **vulnerabilitat**, la capacitat o incapacitat de resistir-ne l'impacte; i l'**exposició**, el nombre i el temps que els elements vulnerables hi estan en contacte. *(§2.1)*
@@ -212,7 +212,7 @@ Quina conseqüència té que el risc es defineixi com un **producte** de perill,
 
 **P21-RISC-07 · ⚫ Molt difícil**
 Un ajuntament aprova una norma urbanística que **prohibeix construir habitatges en una zona inundable**. Sobre quin component del risc actua i en quina fase del cicle de la gestió d'emergències s'emmarca?
-- A) Sobre l'exposició; fase de reducció del risc, amb una actuació no estructural.
+- A) Sobre l'exposició; reducció del risc, actuació no estructural.
 - B) Sobre el perill; fase de reducció del risc, amb una actuació estructural.
 - C) Sobre la vulnerabilitat; fase de preparació, amb una actuació no estructural.
 - D) Sobre l'exposició; fase de preparació, amb una actuació estructural.
@@ -269,7 +269,7 @@ A partir de quants habitants estan obligats els municipis a disposar d'un **serv
 
 **P21-PC-02 · 🟡 Mitjà**
 D'on prové històricament el concepte de protecció civil?
-- A) Dels sistemes de **defensa civil** del segle XX, especialment de la Segona Guerra Mundial (refugis, alertes, evacuacions davant atacs aeris).
+- A) De la **defensa civil** de la Segona Guerra Mundial.
 - B) De les mutualitats d'incendis del segle XIX.
 - C) De la creació del Mecanisme Europeu el 2001.
 - D) De la Llei 17/2015 del Sistema Nacional de Protecció Civil.
@@ -280,8 +280,8 @@ D'on prové històricament el concepte de protecció civil?
 
 **P21-PC-03 · 🟡 Mitjà**
 Quines fites marquen el model català de protecció civil?
-- A) La **creació del Cos de Bombers de la Generalitat el 1986**, la Llei 5/1994 dels SPEIS, la Llei 4/1997 de protecció civil de Catalunya i el **PROCICAT de 1995**.
-- B) La Llei 17/2015 i la creació de la UME.
+- A) El **Cos de Bombers (1986)**, les Lleis 5/1994 i 4/1997 i el **PROCICAT**.
+- B) La Llei 17/2015 del Sistema Nacional, la creació de la UME i el PLEGEM.
 - C) El Decret 12/2023 i la creació de l'Àrea de Prevenció.
 - D) La creació de l'ERCC de Brussel·les.
 
@@ -359,9 +359,9 @@ Quines funcions té l'**alcalde** com a autoritat municipal de protecció civil?
 
 **P21-AUTOR-03 · 🔴 Avançat**
 Quan es pot declarar una **emergència d'interès nacional** i qui n'assumeix la direcció operativa?
-- A) Quan afecta més d'un municipi; la direcció recau en el CECAT.
-- B) Quan la declara la Comissió de Protecció Civil de Catalunya; la dirigeix el conseller d'Interior.
-- C) Quan requereix estat d'alarma o excepció, afecta diverses autonomies o per la seva magnitud requereix coordinació superior; la **UME** n'assumeix la direcció operativa sota la direcció del **Ministre de l'Interior**.
+- A) Quan afecta més d'un municipi o comarca; la direcció operativa recau en el CECAT i el Cos de Bombers.
+- B) Quan la declara la Comissió de Protecció Civil de Catalunya; la dirigeix el conseller d'Interior amb el CECAT.
+- C) Amb estat d'alarma, diverses autonomies o gran magnitud; la dirigeix la **UME** sota el **Ministre de l'Interior**.
 - D) Quan ho sol·licita el Mecanisme Europeu; la dirigeix l'ERCC.
 
 *Solució:* **C)** — la declara el **Ministeri de l'Interior** (art. 28 de la Llei 17/2015), a través de la **DG de Protecció Civil i Emergències**, que també aprova els plans estatals (**PLEGEM**), gestiona el Sistema Nacional i representa Espanya al Mecanisme Europeu. *(§3.3.3 · §3.4.3)*
@@ -372,7 +372,7 @@ Quan es pot declarar una **emergència d'interès nacional** i qui n'assumeix la
 Quin òrgan **homologa** els plans de protecció civil i qui el presideix?
 - A) La Direcció General de Protecció Civil, presidida pel director general.
 - B) La Comissió Municipal de Protecció Civil, presidida per l'alcalde.
-- C) La **Comissió de Protecció Civil de Catalunya**, presidida pel **conseller/a d'Interior**.
+- C) La **Comissió de Protecció Civil**, presidida pel **conseller/a**.
 - D) El CECAT, dirigit pel Ministeri de l'Interior en emergències d'interès nacional.
 
 *Solució:* **C)** — la **Comissió de Protecció Civil de Catalunya** és **consultiva, deliberant, coordinadora i homologadora** de plans, i la presideix el **conseller/a d'Interior**, que també declara les emergències autonòmiques, activa els plans (INFOCAT, INUNCAT, PROCICAT) i exerceix la direcció del **CECAT**. La **Comissió Municipal** la presideix l'**alcalde**, que dirigeix el **CECOPAL**. *(§3.4.1 · §3.4.2)*
@@ -450,7 +450,7 @@ Indica la resposta **INCORRECTA** sobre els **mòduls d'intervenció** europeus:
 **P21-EUR-04 · ⚫ Molt difícil**
 Assenyala la resposta **CORRECTA** sobre els centres de coordinació:
 - A) El CECAT és a Tarragona, amb una sala secundària a Barcelona.
-- B) El Mecanisme Europeu de Protecció Civil es va crear el 2001, i el seu Centre de Coordinació de Resposta a Emergències (ERCC) és a Brussel·les i funciona 24 hores.
+- B) El Mecanisme Europeu es va crear el 2001, i el seu ERCC és a Brussel·les i funciona 24 h.
 - C) El Cos de Bombers de la Generalitat té 6 sales de coordinació territorial i una Sala Central, que té el mateix rang jeràrquic que les territorials.
 - D) El Mecanisme Europeu de Protecció Civil es va crear el 2001, i el seu Centre de Coordinació de Resposta a Emergències (ERCC) és a Estrasburg.
 
@@ -507,8 +507,8 @@ Què és el **DUPROCIM**?
 **P21-PLA-04 · 🟡 Mitjà**
 Qui elabora els **plans d'autoprotecció (PAU)** i qui els valida?
 - A) Els elaboren els ajuntaments i els valida la Generalitat.
-- B) Els elabora la Direcció General de Protecció Civil i els validen els titulars.
-- C) Els elaboren les **activitats privades o públiques** que poden generar un risc o veure-se'n afectades, i els **validen i homologuen** la Generalitat o l'ajuntament segons el catàleg d'activitats.
+- B) Els elabora la Direcció General de Protecció Civil i els validen els titulars de l'activitat.
+- C) Les **activitats** que generen risc; els **validen** la Generalitat o l'ajuntament.
 - D) Els elabora el Cos de Bombers en la seva funció inspectora.
 
 *Solució:* **C)** — els elaboren les **activitats privades o públiques** que poden generar un risc o veure-se'n afectades, i els **validen i homologuen** la Generalitat o l'ajuntament segons el catàleg d'activitats. Instal·lacions industrials, escoles, esdeveniments multitudinaris, hospitals. Estableixen l'**organització interna d'autoprotecció** i les mesures de prevenció i evacuació. *(§4.1.3)*
@@ -520,7 +520,7 @@ Què és el **PLEGEM**?
 - A) El pla especial de Catalunya per a emergències multirisc.
 - B) El pla d'autoprotecció homologat per la Generalitat.
 - C) El registre estatal de mòduls d'intervenció certificats.
-- D) El **Pla Estatal General d'Emergències**: pla operatiu que integra tots els plans estatals i autonòmics, amb atenció a les emergències **multirisc** (baixa probabilitat, gran impacte).
+- D) El **Pla Estatal General d'Emergències**, **multirisc**.
 
 *Solució:* **D)** — a escala estatal hi ha també el **Pla Estatal de Protecció Civil** i els plans estatals **especials** per a riscos concrets. L'aprovació dels plans estatals correspon a la **DG de Protecció Civil i Emergències**. *(§4.4 · §3.3.3)*
 
@@ -552,7 +552,7 @@ Quins són els **quatre blocs** de contingut bàsic d'un pla de protecció civil
 Quina diferència hi ha entre el **PAM** i el **PBEM**?
 - A) El PAM és el pla territorial de Catalunya i el PBEM, el pla municipal bàsic.
 - B) El PAM l'elabora l'ajuntament i el PBEM el redacta la Generalitat per a cada municipi.
-- C) El **PAM** és el **Pla d'Actuació Municipal per a un risc concret**; el **PBEM** és el **Pla Bàsic d'Emergència Municipal**, un pla **multirisc** per gestionar els **riscos no especials**.
+- C) El **PAM** és per a **un risc concret**; el **PBEM** és **multirisc**.
 - D) El PAM només s'aplica als municipis de més de 20.000 habitants i el PBEM a la resta.
 
 *Solució:* **C)** — el **PAM** és el pla municipal per a **un risc concret**, i són els **plans especials** (INFOCAT, INUNCAT, TRANSCAT…) els que determinen **quins municipis** l'han d'elaborar. El **PBEM** és el **Pla Bàsic d'Emergència Municipal**: un pla municipal **multirisc** per gestionar els **riscos no especials**. Tots dos s'integren en el **DUPROCIM**, el document únic de protecció civil municipal. El pla **territorial** de Catalunya és el **PROCICAT**. *(§4.1.1 · §4.1.2)*
@@ -640,9 +640,9 @@ En qui recau la **direcció del pla** en els plans de Catalunya?
 
 **P21-ESTR-02 · 🟡 Mitjà**
 Qui integra el **Comitè d'Emergències**?
-- A) Els coordinadors dels cinc grups actuants.
+- A) Els coordinadors dels cinc grups actuants i el cap del CCA, sota el comandament del CECAT.
 - B) Els alcaldes dels municipis afectats.
-- C) El **Director del pla**, que l'encapçala, amb el **Consell assessor**, el **Gabinet d'informació** i el **CECAT o CECOPAL** com a màxim òrgan de coordinació operativa.
+- C) El **Director del pla**, el **Consell assessor**, el **Gabinet d'informació** i el CECAT.
 - D) La Comissió de Protecció Civil de Catalunya.
 
 *Solució:* **C)** — és l'òrgan que pren les **decisions estratègiques**. El **Consell assessor** el formen alts càrrecs dels organismes amb responsabilitats i el **Gabinet d'informació** canalitza la informació a la població. *(§5.3)*
@@ -651,10 +651,10 @@ Qui integra el **Comitè d'Emergències**?
 
 **P21-ESTR-03 · 🔴 Avançat**
 En qui recau **per defecte** la coordinació del **Centre de Comandament Avançat (CCA)**?
-- A) En el responsable del **Grup d'Intervenció** present, tret que el director del pla en designi un altre.
+- A) En el responsable del **Grup d'Intervenció**.
 - B) Sempre en el responsable del Grup d'Ordre.
 - C) En el cap de la sala del CECAT.
-- D) En l'alcalde del municipi afectat.
+- D) En l'alcalde del municipi afectat, com a autoritat.
 
 *Solució:* **A)** — 🔴 **excepció clau: en emergències de caràcter intencionat, la coordinació recau automàticament en el màxim responsable del Grup d'Ordre.** El CCA dirigeix totes les actuacions **in situ** sota un únic pla d'acció, s'ubica en un lloc segur però proper, i en emergències extenses **se'n poden constituir diversos**. *(§5.4)*
 
@@ -731,8 +731,8 @@ Quin organisme coordina el **Grup judicial** i quan intervé?
 **P21-GRUP-05 · 🟡 Mitjà**
 Què és un **PAG**?
 - A) El Pla d'Autoprotecció d'una activitat.
-- B) El Pla d'Actuació de Grup: estableix com actua cada grup en cada fase, la seva integració en el Pla general, els protocols de comunicació i la seva estructura interna.
-- C) El Pla d'Actuació Municipal per a un risc concret.
+- B) El Pla d'Actuació de Grup: com actua cada grup en cada fase.
+- C) El Pla d'Actuació Municipal per a un risc concret i localitzat.
 - D) El Pla d'Alerta General del CECAT.
 
 *Solució:* **B)** — el **PAG** és el **Pla d'Actuació de Grup**: estableix com actua cada grup en cada fase, com s'integra en el Pla general, els protocols de comunicació i la seva estructura interna, i **cada grup actuant ha de disposar del seu**. No s'ha de confondre amb el **PAU**, que és el Pla d'**Autoprotecció** d'una activitat, ni amb el **PAM**, el Pla d'**Actuació Municipal** per a un risc concret. *(§4.1.1 · §4.1.3 · §5.6)*
@@ -891,7 +891,7 @@ Assenyala la resposta **CORRECTA** sobre el **CECOPAL**:
 - A) L'han de tenir tots els municipis de Catalunya, amb pla o sense.
 - B) El constitueix i el dirigeix el CECAT en cas d'emergència.
 - C) Substitueix el CECAT quan l'emergència és d'àmbit exclusivament municipal.
-- D) Tots els municipis **amb pla de protecció civil** n'han de comptar amb un; **es constitueix amb l'activació del pla**, centralitza les emergències locals i es coordina amb el CECAT.
+- D) El tenen els municipis **amb pla** i **es constitueix en activar-lo**.
 
 *Solució:* **D)** — tots els municipis **amb pla de protecció civil** n'han de tenir un, i **es constitueix amb l'activació del pla**: no és un òrgan permanent. El matís és doble: l'obligació va lligada a **tenir pla**, i el CECOPAL **no està permanentment constituït**, sinó que s'activa amb el pla. El dirigeix l'**alcalde**. *(§5.9.2 · §3.4.1)*
 
@@ -945,10 +945,10 @@ Com ha de ser la divulgació en matèria de protecció civil?
 
 **P21-DIV-02 · 🟡 Mitjà**
 Quins són els **objectius** de la divulgació en protecció civil?
-- A) Complir el tràmit informatiu que exigeix l'homologació dels plans.
+- A) Complir el tràmit informatiu que exigeix l'homologació dels plans de protecció civil.
 - B) Reduir el nombre de trucades al 112 per incidents menors.
 - C) Substituir els simulacres per formació teòrica, més econòmica.
-- D) Incrementar el coneixement dels riscos del territori, **fomentar actituds proactives i preventives**, facilitar instruccions d'autoprotecció i promoure una **cultura de la seguretat compartida**.
+- D) **Conèixer els riscos**, **actituds preventives** i **autoprotecció**.
 
 *Solució:* **D)** — els objectius són **incrementar el coneixement dels riscos** del territori, **fomentar actituds proactives i preventives** i **facilitar instruccions** d'autoprotecció. Els formats són variats: tallers i activitats escolars, jornades temàtiques (dia internacional de la reducció del risc de desastres), materials pedagògics, campanyes informatives, **jornades obertes i simulacres** (portes obertes, simulacres oberts, pràctiques d'evacuació) i la participació del **voluntariat**. *(§6.2 · §6.3)*
 

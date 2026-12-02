@@ -45,9 +45,9 @@ ultima_volta: "01/12/2026"
 
 **P07-GUAR-01 · 🔴 Avançat**
 Com defineix el Decret 276/2016 la **guàrdia** (art. 2.1)?
-- A) El torn de treball dels SPEIS de la Generalitat, organitzat en cicles de 24 hores.
-- B) La **situació de disponibilitat permanent** dels SPEIS de la Generalitat que, **sota un comandament únic** i organitzada en **torns successius i ininterromputs**, **garanteix la resposta urgent i coordinada** a les emergències.
-- C) El conjunt de recursos humans i materials mobilitzables en una emergència.
+- A) El torn de treball dels SPEIS de la Generalitat, organitzat en cicles de 24 hores sota el comandament del cap de parc.
+- B) La **situació de disponibilitat permanent** que, **sota un comandament únic** i en **torns successius**, garanteix la resposta.
+- C) El conjunt de recursos humans i materials mobilitzables en una emergència, sota un comandament únic i en torns.
 - D) L'estructura de comandament del Cos de Bombers durant una intervenció.
 
 *Solució:* **B)** — 🔑 les quatre paraules clau: **disponibilitat permanent · comandament únic · torns successius i ininterromputs · resposta urgent i coordinada**. **No és «un torn de treball»**: és una **situació de disponibilitat**. Comporta també l'**assistència amb caràcter preventiu** a altres serveis de la **carta de serveis** vigent i la **participació en activitats complementàries**. *(§1.1)*
@@ -67,9 +67,9 @@ Quines són les **dues modalitats** d'exercici de la guàrdia (art. 4.1)?
 
 **P07-GUAR-03 · 🔴 Avançat**
 Què és el **relleu** (art. 5)?
-- A) L'acte pel qual es dona **continuïtat al servei** i es **transmet la responsabilitat del comandament**, sobre la base de la informació de la situació operativa.
+- A) L'acte que dona **continuïtat al servei** i **transmet la responsabilitat del comandament**.
 - B) El canvi de torn del personal assignat a un parc.
-- C) La substitució d'un comandament per un altre de categoria superior en una intervenció.
+- C) La substitució d'un comandament per un altre de categoria superior en una intervenció en curs.
 - D) La incorporació del personal de la modalitat de localització al lloc de treball.
 
 *Solució:* **A)** — s'ha d'efectuar **sense interrompre el funcionament normal** del servei, i els criteris els fixa una **instrucció del director/a general**. La informació de base són els **recursos i serveis en curs o situacions de risc**. *(§1.2)*
@@ -158,11 +158,11 @@ En quins **tres àmbits** s'estructura la guàrdia (art. 3)?
 **P07-OPER-02 · 🔴 Avançat**
 Quina és la diferència essencial entre l'àmbit **operatiu** i el **de coordinació**?
 - A) L'operatiu és de la Generalitat i el de coordinació, compartit amb Protecció Civil.
-- B) L'operatiu és **al territori** i **mana la intervenció**; el de coordinació és **a sala** i **gestiona i assigna recursos**.
+- B) L'operatiu **mana la intervenció al territori**; el de coordinació **gestiona recursos a sala**.
 - C) L'operatiu actua en emergències i el de coordinació, en serveis preventius.
 - D) L'operatiu depèn del director general i el de coordinació, del subdirector general operatiu.
 
-*Solució:* **B)** — 🔴 Compte: qui **determina el nivell de comandament** és el **cap de coordinació territorial**, és a dir, **coordinació**, no operatiu. Les funcions **superiors de direcció i coordinació de la guàrdia** les exerceix el **subdirector/a general** competent en l'àmbit operatiu *(art. 6)*. *(§1.3)*
+*Solució:* **B)** — l'àmbit operatiu **mana la intervenció al territori**; el de coordinació **gestiona recursos a sala**. 🔴 Compte: qui **determina el nivell de comandament** és el **cap de coordinació territorial**, és a dir, **coordinació**, no operatiu. Les funcions **superiors de direcció i coordinació de la guàrdia** les exerceix el **subdirector/a general** competent en l'àmbit operatiu *(art. 6)*. *(§1.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -190,8 +190,8 @@ Quines categories poden fer la guàrdia de **cap operatiu** (art. 8)?
 
 **P07-OPER-05 · 🔴 Avançat**
 Quines categories poden fer la guàrdia de **sotscap territorial** (art. 10.2)?
-- A) **Sotsinspector** de l'escala executiva **o oficial o sergent** de l'escala tècnica, habilitats.
-- B) Inspector de l'escala superior o sotsinspector de l'escala executiva.
+- A) **Sotsinspector**, **oficial o sergent**, habilitats.
+- B) Inspector de l'escala superior o sotsinspector de l'escala executiva, habilitats.
 - C) Sergent, caporal o bomber de primera de l'escala tècnica.
 - D) Oficial o sergent de l'escala tècnica, exclusivament.
 
@@ -201,9 +201,9 @@ Quines categories poden fer la guàrdia de **sotscap territorial** (art. 10.2)?
 
 **P07-OPER-06 · 🔴 Avançat**
 Quines categories poden fer la guàrdia de **cap de sortida** (art. 11.2)?
-- A) Caporal o bomber de primera, i bomber de l'escala bàsica.
+- A) Caporal o bomber de primera, i també bomber de l'escala bàsica.
 - B) Sergent, caporal, bomber de primera i bomber.
-- C) **Sergent, caporal o bomber de primera** de l'escala tècnica, assignats a torns als parcs o als grups especials.
+- C) **Sergent, caporal o bomber de primera** de l'escala tècnica.
 - D) Oficial, sergent o caporal de l'escala tècnica.
 
 *Solució:* **C)** — 🔴 **el bomber de l'escala bàsica NO hi és**: és exactament el parany de `81/19.2#76`. ⚠️ El cap de sortida és **l'única posició sense procés d'habilitació** i l'única amb **modalitat de disponibilitat immediata al parc** *(art. 11.3)*. *(§1.3.1)*
@@ -223,9 +223,9 @@ Indica la resposta **INCORRECTA** sobre les posicions operatives:
 **P07-OPER-08 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre les posicions de guàrdia i els nivells de comandament:
 - A) El cap territorial és el cap d'intervenció de nivell 2.
-- B) El cap de sortida és l'única posició operativa amb procés d'habilitació.
+- B) El cap de sortida és l'única posició operativa amb procés d'habilitació i disponibilitat immediata.
 - C) El cap de torn és la quarta posició de l'àmbit operatiu.
-- D) El **cap de sortida** és el **comandament operatiu bàsic sobre el territori** i el **cap d'intervenció de nivell 1**.
+- D) El **cap de sortida** és el **comandament operatiu bàsic** i el cap d'intervenció de nivell 1.
 
 *Solució:* **D)** — el **cap territorial** és el de **nivell 3** (el de nivell 2 és el **sotscap territorial**); el cap de sortida és, al contrari, **l'única posició SENSE procés d'habilitació** i l'única amb **disponibilitat immediata al parc** *(art. 11.3)*; i el **cap de torn** és de l'àmbit **de coordinació** *(art. 18)*, no de l'operatiu. *(§1.3.1 · §1.3.2 · §1.4)*
 
@@ -256,8 +256,8 @@ Quines categories poden fer la guàrdia de **cap territorial** (art. 9)?
 
 **P07-OPER-11 · 🔴 Avançat**
 Què té d'excepcional la posició de **cap de sortida** respecte de les altres tres posicions operatives?
-- A) Que és l'única **sense procés d'habilitació** i l'única amb **disponibilitat immediata al parc**.
-- B) Que és l'única que no assumeix el comandament de cap servei.
+- A) És l'única **sense habilitació** i amb **disponibilitat immediata al parc**.
+- B) Que és l'única que no assumeix el comandament de cap servei ni intervenció.
 - C) Que és l'única que depèn del cap de coordinació territorial.
 - D) Que és l'única que es cobreix per torn rotatori.
 
@@ -371,9 +371,9 @@ Durant i després d'un servei, qui recull les dades per al comunicat d'actuació
 **P07-COOR-01 · 🔴 Avançat**
 Què és la **Sala Central de Bombers (SCB)** i qui n'és el responsable màxim?
 - A) El centre de coordinació d'una regió d'emergències; el responsable n'és el cap de coordinació territorial.
-- B) El **centre superior de l'àmbit de coordinació** de la guàrdia; el responsable màxim n'és el **subdirector general operatiu**.
+- B) El **centre superior de coordinació** de la guàrdia; el responsable és el **subdirector general operatiu**.
 - C) La sala de la qual depenen els parcs de bombers; el responsable n'és el cap de torn.
-- D) El centre de recepció de trucades del 112; el responsable n'és el director general.
+- D) El centre de recepció de trucades del 112 per a incendis; el responsable n'és el director general del Cos.
 
 *Solució:* **B)** `[art. 13]` — la **SCB** és el **centre superior de l'àmbit de coordinació** de la guàrdia, i el seu responsable màxim és el **subdirector general operatiu**. Garanteix la **gestió, coordinació i supervisió estratègica de la totalitat dels serveis** i la **cobertura més equilibrada** de tot el territori. Les **sales de control territorial (SCT)** **en depenen operativament** `[art. 15]`. *(§1.3.2)*
 
@@ -381,9 +381,9 @@ Què és la **Sala Central de Bombers (SCB)** i qui n'és el responsable màxim?
 
 **P07-COOR-02 · 🔴 Avançat**
 Qui és el **responsable de l'àmbit de coordinació de la guàrdia de Catalunya**?
-- A) El cap de coordinació territorial.
+- A) El cap de coordinació territorial de cada regió.
 - B) El subdirector general operatiu.
-- C) El **cap de coordinació de la SCB**, amb categoria d'**inspector** habilitat.
+- C) El **cap de coordinació de la SCB** (inspector).
 - D) El cap operatiu de guàrdia.
 
 *Solució:* **C)** `[art. 14]` — assumeix el dispositiu que depèn de la SCB. El **cap de coordinació territorial** `[art. 16]` ho és de la **seva SCT**, i pot ser **inspector o sotsinspector** habilitats. *(§1.3.2)*
@@ -414,8 +414,8 @@ Com es defineix el **parc de bombers** en el Decret 276/2016 (art. 17)?
 
 **P07-COOR-05 · 🔴 Avançat**
 Què caracteritza l'**àmbit de suport** (art. 19)?
-- A) Que és una estructura d'**assessorament i suport al comandament** en els àmbits de coordinació i operatiu, desplegada mitjançant les **especialitats** i el **suport logístic**.
-- B) Que assumeix el comandament de les intervencions que requereixen especialitats.
+- A) Que **assessora i dona suport al comandament** mitjançant les **especialitats** i el **suport logístic**.
+- B) Que assumeix el comandament de les intervencions que requereixen especialitats o suport logístic.
 - C) Que depèn directament del cap de coordinació de la Sala Central de Bombers.
 - D) Que només s'activa en emergències de nivell de comandament 4 o 5.
 
@@ -437,9 +437,9 @@ Indica la resposta **INCORRECTA** sobre l'àmbit de coordinació:
 **P07-COOR-07 · 🔴 Avançat**
 Què són les **sales de control territorial** (art. 15) i de qui depenen?
 - A) Els centres superiors de coordinació, dels quals depèn la SCB.
-- B) Unitats territorials bàsiques que garanteixen la resposta operativa.
+- B) Unitats territorials bàsiques que garanteixen la resposta operativa i depenen directament de la regió.
 - C) Òrgans d'assessorament del comandament operatiu.
-- D) Centres de guàrdia que assumeixen la planificació i gestió dels recursos del seu àmbit, i **depenen operativament de la SCB**.
+- D) Centres de guàrdia que gestionen els recursos del seu àmbit i **depenen operativament de la SCB**.
 
 *Solució:* **D)** — La **SCB** és el **centre superior** —una, per a tot Catalunya— i les **SCT** en **depenen operativament**. La **unitat territorial bàsica** és el **parc** (art. 17), i l'**assessorament** és l'àmbit de **suport** (art. 19). *(§1.3.2)*
 
@@ -470,8 +470,8 @@ De qui depèn **funcionalment** el cap de torn d'un parc (art. 18)?
 **P07-COOR-10 · 🔴 Avançat**
 Qui pot exercir la funció d'**assessorament** de l'àmbit de suport (art. 19)?
 - A) Només el personal que ocupa una posició de guàrdia.
-- B) Els caps de coordinació territorial, dins del seu àmbit.
-- C) **Personal tècnic adscrit a la unitat competent en PEIS**, amb independència de les posicions de guàrdia.
+- B) Els caps de coordinació territorial, dins del seu àmbit i en la seva posició de guàrdia.
+- C) **Personal tècnic de la unitat competent en PEIS**, encara que no faci guàrdia.
 - D) Exclusivament els comandaments de les especialitats.
 
 *Solució:* **C)** — la pot exercir **personal tècnic adscrit a la unitat competent en PEIS**, i ho fa **amb independència de les posicions de guàrdia**. És la nota que singularitza l'àmbit de suport: l'assessorament **no depèn d'ocupar una posició de guàrdia**. L'àmbit es desplega per les **especialitats** i el **suport logístic**, s'organitza per **torn rotatori** i el seu abast el fixa una **instrucció del director general**. *(§1.3.3)*
@@ -528,8 +528,8 @@ Qui assumeix la funció de **cap d'intervenció al nivell 3** (art. 21.2)?
 Qui **determina el nivell de comandament** d'un servei (art. 22)?
 - A) El cap d'intervenció que arriba primer a l'escenari.
 - B) El subdirector general de l'àmbit operatiu.
-- C) El cap de coordinació de la Sala Central de Bombers.
-- D) El **cap de coordinació territorial** corresponent, segons la **informació rebuda i l'escenari**.
+- C) El cap de coordinació de la Sala Central de Bombers, segons el risc potencial.
+- D) El **cap de coordinació territorial**, segons la informació i l'escenari.
 
 *Solució:* **D)** — 🔴 el nivell **pot variar** a petició del **cap d'intervenció**, del **cap de coordinació territorial**, o per decisió del **subdirector general** de l'àmbit operatiu **a través del cap de coordinació de la SCB**. Fixa't que el subdirector **no ho fa directament**: hi passa pel cap de coordinació de la SCB. *(§1.4)*
 
@@ -548,10 +548,10 @@ Qui assumeix el **cap d'intervenció al nivell 5**?
 
 **P07-NIV-05 · 🔴 Avançat**
 Què estableix la **disposició transitòria primera** del Decret 276/2016?
-- A) Que els **sotsinspectors** que exercien la guàrdia com a **cap operatiu** o ocupaven el lloc de **cap de regió d'emergències** poden **continuar exercint la funció de cap operatiu** mentre ocupin el lloc i, en tot cas, **fins a l'habilitació dels inspectors** que superin el **primer procés selectiu** de la categoria.
-- B) Que els sotsinspectors poden exercir indefinidament la funció de cap operatiu.
+- A) Que els **sotsinspectors** que feien de **cap operatiu** poden continuar **fins a l'habilitació dels inspectors**.
+- B) Que els sotsinspectors que feien de cap operatiu poden continuar exercint la funció indefinidament, sense límit.
 - C) Que fins al desplegament del Decret el nivell de comandament el fixa el cap d'intervenció.
-- D) Que les sales de control territorial mantenen les funcions de les antigues centrals territorials.
+- D) Que les sales de control territorial mantenen les funcions de les antigues centrals territorials fins al 2020.
 
 *Solució:* **A)** — les **DT segona i tercera** regulen el règim d'**aplicació progressiva** de les posicions i habilitacions fins al desplegament ple del sistema. *(§1.5)*
 
@@ -592,9 +592,9 @@ Qui assumeix el cap d'intervenció al **nivell 4**?
 
 **P07-NIV-09 · 🔴 Avançat**
 A instància de qui pot **variar** el nivell de comandament d'un servei (art. 22)?
-- A) Només del cap de coordinació territorial que el va determinar.
-- B) Del cap d'intervenció, del cap de coordinació territorial, o per decisió del subdirector general operatiu **a través del cap de coordinació de la SCB**.
-- C) De qualsevol comandament present a la intervenció.
+- A) Només del cap de coordinació territorial que el va determinar, segons l'evolució de l'escenari.
+- B) Del cap d'intervenció, del territorial o del subdirector **a través del cap de la SCB**.
+- C) De qualsevol comandament present a la intervenció, comunicant-ho a la sala de control territorial.
 - D) Del director general, mitjançant circular.
 
 *Solució:* **B)** — Tres vies, i la tercera amb un **conducte obligat**: el subdirector general decideix **a través del cap de coordinació de la SCB**. Qui el **determina** inicialment és el **cap de coordinació territorial**, segons la informació rebuda i l'escenari. *(§1.4)*
@@ -616,7 +616,7 @@ Mitjançant quin instrument es desenvolupen les funcions i posicions del sistema
 Amb quin criteri s'ordenen els **cinc nivells** del sistema de comandament (art. 21.1)?
 - A) De més a menys àmbit territorial afectat.
 - B) Segons la categoria professional de qui assumeix el comandament.
-- C) De menys a més **gravetat o risc potencial** del servei o de l'emergència.
+- C) De menys a més **gravetat o risc potencial**.
 - D) Segons el nombre de dotacions mobilitzades.
 
 *Solució:* **C)** — L'ordre és per **gravetat o risc potencial**, de menys a més. Que coincideixi amb l'escala de categories és una **conseqüència**, no el criteri — i confondre-ho és el parany. *(§1.4)*
@@ -626,8 +626,8 @@ Amb quin criteri s'ordenen els **cinc nivells** del sistema de comandament (art.
 **P07-NIV-12 · ⚫ Molt difícil**
 Segons el Decret 276/2016, qui **determina** el nivell de comandament d'un servei i com pot **variar**?
 - A) El determina el cap d'intervenció en arribar al lloc, i el pot modificar el cap de coordinació territorial.
-- B) El determina el cap de coordinació territorial; pot variar a petició del cap d'intervenció o del mateix cap de coordinació territorial, o per decisió del subdirector general operatiu a través del cap de coordinació de la Sala Central de Bombers.
-- C) El determina el cap de coordinació de la Sala Central de Bombers, i només el pot variar el subdirector general operatiu.
+- B) El cap de coordinació territorial; pot variar a petició del cap d'intervenció o d'ell mateix, o pel subdirector a través de la SCB.
+- C) El determina el cap de coordinació de la Sala Central de Bombers, i només el pot variar el subdirector general operatiu per escrit.
 - D) El determina el subdirector general operatiu, com a responsable màxim de la Sala Central, i el pot variar el cap de torn del parc.
 
 *Solució:* **B)** — l'**art. 22** atribueix la determinació del nivell al **cap de coordinació territorial**, segons la informació rebuda i l'escenari. Pot variar **a petició del cap d'intervenció**, **del cap de coordinació territorial** o **per decisió del subdirector general** de l'àmbit operatiu, que actua **a través del cap de coordinació de la Sala Central de Bombers**. Els paranys: el cap d'intervenció **pot demanar** el canvi, però no fixa el nivell; el cap de coordinació de la SCB és el **canal** del subdirector, no qui el determina; i el subdirector és el responsable màxim de la SCB, però no fixa el nivell de cada servei. *(§1.3.2 · §1.4)*
@@ -671,7 +671,7 @@ Quin d'aquests òrgans **NO** forma part de l'estructura del Departament d'Inter
 
 **P07-DEPT-02 · 🔴 Avançat**
 Quins organismes estan **adscrits** al Departament (art. 1.2)?
-- A) El **Servei Català de Trànsit**, l'**ISPC** i el **Centre d'Atenció i Gestió de Trucades d'Urgència 112 Catalunya**.
+- A) El **Servei Català de Trànsit**, l'**ISPC** i el **112 Catalunya**.
 - B) El Servei Català de Trànsit i l'ISPC, únicament.
 - C) L'ISPC, el 112 i l'Agència Catalana de l'Aigua.
 - D) El Servei Català de Trànsit, el 112 i la Direcció General de Protecció Civil.
@@ -706,9 +706,9 @@ Indica la resposta INCORRECTA sobre el Departament d'Interior (Decret 12/2023):
 
 **P07-DGPEIS-01 · 🔴 Avançat**
 Què correspon al **director/a general** de la DGPEIS (art. 36.2)?
-- A) El **comandament del Cos de Bombers** i la **direcció, coordinació i inspecció** dels serveis i les seves instal·lacions.
+- A) El **comandament del Cos** i la **direcció, coordinació i inspecció** dels serveis.
 - B) El comandament operatiu del Cos i la direcció de les intervencions de nivell 5.
-- C) L'execució de les competències del Departament, sense funcions de comandament.
+- C) L'execució de les competències del Departament, sense cap funció de comandament sobre el Cos.
 - D) La direcció de la Sala Central de Bombers i de les sales de control territorial.
 
 *Solució:* **A)** — a la **DGPEIS** com a òrgan li corresponen l'**execució i el compliment** de les missions i competències del Departament en matèria de prevenció, extinció d'incendis i salvaments *(art. 36.1)*. El **comandament operatiu** és de la **SG Operativa** *(art. 38)*. *(§2.2)*
@@ -718,11 +718,11 @@ Què correspon al **director/a general** de la DGPEIS (art. 36.2)?
 **P07-DGPEIS-02 · 🔴 Avançat**
 Quants òrgans depenen de la DGPEIS (art. 36.4) i quins són?
 - A) Quatre divisions operatives.
-- B) Cinc subdireccions generals.
-- C) **Sis**: cinc subdireccions generals (**Operativa · Tècnica · Contractació i Pressupost · Persones i Organització · Assumptes Jurídics i Institucionals**) i l'**Àrea de Comunicació i Premsa**.
-- D) Set: sis subdireccions generals i una àrea.
+- B) Cinc subdireccions generals, sense cap àrea.
+- C) **Sis**: cinc subdireccions i l'**Àrea de Comunicació i Premsa**.
+- D) Set: sis subdireccions generals i l'Àrea de Comunicació i Premsa.
 
-*Solució:* **C)** — ⚖️ **discrepància del consolidat**: l'**art. 36.4** llista la **«SG Tècnica»**, però l'**art. 37.1** (redacció del Decret 16/2026) parla de la **«SG de Suport Tècnic, Avaluació i Prevenció»**. Es recullen **tots dos noms**. ⚠️ La **«SG d'Administració i Recursos»** existeix al Decret (art. 96) però **dins la DG de Protecció Civil**, no la DGPEIS. *(§2.2 · §2.4)*
+*Solució:* **C)** — en depenen **sis** òrgans: cinc **subdireccions** generals (Operativa · Tècnica · Contractació i Pressupost · Persones i Organització · Assumptes Jurídics i Institucionals) i l'**Àrea de Comunicació i Premsa**. ⚖️ **discrepància del consolidat**: l'**art. 36.4** llista la **«SG Tècnica»**, però l'**art. 37.1** (redacció del Decret 16/2026) parla de la **«SG de Suport Tècnic, Avaluació i Prevenció»**. Es recullen **tots dos noms**. ⚠️ La **«SG d'Administració i Recursos»** existeix al Decret (art. 96) però **dins la DG de Protecció Civil**, no la DGPEIS. *(§2.2 · §2.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -764,11 +764,11 @@ Quins són els **quatre nivells estructurals** dels òrgans **territorials** del
 **P07-ESTR-02 · 🔴 Avançat**
 Quantes són les **regions d'emergències** i quines?
 - A) Sis: Centre, Girona, Lleida, Tarragona, Metropolitana Nord i Metropolitana Sud.
-- B) Set: Centre, Girona, Lleida, Tarragona, Terres de l'Ebre, Barcelona i Metropolitana.
+- B) Set: Centre, Girona, Lleida, Tarragona, Terres de l'Ebre, Barcelona ciutat i Metropolitana.
 - C) Vuit, coincidents amb les vegueries.
-- D) **Set**: **Centre, Girona, Lleida, Tarragona, les Terres de l'Ebre, Metropolitana Nord i Metropolitana Sud**.
+- D) **Set**: Centre, Girona, Lleida, Tarragona, **Terres de l'Ebre** i **Metropolitana Nord i Sud**.
 
-*Solució:* **D)** `[art. 37.8]` — **comprenen les comarques i municipis que s'estableixin per ordre del conseller/a**, i són la **denominació operativa de les «brigades»** de l'art. 24 de la Llei 5/1994 `[art. 37.9]`. *(§2.3)*
+*Solució:* **D)** `[art. 37.8]` — són **set**: **Centre**, **Girona**, **Lleida**, **Tarragona**, **Terres de l'Ebre**, **Metropolitana Nord** i **Metropolitana Sud**. **comprenen les comarques i municipis que s'estableixin per ordre del conseller/a**, i són la **denominació operativa de les «brigades»** de l'art. 24 de la Llei 5/1994 `[art. 37.9]`. *(§2.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -853,8 +853,8 @@ Qui és la **persona titular** de la Subdirecció General Operativa (art. 38.3)?
 
 **P07-SGO-02 · 🔴 Avançat**
 Quantes **divisions** depenen de la Subdirecció General Operativa i quines són?
-- A) **Quatre**: **Planificació i Gestió · Emergències Climàtiques i Grups Operatius Especials · Operacions · Coordinació d'Emergències**.
-- B) Tres: Planificació i Gestió, Operacions i Coordinació d'Emergències.
+- A) **Quatre**: Planificació i Gestió · Emergències Climàtiques i GOE · Operacions · Coordinació d'Emergències.
+- B) Tres: Planificació i Gestió, Operacions i Coordinació d'Emergències, més l'Àrea de Mitjans Aeris i la de Voluntaris.
 - C) Cinc, una per cada subdirecció general de la DGPEIS.
 - D) Quatre: Planificació, Prevenció, Operacions i Logística.
 
@@ -865,8 +865,8 @@ Quantes **divisions** depenen de la Subdirecció General Operativa i quines són
 **P07-SGO-03 · 🔴 Avançat**
 De quina divisió depenen el **GRAF**, el **GRAE** i el **GEM**?
 - A) De la Divisió d'Operacions.
-- B) De la **Divisió d'Emergències Climàtiques i Grups Operatius Especials** *(art. 42)*.
-- C) De la Divisió de Coordinació d'Emergències.
+- B) De la **Divisió d'Emergències Climàtiques i GOE**.
+- C) De la Divisió de Coordinació d'Emergències i Sales.
 - D) De la Divisió de Planificació i Gestió.
 
 *Solució:* **B)** — hi depenen l'**Àrea de Gestió dels Grups Operatius Especials**, l'**Àrea d'Emergències Meteorològiques i Climàtiques**, l'**Àrea del GRAF**, l'**Àrea del GRAE** —amb la **Unitat de Recerques i de Rescat de Muntanya** i la **Unitat Aquàtica i d'Incidents Marítims**— i la **Unitat del GEM**. *(§2.4)*
@@ -875,12 +875,12 @@ De quina divisió depenen el **GRAF**, el **GRAE** i el **GEM**?
 
 **P07-SGO-04 · 🔴 Avançat**
 Quines unitats depenen de l'**Àrea Tècnica d'Emergències** (Divisió d'Operacions)?
-- A) La Unitat de Recerques i Rescat de Muntanya i la Unitat Aquàtica.
+- A) La Unitat de Recerques i Rescat de Muntanya, la Unitat Aquàtica i la Unitat de Subsòl.
 - B) La Unitat de Prevenció Operativa i la Unitat de Suport Operatiu.
-- C) La **Unitat de Riscos Tecnològics**, la **Unitat de Col·lapses Estructurals** i la **Unitat d'Incendis Estructurals**.
+- C) Les unitats de **Riscos Tecnològics**, **Col·lapses Estructurals** i **Incendis Estructurals**.
 - D) L'Àrea de Mitjans Aeris i la Unitat de Suport Operatiu.
 
-*Solució:* **C)** `[arts. 48, 49 i 50]` — de la **Divisió d'Operacions** *(art. 46)* en depenen també l'**Àrea d'Innovació i Desenvolupament Operatiu** i la **Unitat de Prevenció Operativa** *(art. 51)*. *(§2.4)*
+*Solució:* **C)** `[arts. 48, 49 i 50]` — de l'**Àrea Tècnica d'Emergències** depenen les unitats de **Riscos Tecnològics**, **Col·lapses Estructurals** i **Incendis Estructurals**. de la **Divisió d'Operacions** *(art. 46)* en depenen també l'**Àrea d'Innovació i Desenvolupament Operatiu** i la **Unitat de Prevenció Operativa** *(art. 51)*. *(§2.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -909,9 +909,9 @@ Quines àrees depenen de la **Divisió de Planificació i Gestió** (art. 39)?
 **P07-SGO-07 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre els **òrgans territorials** de la SG Operativa:
 - A) Les regions d'emergències fan la direcció tàctica del territori.
-- B) L'**Àrea d'Operacions** **dirigeix i inspecciona els parcs** i la Sala Territorial de la regió *(art. 57)*.
+- B) L'**Àrea d'Operacions** **dirigeix i inspecciona els parcs** i la Sala Territorial.
 - C) Els parcs depenen directament de la Subdirecció General Operativa.
-- D) Les unitats territorials assumeixen la direcció estratègica de la regió.
+- D) Les unitats territorials assumeixen la direcció estratègica de la regió i dels seus parcs.
 
 *Solució:* **B)** — la cadena **territorial** és **Regió → Àrea d'Operacions → Unitat territorial → Parc**. Les **regions** fan la **direcció estratègica** *(art. 56)*, les **unitats territorials** són el **nivell operatiu intermedi** *(art. 58)* i els **parcs** **realitzen les sortides** dels sinistres del seu àmbit i les assignades per la regió *(art. 60)*. *(§2.4)*
 
@@ -932,7 +932,7 @@ Quina d'aquestes **NO** és una funció de la Subdirecció General Operativa (ar
 Assenyala la resposta **CORRECTA** sobre l'organigrama de la Subdirecció General Operativa després del Decret 16/2026:
 - A) L'Àrea de Mitjans Aeris depèn de la Divisió d'Emergències Climàtiques i Grups Operatius Especials.
 - B) L'Àrea de Bombers Voluntaris depèn de la Divisió de Coordinació d'Emergències.
-- C) La Unitat de Col·lapses Estructurals depèn de l'Àrea Tècnica d'Emergències, dins la Divisió d'Operacions.
+- C) La Unitat de Col·lapses Estructurals depèn de l'Àrea Tècnica d'Emergències (Div. d'Operacions).
 - D) La Unitat del Grup d'Emergències Mèdiques (GEM) depèn de l'Àrea del Grup d'Actuacions Especials (GRAE).
 
 *Solució:* **C)** — la **Unitat de Col·lapses Estructurals** (art. 49) depèn de l'**Àrea Tècnica d'Emergències**, juntament amb la de Riscos Tecnològics i la d'Incendis Estructurals, dins la **Divisió d'Operacions**. Els paranys: l'**Àrea de Mitjans Aeris** és de la **Divisió de Coordinació d'Emergències**; l'**Àrea de Bombers Voluntaris** és de la **Divisió de Planificació i Gestió**; i la **Unitat del GEM** depèn directament de la **Divisió d'Emergències Climàtiques i Grups Operatius Especials**, no del GRAE, del qual pengen la Unitat de Recerques i Rescat de Muntanya i la Unitat Aquàtica i d'Incidents Marítims. *(§2.4)*

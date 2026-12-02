@@ -179,9 +179,9 @@ Què és el **datum**?
 **P14-PROJ-04 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre l'evolució dels datums a Espanya i Europa:
 - A) L'ED50 i el WGS84 donen sempre exactament les mateixes coordenades.
-- B) El WGS84 és el datum oficial adoptat per la UE des del 1989.
-- C) Espanya i Europa feien servir l'**ED50** i la navegació per satèl·lit el **WGS84**, amb diferències de fins a **200 m**; la UE va adoptar l'**ETRS89**, gairebé idèntic al WGS84.
-- D) L'ETRS89 va substituir el WGS84 a tot el món.
+- B) El WGS84 és el datum oficial adoptat per la Unió Europea des del 1989, en lloc de l'ED50.
+- C) L'**ED50** i el **WGS84** diferien fins a **200 m**; la UE va adoptar l'**ETRS89**.
+- D) L'ETRS89 va substituir el WGS84 a tot el món, també per a la navegació per satèl·lit.
 
 *Solució:* **C)** — aquella diferència de fins a **200 m** és la que provocava desajustos entre mapes i GPS. L'**ETRS89** (1989) és avui l'oficial **a Europa** —no a tot el món, per això «L'ETRS89 va substituir el WGS84 a tot el món» és fals— i encara circulen mapes antics amb altres datums. *(§2.2.3)*
 
@@ -292,8 +292,8 @@ Assenyala la resposta **CORRECTA** sobre les coordenades **geogràfiques**:
 Indica la resposta **INCORRECTA** sobre el sistema UTM:
 - A) El va definir l'exèrcit dels EUA a la dècada de 1940.
 - B) Es basa en la projecció transversa de Mercator.
-- C) Cada fus es divideix en 20 zones entre els paral·lels −80° i 84°.
-- D) Inclou els casquets polars, cosa que el fa vàlid per a tota la superfície terrestre.
+- C) Cada fus es divideix en 20 zones de latitud entre els paral·lels −80° i 84°.
+- D) Inclou els casquets polars i és vàlid per a tota la Terra.
 
 *Solució:* **D)** — és fals que l'UTM inclogui els **casquets polars**: precisament **s'exclouen**, i per això les zones van només **dels −80° als 84°** de latitud. La resta és correcte: el va definir l'**exèrcit dels EUA** a la **dècada de 1940**, es basa en la **projecció transversa de Mercator** i cada fus es divideix en **20 zones**, identificades amb lletres de la **C a la X** començant des del **sud**. *(§2.2.2)*
 
@@ -427,7 +427,7 @@ Quin avantatge té l'**escala gràfica** sobre la numèrica?
 - A) Que és més precisa en distàncies llargues.
 - B) Que indica també l'equidistància.
 - C) Que permet calcular superfícies directament.
-- D) Que si el mapa s'amplia o es redueix, es **redimensiona amb ell** i manté la relació amb la realitat.
+- D) Que es **redimensiona amb el mapa**.
 
 *Solució:* **D)** — l'avantatge de l'**escala gràfica** és que si el mapa **s'amplia o es redueix es redimensiona amb ell** i manté la relació amb la realitat, cosa que la numèrica no fa. Una fotocòpia ampliada o un mapa digital fan que l'escala **numèrica** deixi de ser certa, però la barra gràfica creix o s'encongeix amb el dibuix. Per això als mapes digitals l'escala numèrica no té gaire sentit (depèn de la mida de la pantalla) i s'hi fa servir el concepte de **zoom** més una escala gràfica que s'ajusta automàticament. *(§2.3.2)*
 
@@ -435,8 +435,8 @@ Quin avantatge té l'**escala gràfica** sobre la numèrica?
 
 **P14-MAPA-07 · 🟡 Mitjà**
 Quina diferència hi ha entre un mapa **ràster** i un de **vectorial**?
-- A) El ràster és una imatge, ocupa més memòria i es **pixel·la** en fer zoom; el vectorial es basa en entitats geomètriques, ocupa menys i **no es pixel·la**.
-- B) El ràster només existeix en paper i el vectorial només en digital.
+- A) El ràster és una imatge que **es pixel·la**; el vectorial, **no**.
+- B) El ràster només existeix en paper i el vectorial només en format digital.
 - C) El vectorial es pixel·la i el ràster no.
 - D) El ràster és sempre offline i el vectorial sempre online.
 
@@ -459,8 +459,8 @@ Segons la seva naturalesa, com poden ser els elements representats en un mapa?
 Què és l'**ombrejat** d'un mapa?
 - A) La representació de les zones de vegetació densa.
 - B) La marca de les zones sense cobertura de dades.
-- C) L'enfosquiment d'àrees com si el terreny estigués il·luminat des d'una direcció, per crear sensació tridimensional.
-- D) La representació de les zones d'ombra reals segons l'hora del dia.
+- C) L'enfosquiment com si una llum vingués d'una direcció, per donar **relleu**.
+- D) La representació de les zones d'ombra reals segons l'hora del dia i l'estació.
 
 *Solució:* **C)** — l'**ombrejat** és l'enfosquiment d'àrees com si el terreny estigués **il·luminat des d'una direcció**, per crear **sensació tridimensional**. La font de llum se situa generalment al **nord-oest**, però ⚠️ aquesta orientació és **totalment arbitrària** i no correspon a cap posició real del sol: l'únic objectiu és que el relleu es llegeixi bé. Per això «La representació de les zones d'ombra reals segons l'hora del dia» és fals. *(§2.3.5)*
 
@@ -593,8 +593,8 @@ Quants dies l'any surt el sol exactament per l'est?
 Com s'orienta amb un rellotge de manetes?
 - A) S'apunta el 12 cap al sol i la maneta de les hores marca el nord.
 - B) Es posa l'hora oficial i s'apunta el 6 cap al sol.
-- C) S'apunta la maneta dels minuts cap al sol i el 12 marca l'est.
-- D) Amb l'**hora solar**, s'apunta la maneta de les **hores** cap al sol; la **bisectriu** entre aquesta maneta i el **12** assenyala el **sud**.
+- C) S'apunta la maneta dels minuts cap al sol i el 12 marca l'est, amb l'hora oficial.
+- D) Maneta de les **hores** al sol (**hora solar**); la **bisectriu** amb el 12 és el **sud**.
 
 *Solució:* **D)** — dos detalls que el tribunal pot canviar: ha de ser **hora solar** (no oficial) i el que apunta al sol és la maneta de les **hores** (no el 12 ni els minuts). El rellotge s'aguanta **horitzontalment**. *(§3.2.2)*
 
@@ -603,9 +603,9 @@ Com s'orienta amb un rellotge de manetes?
 **P14-ORI-07 · 🟡 Mitjà**
 Com es localitza l'**Estrella Polar** a partir de l'Ossa Major?
 - A) És l'estrella més brillant de la constel·lació.
-- B) Les dues estrelles de l'extrem de la "cullera" hi apunten, a una distància **quatre vegades** superior a la que les separa.
+- B) Les dues estrelles de la «cullera» hi apunten a **quatre vegades** la seva distància.
 - C) És la que tanca el mànec del "Carro".
-- D) Cal esperar que es posi l'Ossa Major per veure-la.
+- D) Cal esperar que es posi l'Ossa Major per veure-la sobre l'horitzó del nord, de nit.
 
 *Solució:* **B)** — les **dues estrelles de l'extrem de la «cullera»** hi apunten, a una distància **quatre vegades** superior a la que les separa. La Polar assenyala directament el **nord geogràfic** (no el magnètic) i resta fixa. És de **segona magnitud**, o sigui **no gaire brillant** —per això «És l'estrella més brillant de la constel·lació» és fals—, però es reconeix bé perquè al voltant no hi ha altres estels brillants. Si l'Ossa Major no és visible, la **bisectriu** de qualsevol dels dos angles de la "W" de **Cassiopea** hi apunta aproximadament. *(§3.2.3)*
 
@@ -626,10 +626,10 @@ Què indica la Lluna sobre l'orientació?
 Assenyala la resposta **CORRECTA** sobre l'orientació del mapa:
 - A) El mapa sempre s'ha de llegir amb el nord cap amunt i els textos drets.
 - B) Un mapa orientat és aquell l'escala del qual coincideix amb la del terreny.
-- C) La bona pràctica és orientar el nord del mapa cap al nord veritable i situar-se encarat cap on es vol anar, **encara que el mapa quedi del revés i els textos girats**.
-- D) Sense brúixola és impossible orientar un mapa.
+- C) Cal orientar el nord del mapa al nord real, **encara que quedi del revés**.
+- D) Sense brúixola és impossible orientar un mapa de manera fiable sobre el terreny.
 
-*Solució:* **C)** — el risc de llegir-lo sempre amb el nord amunt és que, si estem encarats al sud, **el terreny està girat 180° respecte al mapa** i és facilíssim equivocar-se. I sense brúixola també es pot orientar: agafant referències properes del terreny (un turó, l'orientació de la carretera, una edificació, la forma d'un camp) i girant el mapa fins que coincideixin. *(§3.1)*
+*Solució:* **C)** — cal orientar el **nord** del mapa cap al **nord** real i encarar-se cap on es vol anar, **encara que** el mapa **quedi del revés**. el risc de llegir-lo sempre amb el nord amunt és que, si estem encarats al sud, **el terreny està girat 180° respecte al mapa** i és facilíssim equivocar-se. I sense brúixola també es pot orientar: agafant referències properes del terreny (un turó, l'orientació de la carretera, una edificació, la forma d'un camp) i girant el mapa fins que coincideixin. *(§3.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -670,7 +670,7 @@ Per on surt i per on es pon el sol al solstici d'hivern?
 On és aproximadament el sol a les 15:00 hores solars?
 - A) Al sud-est.
 - B) Al sud.
-- C) A l'oest.
+- C) A l'oest-sud-oest.
 - D) Al sud-oest.
 
 *Solució:* **D)** — de manera aproximada, en hores solars: **6:00 a l'est**, **9:00 al SE**, **12:00 al sud**, **15:00 al SO** i **18:00 a l'oest**. *(§3.2.1)*
@@ -771,8 +771,8 @@ Què és l'efecte **multicamí** com a font d'error del GNSS?
 El senyal GNSS depèn de la cobertura de telefonia mòbil?
 - A) Sí: sense cobertura no hi ha posició.
 - B) Sí, però només en dispositius dedicats.
-- C) No: el senyal GNSS és **independent** de la cobertura mòbil; sense dades s'obté posició, però només funcionen els mapes descarregats en local.
-- D) No, i tampoc calen mapes descarregats per veure el mapa.
+- C) No: és **independent**, però sense dades només hi ha mapes descarregats.
+- D) No, i tampoc calen mapes descarregats per veure el mapa sense cobertura.
 
 *Solució:* **C)** — **no**: el senyal GNSS és **independent** de la cobertura mòbil. Sense dades s'obté posició, però **només funcionen els mapes descarregats**. És una distinció que confon molt: el que es perd sense cobertura **no és la posició, sinó el mapa**. D'aquí la importància dels **mapes offline** en zones sense cobertura. *(§4.4.1 · §2.3.1)*
 
@@ -780,7 +780,7 @@ El senyal GNSS depèn de la cobertura de telefonia mòbil?
 
 **P14-GNSS-06 · 🟡 Mitjà**
 Què és un **waypoint** i què és un **track**?
-- A) El waypoint és un punt d'interès que l'usuari guarda com a referència; el track és l'enregistrament del recorregut.
+- A) Waypoint: punt d'interès guardat; track: el recorregut gravat.
 - B) El waypoint és el recorregut i el track el punt de destinació.
 - C) Tots dos són sinònims de ruta calculada.
 - D) El waypoint és la posició del satèl·lit i el track la seva òrbita.
@@ -791,10 +791,10 @@ Què és un **waypoint** i què és un **track**?
 
 **P14-GNSS-07 · 🟡 Mitjà**
 Quina diferència hi ha entre un programari **visor de mapes** i un **navegador**?
-- A) El visor només mostra mapes i posició; el navegador hi afegeix cerca de destinació, càlcul de la ruta òptima, guiatge pas a pas i recàlcul si ens desviem.
+- A) El navegador hi afegeix **destinació, ruta òptima i guiatge**.
 - B) El visor funciona sense GNSS i el navegador no.
 - C) El navegador només existeix integrat als vehicles.
-- D) Són el mateix producte amb dos noms comercials.
+- D) Són el mateix producte comercialitzat amb dos noms diferents.
 
 *Solució:* **A)** — el navegador és **un pas més enllà**: mapes digitals + GPS + programari que calcula i guia. Hi afegeix informació en temps real (hora d'arribada, límits de velocitat, embussos) i guiatge per pantalla, veu o realitat augmentada. Els **navegadors de vehicles** en són el cas integrat, però no l'únic — per això «El navegador només existeix integrat als vehicles» és fals. *(§3 · §4.4.1 · §4.4.2 · §4.5)*
 
@@ -802,8 +802,8 @@ Quina diferència hi ha entre un programari **visor de mapes** i un **navegador*
 
 **P14-GNSS-08 · 🔴 Avançat**
 Què és la funció **RTH/RTL** d'un dron i què és un **geofence**?
-- A) RTH és el registre del vol; el geofence, l'alçada màxima permesa.
-- B) RTH és el retorn automàtic al punt d'enlairament; el geofence, un perímetre virtual perquè el dron no surti d'una àrea.
+- A) RTH és el registre automàtic del vol; el geofence, l'alçada màxima de vol permesa.
+- B) RTH: retorn automàtic a l'enlairament; geofence: perímetre que no pot sortir.
 - C) Totes dues són sistemes de comunicació amb el pilot.
 - D) RTH és la ruta programada; el geofence, la velocitat màxima.
 
@@ -893,8 +893,8 @@ Quina amplada mínima ha de tenir un camí perquè es classifiqui com a **primar
 **P14-COE-04 · 🟡 Mitjà**
 Què caracteritza un camí **secundari** a la COE?
 - A) Que el creuament és possible en qualsevol punt.
-- B) Que el creuament és possible en alguns sobreamples, cada 100–150 m, amb amplada de 3 a 5 m.
-- C) Que no és accessible a vehicles pesats.
+- B) Creuament en sobreamples cada 100–150 m, amplada 3–5 m.
+- C) Que no és accessible a vehicles pesats ni a autobombes forestals.
 - D) Que no s'han revisat les seves característiques.
 
 *Solució:* **B)** — es representa amb línia **groga amb puntejat verd** (més groc que verd). El **primari** és el de categoria superior; el **terciari** (creuament segur **impossible**, amplada mínima **3 m**, alternança de groc i verd fosc) i la «Que no s'han revisat les seves característiques», els **no classificats** (traç **negre continu**, cal revisar-los abans d'entrar-hi). *(§5.2.1)*
@@ -916,7 +916,7 @@ Com es distingeix a la COE un camí **pavimentat** d'un que no ho està?
 Quina capacitat mínima ha de tenir un **PAIF** (punt d'aigua per a incendis forestals)?
 - A) Superior a 100 m³.
 - B) Superior a 500 m³.
-- C) Superior a 200 m³ (també els construïts sota l'antic criteri de 120 m³).
+- C) Superior a 200 m³.
 - D) Superior a 50 m³.
 
 *Solució:* **C)** — un **PAIF** ha de tenir una capacitat **superior a 200 m³**, i també s'hi compten els construïts sota l'antic criteri de **120 m³**. A més de la capacitat, ha de ser accessible per mitjans **aeris i terrestres** d'extinció i disposar de **mecanismes de manteniment**. Es simbolitzen a part de la resta de punts d'aigua (basses, piscines i dipòsits). *(§5.2.2)*
@@ -948,8 +948,8 @@ Com es representen les carreteres a la COE?
 **P14-COE-09 · 🟡 Mitjà**
 Quines d'aquestes infraestructures incorpora la COE?
 - A) Només els punts d'aigua i la xarxa de camins.
-- B) Franges de baixa càrrega de combustible, punts de guaita, parcs de bombers, torres i línies elèctriques, estacions de servei, heliports, repetidors de la xarxa Rescat, punts de cobertura 112 i DEA.
-- C) Únicament els elements que ja apareixen a la base de l'ICGC.
+- B) Franges de baixa càrrega, punts de guaita, parcs, línies elèctriques, heliports i DEA.
+- C) Únicament els elements que ja apareixen a la base topogràfica de l'ICGC, sense capes pròpies.
 - D) Els límits administratius i la toponímia, i res més.
 
 *Solució:* **B)** — la COE hi incorpora **franges de baixa càrrega de combustible, punts de guaita, parcs de bombers, torres i línies elèctriques**: són les **capes pròpies** que Bombers afegeix sobre la base de l'ICGC, i és justament el que converteix un mapa topogràfic en cartografia **operativa**: tot allò que condiciona una intervenció. *(§5.2.3 · §5.1)*
@@ -969,8 +969,8 @@ Com s'obté la coordenada UTM d'un punt sobre un mapa de la COE?
 
 **P14-COE-11 · 🔴 Avançat**
 Com s'estructura el **codi SOC**?
-- A) En un quadrant de 10×10 km i seccions de 2×2 km.
-- B) En un quadrant de 5×5 km identificat amb **2 números i 2 lletres**, subdividit en **25 seccions d'1×1 km** numerades de l'1 al 25.
+- A) Quadrant de 10×10 km identificat amb 4 xifres, i seccions de 2×2 km numerades.
+- B) Quadrant de 5×5 km (**2 números i 2 lletres**) amb **25 seccions d'1×1 km**.
 - C) En fulls de 3 xifres dividits en 4 parts.
 - D) En coordenades geogràfiques abreujades.
 
@@ -1059,10 +1059,10 @@ Què és un **SIG**?
 
 **P14-SIG-02 · 🟡 Mitjà**
 Què és un **mapa base** en un SIG?
-- A) El mapa en paper de referència a partir del qual es digitalitza la informació.
+- A) El mapa en paper de referència a partir del qual es digitalitza tota la informació.
 - B) La capa d'elements puntuals amb els seus atributs associats.
 - C) El mapa oficial de l'ICGC, únic admès pel sistema.
-- D) El mapa sobre el qual es carreguen les diferents capes d'informació, escollible entre una gran varietat segons les necessitats de cada moment.
+- D) El mapa sobre el qual es carreguen les capes, escollible segons la necessitat.
 
 *Solució:* **D)** — el SIG permet **triar** el mapa base (topogràfic, ortofoto, etc.) i adaptar-lo a la necessitat, i és sobre ell que s'hi munten les **capes temàtiques**. *(§6.1 · §6.2)*
 
@@ -1071,8 +1071,8 @@ Què és un **mapa base** en un SIG?
 **P14-SIG-03 · 🟡 Mitjà**
 Com s'organitza la informació en un SIG?
 - A) En una única base de dades plana, sense jerarquia.
-- B) Per fulls, igual que la cartografia en paper.
-- C) En **capes temàtiques** que es poden activar o desactivar i configurar segons el nivell de zoom.
+- B) Per fulls numerats, igual que la cartografia en paper.
+- C) En **capes temàtiques** que es poden activar o desactivar.
 - D) Per ordre cronològic d'introducció de les dades.
 
 *Solució:* **C)** — la informació s'organitza en **capes temàtiques**, que es poden **activar o desactivar** i configurar segons el **nivell de zoom**. Cada capa conté un fenomen o element (hidrografia, xarxa de camins, posicionament dels vehicles). Aquest model **jeràrquic i modular** és el que dona la flexibilitat: activar només el que cal **redueix la complexitat visual** i evita sobrecarregar la pantalla. *(§6.2)*
@@ -1093,11 +1093,11 @@ Quin inconvenient assenyala el manual sobre els SIG?
 **P14-SIG-05 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre les eines d'un SIG:
 - A) Només permeten consultar informació, mai editar-la.
-- B) La funció de rastre calcula la ruta òptima fins a la destinació.
+- B) La funció de rastre calcula la ruta òptima fins a la destinació i en dona el temps estimat.
 - C) Els atributs són el nom que rep cada capa temàtica.
-- D) Permeten editar elements gràfics sobre el mapa (maniobres, accessos, zones d'evacuació) que altres usuaris poden consultar i actualitzar de forma **simultània**.
+- D) Permeten editar elements sobre el mapa que altres usuaris actualitzen **simultàniament**.
 
-*Solució:* **D)** — les eines d'un SIG permeten **editar elements gràfics sobre el mapa** —maniobres, accessos, zones d'evacuació— que **altres usuaris poden consultar i actualitzar de forma simultània**. Aquesta dimensió **col·laborativa** és el gran avantatge en emergències. La resta d'eines: cerca d'actuacions urgents, **seguiment en temps real** d'unitats, **rastre** (registra els moviments —no calcula rutes, per això «La funció de rastre calcula la ruta òptima fins a la destinació» és fals), **conversions de coordenades**, **filtres de gestió de flotes** i **anàlisi de població**. Els **atributs** són la informació addicional associada als **elements puntuals**, no el nom de les capes. *(§6.3 · §6.4 · §6.5)*
+*Solució:* **D)** — les eines d'un SIG permeten **editar elements** sobre el **mapa** que **altres usuaris** poden consultar i actualitzar **simultàniament**. les eines d'un SIG permeten **editar elements gràfics sobre el mapa** —maniobres, accessos, zones d'evacuació— que **altres usuaris poden consultar i actualitzar de forma simultània**. Aquesta dimensió **col·laborativa** és el gran avantatge en emergències. La resta d'eines: cerca d'actuacions urgents, **seguiment en temps real** d'unitats, **rastre** (registra els moviments —no calcula rutes, per això «La funció de rastre calcula la ruta òptima fins a la destinació» és fals), **conversions de coordenades**, **filtres de gestió de flotes** i **anàlisi de població**. Els **atributs** són la informació addicional associada als **elements puntuals**, no el nom de les capes. *(§6.3 · §6.4 · §6.5)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
