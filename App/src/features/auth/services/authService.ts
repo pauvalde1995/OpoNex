@@ -128,38 +128,21 @@ async function readPending(): Promise<OnboardingData | null> {
 export async function syncProfile(userId: string): Promise<void> {
   if (!supabase) return;
   const pending = await readPending();
-
-  if (pending) {
-    const { error } = await supabase.from('profiles').upsert({
-      id: userId,
-      user_id: userId,
-      alias: pending.alias.trim(),
-      nom: pending.nom?.trim() || null,
-      cognoms: pending.cognoms?.trim() || null,
-      oposicio: pending.oposicio,
-      genere: pending.genere,
-      edat: pending.edat,
-      objectiu_estudi: pending.objectiuEstudi,
-      objectiu_fit: pending.objectiuFit,
-      oposicions_fetes: pending.oposicionsFetes,
-      updated_at: new Date().toISOString(),
-    });
-    if (error) {
-      // 23505 = l'índex únic: el nom l'ha agafat algú altre entretant. Es
-      // queda pendent igualment; el Perfil haurà de deixar canviar-lo.
-      // Se queda pendiente: el próximo arranque con sesión lo reintenta.
-      console.warn('[auth] no s\'ha pogut desar el perfil:', error.message);
-      await applyLocally(pending, userId);
-      return;
-    }
-    await AsyncStorage.removeItem(PENDING_KEY);
-    await applyLocally(pending, userId);
-    return;
-  }
+  if (pending) { await uploadProfile(userId, pending); return; }
 
   const { data, error } = await supabase
     .from('profiles').select('*').eq('id', userId).maybeSingle();
-  if (error || !data || !data.genere) return;
+  if (error) return;
+  if (!data) {
+    // 🔴 Compte SENSE perfil (02/12/2026): es va registrar en un dispositiu i
+    // entra per primer cop des d'un altre (p. ex. després de confirmar el
+    // correu), on no hi ha `user:onboarding`. Les respostes viatgen dins el
+    // compte (`user_metadata.onboarding`, ho desa `signUp`): es puja d'aquí.
+    const fromAccount = await onboardingFromAccount();
+    if (fromAccount) await uploadProfile(userId, fromAccount);
+    return;
+  }
+  if (!data.genere) return;
   await applyLocally({
     alias: data.alias,
     nom: data.nom ?? undefined,
@@ -171,6 +154,40 @@ export async function syncProfile(userId: string): Promise<void> {
     objectiuFit: data.objectiu_fit ?? FIT_GOAL_DEFAULT,
     oposicionsFetes: data.oposicions_fetes ?? 0,
   }, userId);
+}
+
+/** Puja el perfil. Si falla, queda pendent al dispositiu i el pròxim arrencada ho reintenta. */
+async function uploadProfile(userId: string, d: OnboardingData): Promise<void> {
+  const { error } = await supabase!.from('profiles').upsert({
+    id: userId,
+    user_id: userId,
+    alias: d.alias.trim(),
+    nom: d.nom?.trim() || null,
+    cognoms: d.cognoms?.trim() || null,
+    oposicio: d.oposicio,
+    genere: d.genere,
+    edat: d.edat,
+    objectiu_estudi: d.objectiuEstudi,
+    objectiu_fit: d.objectiuFit,
+    oposicions_fetes: d.oposicionsFetes,
+    updated_at: new Date().toISOString(),
+  });
+  if (error) {
+    // 23505 = l'índex únic: el nom l'ha agafat algú altre entretant. Es
+    // queda pendent igualment; el Perfil haurà de deixar canviar-lo.
+    console.warn('[auth] no s\'ha pogut desar el perfil:', error.message);
+    await AsyncStorage.setItem(PENDING_KEY, JSON.stringify(d));
+  } else {
+    await AsyncStorage.removeItem(PENDING_KEY);
+  }
+  await applyLocally(d, userId);
+}
+
+/** Les respostes de l'onboarding guardades dins el compte en registrar-se, si n'hi ha. */
+async function onboardingFromAccount(): Promise<OnboardingData | null> {
+  const { data } = await supabase!.auth.getSession();
+  const d = (data.session?.user.user_metadata as { onboarding?: OnboardingData } | undefined)?.onboarding;
+  return d?.alias && (d.genere === 'H' || d.genere === 'M') ? d : null;
 }
 
 // ── Editar el perfil des de Perfil (23/11/2026) ─────────────────────────────
@@ -271,7 +288,9 @@ export async function signUp(email: string, password: string, d: OnboardingData)
     const { data, error } = await supabase.auth.signUp({
       email: email.trim(),
       password,
-      options: { data: { alias: d.alias.trim() } },
+      // Les respostes viatgen DINS el compte: si confirma el correu i entra des
+      // d'un altre dispositiu, `syncProfile` crea el perfil amb això.
+      options: { data: { alias: d.alias.trim(), onboarding: d } },
     });
     if (error) return { status: 'error', message: message(error) };
     // Con la confirmación por correo activa, Supabase NO dice "ya existe" (para
