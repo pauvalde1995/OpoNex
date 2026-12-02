@@ -49,7 +49,7 @@ export default function RootLayout() {
           a 1.400 px. En un mòbil no canvia res: cap és tan ample. */}
       <View style={s.frame}>
       <View style={s.column}>
-      <Stack screenOptions={{ headerShown: false }}>
+      <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: Colors.bgDark } }}>
         <Stack.Screen name="(onboarding)" />
         <Stack.Screen name="(tabs)" />
         <Stack.Screen name="(auth)" />

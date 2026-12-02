@@ -6,10 +6,17 @@ import { SessionPill } from '@/features/study/components/SessionPill';
 import { Colors } from '@/core/theme/colors';
 import { STUDY_ONLY } from '@/core/config';
 
+// 02/12/2026 — a Android sortia una línia BLANCA just sobre la barra: React
+// Navigation hi posa `borderColor` del tema per defecte (clar, #D8D8D8) i
+// `elevation: 8`, i el nostre `borderTopColor` no sempre els guanya. Es fixen tots
+// dos colors i es treu l'elevació (l'ombra també es pintava clara sobre el fosc).
 const TAB_BAR_STYLE = {
   backgroundColor: Colors.bgDark,
+  borderColor: Colors.border,
   borderTopColor: Colors.border,
   borderTopWidth: 1,
+  elevation: 0,
+  shadowOpacity: 0,
   paddingTop: 6,
   height: 62,
 };
@@ -47,6 +54,8 @@ export default function TabLayout() {
       <Tabs
       screenOptions={{
         headerShown: false,
+        // el fons de l'escena per defecte és el del tema clar (gris gairebé blanc)
+        sceneStyle: { backgroundColor: Colors.bgDark },
         tabBarStyle: TAB_BAR_STYLE,
         tabBarActiveTintColor: Colors.blue,
         // El gris de antes (#1A4060) quedaba a 1,8 de contraste: la pestaña

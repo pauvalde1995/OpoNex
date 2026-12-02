@@ -56,6 +56,11 @@
       "eas": {
         "projectId": "95d091e4-12c0-46f1-a71e-88f4498b7941"
       }
+    },
+    "backgroundColor": "#020B18",
+    "androidNavigationBar": {
+      "backgroundColor": "#020B18",
+      "barStyle": "light-content"
     }
   }
 }
