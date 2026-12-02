@@ -46,7 +46,7 @@ ultima_volta: "01/12/2026"
 **P31-ORG-01 · 🟢 Bàsic**
 Què comprèn el salvament en el **medi natural terrestre**?
 - A) Les intervencions de recerca, salvament, assistència i evacuació de persones en perill **fora de l'àmbit urbà i del medi aquàtic**.
-- B) Exclusivament els rescats en parets, cingleres i alta muntanya.
+- B) Els rescats en parets, cingleres i alta muntanya, però no les recerques.
 - C) Qualsevol intervenció en un espai natural protegit, inclosos els incendis forestals.
 - D) Les intervencions en muntanya i les de medi aquàtic interior.
 
@@ -171,7 +171,7 @@ Per què la **meteorologia** és un factor crític en aquest medi?
 - A) Perquè determina el nombre d'efectius que cal mobilitzar i la durada dels relleus.
 - B) Perquè impedeix l'ús de qualsevol mitjà terrestre.
 - C) Per la seva **variabilitat sobtada**, que pot obligar a una **retirada tàctica**.
-- D) Perquè condiciona exclusivament l'ús de l'helicòpter.
+- D) Perquè condiciona l'ús de l'helicòpter i dels drons.
 
 *Solució:* **C)** — per la seva **variabilitat sobtada**, que obliga a monitoritzar la previsió, adaptar l'estratègia i estar preparats per a una **retirada tàctica**. Cada fenomen té el seu efecte: **boira** (redueix visibilitat i mitjans aeris) · **pluja intensa** (relliscades, esllavissades, camins convertits en torrents) · **pedregades** · **neu i glaç** (allaus, cornises; calen grampons, piolets, esquís) · **vent fort** (comunicació, caiguda d'arbres, limita l'helicòpter) · **calor extrema** (cops de calor, deshidratació). *(§2.1.2)*
 
@@ -338,7 +338,7 @@ Quina informació clau cal extreure en la **recepció de l'avís**?
 **P31-VAL-02 · 🟡 Mitjà**
 Què inclou el **reconeixement i la valoració inicial**?
 - A) L'exploració a peu de tota l'àrea abans de definir sectors, amb tot el personal disponible.
-- B) Únicament la consulta de la cartografia disponible.
+- B) La consulta de la cartografia disponible des de la sala.
 - C) Observació des de **punts elevats o mitjans aeris**, mapes, GPS i **coneixedors del terreny**.
 - D) L'espera de l'arribada del GRAE abans de qualsevol valoració.
 
@@ -361,9 +361,9 @@ Per què cal disposar sempre d'una **ruta alternativa (pla B)**?
 
 **P31-CORD-01 · 🟢 Bàsic**
 Què inclou la **progressió en terreny difícil**?
-- A) Únicament les maniobres amb corda en terreny vertical.
+- A) Les maniobres amb corda en terreny vertical.
 - B) El transport de la víctima fins al punt d'extracció.
-- C) L'ús exclusiu d'ancoratges naturals per assegurar l'avanç.
+- C) L'ús d'ancoratges naturals per assegurar l'avanç.
 - D) Marxa segura en pendents, flanquejos sobre roca, travesses per neu i gel, i ús de **bastons, grampons, raquetes o esquís**.
 
 *Solució:* **D)** — inclou la **marxa segura en pendents**, els **flanquejos sobre roca**, les **travesses per neu i gel** i l'ús de **bastons, grampons, raquetes o esquís**: és el desplaçament segur per zones de difícil accés, previ a qualsevol maniobra tècnica. *(§4.1)*
@@ -430,7 +430,7 @@ Quan s'utilitza l'**ascens tipus escalada**?
 - A) Quan la víctima pot progressar pels seus propis mitjans.
 - B) Quan **no es pot instal·lar una corda des de dalt**.
 - C) Sempre que el desnivell superi els 20 metres.
-- D) Únicament en terreny de gel.
+- D) En terreny de gel i neu dura.
 
 *Solució:* **B)** — es progressa pel terreny natural (roca, mixt, gel) amb moviments d'escalada, assegurant-se amb corda **des del peu de via o reunions intermèdies**. *(§4.2.3)*
 
@@ -840,7 +840,7 @@ Quines són les **mesures col·lectives** de seguretat en aquest àmbit?
 **P31-SEG-07 · ⚫ Molt difícil**
 Assenyala la resposta CORRECTA sobre la seguretat en el medi natural:
 - A) Les cordes de treball i de seguretat poden ser les mateixes sempre.
-- B) L'ancoratge personal només cal si plou.
+- B) L'ancoratge personal cal si plou o hi ha gel.
 - C) Cal saber renunciar a una maniobra massa arriscada.
 - D) Els ancoratges no cal que siguin redundants.
 

@@ -1144,7 +1144,7 @@ La llei d'inèrcia (1a llei de Newton) diu que un cos...
 - A) accelera de manera proporcional a la força que rep.
 - B) manté el seu estat de repòs o de moviment rectilini uniforme si no hi actua cap força externa.
 - C) exerceix sempre una força igual i de sentit contrari.
-- D) es mou sempre descrivint un cercle.
+- D) es mou descrivint un cercle si té velocitat inicial.
 
 *Solució:* **B)** — sense força externa, un cos en repòs segueix en repòs i un en moviment segueix en MRU. *(§4.2.1.1)*
 
@@ -1221,7 +1221,7 @@ Sobre la "força centrífuga" que sentim en agafar una corba...
 - A) és una força real que ens empeny cap a fora.
 - B) en realitat percebem la reacció; la força real (centrípeta) apunta cap al centre.
 - C) és sempre més gran que la força centrípeta.
-- D) només apareix a velocitats molt altes.
+- D) apareix a velocitats molt altes, per sobre dels 100 km/h.
 
 *Solució:* **B)** — la força real necessària per girar és la centrípeta (cap al centre, p. ex. el fregament dels pneumàtics); la sensació d'anar cap a fora és la reacció que percebem. *(§4.1.5)*
 

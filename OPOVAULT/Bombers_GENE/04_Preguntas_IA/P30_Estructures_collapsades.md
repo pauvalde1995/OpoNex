@@ -69,8 +69,8 @@ En quantes categories es classifiquen els equips **USAR** i a través de quin si
 
 **P30-ORG-03 · 🟡 Mitjà**
 Quines unitats formen part dels equips **USAR** a Catalunya?
-- A) Exclusivament els Bombers de la Generalitat.
-- B) Únicament la UME i els bombers municipals.
+- A) Els Bombers de la Generalitat i els bombers voluntaris.
+- B) La UME i els bombers municipals, sense els de la Generalitat.
 - C) Els equips certificats per INSARAG, tots de titularitat estatal.
 - D) **Bombers de la Generalitat**, la **UME**, **serveis municipals** i suport.
 
@@ -181,7 +181,7 @@ Sobre què orienta la classificació del tipus de col·lapse?
 
 **P30-COL-03 · 🔴 Avançat**
 Per què el manual considera el **col·lapse parcial** especialment perillós?
-- A) Perquè sempre afecta els elements portants principals.
+- A) Perquè afecta els elements portants principals.
 - B) Perquè hi ha més probabilitat d'atrapament que en un col·lapse total de l'edifici.
 - C) Perquè impedeix qualsevol tipus d'apuntalament.
 - D) Perquè és freqüent, **pot passar desapercebut** i hi ha **col·lapse secundari**.
@@ -203,7 +203,7 @@ Quins són els **signes premonitoris** d'un col·lapse secundari?
 
 **P30-COL-05 · 🟡 Mitjà**
 Què caracteritza un **col·lapse total**?
-- A) Que afecta només la coberta de l'edifici.
+- A) Que afecta la coberta de l'edifici.
 - B) Afecta la **totalitat** de l'estructura, amb **molt risc d'atrapament**.
 - C) Que es produeix sempre de manera progressiva i anunciada per signes previs.
 - D) Que no admet la recerca amb mitjans instrumentals.
@@ -215,8 +215,8 @@ Què caracteritza un **col·lapse total**?
 **P30-COL-06 · 🔴 Avançat**
 Quines causes pot tenir un col·lapse estructural?
 - A) **Humanes** o **naturals**, i sovint una **combinació** de totes dues.
-- B) Només naturals, perquè les humanes es consideren sinistres i no col·lapses.
-- C) Només humanes, ja que els fenòmens naturals entren en l'àmbit de la protecció civil.
+- B) Naturals, perquè les humanes es consideren sinistres i no col·lapses.
+- C) Humanes, ja que els fenòmens naturals entren en l'àmbit de la protecció civil.
 - D) Exclusivament la superació del límit elàstic per sobrecàrrega d'ús de l'edifici.
 
 *Solució:* **A)** — les causes **humanes** són reformes mal executades, falta de manteniment, incendis, explosions i negligències; les **naturals**, terratrèmols, aiguats, nevades, esllavissades i vents. El manual remarca que **sovint hi ha una combinació** de les dues. El col·lapse es produeix quan un element estructural —forjats, murs, pilars, cobertes— **supera el seu límit resistent o elàstic**, però això és el mecanisme, no la causa. *(§2)*
@@ -685,7 +685,7 @@ Indica la resposta **INCORRECTA** sobre els riscos específics d'un col·lapse:
 **P30-SEG-09 · 🟡 Mitjà**
 Quins protocols s'apliquen a la població afectada?
 - A) **Perímetre de seguretat**, **desallotjament preventiu** d'edificis adjacents, **control de circulació** i **atenció psicosocial**.
-- B) Únicament el tall de carrers i el desviament del trànsit.
+- B) El tall de carrers i el desviament del trànsit.
 - C) El confinament dels veïns als seus habitatges fins al final del rescat.
 - D) L'evacuació immediata de tot el barri, en qualsevol cas.
 

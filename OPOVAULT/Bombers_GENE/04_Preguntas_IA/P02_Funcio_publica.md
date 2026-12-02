@@ -147,7 +147,7 @@ En quins **quatre supòsits** es pot nomenar un **funcionari interí** segons el
 **P02-PERS-10 · 🔴 Avançat**
 Com finalitza la relació d'un **funcionari interí** (art. 10.3 TREBEP)?
 - A) Amb dret a una compensació econòmica proporcional al temps de servei prestat, com el personal laboral temporal.
-- B) Només per cobertura reglada de la plaça per un funcionari de carrera.
+- B) Per cobertura reglada de la plaça, i en aquest cas amb dret a una indemnització.
 - C) **D'ofici** i **sense dret a cap compensació**, per les causes de l'art. 10.3 (cobertura, supressió, termini o causa).
 - D) Únicament per les causes generals de pèrdua de la condició de funcionari de l'art. 63, sense cap causa pròpia.
 
@@ -191,9 +191,9 @@ Indica la resposta **INCORRECTA** sobre les classes de personal:
 **P02-PERS-14 · 🟡 Mitjà**
 Pot el fet d'haver estat **personal eventual** valer com a mèrit per accedir a la funció pública?
 - A) Sí, com a mèrit general en qualsevol convocatòria.
-- B) Sí, però només per a la promoció interna.
+- B) Sí, però per a la promoció interna i no per a l'accés.
 - C) No: **no pot ser mèrit** per a l'accés ni per a la promoció.
-- D) Només si s'hi han prestat més de dos anys de serveis continuats.
+- D) Sí, si s'hi han prestat més de dos anys de serveis continuats.
 
 *Solució:* **C)** — Ho diu el **TREBEP, art. 12.4**. És coherent amb la seva naturalesa: si el nomenament és de **lliure designació per confiança**, comptar-lo com a mèrit trencaria els principis de **mèrit i capacitat** per la porta del darrere. *(§1.5)*
 
@@ -237,7 +237,7 @@ Un aspirant supera el procés selectiu, és nomenat i fa l'acatament, però no p
 **P02-REG-01 · 🔴 Avançat**
 Com es reparteix la competència entre l'Estat i la Generalitat en funció pública?
 - A) L'Estat fixa les **bases** amb el **TREBEP** i la Generalitat les **desenvolupa** amb el **DL 1/1997**.
-- B) L'Estat regula íntegrament el règim dels funcionaris de totes les administracions.
+- B) L'Estat regula el règim dels funcionaris i la Generalitat, el del personal laboral.
 - C) La Generalitat té competència exclusiva en funció pública, sense cap límit derivat de la normativa estatal.
 - D) L'Estat fixa el règim del personal laboral i la Generalitat, el dels funcionaris.
 
@@ -271,7 +271,7 @@ A quin d'aquests col·lectius **NO** s'aplica el DL 1/1997?
 Què preveu el DL 1/1997 per a col·lectius com els **bombers**?
 - A) Que en queden exclosos del tot, perquè tenen una llei pròpia que regula tot el seu règim estatutari.
 - B) Que s'hi poden dictar **normes específiques** i, mentre no n'hi hagi, s'hi aplica el DL.
-- C) Que s'hi apliquen exclusivament les normes del TREBEP.
+- C) Que s'hi aplica directament el TREBEP i no el DL 1/1997.
 - D) Que el seu règim el determina íntegrament la Llei 5/1994, sense aplicació supletòria del DL 1/1997.
 
 *Solució:* **B)** `[DL 1/97, art. 3]` — el DL preveu que l'òrgan competent pugui dictar **normes específiques** per adequar la funció pública a les peculiaritats d'aquests col·lectius i que, **mentre no s'aprovin, se'ls apliqui el DL amb caràcter supletori**. La previsió abasta també **docents, sanitaris, investigadors, personal penitenciari, agents rurals i mossos d'esquadra**. *(§2.3)*
@@ -291,7 +291,7 @@ Quins són els **principis d'ordenació** de la funció pública segons el DL 1/
 
 **P02-REG-06 · 🟡 Mitjà**
 A quines administracions s'aplica el **TREBEP** (art. 2)?
-- A) Exclusivament a l'Administració General de l'Estat.
+- A) A l'Administració General de l'Estat i als seus organismes, però no a les comunitats autònomes.
 - B) A l'Estat, les **comunitats autònomes**, les **entitats locals**, els seus organismes i les **universitats públiques**.
 - C) A totes les administracions públiques i també a totes les empreses i fundacions del sector públic, sense excepció.
 - D) A les administracions territorials, però no als organismes públics dependents.
@@ -472,8 +472,8 @@ Què modifica la **Llei 11/2026** en matèria de **conciliació**?
 **P02-JORN-10 · 🟡 Mitjà**
 A quines situacions es poden aplicar les mesures de **flexibilització horària** per conciliació (art. 47 TREBEP)?
 - A) A qualsevol situació personal degudament acreditada.
-- B) Exclusivament a la cura de fills menors de 3 anys.
-- C) A la cura de familiars de primer grau, únicament.
+- B) A la cura de fills menors de 6 anys i de familiars fins al 1r grau, si conviuen amb el funcionari.
+- C) A la cura de familiars de primer grau que convisquin amb el funcionari.
 - D) A la cura de **fills menors de 12 anys**, del **cònjuge o parella** i de **familiars fins al 2n grau**.
 
 *Solució:* **D)** — les mesures de **flexibilització horària** per conciliació s'apliquen a la cura de **fills menors de 12 anys**, del **cònjuge o parella** i de **familiars fins al 2n grau**. A més, la jornada pot ser **general o especial** i a **temps complet o parcial**. *(§3.3)*
@@ -862,9 +862,9 @@ Segons el DL 1/1997, quina situació administrativa compleix **alhora** aquestes
 
 **P02-SIT-16 · ⚫ Molt difícil**
 Un funcionari en expectativa de destinació no obté cap lloc en tot un any. Què percebia i a quina situació passa?
-- A) Només les bàsiques; passa a excedència voluntària per interès particular.
+- A) Les bàsiques i la destinació; passa a excedència voluntària per interès particular.
 - B) Res; passa automàticament a la situació de suspensió d'ocupació.
-- C) Totes les retribucions; torna al servei actiu amb plaça reservada.
+- C) Les bàsiques i la destinació; torna al servei actiu amb plaça reservada.
 - D) Bàsiques, destinació i 50 % de l'específic; excedència forçosa.
 
 *Solució:* **D)** — en **expectativa de destinació** es perceben les **bàsiques + complement de destinació + 50 % de l'específic**; la durada màxima és **1 any** i després es passa a **excedència forçosa**. *(§4.7)*
@@ -953,7 +953,7 @@ Què és la **permuta** de llocs de treball?
 **P02-PROV-07 · 🔴 Avançat**
 Com accedeixen els funcionaris **d'altres administracions** a l'Administració de la Generalitat?
 - A) Per **transferència de serveis** (s'integren) o per participació en **sistemes de provisió** (**no s'integren**).
-- B) Únicament per transferència de serveis.
+- B) Per transferència de serveis o per comissió de serveis, i en tots dos casos s'integren als cossos propis.
 - C) Únicament per concurs de mèrits, amb integració automàtica al cos de la Generalitat que correspongui.
 - D) Per comissió de serveis amb un màxim de 2 anys, i després s'han de reincorporar a l'administració d'origen.
 
@@ -964,7 +964,7 @@ Com accedeixen els funcionaris **d'altres administracions** a l'Administració d
 **P02-PROV-08 · 🟡 Mitjà**
 Com es produeix el **reingrés** al servei actiu quan no hi ha reserva de plaça?
 - A) Exclusivament per concurs, en la primera convocatòria disponible.
-- B) Automàticament, a petició de la persona interessada.
+- B) Per sol·licitud de la persona interessada, amb plaça garantida a la unitat d'origen.
 - C) Per **concurs o lliure designació** o per **adscripció provisional** a una vacant dotada.
 - D) Per redistribució d'efectius acordada per l'òrgan de personal.
 
@@ -1087,7 +1087,7 @@ Quina participació en el capital d'una empresa **impedeix** autoritzar una acti
 **P02-INC-08 · 🔴 Avançat**
 Qui autoritza la compatibilitat i quin valor té l'informe previ?
 - A) El conseller de **funció pública** amb caràcter general, i l'informe previ **no és vinculant** si és favorable.
-- B) Sempre el conseller competent en funció pública, sense excepcions sectorials i amb informe vinculant en tot cas.
+- B) El conseller competent en funció pública, també a sanitat i ensenyament, amb informe vinculant.
 - C) L'òrgan de personal del departament, amb informe merament consultiu.
 - D) El Govern, amb un informe preceptiu i vinculant de la Comissió Tècnica de la Funció Pública en tots els casos.
 

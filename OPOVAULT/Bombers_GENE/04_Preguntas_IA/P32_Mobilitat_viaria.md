@@ -233,7 +233,7 @@ Què fixa la normativa **ECE R66** i des de quan és en vigor?
 
 **P32-BUS-05 · 🔴 Avançat**
 Quines **limitacions** té l'assaig de la normativa ECE R66?
-- A) Que només s'aplica a autocars de més de 40 places.
+- A) Que s'aplica a autocars de més de 40 places.
 - B) Que es fa **sense passatgers ni equipatge**.
 - C) Que no avalua la resistència del sostre.
 - D) Que només es fa sobre vehicles autoportants de dos eixos.
@@ -404,7 +404,7 @@ Qui és **l'únic que pot garantir** que no circulin altres trens per la via de 
 Per què la **distància de frenada** d'un tren és molt superior a la d'un vehicle de carretera?
 - A) Per la seva **gran massa i inèrcia**.
 - B) Perquè només frena la locomotora.
-- C) Perquè els frens són exclusivament electromagnètics.
+- C) Perquè els frens són electromagnètics i triguen a actuar.
 - D) Perquè les vies tenen menys adherència a la pluja.
 
 *Solució:* **A)** — la distància de frenada d'un tren és molt superior per la seva **gran massa i inèrcia**, i per això el **temps de reacció és crític**. La frenada, pneumàtica o electromagnètica, actua **sobre cada vagó**; en trencar-se una connexió o en emergència els frens s'**activen automàticament**, però poden **bloquejar la via durant hores**. *(§2.4.4)*
@@ -447,7 +447,7 @@ Indica la resposta **INCORRECTA** sobre els riscos en un accident ferroviari:
 **P32-TREN-07 · 🟡 Mitjà**
 Amb què funciona la **locomotora o cap de tren**?
 - A) Amb **electricitat** (catenària o tercer rail) **o gasoil**.
-- B) Exclusivament amb electricitat de catenària.
+- B) Amb electricitat de catenària o amb hidrogen.
 - C) Amb gasoil en tots els casos a Catalunya.
 - D) Amb electricitat generada pels propis bogis.
 
@@ -483,7 +483,7 @@ Un tren descarrilat sembla aturat i la catenària sembla sense tensió. Es pot c
 Com ha de ser la **valoració** en un accident de mobilitat?
 - A) Ràpida, intuïtiva i delegada al primer que arriba.
 - B) Feta un cop estabilitzats tots els vehicles implicats.
-- C) Feta exclusivament pel responsable sanitari.
+- C) Feta pel responsable sanitari i comunicada als bombers.
 - D) **Objectiva, contínua i coordinada.**
 
 *Solució:* **D)** — la valoració ha de ser **objectiva, contínua i coordinada**: és la **fase prèvia i inicial** de qualsevol intervenció: garanteix la seguretat, determina els recursos i adapta les maniobres. *(§3)*
@@ -558,7 +558,7 @@ En quins **dos únics supòsits** es fa un **alliberament d'emergència**?
 
 **P32-VAL-08 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre el **Pla d'acció de la intervenció (PAI)**:
-- A) El Pla B només es dissenya si el Pla A fracassa.
+- A) El Pla B es dissenya si el Pla A fracassa.
 - B) El **Pla B es preveu en paral·lel al Pla A** per si cal **reduir el temps**.
 - C) El Pla A el defineix el responsable sanitari en solitari, sense els bombers.
 - D) El Pla A prioritza sempre la rapidesa de l'extracció.
@@ -806,7 +806,7 @@ En què consisteix un **desmunt lateral**?
 
 **P32-ABOR-04 · 🔴 Avançat**
 Quin desmunt de sostre és **més ràpid i més segur**?
-- A) El total, perquè elimina d'un cop tots els obstacles.
+- A) El total, perquè elimina d'un cop els obstacles.
 - B) El lateral, perquè aprofita la gravetat.
 - C) El **parcial**.
 - D) Cap: tots tres tenen la mateixa durada i risc.
@@ -897,7 +897,7 @@ Quan s'aplica el **desplaçament de sostre**?
 **P32-EXC-05 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre les **maniobres complementàries**:
 - A) El tall de pedals és preferible al desplaçament, perquè és més ràpid.
-- B) L'abatiment de seient només es pot fer amb mitjans manuals.
+- B) L'abatiment de seient es fa amb mitjans hidràulics.
 - C) El tall de volant guanya espai **evitant interferències amb els peus**.
 - D) L'elevació de sostre amb separador només serveix en vehicles en bolcada.
 

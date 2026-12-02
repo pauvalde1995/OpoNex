@@ -148,7 +148,7 @@ Indica la resposta INCORRECTA sobre l'origen de l'ICS i el SISCOM:
 Què cal fer si **no** hi ha una terminologia comuna establerta amb una altra agència?
 - A) **Fugir de les sigles** i treballar amb un vocabulari senzill que defineixi correctament els conceptes.
 - B) Utilitzar les sigles pròpies de cada cos i aclarir-les després.
-- C) Comunicar-se únicament per escrit.
+- C) Comunicar-se per escrit per deixar-ne constància.
 - D) Deixar la comunicació exclusivament en mans dels comandaments.
 
 *Solució:* **A)** — la **terminologia comuna** és especialment rellevant quan es treballa amb altres agències, precisament perquè cada cos té les seves sigles i el que per a un és evident, per a l'altre no vol dir res. *(§3.1)*
@@ -158,7 +158,7 @@ Què cal fer si **no** hi ha una terminologia comuna establerta amb una altra ag
 **P22-EST-02 · 🟡 Mitjà**
 Què han de garantir les **comunicacions integrades**?
 - A) Que totes les transmissions quedin enregistrades per a l'informe posterior.
-- B) Que només els comandaments puguin emetre per ràdio.
+- B) Que els comandaments siguin els que emeten per ràdio.
 - C) Que cada agència mantingui els seus canals sense interferències.
 - D) Comunicació **fiable i efectiva** i **interoperabilitat** amb altres cossos.
 
@@ -394,7 +394,7 @@ Quan ha d'iniciar el comandament la **delegació d'autoritat**?
 Què ha de transmetre de forma clara el cap d'intervenció quan **delega funcions**?
 - A) La **voluntat**, les **tasques clau** i l'**estat final desitjat**.
 - B) Únicament la llista de recursos assignats a cada posició.
-- C) El detall de totes les accions que ha d'executar cada equip.
+- C) El detall de les accions que ha d'executar cada equip.
 - D) L'horari previst de relleu de cada comandament.
 
 *Solució:* **A)** — delegar **no és repartir tasques** per executar-les una a una, sinó **assignar objectius** i deixar el «com» al subordinat. És el que permet mantenir el **tram de control** en intervencions complexes. *(§5 · §4.4)*
@@ -718,7 +718,7 @@ Com es despleguen les **instal·lacions de suport al comandament**?
 - A) Automàticament, en tota intervenció de més de dues dotacions.
 - B) Les activa la sala de coordinació segons el tipus de servei.
 - C) A **petició del cap d'intervenció**.
-- D) Només quan s'activa un pla de protecció civil.
+- D) Quan s'activa un pla de protecció civil.
 
 *Solució:* **C)** — es despleguen **a petició del cap d'intervenció**: són **recursos físics específics** que es despleguen sobre el terreny. El SISCOM requereix tant **instal·lacions fixes** (sales de control, parcs de bombers) com **mòbils** (unitats de comandament, àrees de treball). Estan definides al **MAN.SUPT.001**. *(§7)*
 

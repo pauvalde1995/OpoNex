@@ -81,7 +81,7 @@ Quina és la principal dificultat del **risc biològic**?
 - A) La seva alta letalitat immediata.
 - B) Que sempre té origen intencionat.
 - C) La **detecció**: no és habitual disposar d'aparells de mesura.
-- D) Que requereix sempre evacuació massiva.
+- D) Que requereix l'evacuació massiva de la zona afectada.
 
 *Solució:* **C)** — la principal dificultat del risc biològic és la **detecció**: **no és habitual disposar d'aparells de mesura**. L'origen pot ser **accidental** (laboratoris) o **intencionat** (bioterrorisme), cosa que desmenteix «Que sempre té origen intencionat». Exemples del manual: les **residències durant la COVID-19** i els espais amb aigües fecals. *(§1.4.3)*
 
@@ -101,7 +101,7 @@ Quan es va crear el **GRIT** i què en va precipitar el desplegament?
 **P27-INTR-06 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre l'**efecte dòmino**:
 - A) Un primer incident desencadena **nous accidents en cadena**.
-- B) Només es dona en instal·lacions nuclears.
+- B) Es dona en instal·lacions nuclears, però no en les químiques.
 - C) És sinònim de propagació d'un incendi per convecció.
 - D) És un fenomen exclusivament teòric, sense mesures preventives associades.
 
@@ -144,8 +144,8 @@ Quin incident radiològic es va produir per una font de cesi-137?
 
 **P27-INTR-10 · 🔴 Avançat**
 Per quins mecanismes es pot produir l'efecte dòmino?
-- A) Només per contaminació de les aigües subterrànies.
-- B) Únicament per la propagació del fum de l'incendi.
+- A) Per contaminació de les aigües subterrànies.
+- B) Per la propagació del fum de l'incendi.
 - C) Per contacte directe entre les persones afectades.
 - D) Radiació tèrmica, sobrepressió i fragments.
 
@@ -503,9 +503,9 @@ A quina pressió solen treballar els **coixins de taponament**?
 **P27-MAN-04 · 🟡 Mitjà**
 En quins casos és útil l'**abatiment de núvol** amb cortina d'aigua polvoritzada?
 - A) En qualsevol fuita de gas, sigui quin sigui.
-- B) Només en gasos més pesants que l'aire.
+- B) En gasos més pesants que l'aire, com el propà.
 - C) En núvols tòxics volàtils i **solubles en aigua**, com l'amoníac.
-- D) Exclusivament en agents biològics dispersos.
+- D) En agents biològics dispersos.
 
 *Solució:* **C)** — la solubilitat és la condició: si el gas no es dissol en aigua, la cortina no l'abat. S'aplica amb **acortinador, llança o monitor**, i també es poden fer servir escumes. *(§4.2.4)*
 
@@ -538,7 +538,7 @@ Què caracteritza el **transvasament** com a maniobra?
 - A) És una maniobra senzilla que qualsevol dotació pot executar amb l'equip bàsic del vehicle.
 - B) És tècnica i de **risc elevat**, però **elimina el risc de la font**.
 - C) Consisteix a diluir el producte amb aigua fins a fer-lo inofensiu.
-- D) Només s'aplica a gasos liquats criogènics.
+- D) S'aplica a gasos liquats criogènics, però no a líquids.
 
 *Solució:* **B)** — el **transvasament** és una maniobra **tècnica i de risc elevat** que **elimina el risc de la font**, i requereix conèixer el producte i disposar de sistemes de bombeig i connexions compatibles. Es transfereix la substància a un altre contenidor segur, per exemple un **GRG** (gran contenidor a granel). Actua sobre la **FONT**, que és l'últim pas de la metodologia inversa: només quan la situació ja està controlada. *(§4.2.3 · §3.2.1)*
 
@@ -603,7 +603,7 @@ Per què la supressió de vapors d'un gas liquat pot reduir el cabal de la fuita
 Quin inconvenient té absorbir un vessament amb sepiolita?
 - A) Que el material absorbent esdevé residu contaminat.
 - B) Que reacciona amb la majoria d'àcids i genera calor.
-- C) Que només funciona amb productes solubles en aigua.
+- C) Que funciona amb productes solubles en aigua, però no amb hidrocarburs.
 - D) Que s'ha d'aplicar sempre sense supervisió d'un expert.
 
 *Solució:* **A)** — **absorbir** amb terres o **sepiolita** facilita la recollida, però **el material absorbent és un residu contaminat**. Tota mitigació es fa **sota supervisió d'un expert**. *(§4.2.8)*
@@ -623,7 +623,7 @@ Una cisterna amb un líquid a pressió atmosfèrica perd producte per una esquer
 
 **P27-MAN-15 · ⚫ Molt difícil**
 En un soterrani amb vapors inflamables, quina ventilació és la indicada?
-- A) Forçada amb qualsevol ventilador, per treure els vapors ràpid.
+- A) Forçada amb el ventilador del vehicle, per treure els vapors ràpid.
 - B) Cap: la ventilació sempre agreuja una atmosfera inflamable.
 - C) Natural, obrint punts alts i baixos; o ventiladors ATEX.
 - D) Forçada per pressió positiva amb el motor de l'autobomba.

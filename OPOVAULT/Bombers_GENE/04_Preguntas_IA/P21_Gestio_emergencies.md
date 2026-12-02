@@ -100,9 +100,9 @@ Assenyala la resposta **CORRECTA** sobre la fase de **recuperació**:
 
 **P21-CICL-06 · 🔴 Avançat**
 Segons la definició de l'UNDRR (2009), quan actua la gestió d'emergències?
-- A) Només durant l'emergència, per coordinar els grups actuants.
+- A) Durant l'emergència, per coordinar els grups actuants.
 - B) Només en les fases de preparació i de resposta immediata.
-- C) Només després, per reconstruir i avaluar el que ha passat.
+- C) Després de l'emergència, per reconstruir i avaluar el que ha passat.
 - D) Abans, durant i després de l'emergència.
 
 *Solució:* **D)** — la **gestió d'emergències** és l'organització dels recursos, responsabilitats i capacitats per afrontar una emergència **abans, durant i després** que es produeixi (**UNDRR de les Nacions Unides, 2009**). Ha de ser global, integrada i a totes les fases. *(§1)*
@@ -124,7 +124,7 @@ A quina fase del cicle corresponen les preguntes «què passa exactament?» i «
 Com és el cicle de les quatre fases de la gestió d'emergències segons el manual?
 - A) Seqüencial i lineal: cada fase acaba abans que comenci la següent.
 - B) Un model on la recuperació només busca tornar a l'estat anterior.
-- C) Una seqüència que comença sempre per la resposta i acaba en la reducció.
+- C) Una seqüència que comença per la resposta i acaba en la reducció.
 - D) Un cicle continu de millora, amb la resiliència com a eix.
 
 *Solució:* **D)** — les quatre fases **no són seqüencials lineals**, sinó un **cicle continu de millora**, amb la **resiliència** com a eix transversal. La recuperació no busca només tornar a l'estat anterior, sinó **millorar la resiliència**. *(§1.2 · §1.1.4)*
@@ -158,7 +158,7 @@ Com es defineix tècnicament el **risc**?
 **P21-RISC-02 · 🟡 Mitjà**
 Sobre quins components es pot actuar quan **no es pot eliminar el perill** (per exemple, en fenòmens naturals)?
 - A) Sobre cap: si el perill existeix, el risc és inevitable.
-- B) Només sobre la freqüència del fenomen.
+- B) Sobre la freqüència i la intensitat del fenomen.
 - C) Sobre l'**exposició** i la **vulnerabilitat**.
 - D) Únicament sobre la percepció social del risc.
 
@@ -201,10 +201,10 @@ Què permet el **mapa de protecció civil de Catalunya**?
 
 **P21-RISC-06 · 🔴 Avançat**
 Quina conseqüència té que el risc es defineixi com un **producte** de perill, vulnerabilitat i exposició?
-- A) Que el risc és sempre la suma dels tres factors, encara que un sigui molt baix.
+- A) Que el risc és la suma dels tres factors, encara que un sigui molt baix.
 - B) Que si **un dels factors és zero**, el **risc desapareix**.
 - C) Que el perill és el factor determinant i els altres dos només el matisen.
-- D) Que el risc només es pot reduir actuant sobre els tres factors alhora.
+- D) Que el risc es redueix actuant sobre els tres factors alhora, no sobre un de sol.
 
 *Solució:* **B)** — en ser un **producte**, n'hi ha prou que **un dels tres factors valgui zero** per anul·lar el risc. Això és el que fa operativa la fórmula: quan el **perill no es pot eliminar** —un terratrèmol, una riuada—, encara es pot reduir el risc actuant sobre l'**exposició** (no situar-hi persones ni béns) o sobre la **vulnerabilitat** (construir-hi de manera resistent). *(§2.1)*
 
@@ -774,7 +774,7 @@ Quin cos col·labora amb els Mossos al Grup d'Ordre quan hi ha infraestructures 
 
 **P21-GRUP-09 · 🔴 Avançat**
 Qui coordina el Grup d'experts?
-- A) Sempre els Bombers de la Generalitat, com a grup tècnic.
+- A) Els Bombers de la Generalitat, com a grup tècnic.
 - B) Sempre el Servei Meteorològic de Catalunya.
 - C) Varia segons el risc.
 - D) El poder judicial, perquè avalua les responsabilitats.
@@ -798,7 +798,7 @@ Indica la resposta INCORRECTA sobre el voluntariat de protecció civil:
 
 **P21-POBL-01 · 🟡 Mitjà**
 Quan sol ser **més segur el confinament** que l'evacuació?
-- A) Sempre que hi hagi persones amb mobilitat reduïda.
+- A) Quan hi ha persones amb mobilitat reduïda a la zona.
 - B) Quan **hi ha poc temps**, perquè la població és especialment vulnerable durant l'evacuació.
 - C) Quan el risc prové d'un incendi forestal proper.
 - D) Mai: l'evacuació sempre és preferible.
@@ -810,7 +810,7 @@ Quan sol ser **més segur el confinament** que l'evacuació?
 **P21-POBL-02 · 🟡 Mitjà**
 Com han de ser els **missatges d'alerta** a la població?
 - A) Detallats i tècnics, per garantir la precisió de la informació.
-- B) Emesos únicament per un sol canal, per evitar contradiccions.
+- B) Emesos per un sol canal oficial, per evitar contradiccions.
 - C) **Breus i directes, en llenguatge accessible i amb instruccions concretes.**
 - D) Difosos exclusivament pels cossos de seguretat.
 
@@ -888,7 +888,7 @@ Quin és el sistema de ràdio segur i prioritari de les emergències a Catalunya
 
 **P21-COOR-04 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre el **CECOPAL**:
-- A) L'han de tenir tots els municipis de Catalunya, amb pla o sense.
+- A) L'han de tenir els municipis de més de 20.000 habitants, amb pla o sense.
 - B) El constitueix i el dirigeix el CECAT en cas d'emergència.
 - C) Substitueix el CECAT quan l'emergència és d'àmbit exclusivament municipal.
 - D) El tenen els municipis **amb pla** i **es constitueix en activar-lo**.
@@ -901,7 +901,7 @@ Assenyala la resposta **CORRECTA** sobre el **CECOPAL**:
 Quines funcions té la Sala Central de Bombers respecte a les sales territorials?
 - A) Atén directament totes les trucades del 112 de Catalunya.
 - B) La coordinació general i els recursos especials.
-- C) Només gestiona el parc de Bombers de Barcelona.
+- C) Gestiona el parc de Bombers de Barcelona i el de l'aeroport.
 - D) Substitueix el CECAT quan s'activa un pla especial.
 
 *Solució:* **B)** — la **Sala Central**, jeràrquicament per sobre de les **6 sales de coordinació territorial**, fa la **coordinació general**, **activa els recursos especials** (mitjans aeris, GRAE, GRAF) i **prioritza l'enviament d'ajudes entre territoris**. Bombers de Barcelona té la seva pròpia sala. *(§5.9.3)*

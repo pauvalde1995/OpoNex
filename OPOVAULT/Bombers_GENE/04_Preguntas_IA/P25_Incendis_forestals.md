@@ -417,7 +417,7 @@ Com es comporten els **vents topogràfics** segons l'hora del dia?
 - A) Ascendents de dia i descendents de nit.
 - B) Descendents de dia i ascendents de nit.
 - C) Sempre ascendents, independentment de l'hora.
-- D) Depenen només de l'orientació del vessant.
+- D) Depenen de l'orientació del vessant i no de l'hora.
 
 *Solució:* **A)** — en el **foc topogràfic**, el pendent, l'orientació i els vents topogràfics són els responsables principals: la propagació és **ascendent i ràpida**, i la intensitat **augmenta amb el pendent**. *(§3.1.1)*
 
@@ -729,7 +729,7 @@ Quina diferència hi ha entre **retardants** i **escumògens**?
 - A) Els retardants són de curta durada i els escumògens mantenen l'eficàcia després d'evaporar-se.
 - B) Els retardants actuen **fins i tot evaporats**; els escumògens, **poc temps**.
 - C) Tots dos actuen només per refredament.
-- D) Els escumògens només es poden aplicar des de mitjans aeris.
+- D) Els escumògens es poden aplicar des de mitjans aeris i els retardants, des de terra.
 
 *Solució:* **B)** — els **retardants** —**fosfats amònics**— mantenen part de l'eficàcia **fins i tot després de l'evaporació**; els **escumògens** tenen efecte **només mentre hi ha humitat**. Els **retardants** apliquen una capa protectora sobre la vegetació i s'usen especialment des de mitjans aeris per **reforçar línies de defensa**. Els **escumògens** generen una escuma que envolta el combustible, l'**aïlla de l'oxigen** i afavoreix l'absorció d'humitat, amb millor penetració i menys consum d'aigua. *(§4.2.3)*
 

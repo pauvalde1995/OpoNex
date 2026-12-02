@@ -168,7 +168,7 @@ Quin és l'ordre de **prioritat dels missatges**?
 Què implica l'**ús disciplinat i responsable** de la xarxa?
 - A) Emetre sempre que es tingui informació, per no perdre-la ni retardar-la.
 - B) Deixar el canal obert per no perdre transmissions.
-- C) Comunicar-se només amb la sala de control.
+- C) Comunicar-se amb la sala de control abans que amb l'equip.
 - D) **Escolta activa**, **esperar** el final de les transmissions i **no interrompre**.
 
 *Solució:* **D)** — implica mantenir **escolta activa** del canal, **esperar que finalitzin les transmissions en curs** abans de parlar i **no interrompre** ni ocupar el canal innecessàriament. Va lligat a la **comunicació orientada a l'operativa**: pensar abans de parlar (què vull dir, qui ho ha de rebre, és rellevant **ara**?), usar llenguatge funcional, **seleccionar** només la informació útil i respectar la jerarquia comunicativa. *(§2.3 · §2.6.3 · §2.6.4)*
@@ -302,7 +302,7 @@ Com es transmetria per ràdio el nom de carrer "SALVADOR" amb l'**alfabet radiof
 Qui pot ordenar el **silenci de ràdio** i què implica?
 - A) La Sala de Control Territorial, i implica tallar totes les comunicacions.
 - B) El **cap d'intervenció**, i limita les comunicacions **als missatges estrictament operatius**.
-- C) Qualsevol comandament, i implica canviar de canal.
+- C) El responsable de sector, i implica canviar de canal.
 - D) El responsable de sector, i suspèn les comunicacions durant 5 minuts.
 
 *Solució:* **B)** — s'ordena en **moments crítics** i serveix per **evitar la saturació del canal**. No és un silenci absolut: els missatges operatius hi passen. *(§3.5.4)*
@@ -414,8 +414,8 @@ Quins **quatre canals** organitzen les comunicacions en una **gran emergència**
 Amb qui ha de poder comunicar-se cadascú segons l'estructura del pla de comunicacions?
 - A) **Comandaments**: amb els seus equips i el **superior immediat**; **equips**: entre ells.
 - B) Tothom amb tothom, per garantir que la informació arriba a totes les unitats alhora.
-- C) Únicament amb la Sala de Control Territorial.
-- D) Només amb el cap d'intervenció, que redistribueix tota la informació a la resta.
+- C) Amb la Sala de Control Territorial, que redistribueix la informació.
+- D) Amb el cap d'intervenció, que redistribueix tota la informació a la resta.
 
 *Solució:* **A)** — els **comandaments** s'han de poder comunicar amb els **equips sota la seva responsabilitat directa** i amb el seu **comandament immediatament superior**. És l'aplicació pràctica del principi **+1/−1**: cadascú comunica amb qui té **relació directa**. Tots els partícips són **igual i directament responsables** de mantenir el procés de comunicacions funcional. *(§4 · §4.1.1 · §2.6.1)*
 
@@ -513,9 +513,9 @@ Quines característiques diferencien la xarxa RESCAT de la telefonia mòbil?
 
 **P17-RESC-03 · 🟡 Mitjà**
 Quins cossos comparteixen la xarxa RESCAT?
-- A) Únicament Bombers de la Generalitat i Mossos d'Esquadra.
+- A) Bombers de la Generalitat i Mossos d'Esquadra, però no el SEM.
 - B) Bombers, Mossos d'Esquadra, SEM, Agents Rurals, policies locals, **ACA** i serveis tècnics.
-- C) Només els cossos de titularitat autonòmica.
+- C) Els cossos de titularitat autonòmica, però no les policies locals.
 - D) Tots els serveis públics de Catalunya, inclosos els ajuntaments.
 
 *Solució:* **B)** — permet la **coordinació entre serveis** mitjançant **grups de comunicació compartits**, especialment útil en intervencions interterritorials: un foc forestal amb Bombers Generalitat, Bombers Barcelona, Mossos i SEM alhora. *(§5.1.2)*
@@ -628,7 +628,7 @@ Un equip treballa en **mode directe** dins d'un soterrani, i un bomber activa la
 - A) Té màxima prioritat al canal directe i qui la inicia recupera la paraula, però no arriba a la sala.
 - B) Té la màxima prioritat dins del canal directe i, a més, arriba a la sala de control amb la posició GPS del bomber.
 - C) Interromp les comunicacions del canal directe i envia automàticament la posició GPS, encara que no arribi a la sala de control.
-- D) Només funciona si hi ha una antena repetidora (TBS) a l'abast, perquè la trucada d'emergència és una funció del mode xarxa.
+- D) Funciona si hi ha una antena repetidora (TBS) a l'abast, perquè la trucada d'emergència és una funció del mode xarxa.
 
 *Solució:* **A)** — la trucada d'emergència en **mode directe** té la **màxima prioritat** dins del canal directe i **qui la inicia sempre pot reprendre la paraula**, però té una limitació important: **no arriba a la sala de control** ni activa serveis centralitzats. Els paranys: el mode directe **no permet enviar la posició GPS** ni missatges; i no depèn de la xarxa ni de repetidors: la trucada d'emergència existeix tant en mode xarxa com en mode directe. *(§5.2.2 · §5.3.8)*
 
@@ -647,10 +647,10 @@ Què és el que NO es pot fer en mode directe?
 
 **P17-MODE-09 · 🔴 Avançat**
 Quina limitació comparteixen la trucada individual i la telefònica?
-- A) Que només es poden fer en mode directe.
+- A) Que es fan en mode directe i no arriben a la sala.
 - B) Que mentre duren no es rep el canal.
 - C) Que interrompen totes les comunicacions del canal.
-- D) Que totes les emissores les poden iniciar.
+- D) Que s'han d'autoritzar abans des de la sala de control.
 
 *Solució:* **B)** — mentre una emissora manté una **trucada individual o telefònica**, **no rep les comunicacions del canal operatiu**: per això cal evitar-les durant la maniobra. Només alguns terminals amb permisos les poden iniciar. *(§5.3.3 · §5.3.4)*
 

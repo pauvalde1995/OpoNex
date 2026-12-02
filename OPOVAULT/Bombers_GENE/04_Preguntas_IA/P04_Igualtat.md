@@ -89,7 +89,7 @@ Quin **àmbit territorial i material** té la Llei 19/2020 (art. 2)?
 
 **P04-OBJ-05 · 🔴 Avançat**
 Qui té el **deure de comunicar** les situacions de risc o sospita fonamentada de discriminació (art. 3.2)?
-- A) Únicament els professionals dels serveis socials i dels serveis de salut, que són els que fan la detecció i l'atenció a les víctimes.
+- A) Els professionals dels serveis socials i dels serveis de salut, però no els cossos de seguretat ni la resta de personal públic.
 - B) Els professionals de les administracions i dels serveis amb fons públics que hi intervenen, **inclosos els cossos de seguretat**.
 - C) Qualsevol ciutadà que en tingui coneixement.
 - D) Els càrrecs electius i el personal directiu de les administracions, però no el personal que fa tasques d'atenció directa.
@@ -302,7 +302,7 @@ Quan **NO es considera discriminació** una diferència de tracte (art. 5.2)?
 
 **P04-ABAST-02 · 🔴 Avançat**
 Quan són **admeses i promogudes** les accions positives (art. 5.3)?
-- A) Sempre que les acordi l'òrgan competent en matèria d'igualtat de cada departament, amb l'informe favorable del Síndic.
+- A) Quan les acordi l'òrgan competent en matèria d'igualtat de cada departament, amb l'informe favorable del Síndic.
 - B) Si les autoritza una **norma amb rang de llei** o resulten de **decisions generals de les administracions públiques**.
 - C) Únicament si les preveu un conveni col·lectiu o un acord de condicions de treball.
 - D) Quan així ho determini el Síndic de Greuges en el seu informe anual, per a un termini màxim de quatre anys.
@@ -324,7 +324,7 @@ Què implica el **dret a la igualtat de tracte** (art. 5.1)?
 
 **P04-ABAST-04 · ⚫ Molt difícil**
 En un cas de discriminació múltiple, com s'ha de justificar una diferència de tracte perquè no es consideri discriminació (art. 5.2)?
-- A) Només respecte del motiu principal del cas.
+- A) Respecte del motiu principal del cas, i els altres s'hi entenen inclosos.
 - B) N'hi ha prou que un dels motius estigui justificat.
 - C) Respecte de cadascun dels motius.
 - D) No es pot justificar mai en la discriminació múltiple.
@@ -360,7 +360,7 @@ Què **prohibeix expressament** l'article 21 en l'activitat policial?
 **P04-AMB-03 · 🔴 Avançat**
 A qui s'aplica l'article 21 de la Llei 19/2020?
 - A) Als **Mossos d'Esquadra**, la **policia local** i la **seguretat privada**.
-- B) Exclusivament al Cos de Mossos d'Esquadra.
+- B) Al Cos de Mossos d'Esquadra i a la policia local, però no a la seguretat privada.
 - C) Als Mossos d'Esquadra, la policia local i el Cos de Bombers de la Generalitat.
 - D) A tots els cossos d'emergència de la Generalitat.
 
@@ -372,7 +372,7 @@ A qui s'aplica l'article 21 de la Llei 19/2020?
 Què han de fer les administracions en l'àmbit d'**ocupació i funció pública** (art. 6)?
 - A) Reservar un percentatge fix de places a tots els col·lectius infrarepresentats en cada convocatòria d'ocupació pública.
 - B) **Garantir la igualtat d'oportunitats** en el treball i aplicar **mesures d'acció positiva** **proporcionades**.
-- C) Adaptar totes les proves selectives a les persones amb discapacitat.
+- C) Fixar quotes de contractació obligatòries per a les empreses privades que contracten amb l'Administració.
 - D) Establir un règim sancionador propi per a les conductes discriminatòries en el treball, diferent del de la Inspecció.
 
 *Solució:* **B)** — el Govern ha de garantir la no-discriminació via **Inspecció de Treball**, fomentar **indicadors d'igualtat** i un **distintiu** per a les empreses que destaquin. *(§1.2)*
@@ -460,7 +460,7 @@ Què regulen els articles 27 a 32 de la Llei 19/2020?
 
 **P04-GAR-05 · 🟡 Mitjà**
 Qui té **legitimació** per a la defensa del dret a la igualtat de tracte (art. 26)?
-- A) Únicament la persona directament afectada.
+- A) La persona directament afectada i els seus familiars fins al segon grau.
 - B) La persona afectada i el ministeri fiscal.
 - C) També les **entitats i associacions**, que hi poden actuar.
 - D) Exclusivament el Síndic de Greuges.
@@ -470,7 +470,7 @@ Qui té **legitimació** per a la defensa del dret a la igualtat de tracte (art.
 > **PAU** — ⬜ pendent · Feedback:
 **P04-GAR-06 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre les garanties del títol III:
-- A) La càrrega de la prova s'inverteix automàticament amb la simple al·legació de discriminació.
+- A) La càrrega de la prova s'inverteix amb la simple al·legació de discriminació, sense necessitat d'indicis.
 - B) Els actes discriminatoris són anul·lables a instància de part.
 - C) Només la persona directament afectada està legitimada per defensar el dret.
 - D) Les administracions han de **detectar** situacions discriminatòries, **protegir les víctimes** i adoptar mesures preventives i de **cessament**, i el seu incompliment genera **responsabilitats administratives**.
@@ -483,7 +483,7 @@ Assenyala la resposta **CORRECTA** sobre les garanties del títol III:
 **P04-GAR-07 · 🟡 Mitjà**
 Què comporta per a les administracions **incomplir** el deure de protecció de l'article 22 de la Llei 19/2020?
 - A) Només una recomandació del Síndic de Greuges.
-- B) La nul·litat de ple dret de tots els seus actes.
+- B) La nul·litat de ple dret dels actes dictats mentre duri l'incompliment.
 - C) Responsabilitats **administratives**.
 - D) Responsabilitat penal directa de l'autoritat.
 
@@ -564,7 +564,7 @@ Cal **reiteració** perquè una conducta sigui assetjament?
 - A) Sí: la reiteració és un element definitori en tot cas, i un fet aïllat només pot ser una falta disciplinària.
 - B) **No**: un **sol fet aïllat** pot ser assetjament si és prou greu o presumptament delictiu.
 - C) Sí, llevat que hi hagi superioritat jeràrquica, cas en què n'hi ha prou amb un sol fet si és greu.
-- D) Només si es produeix dins del centre de treball.
+- D) Sí, i a més s'ha de produir dins del centre de treball.
 
 *Solució:* **B)** — **no** cal reiteració: un **sol fet aïllat** pot constituir assetjament si és prou greu o presumptament delictiu —l'excepció són les invitacions extralaborals, que sí que han de ser reiterades. 🔴 l'altre matís que decideix preguntes: **qui decideix que una conducta és no desitjada és sempre la persona afectada**. *(§2.2)*
 
@@ -639,8 +639,8 @@ Assenyala la resposta **CORRECTA** sobre les **actuacions preventives** del Prot
 **P04-PROT-11 · 🔴 Avançat**
 Una conducta d'assetjament **fora del centre de treball i fora de l'horari laboral**, entra dins del Protocol?
 - A) Sí, **si té relació amb la feina**.
-- B) No: el Protocol només cobreix el centre i l'horari de treball.
-- C) Només si les dues parts són personal de la Generalitat.
+- B) No: el Protocol cobreix el centre i l'horari de treball, i la resta va per la via penal.
+- C) Sí, però cal que les dues parts siguin personal de la Generalitat.
 - D) Només si hi ha denúncia prèvia davant la Inspecció de Treball.
 
 *Solució:* **A)** — El criteri **no és el lloc ni l'hora, sinó el vincle amb la feina**. El Protocol ho diu expressament, i també cobreix conductes entre personal de l'Administració i persones externes. *(§2.3)*
@@ -696,7 +696,7 @@ Un cap fa un únic comentari sexual greu a una bombera, que el viu com a no desi
 - A) Sí: un sol fet greu pot ser-ho.
 - B) No, perquè sempre cal que la conducta es repeteixi.
 - C) No, si el cap no tenia intenció d'ofendre-la.
-- D) Només si hi ha testimonis que ho confirmin.
+- D) Sí, però cal que hi hagi testimonis que ho confirmin.
 
 *Solució:* **A)** — **un sol fet aïllat pot constituir assetjament** si és prou greu (no cal reiteració), i qui decideix que una conducta és **no desitjada** és sempre la persona afectada. Seria assetjament **vertical descendent**. *(§2.2 · §2.3)*
 
@@ -707,7 +707,7 @@ Una bombera de la Generalitat pateix assetjament sexual d'un treballador d'una e
 - A) No, perquè l'agressor no és personal de la Generalitat.
 - B) Sí: la víctima hi és inclosa.
 - C) Només s'aplica el protocol de l'empresa externa.
-- D) Només si l'empresa externa ho accepta per escrit.
+- D) Sí, si l'empresa externa ho accepta per escrit.
 
 *Solució:* **B)** — el protocol s'aplica **sempre que la presumpta víctima hi estigui inclosa**, encara que la part assetjadora no ho estigui. La institució de l'agressor activa el **seu** protocol i hi ha **comunicació recíproca**. *(§2.1)*
 
@@ -862,7 +862,7 @@ Si el departament decideix **no incoar** expedient disciplinari o no adoptar les
 Què passa si els fets denunciats **no queden provats**?
 - A) S'obre expedient disciplinari a la persona denunciant per denúncia falsa.
 - B) Es considera automàticament un conflicte laboral ordinari.
-- C) S'arxiva sense cap mesura possible.
+- C) S'arxiva i la persona denunciada pot reclamar una compensació a l'Administració.
 - D) **Res: el Protocol avisa que fets no provats no equivalen a denúncia falsa.**
 
 *Solució:* **D)** — **no passa res**: el Protocol avisa que **fets no provats no equivalen a denúncia falsa**. **No passa res**: El Protocol ho diu expressament. Aportar **dades o testimonis falsos** sí que pot comportar expedient, però és una cosa ben diferent de **no poder provar** el que s'ha denunciat — i confondre-ho dissuadiria de denunciar. *(§2.7)*
@@ -1108,7 +1108,7 @@ Quina parella de concepte i definició és correcta segons la Llei 17/2015?
 
 **P04-PRIN-01 · 🔴 Avançat**
 Quin és el **primer** principi d'actuació de la Llei 17/2015?
-- A) L'apoderament de les dones en tots els àmbits de la vida.
+- A) L'apoderament de les dones.
 - B) La **transversalitat** de la perspectiva de gènere.
 - C) L'erradicació de la violència masclista en tots els àmbits.
 - D) La democràcia paritària.
@@ -1178,7 +1178,7 @@ En quin termini havien d'aprovar el **pla d'igualtat** les entitats de l'article
 A qui obliga l'article 15 a aprovar un **pla d'igualtat**?
 - A) A la Generalitat, els seus organismes i **les entitats públiques i privades que gestionen serveis públics**.
 - B) Únicament a l'Administració de la Generalitat i als seus organismes autònoms, però no a les entitats privades.
-- C) A totes les empreses de més de 50 persones treballadores.
+- C) A les empreses de més de 50 persones treballadores amb seu a Catalunya.
 - D) A les entitats privades que rebin subvencions públiques superiors a un determinat import fixat per reglament.
 
 *Solució:* **A)** — obliga les **institucions i l'Administració de la Generalitat**, els **organismes que en depenen** i les **entitats públiques i privades que gestionen serveis públics**. A més, el pla ha d'estar **definit en el conveni col·lectiu o en l'acord de condicions de treball**, amb l'objectiu de garantir la igualtat en l'**accés al treball remunerat, el salari, la formació, la promoció professional** i la resta de condicions. *(§3.2)*

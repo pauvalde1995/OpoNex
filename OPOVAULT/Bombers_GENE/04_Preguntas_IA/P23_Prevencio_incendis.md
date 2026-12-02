@@ -113,7 +113,7 @@ Indica la resposta **INCORRECTA** sobre el marc normatiu de prevenció:
 Quantes **Unitats Territorials de Prevenció** hi ha i quina funció fan?
 - A) Una per província, i només fan tasques de divulgació.
 - B) **Una per regió d'emergències**; fan informes i inspeccions on no hi ha **servei propi**.
-- C) Una de sola, centralitzada, que assumeix totes les inspeccions i els informes de Catalunya.
+- C) Una de sola, centralitzada, que fa les inspeccions i els informes de Catalunya.
 - D) Una per parc de bombers.
 
 *Solució:* **B)** — n'hi ha **una per cadascuna de les set regions d'emergències**, i elaboren els **informes preceptius** i fan **inspeccions** als municipis sense servei propi. Segons el **Decret 12/2023**, la prevenció s'assigna a l'**Àrea de Prevenció**, dins la Subdirecció General de Suport Tècnic, Avaluació i Prevenció, amb tres unitats: **Prevenció Tècnica**, **Entitats Col·laboradores** i **Territorials de Prevenció**. *(§1.3)*
@@ -191,7 +191,7 @@ A partir de quina alçada d'evacuació es regulen els **espais de maniobra** per
 **P23-ACC-02 · 🟡 Mitjà**
 Assenyala la resposta **CORRECTA** sobre les **vies o carrers d'intervenció**:
 - A) Són vies d'ús exclusiu dels serveis d'emergència, tancades al trànsit ordinari i senyalitzades en groc.
-- B) Només es regulen l'amplada i l'alçada lliure.
+- B) Se'n regulen l'amplada i l'alçada lliure, però no el radi de gir.
 - C) La normativa no en fixa cap requisit: depèn de cada municipi.
 - D) Són **vies públiques** fins a una façana accessible, amb **amplada, alçada i radi de gir** regulats.
 
@@ -406,7 +406,7 @@ Quina resistència al foc ha de tenir una **paret mitgera** en ús **industrial*
 - A) Sempre EI-120, i una distància de 2 m entre obertures.
 - B) EI-60, EI-90 o EI-120 segons el risc intrínsec, i una distància fixa d'1 m.
 - C) **EI-120, EI-180 o EI-240** segons el risc, i **1 m EIt/2**.
-- D) EI-240 en tots els casos industrials, i una distància de 3 m entre obertures.
+- D) EI-240 en els establiments industrials, i una distància de 3 m entre obertures.
 
 *Solució:* **C)** — el mínim general de la paret mitgera és **EI-120**, però en ús **industrial** varia entre **EI-120, EI-180 i EI-240** segons el **risc intrínsec** (baix, mig i alt). A les **façanes**, el RSCIEI fixa la distància mínima entre obertures no resistents al foc en **1 m EIt/2**, on **EIt** és el grau exigit a l'element de sectorització: la distància depèn, doncs, del grau de sectorització i no és un valor fix. *(§3.3)*
 
@@ -586,9 +586,9 @@ A quines plantes hi ha sortides en una columna seca?
 **P23-COLS-03 · 🔴 Avançat**
 En quins casos cal instal·lar **columna seca**?
 - A) En qualsevol edifici de més de 3 plantes, sigui quin sigui l'ús, i en tots els aparcaments soterrats.
-- B) Només en establiments industrials.
+- B) En establiments industrials, però no en aparcaments.
 - C) Industrials **≥ 15 m**, la majoria d'usos **> 24 m**, **hospitalaris > 15 m** i aparcaments de diverses plantes.
-- D) Únicament en edificis de més de 50 m d'alçada d'evacuació i en establiments industrials de risc alt.
+- D) En edificis de més de 50 m d'alçada d'evacuació i en establiments industrials de risc alt.
 
 *Solució:* **C)** — els **hospitalaris** tenen el llindar més exigent dels edificis (15 m en comptes de 24), coherent amb la dificultat d'evacuar-los. Abans de la posada en servei es fa una **prova d'estanquitat i resistència mecànica de 2 hores**, a **1.470 kPa (15 kg/cm²)** fins a 30 m i **2.450 kPa (25 kg/cm²)** per sobre. *(§4.2.4)*
 
@@ -765,7 +765,7 @@ Indica la resposta **INCORRECTA** sobre les parts de la **FOER**:
 
 **P23-PREV-05 · 🔴 Avançat**
 Quins elements, a banda dels edificis de gran alçada, entren al **Catàleg d'Elements de Risc (CER)**?
-- A) Només els establiments Seveso i els que manipulen explosius.
+- A) Els establiments Seveso i els que manipulen explosius, sense túnels.
 - B) Els túnels a partir de 200 m i els establiments residencials públics de més de 50 places.
 - C) **Túnels de 400 m**, **residencial públic > 20 places**, **Seveso** i **explosius**.
 - D) Qualsevol establiment amb una fitxa FOER redactada i validada pel parc de referència.
@@ -824,7 +824,7 @@ Quin d'aquests elements NO entra al Catàleg d'elements de risc (CER)?
 Quins elements del tetraedre del foc han de coincidir **alhora** perquè es produeixi el foc?
 - A) Els quatre: combustible, comburent, energia d'activació i reacció en cadena.
 - B) Els **tres primers**: combustible, comburent i energia d'activació.
-- C) Només combustible i comburent.
+- C) Combustible i comburent.
 - D) Només l'energia d'activació i la reacció en cadena.
 
 *Solució:* **B)** — han de coincidir alhora els **tres primers**: **combustible, comburent i energia d'activació**. La **reacció en cadena** és el que **manté** el foc un cop iniciat, no el que el produeix. I l'**energia d'activació** és la temperatura mínima perquè comenci la combustió: no s'ha de confondre amb la que es genera després. *(§7)*

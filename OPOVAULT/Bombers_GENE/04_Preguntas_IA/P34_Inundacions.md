@@ -88,7 +88,7 @@ Quins factors del territori afavoreixen les inundacions?
 
 **P34-INTRO-05 · 🔴 Avançat**
 Quin efecte té el **canvi climàtic** sobre el risc d'inundacions?
-- A) Concentra els episodis extrems exclusivament a la tardor.
+- A) Concentra els episodis extrems a la tardor i els fa menys freqüents.
 - B) Redueix la freqüència dels episodis extrems però n'augmenta la intensitat, sobretot a la tardor.
 - C) Afecta només les zones costaneres, per la pujada del nivell del mar i dels temporals marítims.
 - D) Fa els episodis extrems **més freqüents, intensos i imprevisibles** i **estén el període de risc**.
@@ -675,7 +675,7 @@ Quina és la regla de seguretat innegociable en la recerca amb **embarcacions am
 **P34-REC-04 · 🟡 Mitjà**
 Què poden localitzar les **unitats canines** en una zona inundada?
 - A) Punts de contaminació de l'aigua per hidrocarburs.
-- B) Únicament víctimes vives en superfície.
+- B) Víctimes vives en superfície, però no les submergides.
 - C) Únicament víctimes sense vida, un cop passades 24 hores.
 - D) Víctimes **vives o sense vida**, en **superfície o parcialment submergides**.
 

@@ -78,8 +78,8 @@ Què determina l'estructura d'un vehicle d'emergència i el material que transpo
 
 **P18-GEN-04 · 🟡 Mitjà**
 Quins són els **mitjans aquàtics** de què disposa el Cos i per a què serveixen?
-- A) No en tenen: aquest servei el presta exclusivament Salvament Marítim.
-- B) Únicament embarcacions rígides d'ús portuari.
+- A) No en tenen: aquest servei el presta Salvament Marítim.
+- B) Embarcacions rígides d'ús portuari, sense motos d'aigua.
 - C) Vaixells de salvament marítim de gran eslora.
 - D) Llanxes ràpides de rescat, motos d'aigua (en adquisició) i embarcacions semirígides o rígides, per a zones costaneres, rius, embassaments o àrees inundables.
 
@@ -236,7 +236,7 @@ Quina autobomba pot fer la funció de **«camió llançadora»** i en quin conte
 Quines característiques tenen la cisterna i la tracció de la **BNP**?
 - A) Cisterna d'un sol compartiment amb presa superior de càrrega, i tracció 4x4 reforçada com la rural pesada.
 - B) Cisterna compartimentada amb presa superior de càrrega, i tracció 4x2 en tots els models.
-- C) Cisterna d'un sol compartiment amb presa inferior de càrrega, i tracció 6x4 en tots els models.
+- C) Cisterna d'un sol compartiment amb presa inferior de càrrega, i tracció 6x6.
 - D) Cisterna **sovint compartimentada** amb **presa inferior** de càrrega, i tracció **4x2 o 6x4**.
 
 *Solució:* **D)** — la cisterna de la Bomba Nodrissa Pesada és **sovint compartimentada** i té **presa inferior de càrrega**, amb una tracció que pot ser **4x2 o 6x4**. La **4x4 reforçada** és el tret de la **Bomba Rural Pesada**, que és la que ha d'entrar en terreny difícil; la nodrissa, al contrari, té com a limitació declarada el **poc accés** en aquests terrenys. *(§3.4 · §3.5)*
@@ -346,7 +346,7 @@ Assenyala la resposta **CORRECTA** sobre la seguretat en la conducció d'una AEA
 
 **P18-AEA-05 · 🔴 Avançat**
 Quins riscos externs condicionen el treball amb autoescala?
-- A) Només la pluja, per la relliscada de la cistella.
+- A) La pluja, per la relliscada de la cistella, i la boira.
 - B) Només el trànsit rodat de la via.
 - C) El **vent** (cal usar tensors) i el **risc elèctric** (cap contacte amb cables en tensió).
 - D) La temperatura ambient, que altera la hidràulica dels estabilitzadors i del braç telescòpic.
@@ -664,7 +664,7 @@ Quina capacitat d'aigua tenen els **helicòpters d'extinció** i els **avions d'
 Formen part els mitjans aeris de la flota directa dels bombers?
 - A) Sí, cada regió d'emergències en té d'assignats.
 - B) **No**: s'activen per organismes com la Generalitat, el Ministeri de l'Interior o serveis especialitzats.
-- C) Sí, però només els helicòpters de salvament.
+- C) Sí, però els helicòpters de salvament i no els avions.
 - D) Només els avions són externs; els helicòpters són propis.
 
 *Solució:* **B)** — són un recurs **altament especialitzat i d'alt cost**. Els objectius de les descàrregues: franges de retardant, refredament, suport als atacs terrestres i **protecció de zones sensibles** (masies, urbanitzacions, caps de foc). *(§6 · §6.1)*

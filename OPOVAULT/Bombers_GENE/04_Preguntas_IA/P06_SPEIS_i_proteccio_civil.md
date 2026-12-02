@@ -56,7 +56,7 @@ Quin és l'**objecte** de la Llei 5/1994, segons el seu article 1?
 
 **P06-PERS-02 · 🟡 Mitjà**
 Segons l'article 5, **qui integra** els SPEIS de Catalunya?
-- A) El Cos de Bombers de la Generalitat i els SPEIS de les entitats locals, únicament.
+- A) El Cos de Bombers de la Generalitat i els SPEIS de les entitats locals, sense els voluntaris.
 - B) El Cos de Bombers de la Generalitat, els bombers voluntaris i els bombers d'empresa.
 - C) El **Cos** de la Generalitat, els **SPEIS locals**, els **voluntaris**, els **d'empresa** i el personal de la DA 3a.
 - D) Tots els serveis públics i privats amb funcions de prevenció i extinció d'incendis del territori de Catalunya.
@@ -103,7 +103,7 @@ Assenyala la resposta **CORRECTA** sobre la condició d'**agent de l'autoritat**
 - A) La tenen només els membres del Cos de Bombers de la Generalitat.
 - B) La tenen en tot moment, estiguin o no en acte de servei, per raó de la seva condició.
 - C) La tenen els membres del Cos i dels SPEIS locals **si estan en acte de servei**.
-- D) La tenen només els comandaments a partir de la categoria de caporal.
+- D) La tenen els comandaments a partir de la categoria de caporal, estiguin o no de servei.
 
 *Solució:* **C)** — és **als efectes de garantir la protecció de persones i béns en situacions de perill**. 🔴 L'apartat 2 hi afegeix que es considera que estan **també en acte de servei** si, **tot i estar lliures de servei, intervenen en qualsevol tipus de sinistre**, **havent acreditat prèviament la seva condició**. *(§1.1)*
 
@@ -508,7 +508,7 @@ Quin d'aquests és un **deure específic** de l'article 38.1?
 Què estableix l'article 38.1.d sobre la **jornada i l'horari**?
 - A) Que la jornada és de 24 hores amb 72 de descans, en règim de guàrdia.
 - B) Que qualsevol prolongació de jornada requereix autorització prèvia del Departament.
-- C) Que l'horari es determina exclusivament per negociació col·lectiva.
+- C) Que l'horari el fixa cada parc segons les necessitats del servei.
 - D) Que en **situacions de risc o emergència** es pot exigir treballar **fora de l'horari ordinari**.
 
 *Solució:* **D)** — el deure és **complir la jornada i l'horari**, amb aquesta excepció expressa. *(§1.6)*
@@ -752,7 +752,7 @@ Sota la direcció de qui actuen els **bombers d'empresa** (art. 54)?
 
 **P06-MUNI-07 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre les funcions de l'**ISPC** en matèria de bombers (art. 57):
-- A) Imparteix el curs selectiu d'ingrés només als cossos de la Generalitat.
+- A) Imparteix el curs selectiu d'ingrés als cossos de la Generalitat, però no al de Barcelona.
 - B) **Imparteix el curs selectiu d'ingrés** als bombers de la Generalitat **i de l'Ajuntament de Barcelona**.
 - C) Aprova els plans d'estudis dels cossos locals de bombers i n'homologa les titulacions pròpies.
 - D) Selecciona directament el personal de tots els SPEIS de Catalunya, incloent-hi els cossos locals.
@@ -1170,7 +1170,7 @@ Segons l'article 43, el conseller o consellera d'Interior és:
 - A) L'**autoritat superior** de protecció civil, sens perjudici del Govern.
 - B) L'òrgan col·legiat superior de direcció i coordinació de la protecció civil de Catalunya.
 - C) El director de tots els plans municipals de protecció civil.
-- D) El responsable únic, sense cap límit derivat de la legislació estatal.
+- D) El responsable de la protecció civil a Catalunya, per damunt del Govern.
 
 *Solució:* **A)** — És l'**autoritat superior** de PC de Catalunya, però amb dos límits expressos: la **direcció del Govern** —que és l'**òrgan col·legiat superior**— i la **legislació estatal** en situacions de risc col·lectiu greu. *(§2.3)*
 
@@ -1205,7 +1205,7 @@ Pot l'alcalde **delegar la declaració d'activació** d'un pla municipal?
 - A) No, perquè comporta l'exercici de la direcció del pla.
 - B) **Sí**: la lletra d) de l'article 48.2 és delegable.
 - C) Només si el pla ho preveu expressament.
-- D) Només en el tinent d'alcalde de seguretat ciutadana.
+- D) Sí, però en el tinent d'alcalde de seguretat ciutadana.
 
 *Solució:* **B)** — **sí que la pot delegar**: la **lletra d)** de l'**article 48.2** és una de les delegables. La pregunta oficial `81/19.2#41` demana justament quina funció **pot** ser delegada. ⚠️ **Sorprèn** que **declarar l'activació (d) sí que és delegable** mentre que **exercir-ne el comandament (e) no ho és**. La lletra d) inclou també **declarar-ne la desactivació** i **comunicar-ho al conseller mitjançant el Cecat**. *(§2.4)*
 
@@ -1317,7 +1317,7 @@ Assenyala la resposta **CORRECTA** sobre la potestat sancionadora en protecció 
 - A) L'alcalde d'un municipi de menys de 20.000 habitants pot sancionar fins a 10.000.000 de pessetes.
 - B) El conseller/a d'Interior pot imposar totes les sancions per infraccions molt greus, fins al màxim.
 - C) Es reparteix **segons l'àmbit del pla afectat**, i les molt greus les sanciona el **Govern**.
-- D) El procediment sancionador es regula íntegrament als articles 72 a 76 de la Llei 4/1997.
+- D) El procediment sancionador el regula cada ajuntament amb una ordenança pròpia.
 
 *Solució:* **C)** — l'alcalde de **<20.000 hab.** arriba a **2.000.000** i el de **>20.000 hab.**, a **10.000.000**; el **conseller/a**, a **25.000.000**; i el **Govern**, a **100.000.000**. El **procediment** es desplega **per reglament** `[art. 77]`. *(§2.5)*
 

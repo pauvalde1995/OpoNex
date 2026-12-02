@@ -124,7 +124,7 @@ Un manòmetre convencional marca 5 bar a nivell del mar. Quina és, aproximadame
 
 **P13-PRES-08 · 🔴 Avançat**
 Quin instrument porta la bomba a l'aspiració i per què?
-- A) Un manòmetre Bourdon, que només mesura pressions positives.
+- A) Un manòmetre Bourdon, que mesura pressions positives.
 - B) Un transductor de pressió absoluta, per calcular l'altitud.
 - C) Un manovacuòmetre, que mesura tant pressió com depressió.
 - D) Un vacuòmetre, que mesura només la pressió d'impulsió de la bomba.
@@ -915,7 +915,7 @@ Quina limitació tenen els **monitors portàtils**?
 - A) Poden treballar en qualsevol angle sempre que la pressió no passi de 6 bar.
 - B) Han d'anar ancorats i no poden treballar per sota d'uns 30°–35° respecte a l'horitzontal.
 - C) No cal ancorar-los si el cabal és baix.
-- D) Només es poden fer servir amb mànegues de 25 mm.
+- D) Es poden fer servir sense ancorar si la mànega és de 25 mm.
 
 *Solució:* **B)** — els portàtils **han d'estar ancorats** a un punt fix o estaca abans de posar-los en servei, i el moviment vertical està limitat: per sobre dels **30°–35°** la component vertical de la reacció empeny el monitor contra el terra i el fregament evita que llisqui enrere; per sota, no. Habitualment es munten amb mànegues de **45 o 70 mm**. *(§6.3.4)*
 

@@ -68,9 +68,9 @@ Quin és l'objectiu de l'assistència sanitària en emergències?
 **P28-MARC-03 · 🟡 Mitjà**
 En quines baules de la **cadena assistencial** participen principalment els Bombers?
 - A) En les **tres primeres**.
-- B) Només en la segona.
+- B) En la segona.
 - C) En totes quatre.
-- D) Només en la primera i la quarta.
+- D) En la primera i la quarta.
 
 *Solució:* **A)** — les fases són: **testimonis o primers intervinents** (alerten el 112, poden iniciar SVB) · **serveis d'emergència** (gestionen l'escena i apliquen SVB) · **equips especialitzats** (suport vital avançat, fàrmacs, trasllat medicalitzat) · **atenció hospitalària**. L'objectiu és un **contínuum assistencial** sense interrupcions. *(§1.3)*
 
@@ -91,7 +91,7 @@ Què és el **GROS Índia**?
 Quins són els **principis d'actuació** en assistència sanitària?
 - A) Prioritzar les funcions vitals, una **sistemàtica clara** i **revaloració contínua**.
 - B) Actuar sempre segons l'ordre d'arribada de les víctimes.
-- C) Esperar instruccions del SEM abans de qualsevol maniobra.
+- C) Esperar instruccions del SEM abans de començar les maniobres.
 - D) Prioritzar el trasllat immediat per damunt de l'estabilització de la víctima al lloc.
 
 *Solució:* **A)** — la **revaloració contínua** és el que impedeix que una valoració inicial correcta es converteixi en una foto fixa: l'estat de la víctima canvia. *(§1.5)*
@@ -473,7 +473,7 @@ Quina puntuació màxima té la **resposta motora** de l'Escala de Glasgow i a q
 Assenyala la resposta **CORRECTA** sobre els signes de **TCE**:
 - A) La pèrdua de consciència només és rellevant si dura més de cinc minuts o es repeteix al trasllat.
 - B) Els **vòmits en escopeta**, l'**anisocòria** i el líquid pel nas o les orelles en són indicadors.
-- C) L'hematoma "ull de mapatxe" indica sempre una lesió ocular directa.
+- C) L'hematoma "ull de mapatxe" indica una lesió ocular directa.
 - D) Davant sospita de TCE cal mobilitzar ràpidament la víctima per traslladar-la a l'hospital més proper.
 
 *Solució:* **B)** — els **vòmits en escopeta**, l'**anisocòria** i la sortida de sang o **líquid** transparent pel **nas** o les **orelles** (que suggereix fractura de base de crani) en són **indicadors**. la pèrdua de consciència és indicador **encara que sigui breu** (per això «La pèrdua de consciència només és rellevant si dura més de cinc minuts» és falsa), l'**"ull de mapatxe"** i l'hematoma retroauricular són signes de **fractura de base de crani**, i davant la mínima sospita cal **evitar mobilitzacions innecessàries**, **mantenir alineada la columna cervical** i assegurar l'XABCDE. *(§3.3)*
@@ -609,7 +609,7 @@ Quina és la seqüència de desobstrucció (**OVACE**) en una víctima **conscie
 Com es fa l'OVACE en **lactants**, **embarassades** i **persones amb obesitat**?
 - A) Igual que en l'adult, amb compressions abdominals en tots els casos i copets interescapulars.
 - B) 5 copets i 5 compressions **toràciques**, perquè la **Heimlich està desaconsellada**.
-- C) Només amb compressions abdominals suaus.
+- C) Amb compressions abdominals suaus.
 - D) Amb 10 copets interescapulars i cap compressió.
 
 *Solució:* **B)** — en tots tres casos es fan **5 copets interescapulars** i **5 compressions toràciques** —no abdominals—, i en embarassades i obesitat a la **meitat inferior de l'estèrnum**: el denominador comú és el mateix: en tots tres casos **s'evita la compressió abdominal**. *(§4.3)*
@@ -859,7 +859,7 @@ Quina parella de tècnica i característica és correcta?
 Quina és la premissa bàsica de tota actuació sanitària?
 - A) Iniciar el suport vital abans de qualsevol altra consideració.
 - B) Que **no hi ha cap actuació sanitària sense un entorn segur**.
-- C) Esperar sempre l'arribada del SEM abans d'actuar.
+- C) Esperar l'arribada del SEM abans d'actuar.
 - D) Prioritzar el trasllat per damunt de l'estabilització.
 
 *Solució:* **B)** — la premissa bàsica és que **no hi ha cap actuació sanitària sense un entorn segur**. Els riscos poden ser **físics** (foc, trànsit, atmosferes tòxiques), **estructurals**, **ambientals** o **de comportament**. El manual ho resumeix: *un intervinent lesionat es converteix en una nova víctima*. *(§5 · §5.1)*

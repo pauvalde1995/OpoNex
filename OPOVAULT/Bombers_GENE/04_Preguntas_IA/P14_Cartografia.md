@@ -120,8 +120,8 @@ Un camí fa 8 cm en un mapa a escala 1:25.000. Quina és la seva longitud real?
 **P14-ESC-08 · 🔴 Avançat**
 Per què l'escala numèrica té poc sentit en un mapa digital?
 - A) Perquè depèn de la mida de la pantalla; s'usa el zoom i una escala gràfica que s'ajusta.
-- B) Perquè els mapes digitals són sempre vectorials i no guarden cap proporció amb el terreny.
-- C) Perquè els mapes digitals sempre estan a escala 1:25.000, com la COE impresa.
+- B) Perquè els mapes digitals són vectorials i no guarden proporció amb el terreny.
+- C) Perquè els mapes digitals estan a escala 1:25.000, com la COE impresa.
 - D) Perquè la llei obliga a fer servir només coordenades geogràfiques a la pantalla.
 
 *Solució:* **A)** — en un mapa digital la relació depèn de la **mida de la pantalla**, per això s'usa el concepte de **zoom o capes de zoom** i solen incorporar una petita **escala gràfica que s'ajusta automàticament**. Un mapa vectorial sí que guarda la proporció amb el terreny. *(§2.3.2)*
@@ -436,7 +436,7 @@ Quin avantatge té l'**escala gràfica** sobre la numèrica?
 **P14-MAPA-07 · 🟡 Mitjà**
 Quina diferència hi ha entre un mapa **ràster** i un de **vectorial**?
 - A) El ràster és una imatge que **es pixel·la**; el vectorial, **no**.
-- B) El ràster només existeix en paper i el vectorial només en format digital.
+- B) El ràster existeix en paper i el vectorial, en format digital.
 - C) El vectorial es pixel·la i el ràster no.
 - D) El ràster és sempre offline i el vectorial sempre online.
 
@@ -905,7 +905,7 @@ Què caracteritza un camí **secundari** a la COE?
 Com es distingeix a la COE un camí **pavimentat** d'un que no ho està?
 - A) Pel gruix del traç central.
 - B) Pel color de les vores: **verdes** si no està pavimentat i **negre** el lateral si ho està.
-- C) Els pavimentats es representen sempre en blau.
+- C) Els pavimentats es representen en blau.
 - D) No es distingeixen: només es classifiquen per amplada.
 
 *Solució:* **B)** — es distingeix pel **color de les vores**: **verdes** si **no** està pavimentat i **negre** el lateral si **sí** que ho està. I en els **primaris** pavimentats el traç central canvia de **groc a marró**. En els **no accessibles a BRP** les vores són **vermelles**, amb traç discontinu vermell sobre blanc. *(§5.2.1)*
@@ -947,9 +947,9 @@ Com es representen les carreteres a la COE?
 
 **P14-COE-09 · 🟡 Mitjà**
 Quines d'aquestes infraestructures incorpora la COE?
-- A) Només els punts d'aigua i la xarxa de camins.
+- A) Els punts d'aigua i la xarxa de camins, però no les línies elèctriques.
 - B) Franges de baixa càrrega, punts de guaita, parcs, línies elèctriques, heliports i DEA.
-- C) Únicament els elements que ja apareixen a la base topogràfica de l'ICGC, sense capes pròpies.
+- C) Els elements de la base topogràfica de l'ICGC, sense capes pròpies.
 - D) Els límits administratius i la toponímia, i res més.
 
 *Solució:* **B)** — la COE hi incorpora **franges de baixa càrrega de combustible, punts de guaita, parcs de bombers, torres i línies elèctriques**: són les **capes pròpies** que Bombers afegeix sobre la base de l'ICGC, i és justament el que converteix un mapa topogràfic en cartografia **operativa**: tot allò que condiciona una intervenció. *(§5.2.3 · §5.1)*
@@ -1025,7 +1025,7 @@ Què indica una T sobre el símbol d'un punt d'aigua de la COE?
 **P14-COE-16 · ⚫ Molt difícil**
 Quina d'aquestes reserves d'aigua es pot simbolitzar a la COE com a PAIF?
 - A) Una bassa de 250 m³, accessible per mitjans aeris i terrestres i amb mecanismes de manteniment.
-- B) Una bassa de 250 m³, amb mecanismes de manteniment, però accessible només per mitjans aeris d'extinció.
+- B) Una bassa de 250 m³, amb mecanismes de manteniment, però accessible per mitjans aeris i no terrestres.
 - C) Un dipòsit nou de 180 m³, accessible per mitjans aeris i terrestres i amb manteniment.
 - D) Una bassa de 300 m³, accessible per mitjans aeris i terrestres, però sense cap manteniment.
 

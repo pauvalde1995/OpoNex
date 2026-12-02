@@ -48,7 +48,7 @@ ultima_volta: "01/12/2026"
 **P16-ANI-01 · 🟡 Mitjà**
 Quin és el punt de partida per intervenir amb un animal?
 - A) Immobilitzar-lo com més aviat millor per evitar que fugi.
-- B) Esperar sempre l'arribada d'un veterinari.
+- B) Esperar l'arribada d'un veterinari abans d'apropar-s'hi.
 - C) Identificar-ne l'espècie i el propietari abans de qualsevol altra cosa.
 - D) Entendre que **l'animal viurà l'emergència com una amenaça**, i que l'estrès sumat a lesions o dolor pot desencadenar comportaments imprevisibles i agressius.
 
@@ -70,8 +70,8 @@ Qui pot fer una **captura química**?
 **P16-ANI-03 · 🟡 Mitjà**
 Què inclou explícitament la **carta de serveis** del Cos de Bombers pel que fa als animals?
 - A) El **salvament d'animals**, incloent-hi una **primera assistència sanitària immediata** al lloc mentre no arribi un veterinari.
-- B) Només la retirada d'animals morts de la via pública.
-- C) Exclusivament les intervencions amb animals domèstics.
+- B) La retirada d'animals morts de la via pública, però no el salvament.
+- C) Les intervencions amb animals domèstics, però no amb fauna salvatge.
 - D) Cap servei amb animals: es deriven sempre als agents rurals.
 
 *Solució:* **A)** — la carta de serveis hi inclou explícitament el **salvament d'animals**, amb una **primera assistència sanitària immediata** al lloc mentre no arribi un veterinari. Pot requerir actuacions **dins de la zona calenta** o en indrets d'accés restringit. *(§2.1)*
@@ -148,7 +148,7 @@ Com cal aproximar-se a un **èquid o bòvid** i què no s'ha de fer mai?
 
 **P16-FAUNA-05 · 🟡 Mitjà**
 Com s'ha d'actuar davant d'un **mamífer salvatge**?
-- A) Capturar-lo sempre, per evitar que torni a aparèixer.
+- A) Capturar-lo, per evitar que torni a aparèixer a la zona.
 - B) Oferir-li una **via de fugida** i **evitar la captura si no hi ha risc immediat**.
 - C) Aproximar-se per darrere per no ser vist.
 - D) Utilitzar sempre la captura química, sigui quina sigui la mida o l'espècie de l'animal.
@@ -631,7 +631,7 @@ En quins dos casos es pot accedir legalment a un domicili **sense consentiment**
 Quina diferència hi ha entre una porta **blindada** i una **cuirassada**?
 - A) La blindada és de metall massís i la cuirassada, de fusta massissa amb reforços puntuals.
 - B) La **blindada** té **reforços metàl·lics puntuals**; la **cuirassada** és **totalment metàl·lica**.
-- C) Es diferencien només pel tipus de pany que munten.
+- C) Es diferencien pel tipus de pany que munten.
 - D) La cuirassada només s'instal·la en locals comercials.
 
 *Solució:* **B)** — l'escala completa de portes: **fullola** (interior, poc resistent) → **fusta massissa** (exterior, robusta, sovint amb diversos punts de tancament) → **blindada** → **cuirassada**. *(§4.3)*
@@ -664,7 +664,7 @@ Quina eina i quin criteri operatiu corresponen a una porta **cuirassada**?
 Quina diferència hi ha entre panys **encastats** i **sobreposats**?
 - A) Els encastats van dins del perfil de la porta; els **sobreposats**, a la cara **interior**.
 - B) Els encastats van per la cara interior i els sobreposats, per l'exterior de la porta.
-- C) Els encastats només s'instal·len en portes cuirassades.
+- C) Els encastats s'instal·len en portes cuirassades i els sobreposats, en blindades.
 - D) Els sobreposats són sempre electrònics.
 
 *Solució:* **A)** — els **encastats** són els més habituals i estan **més ben protegits**; els **sobreposats** són freqüents en habitatges antics o com a reforç i **més fàcils de reconèixer des de fora**. ⚠️ No totes les dificultats són al pany: cadena de seguretat, forrellat o baldó interior, barra de seguretat, tancament electrònic, sistema doble (porta + reixa) o porta de doble fulla amb pestells interns. *(§4.3.1 · §4.3.2)*
@@ -673,8 +673,8 @@ Quina diferència hi ha entre panys **encastats** i **sobreposats**?
 
 **P16-PORT-06 · 🔴 Avançat**
 Quins **altres sistemes de bloqueig** poden dificultar l'accés, més enllà del pany?
-- A) Només el forrellat interior i la porta de doble fulla amb pestells interns.
-- B) Exclusivament els tancaments electrònics o intel·ligents dels habitatges de construcció nova.
+- A) El forrellat interior i la porta de doble fulla amb pestells interns.
+- B) Els tancaments electrònics o intel·ligents dels habitatges de construcció nova.
 - C) **Cadena, forrellat, barra, tancament electrònic i sistema doble**.
 - D) Els reforços metàl·lics puntuals del premarc de les portes blindades.
 
@@ -685,7 +685,7 @@ Quins **altres sistemes de bloqueig** poden dificultar l'accés, més enllà del
 **P16-PORT-07 · 🔴 Avançat**
 Què s'ha de confirmar en la **valoració prèvia** abans d'obrir una porta?
 - A) Que la propietat ha autoritzat per escrit l'obertura i el tipus d'eina a emprar.
-- B) Que hi ha presència policial al lloc, requisit imprescindible en tots els casos.
+- B) Que hi ha presència policial al lloc, com a requisit imprescindible per obrir.
 - C) Que l'habitatge no té sistema doble de porta i reixa, cosa que impediria qualsevol accés.
 - D) Que hi ha **risc imminent**, el **tipus de porta i pany** i si serà **destructiva**.
 
@@ -776,7 +776,7 @@ De quins dos elements es compon una alarma?
 Quines actuacions es poden fer sobre una **alarma antirobatori accidental** a petició de la policia?
 - A) Substituir el mecanisme detector per un de nou, deixant-ne constància a l'informe d'intervenció.
 - B) **Tallar el cable de l'altaveu**, **treure el fusible** o **desconnectar la bateria**.
-- C) Qualsevol actuació sobre el sistema, un cop la propietat ha estat informada.
+- C) Desmuntar la centraleta de l'alarma, un cop la propietat ha estat informada.
 - D) Només desconnectar el senyal cap a la central receptora, mai l'avís acústic.
 
 *Solució:* **B)** — a petició de la policia es pot **tallar el cable de l'altaveu exterior**, **anul·lar el fusible d'alimentació** o **desconnectar la bateria de la central**. I només així: la intervenció sobre una alarma antirobatori té implicacions legals, perquè és un **sistema privat de seguretat**, i es fa **a requeriment i sota la responsabilitat de la policia competent, amb la seva presència**. Es tanca informant la propietat i amb el traspàs a la policia local. *(§5.1)*
@@ -796,7 +796,7 @@ Indica la resposta **INCORRECTA** pel que fa a la neteja de calçada i la gesti�
 
 **P16-ALT-08 · ⚫ Molt difícil**
 Quina parella d'alarma i actuació és correcta?
-- A) Antirobatori: es desconnecta sempre, sense la policia.
+- A) Antirobatori: es desconnecta sense esperar la policia.
 - B) Incendi sense risc: trucar a la central.
 - C) Incendi sense risc: es talla el cable de l'altaveu.
 - D) Antirobatori: no s'hi pot fer mai res.

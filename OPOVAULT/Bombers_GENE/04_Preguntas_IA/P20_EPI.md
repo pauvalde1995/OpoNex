@@ -79,9 +79,9 @@ Quina diferència hi ha entre la **categoria** i el **pictograma** d'un EPI?
 **P20-CAT-04 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre l'elecció i l'ús dels EPI:
 - A) El nivell mínim de protecció el fixa la normativa i no es pot modificar en cap cas ni circumstància.
-- B) L'elecció depèn únicament del tipus de servei al qual se surt.
+- B) L'elecció depèn del tipus de servei al qual se surt, i no la pot variar el comandament.
 - C) El nivell mínim el pot **adaptar el cap d'intervenció**, i la seguretat és **corresponsabilitat**.
-- D) La responsabilitat sobre l'estat de l'EPI recau exclusivament en el cap de torn del parc de bombers.
+- D) La responsabilitat sobre l'estat de l'EPI recau en el cap de torn del parc, no en l'usuari.
 
 *Solució:* **C)** — l'elecció es basa en la **freqüència i magnitud del risc**, el **nivell d'exposició** i les **característiques de l'operació**. La corresponsabilitat és el fil que travessa tot el tema. *(§1)*
 
@@ -339,7 +339,7 @@ Quins tres nivells d'EPI es distingeixen al Cos de Bombers?
 Per a quin tipus d'intervencions és l'**EPI lleuger**?
 - A) Per a incendis estructurals en espais confinats.
 - B) Per a intervencions de **mobilitat i rapidesa**.
-- C) Exclusivament per a rescats en medi aquàtic.
+- C) Per a rescats en medi aquàtic i en alçada.
 - D) Per a qualsevol intervenció de menys d'una hora.
 
 *Solució:* **B)** — l'**EPI lleuger** és per a intervencions on predomina la **mobilitat i la rapidesa**: incendis forestals, assistències tècniques o rescats en entorns urbans. Protegeix davant riscos mecànics moderats, radiació solar, cops lleugers i exposicions tèrmiques **puntuals**, **sense comprometre el moviment ni provocar excés de calor**. L'**EPI pesant** és el d'alt risc tèrmic (incendis estructurals): més voluminós i **menys transpirable**. *(§2.4.1 · §2.4.2)*
@@ -493,7 +493,7 @@ Què ha de garantir la **màscara facial** d'un ERA?
 
 **P20-ERA-08 · 🔴 Avançat**
 En quins escenaris és **obligatori** l'ús de l'ERA, i quin abast té la seva seguretat?
-- A) Només en incendis estructurals confinats, i és una mesura de seguretat individual.
+- A) En incendis estructurals confinats, i és una mesura de seguretat individual.
 - B) En qualsevol intervenció amb fum visible, i és una mesura de seguretat individual.
 - C) Quan els detectors confirmen dèficit d'oxigen, i és una mesura de seguretat col·lectiva.
 - D) En **incendis, fuites químiques, atmosferes explosives o espais confinats**; és **col·lectiva**.
@@ -710,7 +710,7 @@ Assenyala la resposta CORRECTA sobre la revisió diària de l'EPI:
 Assenyala la resposta **CORRECTA** sobre els contaminants als EPI:
 - A) Un cop apagat l'incendi, els contaminants dels EPI deixen de ser actius al cap de poques hores.
 - B) Queden impregnats de **contaminants** que segueixen **actius durant dies o setmanes**.
-- C) Només cal revisar l'EPI si la intervenció ha estat especialment exigent o de llarga durada.
+- C) Cal revisar l'EPI si la intervenció ha estat especialment exigent o de llarga durada.
 - D) La contaminació dels EPI només afecta el propi usuari.
 
 *Solució:* **B)** — el manual desmenteix expressament les altres tres: el fum i les partícules poden **alliberar-se de nou hores després**, contaminant el parc, els vehicles i **l'ambient familiar** (per això «La contaminació dels EPI només afecta el propi usuari» és falsa), i cada EPI s'ha de revisar **just en finalitzar cada actuació**, **fins i tot en intervencions poc exigents** (per això «Només cal revisar l'EPI si la intervenció ha estat especialment exigent» ho és). *(§4.2.1)*
@@ -743,7 +743,7 @@ Quins dos tipus d'indicadors determinen el **tipus de gestió** d'un EPI contami
 Quan cal recórrer a la **gestió avançada o fora de parc**?
 - A) Sempre que l'EPI hagi estat en contacte amb fum, sigui quina sigui la intervenció.
 - B) Quan la intervenció ha durat més de quatre hores.
-- C) Únicament quan ho ordena el cap de torn.
+- C) Quan ho ordena el cap de torn després d'una intervenció llarga.
 - D) Quan calen **maquinària o coneixements específics** que no hi ha al parc.
 
 *Solució:* **D)** — cal recórrer-hi quan calen **maquinària o coneixements específics** que no hi ha al parc, o per a **contaminants especialment perillosos** o sense sistema de neteja previst. Exemples: contaminacions importants de **màscares, jaqueta i sobrepantalons estructurals**. La necessitat pot venir de quatre motius: l'**estat de l'equip**, la **manca de mitjans**, les **instruccions del fabricant** o els **riscos de la manipulació** durant el manteniment. La **gestió a parc** es fa a la **zona bruta**. *(§4.2.3 · §4.2.4)*
@@ -764,7 +764,7 @@ Indica la resposta **INCORRECTA** pel que fa a la gestió dels EPI contaminats:
 **P20-CONT-06 · 🔴 Avançat**
 Quan s'ha de revisar un EPI per contaminació?
 - A) **Just en finalitzar cada actuació**, també en les intervencions poc exigents.
-- B) Només després dels incendis estructurals, on hi ha combustió de plàstics i pintures.
+- B) Després dels incendis estructurals, on hi ha combustió de plàstics i pintures.
 - C) Al final del torn, agrupant la revisió de totes les actuacions del dia.
 - D) Quan es detecti olor o sutge visible sobre el teixit de l'equip.
 

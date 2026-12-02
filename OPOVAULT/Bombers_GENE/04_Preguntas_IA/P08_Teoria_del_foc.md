@@ -166,7 +166,7 @@ Una bombera rep la radiació d'un objecte calent des de 4 metres. Si la temperat
 Una fuita de metà (LII 5 %, LSI 15 %) ha arribat al 18 % en un local tancat. Quina afirmació és correcta?
 - A) En ventilar, passarà pel rang inflamable.
 - B) No hi ha risc: la barreja és massa rica i no cremarà mai.
-- C) Explotarà en qualsevol moment, perquè supera l'LII.
+- C) Explotarà immediatament, perquè supera l'LII.
 - D) El metà baixarà al terra i deixarà lliure la part alta.
 
 *Solució:* **A)** — al **18 %** la barreja és **massa rica** (per sobre de l'LSI del 15 %) i no crema, però **en ventilar** la concentració baixarà i **travessarà el rang inflamable** (15 % → 5 %). El metà, amb densitat ≈ 0,55, puja al sostre. *(§5.3.2 · §5.3.3)*
@@ -372,7 +372,7 @@ Assenyala la resposta **CORRECTA** respecte a les Euroclasses:
 
 **P08-COMB-06 · 🔴 Avançat**
 Quina d'aquestes temperatures **no té sentit** en un combustible en estat gasós?
-- A) La temperatura d'autoinflamació, perquè els gasos s'encenen sempre amb font externa.
+- A) La temperatura d'autoinflamació, perquè els gasos s'encenen amb font externa.
 - B) La temperatura de combustió, perquè els gasos no mantenen mai la flama.
 - C) El **punt d'inflamació**, perquè el gas **ja és en fase de vapor**.
 - D) Cap: les tres temperatures s'apliquen igual als sòlids, líquids i gasos.
@@ -674,7 +674,7 @@ Quins senyals fan sospitar d'un backdraft imminent?
 **P08-EXTR-03 · 🔴 Avançat**
 Quina és la diferència essencial entre el flashover i el backdraft?
 - A) El flashover és sobretot tèrmic; el backdraft, manca d'oxigen i entrada sobtada d'aire.
-- B) El flashover només es dona amb ventilació limitada i el backdraft només amb bona ventilació.
+- B) El flashover es dona amb ventilació limitada i el backdraft, amb bona ventilació.
 - C) El backdraft afecta tot l'espai i el flashover només el sostre.
 - D) El flashover és una explosió i el backdraft una deflagració lenta.
 

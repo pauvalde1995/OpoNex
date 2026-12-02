@@ -80,7 +80,7 @@ Indica la resposta **INCORRECTA** sobre les responsabilitats del conductor d'un 
 Què exigeix la circulació **en comboi**?
 - A) Anar a la velocitat del **vehicle més lent** i mantenir distàncies i visió.
 - B) Que cada vehicle circuli a la seva velocitat òptima i es reagrupin al lloc del servei.
-- C) Que només el primer vehicle porti els senyals prioritaris activats.
+- C) Que el primer vehicle porti els senyals prioritaris i la resta no.
 - D) Que el comboi no superi mai els tres vehicles.
 
 *Solució:* **A)** — un comboi és una **formació organitzada** de diversos vehicles i exigeix **disciplina**: també cal facilitar la incorporació a vies ràpides. *(§2.4)*
@@ -125,7 +125,7 @@ Quan és efectiva la **prioritat de pas** d'un vehicle d'emergència?
 **P19-SEN-02 · 🟡 Mitjà**
 De quin color i on se situen els dispositius lluminosos dels vehicles d'emergència?
 - A) De color **blau**, a la part **superior i davantera** (opcionalment també posterior).
-- B) De color taronja, a la part superior únicament.
+- B) De color taronja, a la part superior i posterior.
 - C) De color blau, exclusivament a la part posterior.
 - D) De color vermell, a la part davantera.
 
@@ -147,7 +147,7 @@ Quin efecte pot tenir un ús **excessiu o inadequat** de les sirenes?
 **P19-SEN-04 · 🔴 Avançat**
 Què recomana el manual per als serveis amb indicis de possible **conducta d'autòlisi**?
 - A) Reforçar els senyals acústics per dissuadir la persona.
-- B) Circular sense cap senyal prioritari des de la mateixa sortida del parc de bombers.
+- B) Circular sense senyals prioritaris des de la mateixa sortida del parc de bombers.
 - C) **Desactivar sirenes i llums** en la **fase final del desplaçament**, si és segur.
 - D) Aturar el vehicle a distància i completar l'aproximació a peu, sempre i en tots els casos.
 
@@ -194,7 +194,7 @@ Indica la resposta INCORRECTA sobre la senyalització dels vehicles d'emergènci
 Quan s'ha d'activar la **reductora**?
 - A) En marxa, per no perdre inèrcia a la pujada.
 - B) **Amb el vehicle completament aturat**, perquè els engranatges de la caixa de transferència encaixin sense danys.
-- C) Sempre abans de sortir del parc, si es preveu terreny forestal.
+- C) Abans de sortir del parc, si es preveu terreny forestal.
 - D) Només amb el vehicle en moviment i per sota de 20 km/h.
 
 *Solució:* **B)** — la reductora s'activa **amb el vehicle completament aturat**, perquè els engranatges de la **caixa de transferència** encaixin sense danys. 🔴 **mai amb el vehicle en moviment**. La reductora augmenta la força **sacrificant velocitat**, i és útil en pendents, fang o zones trencades. *(§4.1.1)*
@@ -204,7 +204,7 @@ Quan s'ha d'activar la **reductora**?
 **P19-FOR-02 · 🔴 Avançat**
 Quan s'han d'activar els **bloquejadors de diferencials**?
 - A) Un cop el vehicle ja s'ha encallat, per poder sortir-ne.
-- B) En qualsevol terreny, per millorar sempre la tracció.
+- B) En terreny sec i dur, per millorar la tracció a les corbes.
 - C) **Abans d'entrar en una zona complicada**.
 - D) Només en marxa enrere.
 
@@ -259,7 +259,7 @@ Indica la resposta **INCORRECTA** pel que fa als **bloquejadors de diferencial**
 **P19-FOR-07 · 🔴 Avançat**
 Quina marxa i règim es recomanen per circular per camins forestals?
 - A) Una marxa llarga amb revolucions baixes.
-- B) Una marxa curta amb revolucions altes, per tenir sempre força.
+- B) Una marxa curta amb revolucions altes, per tenir força.
 - C) Punt mort a les baixades, per estalviar combustible.
 - D) La reductora sempre engranada, també a les pistes planes i dures.
 
@@ -338,7 +338,7 @@ On és especialment perillós el **vent lateral** per a un vehicle gran?
 **P19-METEO-06 · 🔴 Avançat**
 Quines regles s'apliquen a la circulació **amb cadenes**?
 - A) **Màxim 40–50 km/h**, **al darrere** en pesants i **retirar-les** a l'asfalt.
-- B) No superar els 70 km/h i col·locar-les sempre a l'eix davanter, que és el que dirigeix el vehicle.
+- B) No superar els 70 km/h i col·locar-les a l'eix davanter, que és el que dirigeix el vehicle.
 - C) Mantenir-les col·locades tot el servei, també en asfalt, per no perdre temps.
 - D) No superar els 40 km/h i col·locar-les només si la temperatura baixa de 0 °C.
 
@@ -552,7 +552,7 @@ Quina funció fan les **barres estabilitzadores**?
 Què passa si els amortidors estan en mal estat?
 - A) Frena pitjor i perd estabilitat en corbes.
 - B) El vehicle perd força de tracció només en pujada.
-- C) S'activa automàticament el retardador.
+- C) S'activa el retardador per compensar-ho.
 - D) Les barres estabilitzadores deixen de funcionar.
 
 *Solució:* **A)** — els **amortidors** controlen el moviment dels molls; en mal estat **augmenta el temps de frenada, el desgast dels pneumàtics i la pèrdua d'estabilitat en corbes**. *(§5.3.2)*
@@ -630,8 +630,8 @@ Indica la resposta **INCORRECTA** sobre la reductora i els diferencials:
 **P19-TRAC-07 · 🔴 Avançat**
 En quines condicions es pot passar de **2H a 4H** i de **4H a 2H**?
 - A) Totes dues maniobres exigeixen aturar el vehicle completament i passar per punt mort.
-- B) De 2H a 4H sense aturar i a qualsevol velocitat; de 4H a 2H, aturant el vehicle.
-- C) Totes dues maniobres es poden fer en marxa i sense cap limitació de velocitat.
+- B) De 2H a 4H sense aturar fins a 80 km/h; de 4H a 2H, aturant el vehicle.
+- C) Totes dues maniobres es poden fer en marxa i a qualsevol velocitat fins als 80 km/h.
 - D) De **2H a 4H en marxa a <40 km/h**; de **4H a 2H sense aturar**.
 
 *Solució:* **D)** — el pas de **2H a 4H** es fa **en marxa per sota de 40 km/h** i en **línia recta**, i el de **4H a 2H** **sense necessitat d'aturar-se**. El que sí que exigeix **aturada completa i pas per punt mort** és el canvi **4H ↔ 4L**, i també el **4x4 permanent**, perquè els engranatges de la **caixa de transferència** encaixin sense danys. *(§5.4)*
@@ -697,9 +697,9 @@ Quina diferència hi ha entre **seguretat activa** i **seguretat passiva**?
 
 **P19-SEG-02 · 🟡 Mitjà**
 Quin paper té el **coneixement tècnic** del vehicle segons el manual?
-- A) És competència exclusiva del taller i no afecta en res la conducció del vehicle.
+- A) És competència del taller i no afecta la conducció del vehicle.
 - B) Serveix únicament per emplenar el comunicat d'avaries.
-- C) Només és rellevant en vehicles de nova generació.
+- C) És rellevant en vehicles de nova generació, amb electrònica.
 - D) Permet **actuar amb criteri davant imprevistos** i **detectar avaries aviat**.
 
 *Solució:* **D)** — el **coneixement tècnic** permet **actuar amb criteri davant imprevistos**, treure el màxim rendiment amb seguretat i contribuir al **manteniment preventiu i la detecció precoç d'avaries**. El manual recorda que la velocitat, l'estat del vehicle, les condicions meteorològiques i la fatiga poden ser decisius en un accident, i que **molts serien evitables amb anticipació i formació**. *(§1.3)*

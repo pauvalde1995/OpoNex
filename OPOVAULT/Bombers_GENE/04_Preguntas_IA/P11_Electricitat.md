@@ -315,7 +315,7 @@ Dues resistències de **46 Ω** connectades **en paral·lel** s'alimenten a **23
 
 **P11-CIR-08 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** respecte a les connexions en sèrie i en paral·lel:
-- A) En sèrie la tensió és comuna a tots els receptors i les resistències se sumen.
+- A) En sèrie la tensió és comuna als receptors i les resistències se sumen.
 - B) En paral·lel la intensitat és comuna i la resistència total és la suma de les resistències.
 - C) En paral·lel la resistència total queda sempre entre la resistència més gran i la més petita.
 - D) En **sèrie** la **intensitat** és comuna i les resistències **se sumen**; en **paral·lel** la **tensió** és comuna.
@@ -432,7 +432,7 @@ Què caracteritza un **semiconductor**?
 - A) Que té resistència pràcticament nul·la.
 - B) Que té una conductivitat intermèdia i controlable.
 - C) Que impedeix sempre el pas del corrent.
-- D) Que només condueix amb corrent altern.
+- D) Que condueix amb corrent altern però no amb continu.
 
 *Solució:* **B)** — un **semiconductor** té una conductivitat **intermèdia** entre conductor i aïllant i, sobretot, **controlable**, i això és el que el fa la base dels components electrònics (silici, germani). La resistència pràcticament **nul·la** és la dels **superconductors**, i impedir **sempre** el pas del corrent és propi dels **aïllants**. *(§2.3)*
 
@@ -735,7 +735,7 @@ Quina conversió fa un variador de velocitat de motors?
 - A) AC/AC, sovint passant per AC → DC → AC.
 - B) DC/DC, per elevar la tensió de la bateria.
 - C) Només rectificació, de AC a DC.
-- D) Només inversió, de DC a AC.
+- D) Inversió, de DC a AC, per alimentar el motor des de la bateria.
 
 *Solució:* **A)** — els **variadors de velocitat** fan una conversió **AC/AC** per modificar voltatge i/o freqüència, **sovint mitjançant un procés AC → DC → AC**. La DC/DC és la dels convertidors step-up o step-down. *(§7.3)*
 
@@ -812,7 +812,7 @@ Com varia el camp magnètic generat per un conductor a mesura que ens n'allunyem
 - A) Disminueix ràpidament: és inversament proporcional a la distància.
 - B) Es manté constant a qualsevol distància.
 - C) Augmenta amb la distància.
-- D) Només depèn del material del conductor.
+- D) Depèn del material del conductor, no de la distància.
 
 *Solució:* **A)** — la força del camp és **proporcional a la intensitat** i **inversament proporcional a la distància**, així que decau ràpid en allunyar-se del conductor. *(§8.1)*
 

@@ -80,7 +80,7 @@ Quina diferència operativa hi ha entre vehicles **lleugers** i **pesants**?
 Quin risc afegeix el transport de **mercaderies** en un incendi de vehicle?
 - A) Que la càrrega sempre és incombustible i dificulta l'accés al focus.
 - B) Que les càrregues poden ser **desconegudes o mal etiquetades**, amb risc de **reacció amb els agents extintors**.
-- C) Que obliga sempre a activar el pla d'emergència exterior.
+- C) Que obliga a activar el pla d'emergència exterior.
 - D) Que impedeix identificar el tipus de propulsió del vehicle.
 
 *Solució:* **B)** — el risc afegit és que les càrregues poden ser **desconegudes o mal etiquetades**, amb risc de **reacció amb els agents extintors**. El manual distingeix tres usos: **transport de persones** (nombre elevat de passatgers, dificultat d'evacuació de mobilitat reduïda), **transport de mercaderies** (càrrega general, **mercaderies perilloses ADR**, granel) i **vehicles especials** (líquids hidràulics inflamables, dipòsits ocults o dobles, moviments mecànics sobtats). *(§2.2.3)*
@@ -169,8 +169,8 @@ Quin és el **primer pas** de la sistemàtica davant d'un incendi de vehicle mod
 **P26-VEH-06 · 🟡 Mitjà**
 Quins riscos afegeix l'**entorn viari** en un incendi de vehicle?
 - A) Trànsit actiu, pendents amb escorrenties de combustible, càrregues ocultes i afectació a façanes.
-- B) Únicament la manca d'hidrants propers.
-- C) Només la dificultat d'accés dels vehicles pesants.
+- B) La manca d'hidrants propers.
+- C) La dificultat d'accés dels vehicles pesants.
 - D) Exclusivament el risc d'electrocució per línies aèries.
 
 *Solució:* **A)** — l'**entorn viari** hi afegeix el **trànsit actiu**, els **pendents amb escorrenties de combustible**, les **càrregues ocultes** i l'**afectació a façanes**. La resposta és la **correcta posició dels vehicles i la senyalització**. També cal recordar que els dipòsits poden **escalfar-se, patir fuites o reaccionar**: cal refredar-los quan hi ha flames properes i controlar les fuites. *(§2.4.1)*
@@ -313,9 +313,9 @@ Com s'ha d'aproximar la dotació a un vehicle incendiat?
 
 **P26-PROP-02 · 🟡 Mitjà**
 Quan cal establir un **AGO complet** amb les tres zones en un incendi de vehicle?
-- A) Sempre, en qualsevol incendi de vehicle.
+- A) En els incendis de turismes, encara que siguin a l'aire lliure.
 - B) Mai: amb un perímetre bàsic n'hi ha prou sempre.
-- C) Només si hi ha víctimes atrapades.
+- C) Si hi ha víctimes atrapades a l'interior.
 - D) En situacions complexes: túnels, zones denses o vehicles pesants amb càrregues especials.
 
 *Solució:* **D)** — el primer pas sempre és una **zona d'autoprotecció** al voltant del vehicle (vessaments, ruptures de pneumàtics, airbags, projeccions), i **en la majoria d'intervencions serà suficient**. L'**AGO** (Àrea General d'Operacions) amb zones **calenta, tèbia i freda** es reserva per als casos complexos. *(§2.5.1)*
@@ -450,7 +450,7 @@ Assenyala la resposta **CORRECTA** sobre la intervenció en vehicles **elèctric
 - A) Un cop apagades les flames, la intervenció es dona per finalitzada sense vigilància.
 - B) Cal **refredament sostingut** i **monitoratge de temperatura almenys una hora**.
 - C) L'aigua no s'ha d'utilitzar en cap cas pel risc d'electrocució; només pols o CO2.
-- D) La reignició només és possible durant els primers minuts.
+- D) La reignició és possible durant els primers minuts, però no després.
 
 *Solució:* **B)** — cal **refredament sostingut** de les bateries i **monitoratge de temperatura almenys una hora**; i si la bateria crema **sense afectar l'entorn**, es pot valorar **deixar cremar** el vehicle. I després, **trasllat a zona segura**. La reignició pot produir-se **hores o dies després**, de manera que donar-la per resolta en apagar les flames és l'error típic. L'aigua sí que s'usa, però amb criteri: per **protegir exposicions**. *(§2.7.2 · §2.4.2)*
 
@@ -538,7 +538,7 @@ Assenyala la resposta CORRECTA sobre l'atac a un vehicle elèctric en flames:
 - A) Refredar i vigilar-la almenys una hora.
 - B) Un cop apagat, es dona per acabat.
 - C) L'aigua és perillosa i no s'hi ha de fer servir mai.
-- D) La reignició només és possible els primers 5 minuts.
+- D) La reignició és possible els primers 5 minuts.
 
 *Solució:* **A)** — en híbrids o elèctrics cal **refredament sostingut de les bateries** i **monitoratge de la temperatura almenys una hora**, perquè hi pot haver **reignició hores o dies després**. *(§2.4.2 · §2.7.2)*
 
@@ -593,8 +593,8 @@ Quina dificultat afegeixen els contenidors **soterrats i semisoterrats**?
 **P26-CONT-05 · 🟡 Mitjà**
 Quins **riscos ocults** pot amagar un contenidor en flames?
 - A) Aerosols, **bateries de liti**, dissolvents o recipients a pressió que poden explotar i projectar fragments.
-- B) Únicament vidre trencat.
-- C) Només matèria orgànica en descomposició.
+- B) Vidre trencat i restes de poda.
+- C) Matèria orgànica en descomposició.
 - D) Cap: el contingut sempre és conegut pel tipus de contenidor.
 
 *Solució:* **A)** — els riscos ocults són **aerosols**, **bateries de liti**, **dissolvents** o **recipients a pressió** que poden explotar i **projectar fragments**. I hi ha un senyal d'alerta concret: **sorolls interns** (crepitacions, sibilants) o **fum dens i irregular** poden indicar una **explosió imminent** de recipients interns → augmentar la distància i esperar l'estabilització. *(§3.4 · §3.5)*
@@ -751,7 +751,7 @@ Com s'ataquen els incendis de **plàstics i gomes**?
 - A) Amb raig directe a màxima pressió per penetrar en la massa.
 - B) Deixant-los cremar sempre, per la toxicitat dels fums.
 - C) Amb **aigua polvoritzada** per refredar i contenir, amb **escumògens o humectants** per evitar reignicions.
-- D) Amb escuma d'alta expansió exclusivament.
+- D) Amb escuma d'alta expansió.
 
 *Solució:* **C)** — s'ataquen amb **aigua polvoritzada** per refredar i contenir, i amb **escumògens o humectants** per **evitar reignicions**. El fum és **molt dens i irritant** (afecta visibilitat i salut) → **ERA**. I el plàstic fos genera **degoteig en flames**, que crea **focus secundaris**: és el mateix mecanisme que als contenidors. *(§4.3)*
 
@@ -761,7 +761,7 @@ Com s'ataquen els incendis de **plàstics i gomes**?
 Assenyala la resposta **CORRECTA** sobre les concentracions de material sòlid a l'exterior:
 - A) Tenen poca càrrega de foc perquè estan a l'aire lliure i la calor es dissipa ràpidament.
 - B) Tenen **càrrega de foc molt elevada**; en grans acumulacions s'usen **humectants o escuma**.
-- C) Només comporten risc si contenen residus perillosos.
+- C) Comporten risc si contenen residus perillosos.
 - D) S'ataquen sempre amb raig tens a curta distància per dispersar la pila i arribar al fons.
 
 *Solució:* **B)** — tenen **càrrega de foc molt elevada** i risc de propagació ràpida per **radiació i convecció** a façanes, vehicles i vegetació; en grans acumulacions calen **humectants o escuma**. Piles de fusta, mobles o runa amb residus. La maniobra base és **aigua polvoritzada o con d'atac** per reduir la intensitat. ⚠️ Recorda que aquest apartat del manual és una **síntesi operativa** i **no substitueix** els procediments específics. *(§4 · §4.1)*
@@ -814,7 +814,7 @@ Quin risc afegeix el degoteig del plàstic fos en un incendi de plàstics i gome
 
 **P26-URB-09 · ⚫ Molt difícil**
 Quina parella d'incendi i tàctica és correcta?
-- A) Pneumàtics: apagar-los sempre del tot amb aigua.
+- A) Pneumàtics: apagar-los del tot amb aigua a raig.
 - B) Abocador: remoure i refredar punts calents.
 - C) Plàstics: no usar mai escumògens.
 - D) Pila de fusta: aigua a raig compacte a curta distància.

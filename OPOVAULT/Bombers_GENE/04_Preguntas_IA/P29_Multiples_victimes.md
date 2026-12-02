@@ -68,7 +68,7 @@ Assenyala la resposta **CORRECTA** sobre les característiques d'un IMV:
 **P29-IMV-03 · 🟡 Mitjà**
 Quin és l'**objectiu** de la intervenció en un IMV?
 - A) Salvar cada víctima per separat, començant per la més propera.
-- B) Traslladar totes les víctimes al centre hospitalari més pròxim.
+- B) Traslladar les víctimes al centre hospitalari més pròxim.
 - C) Obtenir el **màxim benefici per al major nombre** de persones.
 - D) Estabilitzar totes les víctimes abans d'iniciar cap evacuació.
 
@@ -202,9 +202,9 @@ Què significa la sigla **START**?
 **P29-TRIA-03 · 🔴 Avançat**
 Qui pot aplicar el triatge i en quin nivell el fan els bombers?
 - A) Personal **sanitari o no sanitari format**; els bombers fan el **triatge bàsic**.
-- B) Exclusivament personal sanitari del SEM, en qualsevol dels nivells.
-- C) Els bombers només poden etiquetar les víctimes, mai classificar-les.
-- D) Qualsevol intervinent present, sense necessitat de formació prèvia específica en triatge.
+- B) Personal sanitari del SEM, en tots els nivells.
+- C) Els bombers poden etiquetar les víctimes, però no classificar-les.
+- D) Els intervinents presents, sense necessitat de formació prèvia específica en triatge.
 
 *Solució:* **A)** — el triatge es fa **en fases** i el pot aplicar personal **sanitari o no sanitari format**; els bombers, com a primeres unitats a arribar, hi apliquen el **triatge bàsic** amb el mètode **START**. El **triatge avançat** amb el sistema **META** sí que és responsabilitat del **personal mèdic**, ja a l'Àrea Sanitària. *(§2.1 · §2.3)*
 
@@ -548,7 +548,7 @@ Qui forma la **cèl·lula d'avaluació** i quina és la seva durada?
 
 **P29-ORG-03 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre el **comandament operatiu** segons l'APCAT:
-- A) Recau sempre en els Bombers, com a operatiu de referència, i la resta de cossos s'hi subordinen.
+- A) Recau en els Bombers, com a operatiu de referència, i la resta de cossos s'hi subordinen.
 - B) Recau en **Mossos** si hi ha **il·lícit penal** i en **Bombers** en la resta: és **comandament integrat**.
 - C) El determina el SEM segons el nombre de víctimes.
 - D) Recau en qui arriba primer al lloc, i el manté fins al final de la intervenció sense cap relleu.
@@ -696,7 +696,7 @@ Com es correspon el zonatge de Bombers amb els cercles de seguretat dels Mossos 
 **P29-SEG-01 · 🟡 Mitjà**
 Què diu el manual sobre la relació entre **seguretat i rapidesa** en un IMV?
 - A) Que en un IMV la rapidesa ha de prevaler sobre la seguretat.
-- B) Que la valoració de seguretat correspon exclusivament als Mossos.
+- B) Que la valoració de seguretat correspon als Mossos d'Esquadra.
 - C) Que la seguretat només s'aplica un cop classificades totes les víctimes de l'escenari.
 - D) Que la **seguretat no és opcional ni incompatible amb la rapidesa**.
 
@@ -729,7 +729,7 @@ De qui depèn el **control de la causa** quan el perill és d'origen ambiental, 
 **P29-SEG-04 · 🟡 Mitjà**
 Quin equipament exigeix l'accés a la **zona calenta** en un IMV?
 - A) **EPI complet**: equip d'intervenció estructural, casc, guants, ulleres i mascareta, **ERA** si hi ha risc tòxic o de fums, i comunicacions.
-- B) Només casc i guants, per no perdre agilitat en el triatge.
+- B) Casc i guants, per no perdre agilitat en el triatge.
 - C) Vestit NRBQ de tipus 1 en tots els casos.
 - D) L'EPI lleuger, per prioritzar la mobilitat entre víctimes.
 
@@ -753,7 +753,7 @@ Quin caràcter té l'**avaluació inicial del risc** en un IMV?
 - A) És una valoració tancada que fixa les condicions de seguretat de tota la intervenció.
 - B) És competència exclusiva de la cèl·lula d'avaluació i es fa un sol cop.
 - C) **No és estàtica**: exigeix **seguiment constant durant tota la intervenció**.
-- D) Es repeteix únicament si apareixen noves víctimes o un segon escenari actiu.
+- D) Es repeteix si apareixen noves víctimes o un segon escenari actiu, però no altrament.
 
 *Solució:* **C)** — l'avaluació inicial és **visual, ràpida però rigorosa** —hi ha riscos actius o potencials?, és accessible i estable?, hi ha indicis d'il·lícit penal?, és segur entrar o cal esperar reforços?—, i el manual insisteix que **no és estàtica**: s'ha de fer **seguiment constant** mentre duri la intervenció, perquè els IMV solen ser **inestables i amb múltiples riscos simultanis**. *(§4 · §4.1)*
 

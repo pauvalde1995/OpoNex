@@ -303,7 +303,7 @@ Un sotsinspector ocupava el lloc de cap de regió d'emergències quan va entrar 
 - A) No: el cap operatiu només el poden fer inspectors.
 - B) Sí, transitòriament (DT primera).
 - C) Sí, de manera indefinida i sense condicions.
-- D) Només si ho autoritza expressament el conseller.
+- D) Sí, si ho autoritza expressament el conseller.
 
 *Solució:* **B)** — la **DT primera** permet als sotsinspectors que feien de cap operatiu o eren **cap de regió** **continuar** exercint de cap operatiu mentre ocupin el lloc i, en tot cas, fins a l'habilitació dels inspectors del primer procés selectiu: és un règim **transitori**. *(§1.5)*
 
@@ -472,7 +472,7 @@ Qui pot exercir la funció d'**assessorament** de l'àmbit de suport (art. 19)?
 - A) Només el personal que ocupa una posició de guàrdia.
 - B) Els caps de coordinació territorial, dins del seu àmbit i en la seva posició de guàrdia.
 - C) **Personal tècnic de la unitat competent en PEIS**, encara que no faci guàrdia.
-- D) Exclusivament els comandaments de les especialitats.
+- D) Els comandaments de les especialitats que estiguin de guàrdia.
 
 *Solució:* **C)** — la pot exercir **personal tècnic adscrit a la unitat competent en PEIS**, i ho fa **amb independència de les posicions de guàrdia**. És la nota que singularitza l'àmbit de suport: l'assessorament **no depèn d'ocupar una posició de guàrdia**. L'àmbit es desplega per les **especialitats** i el **suport logístic**, s'organitza per **torn rotatori** i el seu abast el fixa una **instrucció del director general**. *(§1.3.3)*
 
@@ -594,7 +594,7 @@ Qui assumeix el cap d'intervenció al **nivell 4**?
 A instància de qui pot **variar** el nivell de comandament d'un servei (art. 22)?
 - A) Només del cap de coordinació territorial que el va determinar, segons l'evolució de l'escenari.
 - B) Del cap d'intervenció, del territorial o del subdirector **a través del cap de la SCB**.
-- C) De qualsevol comandament present a la intervenció, comunicant-ho a la sala de control territorial.
+- C) De l'oficial de la primera dotació que arriba, comunicant-ho a la sala de control territorial.
 - D) Del director general, mitjançant circular.
 
 *Solució:* **B)** — Tres vies, i la tercera amb un **conducte obligat**: el subdirector general decideix **a través del cap de coordinació de la SCB**. Qui el **determina** inicialment és el **cap de coordinació territorial**, segons la informació rebuda i l'escenari. *(§1.4)*

@@ -80,7 +80,7 @@ A quin col·lectiu s'aplica la Llei 31/1995 **directament i sense excepció**?
 **P03-OBJ-04 · 🔴 Avançat**
 Quines funcions públiques exclou l'article 3.2 de la Llei?
 - A) Policia i seguretat; protecció civil i peritatge forense en **greu risc, catàstrofe i calamitat pública**; i Forces Armades.
-- B) Policia, bombers i serveis sanitaris d'emergència en totes les seves activitats, incloses les tasques ordinàries de parc i formació.
+- B) Policia, bombers i serveis sanitaris d'emergència en el conjunt de la seva activitat, incloses les tasques ordinàries de parc i formació.
 - C) Forces Armades i personal penitenciari.
 - D) Policia i resguard duaner, i totes les activitats dels serveis de protecció civil i dels serveis sanitaris públics.
 
@@ -92,7 +92,7 @@ Quines funcions públiques exclou l'article 3.2 de la Llei?
 Quin règim té el **servei de la llar familiar**?
 - A) S'hi aplica la Llei amb les particularitats de la seva normativa específica.
 - B) **NO** se li aplica la Llei, però el **titular de la llar** està obligat a tenir cura que la feina es faci en les degudes condicions de seguretat i higiene.
-- C) S'hi aplica íntegrament la Llei, sense excepcions.
+- C) S'hi aplica la Llei, i el titular de la llar té les mateixes obligacions que un empresari, incloses l'avaluació de riscos i la vigilància de la salut de la persona treballadora.
 - D) S'hi aplica només el capítol de drets i obligacions.
 
 *Solució:* **B)** `[art. 3.4]` — al **servei de la llar familiar** **NO** se li aplica la Llei, però el **titular de la llar** està obligat a tenir cura que la feina es faci en les degudes condicions de seguretat i higiene. Els altres dos règims especials són diferents: als **centres i establiments militars** sí que s'hi aplica la Llei, amb les particularitats de la seva normativa, i als **establiments penitenciaris** s'hi adapten les activitats que ho justifiquin `[art. 3.3]`. *(§1.1.2)*
@@ -137,7 +137,7 @@ Què és un **risc laboral greu i imminent** segons l'article 4.4t?
 **P03-DEF-02 · 🔴 Avançat**
 Com es qualifica la **gravetat** d'un risc laboral (art. 4.2n)?
 - A) Valorant únicament la severitat del dany previsible, sense tenir en compte la probabilitat que es produeixi.
-- B) Valorant únicament la probabilitat que es produeixi el dany.
+- B) Valorant la probabilitat que es produeixi el dany i el nombre de persones exposades.
 - C) Valorant **conjuntament la probabilitat** del dany **i la seva severitat**.
 - D) Segons el nombre de treballadors exposats i el temps d'exposició acumulat al llarg de la jornada.
 
@@ -239,7 +239,7 @@ Què estableix el principi de l'article 15.1.h?
 Què ha de preveure l'**efectivitat de les mesures preventives** segons l'article 15.4?
 - A) Els errors del sistema de gestió de la prevenció.
 - B) Qualsevol conducta imprudent del treballador, inclosa la temerària.
-- C) Únicament les situacions previsibles en condicions normals de treball.
+- C) Les situacions previsibles en condicions normals de treball, però no les distraccions.
 - D) Les distraccions i les **imprudències no temeràries** del treballador.
 
 *Solució:* **D)** — la clau és **«no temeràries»**: la imprudència **temerària** queda fora. El mateix article obliga a considerar les **capacitats professionals** en encarregar les feines `[15.2]` i limita l'accés a **zones de risc greu i específic** als treballadors que hagin rebut **informació suficient i adequada** `[15.3]`. *(§1.2)*
@@ -248,7 +248,7 @@ Què ha de preveure l'**efectivitat de les mesures preventives** segons l'articl
 
 **P03-PRIN-05 · 🔴 Avançat**
 Quan ha de proporcionar l'empresariat els **equips de protecció individual** (art. 17.2)?
-- A) Sempre que ho sol·liciti el treballador.
+- A) Quan ho sol·liciti el treballador per escrit al seu superior jeràrquic.
 - B) Quan els riscos no es puguin evitar o limitar prou amb **protecció col·lectiva** o amb mesures d'**organització**.
 - C) Sempre que hi hagi risc de qualsevol naturalesa al lloc de treball, abans d'aplicar cap altra mesura de protecció.
 - D) Quan així ho determini el servei de prevenció a l'avaluació inicial, amb independència de la protecció col·lectiva existent.
@@ -338,7 +338,7 @@ Quan s'**actualitza** i quan es **revisa** l'avaluació de riscos?
 
 **P03-DRET-05 · 🔴 Avançat**
 Quina documentació ha de conservar l'empresariat a disposició de l'autoritat laboral (art. 23)?
-- A) Únicament l'avaluació de riscos i la planificació preventiva.
+- A) L'avaluació de riscos i la planificació preventiva, però no els controls de salut.
 - B) El pla de prevenció, l'avaluació, la planificació, els controls de salut i els accidents amb baixa **superior a un dia**.
 - C) El pla de prevenció, l'avaluació de riscos i totes les actes del comitè de seguretat i salut dels darrers quatre anys.
 - D) Tota la documentació preventiva de l'empresa dels darrers cinc anys, inclosos els accidents sense baixa de cap mena.
@@ -477,7 +477,7 @@ Assenyala la resposta **CORRECTA** sobre les dues paralitzacions previstes a la 
 - A) Totes dues les acorden els representants dels treballadors.
 - B) La de l'article 21.3 l'ha de ratificar el comitè de seguretat i salut en una reunió extraordinària dins de les 24 hores.
 - C) La de l'**article 44** l'ordena l'**inspector de Treball** quan aprecia risc greu i imminent.
-- D) La de l'article 44 exigeix la ratificació de l'autoritat laboral en 24 hores, o queda sense efecte automàticament.
+- D) La de l'article 44 exigeix la ratificació de l'autoritat laboral en 24 hores per mantenir-se.
 
 *Solució:* **C)** — el **termini de 24 hores** i la **ratificació de l'autoritat laboral** són de l'**art. 21.3**, no del 44. Prèviament, l'inspector pot **requerir** l'empresari perquè repari les deficiències, sense perjudici de la sanció `[art. 43]`. *(§1.4.4 · §1.8)*
 
@@ -690,7 +690,7 @@ Què és un **servei de prevenció** (art. 31.2)?
 **P03-SERV-04 · 🔴 Avançat**
 Sobre quines matèries ha d'assessorar el servei de prevenció (art. 31.3)?
 - A) Pla de prevenció, avaluació de riscos, **informació i formació**, **primers auxilis i plans d'emergència** i **vigilància de la salut**.
-- B) Únicament l'avaluació de riscos i la planificació preventiva.
+- B) L'avaluació de riscos, la planificació preventiva i la contractació de la mútua.
 - C) L'avaluació de riscos, la formació dels treballadors, la investigació d'accidents i l'elaboració de la memòria anual del servei.
 - D) La vigilància de la salut i la coordinació d'activitats empresarials, però mai la formació, que correspon als representants dels treballadors.
 
@@ -725,7 +725,7 @@ A partir de quina plantilla es canalitza la **participació** dels treballadors 
 **P03-PART-02 · 🔴 Avançat**
 Sobre què ha de **consultar** l'empresariat els treballadors (art. 33)?
 - A) Sobre la **planificació i organització** de la feina, les activitats preventives i tot el que afecti la seguretat i la salut.
-- B) Únicament sobre l'avaluació de riscos i la planificació preventiva, ja que la resta de decisions organitzatives són competència exclusiva de l'empresariat.
+- B) Sobre l'avaluació de riscos i la planificació preventiva, mentre que la resta de decisions organitzatives són de l'empresariat.
 - C) Sobre la designació dels delegats de prevenció i la composició del comitè.
 - D) Sobre qualsevol decisió empresarial que afecti les condicions de treball, amb un informe vinculant del comitè de seguretat i salut abans d'aplicar-la.
 
@@ -794,7 +794,7 @@ Quants delegats de prevenció hi ha en una empresa de **fins a 30 treballadors**
 Com es computa la plantilla a efectes del nombre de delegats (art. 35.3)?
 - A) Els contractes temporals compten com a mig treballador cadascun, sigui quina sigui la seva durada, i els fixos discontinus com un de sencer.
 - B) Tots els contractes compten igual, sigui quina sigui la seva durada, i també s'hi sumen els treballadors cedits per empreses de treball temporal.
-- C) Només compten els treballadors fixos de plantilla.
+- C) Compten els fixos de plantilla, i els temporals no computen fins que esdevenen fixos.
 - D) Els contractes de més d'un any compten com a fixos; els de fins a un any, a raó d'un treballador per cada **200 dies** treballats.
 
 *Solució:* **D)** — la xifra **200 dies** és la que es pregunta. *(§1.6.3)*
@@ -1018,7 +1018,7 @@ Quan és un **uniforme** un equip de protecció individual?
 
 **P03-EPI-05 · 🔴 Avançat**
 Quan ha d'utilitzar el treballador l'EPI (RD 773/1997, art. 4)?
-- A) Sempre i en qualsevol circumstància, perquè és la primera mesura preventiva que ha d'aplicar l'empresariat davant de qualsevol risc.
+- A) Com a primera mesura preventiva, abans que la protecció col·lectiva, davant dels riscos greus.
 - B) Quan els riscos **no s'hagin pogut evitar o limitar** prou amb **protecció col·lectiva** o amb mesures d'**organització**.
 - C) Només quan ho indiqui expressament l'empresari.
 - D) A criteri del propi treballador, segons la seva percepció del risc i la seva experiència en la tasca que ha de fer.

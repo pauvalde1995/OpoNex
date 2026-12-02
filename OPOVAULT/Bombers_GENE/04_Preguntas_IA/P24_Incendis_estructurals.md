@@ -69,7 +69,7 @@ Quin risc específic tenen els accessos verticals en un habitatge **plurifamilia
 Quin plantejament possible assenyala el manual per a les **naus industrials**?
 - A) Atac interior immediat amb línies de 25 mm per la seva mobilitat.
 - B) Ventilació per pressió positiva abans de qualsevol altra maniobra.
-- C) Esperar sempre l'arribada d'un equip especialitzat en risc químic.
+- C) Esperar l'arribada d'un equip especialitzat en risc químic.
 - D) Treball **exterior** amb monitors i grans cabals.
 
 *Solució:* **D)** — el plantejament que el manual assenyala per a les **naus industrials** és el treball **exterior** amb **monitors i grans cabals**. Les naus tenen gran superfície, altes càrregues de foc, riscos químics, **propagació ràpida i alt risc de col·lapse**. Aquestes condicions poden desaconsellar l'interior. Coherent amb el zonatge: a les naus la zona calenta és **el doble de l'alçada de la façana**. *(§2.2 · §5.2.2)*
@@ -270,7 +270,7 @@ Què suggereix un fum que surt **a gran velocitat, turbulent i en capes**?
 **P24-FUM-04 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre la lectura del fum:
 - A) Un fum blanc sempre indica que l'incendi està controlat.
-- B) El fum lleuger i transparent només apareix en incendis molt desenvolupats i ventilats.
+- B) El fum lleuger i transparent apareix en incendis molt desenvolupats i ventilats.
 - C) El fum per esquerdes o marcs de portes indica **pressió interna elevada**.
 - D) El color del fum no aporta informació sobre els materials implicats.
 
@@ -397,7 +397,7 @@ Quina diferència hi ha entre una maniobra **ofensiva** i una **defensiva**?
 - A) L'ofensiva actua directament sobre el focus; la defensiva evita la propagació i protegeix dianes vulnerables.
 - B) L'ofensiva es fa sempre des de l'exterior i la defensiva des de l'interior.
 - C) L'ofensiva la decideix el binomi i la defensiva el cap d'intervenció.
-- D) L'ofensiva només es fa amb línies de 45 mm.
+- D) L'ofensiva es fa amb línies de 45 mm i la defensiva, amb monitors.
 
 *Solució:* **A)** — són **ofensives** l'atac interior, l'atac transicional i l'atac exterior pel sostre amb AEA; són **defensives** la defensa d'escales amb pressurització o la protecció de sectors amb línies a distància. *(§4.1.1)*
 
@@ -537,8 +537,8 @@ En què consisteix el «pintat de parets»?
 
 **P24-EXT-14 · 🔴 Avançat**
 Quan es recorre a monitors i autoescales amb canó en un incendi estructural?
-- A) En tots els incendis d'habitatge, sempre abans de començar l'atac interior.
-- B) Només per a la ventilació per pressió positiva de l'escala.
+- A) En els incendis d'habitatge, abans de començar l'atac interior.
+- B) Per a la ventilació per pressió positiva de l'escala.
 - C) Quan cal fer pulsacions curtes en espais molt petits.
 - D) Quan el foc està molt desenvolupat o hi ha risc d'esfondrament.
 
@@ -584,7 +584,7 @@ Assenyala la resposta CORRECTA sobre el control dels gasos calents i l'atac tran
 **P24-VENT-01 · 🟢 Bàsic**
 Què és l'**antiventilació**?
 - A) Extreure els fums amb ventiladors situats a l'interior.
-- B) Ventilar únicament per la façana oposada al focus.
+- B) Ventilar per la façana oposada al focus.
 - C) Mantenir els espais **tancats**, evitant l'aportació d'aire fins que l'atac interior estigui preparat.
 - D) Obrir totes les finestres alhora per igualar pressions.
 
@@ -618,7 +618,7 @@ Quin avantatge té la **ventilació per pressió negativa (VPN)**?
 Quines precaucions cal tenir en la **ventilació natural**?
 - A) Obrir simultàniament a diverses façanes per accelerar l'evacuació de fums.
 - B) Obrir sempre abans que l'equip interior entri, per millorar-los la visibilitat.
-- C) Fer-la només quan l'incendi ja estigui extingit del tot.
+- C) Fer-la quan l'incendi ja estigui extingit del tot.
 - D) Coordinar-la amb l'equip interior i **no obrir alhora a diverses façanes**.
 
 *Solució:* **D)** — obrir a diverses façanes alhora **trencaria el flux**. Es fa amb atac interior actiu o imminent, i mai "per curiositat". *(§4.4.1)*
@@ -629,7 +629,7 @@ Quines precaucions cal tenir en la **ventilació natural**?
 Assenyala la resposta **CORRECTA** sobre la ventilació en incendis estructurals:
 - A) Ha d'estar **subordinada a l'extinció i autoritzada pel cap d'intervenció**.
 - B) És sempre la primera maniobra que cal executar en arribar, per millorar la visibilitat.
-- C) Una ventilació mal coordinada només endarrereix l'extinció, sense altres conseqüències.
+- C) Una ventilació mal coordinada endarrereix l'extinció, però no fa créixer l'incendi.
 - D) La ventilació natural i la VPP es poden aplicar simultàniament sense coordinació.
 
 *Solució:* **A)** — la ventilació ha d'estar **subordinada a l'extinció i autoritzada pel cap d'intervenció**; en cas de dubte, **esperar o aplicar antiventilació**. Mal coordinada pot **incrementar la potència** de l'incendi o provocar una **deflagració**, cosa que desmenteix «Una ventilació mal coordinada només endarrereix l'extinció, sense altres conseqüències». Cal valorar sempre fase, geometria i vies de propagació. Ho resumeix una màxima del decàleg: **el foc respira; qui controla la ventilació controla l'incendi**. *(§4.4 · §5.8)*
@@ -739,7 +739,7 @@ En què consisteix la tècnica de la **paret de referència** (paret guia)?
 
 **P24-RES-07 · 🟡 Mitjà**
 Quins són els punts habituals de refugi que cal revisar en una recerca?
-- A) Únicament els passadissos i les sortides d'emergència.
+- A) Els passadissos i les sortides d'emergència.
 - B) Darrere les portes, sota llits o taules, banys, interiors d'armaris i racons protegits.
 - C) Només les habitacions amb finestra a façana.
 - D) Els espais propers al focus, on la visibilitat és més gran.
@@ -775,7 +775,7 @@ Quin tipus de desplaçament correspon a una situació amb certa visibilitat i ri
 - A) A mitja alçada, amb el tronc inclinat, que permet més rapidesa.
 - B) Rastreig total amb tres punts de recolzament, a tocar de terra.
 - C) Dret i amb la càmera tèrmica sempre per davant del binomi.
-- D) Progressió de genolls seguint sempre la línia guia fins al fons.
+- D) Progressió de genolls seguint la línia guia fins al fons.
 
 *Solució:* **A)** — amb **certa visibilitat i risc tèrmic baix** el desplaçament és **a mitja alçada**, tronc inclinat i més rapidesa. El **rastreig total amb tres punts de recolzament** és per a visibilitat nul·la i risc elevat. *(§4.3.5)*
 
@@ -842,7 +842,7 @@ Què és el **codi vermell**?
 Quina és la prioritat en el control dels subministraments d'electricitat i gas?
 - A) Esperar sempre la companyia subministradora abans de fer res.
 - B) Controlar les **escomeses**: localitzar-les, assegurar-ne l'accessibilitat i preveure el tall ràpid i segur.
-- C) Tallar només el gas, perquè l'electricitat no comporta risc amb l'aigua d'extinció.
+- C) Tallar el gas, perquè l'electricitat no comporta risc amb l'aigua d'extinció.
 - D) Desconnectar els quadres interiors de cada habitatge un per un.
 
 *Solució:* **B)** — la prioritat és controlar les **escomeses**: **localitzar-les**, assegurar-ne l'**accessibilitat** i preveure'n el **tall ràpid i segur**. Davant olor de gas, danys a les instal·lacions o risc elèctric, es fa **tall preventiu** per evitar deflagracions, fuites o electrocucions. ⚠️ Atenció especial a les **plaques fotovoltaiques**, que segueixen en tensió mentre hi hagi llum. *(§4.5.1)*
@@ -863,7 +863,7 @@ Quina norma s'ha de mantenir sobre el treball en **binomi**?
 **P24-SEG-06 · 🟡 Mitjà**
 Quin doble paper tenen els sistemes de protecció activa de l'edifici en un incendi estructural?
 - A) Cap: sempre s'han de desactivar en arribar.
-- B) Només serveixen per confirmar la ubicació del focus.
+- B) Serveixen per confirmar la ubicació del focus i res més.
 - C) Substitueixen la instal·lació de la línia d'atac a l'interior.
 - D) Cal **supervisar-los** i alhora **aprofitar-los com a suport**.
 

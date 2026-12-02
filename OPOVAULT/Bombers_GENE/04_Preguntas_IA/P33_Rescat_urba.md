@@ -75,7 +75,7 @@ Quin criteri general regeix l'elecció de l'accés en un rescat urbà?
 **P33-INTRO-04 · 🟡 Mitjà**
 Assenyala la resposta **CORRECTA** sobre el rescat urbà a Catalunya:
 - A) Es limita a les intervencions en edificis d'habitatges.
-- B) Només s'activa quan hi ha risc estructural de col·lapse.
+- B) S'activa quan hi ha risc estructural de col·lapse.
 - C) És competència exclusiva dels grups especials, no de les dotacions ordinàries dels parcs.
 - D) Es dona sovint en **contextos habituals** però amb **risc per a víctima i personal**.
 
@@ -135,7 +135,7 @@ Assenyala la resposta **CORRECTA** sobre el marc normatiu del treball en alçada
 - A) La Llei 31/1995 de Prevenció de Riscos Laborals no s'aplica mai als serveis d'emergència.
 - B) El Reial decret 486/1997 obliga a protegir les zones amb risc de caiguda de més de 3 metres.
 - C) El procediment de Bombers parteix del RD 2177/2004: treball en alçada és el de més de 2 m.
-- D) El Reial decret 2177/2004 regula les condicions mínimes de seguretat i salut a tots els llocs de treball.
+- D) El Reial decret 2177/2004 regula les condicions mínimes de seguretat i salut dels llocs de treball.
 
 *Solució:* **C)** — el procediment específic de Bombers per a treballs en alçada parteix del **RD 2177/2004** (que modifica el RD 1215/1997), que defineix el **treball temporal en alçada** com el que es fa a **més de 2 metres** amb risc de caiguda. Els paranys: la **Llei 31/1995** sí que s'aplica als serveis d'emergència, **excepte en catàstrofe o risc vital imminent**; el **RD 486/1997** fixa la protecció a partir de **més de 2 metres**; i les condicions mínimes dels llocs de treball són les del **RD 486/1997**, mentre que el **2177/2004** regula els **equips de treball** en alçada. *(§2 · §2.1)*
 

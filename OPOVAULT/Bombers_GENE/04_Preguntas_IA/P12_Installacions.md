@@ -177,8 +177,8 @@ Quina d'aquestes NO és una pista que dona el manual per distingir una línia a�
 **P12-XAR-13 · 🔴 Avançat**
 Segons el manual, la frontera entre alta i mitja tensió és difusa. Què admet la normativa?
 - A) Distribució fins a 220 kV, i transport a partir de 66 kV si està tècnicament justificat.
-- B) Distribució fins a 66 kV, i transport exclusivament per sobre dels 400 kV en tots els casos.
-- C) Distribució fins a 1 kV en corrent altern, i transport a partir de 1 kV sense cap excepció.
+- B) Distribució fins a 66 kV, i transport per sobre dels 400 kV.
+- C) Distribució fins a 1 kV en corrent altern, i transport a partir de 1 kV si la línia és aèria.
 - D) Distribució fins a 400 kV, i transport a partir de 220 kV si hi ha interconnexió exterior.
 
 *Solució:* **A)** — la normativa parla de **fins a 220 kV per a distribució** i de **transport a partir de 66 kV** si està tècnicament justificat; per això el manual diu que el que diferencia les xarxes és la **funció**, no tant la tensió. L'1 kV és la frontera del REBT entre alta i baixa tensió, no entre alta i mitja. *(§2.2.2)*
@@ -515,7 +515,7 @@ Quins dos mecanismes combina un magnetotèrmic i contra què actua cadascun?
 **P12-PRO-04 · 🟡 Mitjà**
 Quina diferència fonamental hi ha entre un fusible i un magnetotèrmic?
 - A) El fusible protegeix persones i el magnetotèrmic, equips.
-- B) El fusible sempre actua més ràpid que qualsevol magnetotèrmic.
+- B) El fusible actua més ràpid que el magnetotèrmic davant de sobrecàrregues lleus.
 - C) El fusible **queda inutilitzat** i s'ha de substituir; el magnetotèrmic és **reutilitzable.**
 - D) El fusible només serveix per a corrent continu.
 
@@ -704,7 +704,7 @@ Què permet fer una **pinça amperimètrica**?
 **P12-MES-05 · 🟡 Mitjà**
 Quina diferència hi ha entre un **discriminador de tensió** i un **voltímetre**?
 - A) El discriminador no necessita tocar el conductor i el voltímetre sí.
-- B) El discriminador només serveix per a corrent continu.
+- B) El discriminador serveix per a corrent continu i el voltímetre, per a altern.
 - C) El voltímetre només es pot fer servir en instal·lacions de baixa tensió i en continu.
 - D) El discriminador indica **nivells** aproximats; el voltímetre, un **valor precís**.
 
@@ -1083,8 +1083,8 @@ Què caracteritza un aparell gasodomèstic de **circuit estanc**?
 
 **P12-GAS-09 · 🔴 Avançat**
 En quins aparells és obligatori el conducte d'evacuació dels gasos de combustió?
-- A) En tots els aparells de gas, sense excepció, també en les cuines.
-- B) Només a les cuines de gas.
+- A) En els aparells de gas de més de 2 kW, també en les cuines.
+- B) A les cuines de gas i als escalfadors de menys de 4,7 kW.
 - C) En **escalfadors, calderes** i aparells de **4,7 kW** o més.
 - D) Només si l'aparell és de circuit estanc i supera els 24 kW.
 

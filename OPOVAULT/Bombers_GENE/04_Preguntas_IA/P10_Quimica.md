@@ -383,7 +383,7 @@ Quanta calor cal per convertir en vapor **2 litres d'aigua a 10 °C**, a pressi�
 Per què pots tenir menys energia tèrmica en un cos calent que en un de més fred?
 - A) Perquè la calor sempre va del cos fred al calent.
 - B) Perquè la temperatura no indica l'energia que té.
-- C) Perquè els cossos calents tenen sempre menys massa.
+- C) Perquè els cossos calents tenen menys massa.
 - D) Perquè al zero absolut els cossos tenen més energia.
 
 *Solució:* **B)** — la temperatura marca **si hi haurà transmissió** d'energia, però **no la quantitat d'energia que emmagatzema un cos**: això depèn de la **calor específica** del material (i de la massa). La calor va sempre del calent al fred. *(§7.3)*
@@ -904,7 +904,7 @@ Assenyala la resposta **CORRECTA** respecte a la conductivitat elèctrica de l'a
 - A) L'aigua és sempre bona conductora, sigui quina sigui la seva composició.
 - B) L'aigua destil·lada condueix més que l'aigua de mar.
 - C) L'aigua destil·lada és un bon aïllant; el que la fa conductora són les sals dissoltes.
-- D) L'aigua no condueix mai el corrent elèctric.
+- D) L'aigua de mar no condueix el corrent elèctric.
 
 *Solució:* **C)** — l'aigua **destil·lada** no té ions lliures i és un bon **aïllant**. El que la converteix en conductora són les **sals dissoltes** (aigua potable, de mar, suor). Això explica el risc d'electrocució en una banyera: les sals de l'aigua més les del cos creen un medi molt conductor. *(§9.3)*
 

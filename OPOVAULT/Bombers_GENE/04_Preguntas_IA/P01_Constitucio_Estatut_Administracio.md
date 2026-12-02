@@ -311,7 +311,7 @@ Segons l'article 1 de la Constitució, on resideix la **sobirania nacional** i q
 Assenyala la resposta **CORRECTA** respecte a les garanties de l'article 9.3 de la Constitució:
 - A) **La irretroactivitat de les sancionadores no favorables o restrictives de drets individuals**.
 - B) Garanteix la retroactivitat de les disposicions sancionadores favorables.
-- C) Garanteix la irretroactivitat de totes les disposicions sancionadores.
+- C) Garanteix la irretroactivitat de les disposicions sancionadores favorables.
 - D) Garanteix la irretroactivitat de totes les disposicions restrictives de drets col·lectius i socials.
 
 *Solució:* **A)** — Literal de l'art. 9.3. 🔴 Dues paraules decideixen: **«no favorables»** (no totes) i **«individuals»** (no col·lectius). Que les sancionadores favorables siguin retroactives és cert en dret, però **no ho diu l'art. 9.3**. *(§2.1)*
@@ -659,7 +659,7 @@ Quin efecte va tenir la **STC 31/2010** sobre l'Estatut d'autonomia de Catalunya
 - A) El va derogar íntegrament i va obligar a aprovar-ne un de nou per llei orgànica al cap d'un any.
 - B) **En va declarar inconstitucionals diversos preceptes i en va reinterpretar d'altres**.
 - C) En va suspendre l'aplicació fins a la seva reforma.
-- D) En va validar el text sense cap objecció.
+- D) En va validar el text i en va ampliar algunes competències.
 
 *Solució:* **B)** — La **STC 31/2010** no va tombar l'Estatut: en va declarar **inconstitucionals diversos preceptes** i en va **reinterpretar** d'altres, i el text va continuar vigent com a **LO 6/2006**. Dir que el va derogar o suspendre és el parany. *(§4)*
 
@@ -680,7 +680,7 @@ Indica la resposta INCORRECTA sobre l'estructura de l'Estatut d'autonomia:
 
 **P01-GEN-01 · 🔴 Avançat**
 Per qui està **integrada la Generalitat** segons l'article 2 de l'Estatut?
-- A) Pel Parlament, el President i el Govern, exclusivament.
+- A) Pel Parlament, el President, el Govern i els consells comarcals.
 - B) Pel **Parlament, la Presidència, el Govern i les altres institucions** del capítol V.
 - C) Pel Parlament, el Govern i els ens locals de Catalunya.
 - D) Pel Parlament, el Govern, el Consell de Garanties Estatutàries i el Síndic de Greuges, exclusivament.
@@ -1023,10 +1023,10 @@ Amb quina majoria elegeix el Parlament el **Síndic o Síndica de Greuges** i am
 
 **P01-INST-23 · 🟡 Mitjà**
 Quin és l'àmbit del Consell de l'Audiovisual de Catalunya?
-- A) **La comunicació audiovisual pública i privada, com a autoritat reguladora independent.**
-- B) Només els mitjans de comunicació de titularitat pública.
+- A) Tota la comunicació audiovisual pública i privada, com a autoritat reguladora independent.
+- B) Els mitjans de comunicació de titularitat pública.
 - C) Només els mitjans privats amb llicència de la Generalitat.
-- D) La comunicació audiovisual i les telecomunicacions de Catalunya.
+- D) La comunicació audiovisual i les telecomunicacions de Catalunya, incloses les xarxes de telefonia mòbil.
 
 *Solució:* **A)** — És l'**autoritat reguladora independent** de l'audiovisual **públic i privat**, i actua amb **plena independència del Govern**. Limitar-lo als mitjans públics és el parany més freqüent; les **telecomunicacions** no són seves. *(§6.7)*
 
@@ -1093,7 +1093,7 @@ Quin tipus de competència té la Generalitat en matèria d'**emergències i pro
 Què implica una competència **compartida** (art. 111)?
 - A) Que la Generalitat té íntegrament les potestats legislativa, reglamentària i executiva.
 - B) Que la Generalitat legisla i reglamenta **dins de les bases que fixa l'Estat**.
-- C) Que la Generalitat només té la funció executiva.
+- C) Que la Generalitat executa la legislació estatal sense poder-la desplegar.
 - D) Que l'Estat i la Generalitat legislen alternativament sobre la mateixa matèria, segons el període.
 
 *Solució:* **B)** — en la competència **compartida** (art. 111) la Generalitat exerceix la potestat **legislativa i reglamentària**, però **dins de les bases que fixa l'Estat**: les bases són el límit. Tenir **íntegrament** les potestats legislativa, reglamentària i executiva és l'**exclusiva** (art. 110), on el dret català s'aplica **amb preferència**; i tenir **només la funció executiva** és l'**executiva** (art. 112), que hi inclou la potestat reglamentària **d'organització** de la pròpia administració. *(§7)*

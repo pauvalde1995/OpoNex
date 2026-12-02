@@ -111,8 +111,8 @@ On cal vigilar especialment l'esforç **tallant**?
 
 **P15-EST-07 · 🟡 Mitjà**
 Quina característica té la fallada per **torsió**?
-- A) Sempre avisa amb deformacions progressives visibles.
-- B) Només es produeix en elements de formigó armat.
+- A) Avisa amb deformacions progressives visibles abans de fallar.
+- B) Es produeix en elements de formigó armat, no en els d'acer.
 - C) Es limita als elements horitzontals.
 - D) Els elements sotmesos a torsió poden fallar **sobtadament** si perden rigidesa.
 
@@ -344,7 +344,7 @@ Indica la resposta **INCORRECTA** sobre la relació entre materials i esforços:
 
 **P15-MAT-09 · 🔴 Avançat**
 Quins gruixos permet distingir la **lectura d'una paret** des de l'exterior?
-- A) Només dues categories: envà no portant i mur de càrrega.
+- A) Dues categories: envà no portant i mur de càrrega.
 - B) Un **envà lleuger**, una paret de **15 cm** i un mur robust de **30 cm o més**.
 - C) Parets de 10, 20 i 40 cm, segons el format del maó emprat.
 - D) Qualsevol gruix entre 20 i 60 cm, sense graons intermedis identificables.
@@ -490,7 +490,7 @@ Quina funció fan els **encepats** i les **bigues de lligam**?
 **P15-FON-06 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre els murs de contenció i les pantalles:
 - A) Retenen terres, i les pantalles contínues també poden ser portants.
-- B) Són sempre elements no estructurals, sense capacitat portant.
+- B) Són elements no estructurals, sense capacitat portant.
 - C) Només es poden fer servir en terrenys horitzontals.
 - D) Es classifiquen com a fonaments superficials, igual que les sabates aïllades.
 
@@ -522,7 +522,7 @@ Quina fonamentació s'usa quan el terreny és poc resistent i cal repartir molt 
 
 **P15-FON-09 · 🔴 Avançat**
 De quins materials poden ser els pilots o micropilots?
-- A) Només de formigó armat in situ, perquè han de suportar compressió.
+- A) De formigó en massa sense armar, per abaratir-ne el cost.
 - B) De formigó, acer o fusta.
 - C) De maó massís o de pedra, com els murs tradicionals.
 - D) Només d'acer, perquè han de ser clavats al subsòl a cops.
@@ -582,7 +582,7 @@ Quin risc específic presenten les **pilastres**?
 - A) Que concentren tota la càrrega de la coberta i dels forjats superiors.
 - B) Que poden estar degradades i donar una **falsa sensació de seguretat**.
 - C) Que sempre són l'element portant principal de la façana.
-- D) Que no es poden reforçar mai.
+- D) Que no es poden reforçar un cop construïdes.
 
 *Solució:* **B)** — el risc és que poden estar **degradades o desenganxades del mur**, de manera que confiar en la seva funció dona una **falsa sensació de seguretat**: són petits elements verticals sovint **encastats en murs o integrats en façanes**, habituals en edificació antiga i reformes, i **no sempre formen part del sistema estructural original**. Semblen estructura sense ser-ho: aquest és exactament el perill. *(§4.2.4)*
 
@@ -646,8 +646,8 @@ Quin d'aquests NO és un risc dels murs de càrrega que recull el manual?
 **P15-VER-10 · 🔴 Avançat**
 Per què les pilastres poden donar una falsa sensació de seguretat?
 - A) Perquè poden estar degradades o desenganxades del mur.
-- B) Perquè sempre són de formigó armat, encara que semblin de pedra.
-- C) Perquè formen sempre part de l'estructura original de l'edifici.
+- B) Perquè són de formigó armat, encara que semblin de pedra.
+- C) Perquè formen part de l'estructura original i no s'han modificat.
 - D) Perquè resisteixen el foc millor que qualsevol pilar de formigó.
 
 *Solució:* **A)** — les **pilastres** són petits reforços verticals encastats en murs o façanes; **no sempre formen part del sistema estructural original** i **poden estar degradades o desenganxades del mur**: falsejar-ne la funció pot donar una falsa sensació de seguretat. *(§4.2.4)*
@@ -705,7 +705,7 @@ Com es comporta al foc un **forjat de formigó armat**?
 - A) Bé si el **recobriment** és suficient; si no, falla l'**armadura**.
 - B) És totalment immune al foc en qualsevol circumstància.
 - C) Es comporta pitjor que el forjat de fusta.
-- D) Falla sempre per dilatació dels revoltons ceràmics del forjat.
+- D) Falla per dilatació dels revoltons ceràmics als primers minuts.
 
 *Solució:* **A)** — la clau és el **recobriment**: el formigó protegeix l'acer interior de la temperatura. Si el recobriment és insuficient o ha saltat, l'armadura s'escalfa, perd capacitat i el forjat cedeix. La mateixa lògica val per a les **lloses de formigó**. *(§4.3.1 · §4.3.4)*
 

@@ -68,8 +68,8 @@ En quins **cinc àmbits** cal normalitzar i fomentar l'ús del català segons l'
 **P05-OBJ-03 · 🟡 Mitjà**
 Quin és l'**objectiu addicional** de l'article 1.3?
 - A) Assolir la **igualtat quant a drets i deures lingüístics**, promovent les accions necessàries i **removent els obstacles** que la dificulten.
-- B) Assegurar l'extensió del coneixement del català a tots els ciutadans.
-- C) Emparar i fomentar l'ús del català per tots els ciutadans.
+- B) Assegurar l'extensió del coneixement del català a la ciutadania.
+- C) Emparar i fomentar l'ús del català per part dels ciutadans.
 - D) Donar efectivitat a l'ús oficial del català i del castellà sense cap discriminació.
 
 *Solució:* **A)** — l'**objectiu addicional** de l'**art. 1.3** és assolir la **igualtat quant a drets i deures lingüístics**, promovent les accions necessàries i **removent els obstacles** que la dificulten. Assegurar l'**extensió del coneixement** del català, **emparar i fomentar-ne l'ús** i donar **efectivitat a l'ús oficial** de les dues llengües sense discriminació són **objectius principals** de l'**art. 1.2** (lletres d, a i b). La diferència és que el 1.3 no afegeix un àmbit nou, sinó la **igualtat efectiva** entre els drets ja reconeguts. *(§1.1.1)*
@@ -89,10 +89,10 @@ Quants **capítols** té la Llei 1/1998 i quins entren a les bases del temari?
 
 **P05-OBJ-05 · 🟡 Mitjà**
 Quin dels següents **no** és un dels quatre objectius principals de l'article 1.2 de la Llei 1/1998?
-- A) Emparar i fomentar l'ús del català per tots els ciutadans.
+- A) Emparar i fomentar l'ús del català per part dels ciutadans.
 - B) Donar efectivitat a l'ús oficial del català i del castellà sense cap discriminació.
 - C) Declarar el català llengua única de les institucions de Catalunya.
-- D) Assegurar l'extensió del coneixement del català a tots els ciutadans.
+- D) Assegurar l'extensió del coneixement del català a la ciutadania.
 
 *Solució:* **C)** — Els quatre objectius són **emparar i fomentar · donar efectivitat a l'ús oficial de les dues sense discriminació · normalitzar en els cinc àmbits · assegurar l'extensió del coneixement**. Declarar el català «llengua única» seria contrari a la mateixa llei, que garanteix **totes dues**. *(§1.1.1)*
 
@@ -111,7 +111,7 @@ Indica la resposta **INCORRECTA** sobre l'objecte de la Llei 1/1998:
 
 **P05-OBJ-07 · 🟡 Mitjà**
 Què fa la Llei 1/1998 respecte de l'**aranès** al seu article 1.1?
-- A) No l'esmenta: se n'ocupa només la Llei 35/2010.
+- A) No l'esmenta: se n'ocupa la Llei 35/2010, de l'occità.
 - B) El declara llengua pròpia de tot Catalunya.
 - C) El regula íntegrament al capítol preliminar.
 - D) Inclou l'ús de l'aranès a la Vall d'Aran dins del seu objecte.
@@ -203,8 +203,8 @@ Indica la resposta **INCORRECTA** sobre la llengua pròpia i les llengües ofici
 Segons l'article 2.2.b, el català és la llengua **preferentment emprada** per l'Administració de l'Estat a Catalunya:
 - A) Sempre i en tot cas, per mandat de la llei.
 - B) En la forma que **la mateixa Administració de l'Estat determini**.
-- C) Només en les comunicacions escrites.
-- D) Només quan el ciutadà ho sol·liciti expressament.
+- C) En les comunicacions escrites i en la retolació.
+- D) Quan el ciutadà ho sol·liciti expressament.
 
 *Solució:* **B)** — La llei no pot imposar el règim intern de l'Administració de l'Estat: diu que el català hi és la llengua **preferentment emprada** però **«en la forma que aquesta determini»**. Aquesta clàusula és el que separa aquest supòsit del de les administracions catalanes (art. 9), on l'ús **sí** és obligat. *(§1.1.2)*
 
@@ -247,7 +247,7 @@ Quins **drets lingüístics** reconeix l'article 4.1?
 
 **P05-DRET-02 · 🔴 Avançat**
 A qui es pot adreçar una persona per **garantir** els seus drets lingüístics (art. 4.2 i 4.3)?
-- A) Únicament als jutjats i tribunals.
+- A) Als jutjats i tribunals i al Consell de Garanties Estatutàries.
 - B) Al Síndic de Greuges, en exclusiva.
 - C) Al Consell Social de la Llengua Catalana, que pot imposar sancions a qui vulneri els drets.
 - D) Als **jutjats i tribunals**, i a l'**Administració de la Generalitat i al Síndic de Greuges**.
@@ -259,7 +259,7 @@ A qui es pot adreçar una persona per **garantir** els seus drets lingüístics 
 **P05-DRET-03 · 🟡 Mitjà**
 Quin dret reconeix la lletra **e** de l'article 4.1?
 - A) **No ésser discriminat** per raó de la llengua oficial que s'empra.
-- B) Emprar lliurement qualsevol de les dues llengües en tots els àmbits.
+- B) Emprar lliurement les dues llengües en les relacions privades.
 - C) Ésser atès en qualsevol de les dues llengües.
 - D) Conèixer les dues llengües oficials.
 
@@ -271,8 +271,8 @@ Quin dret reconeix la lletra **e** de l'article 4.1?
 En quins termes es reconeix el dret a **ésser atès** en qualsevol de les dues llengües?
 - A) Sense cap límit, en qualsevol relació pública o privada.
 - B) **En els termes que la Llei estableix.**
-- C) Únicament davant l'Administració de la Generalitat.
-- D) Sempre que se sol·liciti amb antelació.
+- C) Davant l'Administració de la Generalitat i els ens locals.
+- D) Quan se sol·liciti amb antelació.
 
 *Solució:* **B)** — es reconeix **«en els termes que la Llei estableix»**: no és un dret absolut i incondicionat, sinó modulat pel que la mateixa llei desplega. És l'únic dret de la llista de l'art. 4.1 que porta aquesta remissió: la resta es formulen sense condicionants. *(§1.1.3)*
 
@@ -281,7 +281,7 @@ En quins termes es reconeix el dret a **ésser atès** en qualsevol de les dues 
 **P05-DRET-05 · 🟡 Mitjà**
 El dret a **expressar-se** en qualsevol de les dues llengües oficials (art. 4.1.b), a quins actes s'estén?
 - A) A les relacions i actes **públics i privats**, oralment i per escrit.
-- B) Només als actes públics i davant l'Administració.
+- B) Als actes públics i a les relacions amb l'Administració.
 - C) Només oralment; per escrit cal atenir-se a la llengua del procediment.
 - D) Als actes privats, però als públics regeix la llengua pròpia.
 
@@ -429,7 +429,7 @@ Com es publiquen les **disposicions generals i resolucions normatives** del Gove
 
 **P05-PUB-03 · 🟡 Mitjà**
 Les **disposicions generals de les administracions locals** de Catalunya, com s'han de publicar?
-- A) Només en català, per ser la llengua pròpia de l'Administració local.
+- A) En català, que és la llengua pròpia de l'Administració local.
 - B) En **edicions simultànies** en català i en castellà.
 - C) En la llengua que decideixi cada corporació.
 - D) En català, amb traducció al castellà a petició de qualsevol ciutadà.
@@ -487,7 +487,7 @@ Indica la resposta **INCORRECTA** sobre la llengua de les administracions de Cat
 **P05-ADM-05 · 🔴 Avançat**
 L'obligació d'emprar el català en les actuacions internes de l'article 9.1, a qui abasta?
 - A) A les administracions catalanes, les seves empreses i **els concessionaris**.
-- B) Només a la Generalitat i a les administracions locals.
+- B) A la Generalitat i a les administracions locals, però no als concessionaris.
 - C) A totes les empreses que ofereixen serveis al públic a Catalunya, públiques o privades.
 - D) A la Generalitat i a l'Administració de l'Estat a Catalunya.
 
@@ -591,7 +591,7 @@ Quin nivell de coneixement lingüístic ha de tenir el personal al servei de les
 Quin coneixement s'ha d'acreditar **en el procés de selecció** per accedir a places de les administracions catalanes (art. 11.3)?
 - A) El de les dues llengües oficials, oral i escrit, en el grau adequat a les funcions.
 - B) El de **la llengua catalana**, **oral i escrit**, en el grau adequat a les funcions.
-- C) El de la llengua catalana, únicament escrit.
+- C) El de la llengua catalana, en l'expressió escrita.
 - D) El que determini cada convocatòria, sense cap mínim fixat per la legislació.
 
 *Solució:* **B)** — ⚠️ **el segon detall**: en el **procés de selecció** l'acreditació és **només del català** (a diferència de l'apartat 1, que parla de les dues), i **inclou el personal laboral**. *(§1.2.4)*
@@ -633,8 +633,8 @@ Indica la resposta **INCORRECTA** sobre la capacitació lingüística:
 
 **P05-CAP-06 · 🔴 Avançat**
 El coneixement que ha d'acreditar-se **en el procés de selecció** (art. 11.3), a quin personal s'exigeix?
-- A) Només al personal funcionari de carrera.
-- B) Només al personal de l'Administració de la Generalitat.
+- A) Al personal funcionari de carrera i a l'interí.
+- B) Al personal de la Generalitat, però no al de les administracions locals.
 - C) Al personal funcionari, i al laboral només si ocupa llocs d'atenció al públic.
 - D) Al personal funcionari i **també al laboral**.
 
@@ -645,8 +645,8 @@ El coneixement que ha d'acreditar-se **en el procés de selecció** (art. 11.3),
 **P05-CAP-07 · 🟡 Mitjà**
 El nivell de coneixement que exigeix l'article 11.1 al personal públic, en quines destreses s'ha de tenir?
 - A) **Tant en l'expressió oral com en l'escrita.**
-- B) Només en l'expressió escrita.
-- C) Només en la comprensió lectora i l'expressió escrita.
+- B) En l'expressió escrita.
+- C) En la comprensió lectora i l'expressió escrita.
 - D) En l'expressió oral, i en l'escrita només per als cossos tècnics.
 
 *Solució:* **A)** — L'art. 11.1 exigeix un nivell **adequat i suficient de les DUES llengües oficials**, **oral i escrit**, que faci apte per desenvolupar les funcions del lloc. ⚠️ No confondre amb el 11.3, que en la **selecció** acredita **només el català**. *(§1.2.4)*
@@ -737,7 +737,7 @@ Què estableix l'article 13.5 respecte del personal de l'Administració de just�
 - A) Que ha d'acreditar el nivell C1 de català per accedir a la plaça.
 - B) Que queda exempt de qualsevol exigència lingüística per ser personal de l'Administració estatal.
 - C) Que se li aplica la **capacitació lingüística de l'article 11** si depèn de la Generalitat.
-- D) Que ha de rebre formació en català només si ho demana.
+- D) Que ha de rebre formació en català si ho demana.
 
 *Solució:* **C)** — L'art. **13.5** estén l'exigència de l'**art. 11** al personal de justícia **dependent de la Generalitat**. La dependència és la clau: el que no en depèn queda fora d'aquesta previsió. *(§1.2.5)*
 
@@ -924,7 +924,7 @@ El notari no pregunta la llengua i els atorgants d'una escriptura no n'escullen 
 **P05-DOC-15 · ⚫ Molt difícil**
 Quina parella de document i llengua és correcta segons la Llei 1/1998?
 - A) Contractes d'adhesió: en la llengua que triï l'empresa.
-- B) Convenis col·lectius sense acord: només en català.
+- B) Convenis col·lectius sense acord: en castellà.
 - C) Xecs i pagarés bancaris: si més no en català.
 - D) Documents privats: només vàlids en llengua oficial.
 
@@ -970,7 +970,7 @@ En quina llengua lliuren les **certificacions** els registradors?
 **P05-REG-04 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre els registres públics:
 - A) Els formularis i impresos a disposició del públic han d'estar redactats **almenys en català**.
-- B) Els assentaments només són vàlids si es fan en català.
+- B) Els assentaments s'han de fer en la llengua que triï el registrador.
 - C) La regla de la llengua de l'assentament s'aplica també als registres de caràcter merament administratiu.
 - D) Les certificacions es lliuren sempre en la llengua de l'assentament.
 
