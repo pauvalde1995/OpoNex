@@ -83,7 +83,7 @@ Quina és la principal dificultat del **risc biològic**?
 - C) La **detecció**: no és habitual disposar d'aparells de mesura.
 - D) Que requereix sempre evacuació massiva.
 
-*Solució:* **C)** — la principal dificultat del risc biològic és la **detecció**: **no és habitual disposar d'aparells de mesura**. L'origen pot ser **accidental** (laboratoris) o **intencionat** (bioterrorisme), cosa que desmenteix B). Exemples del manual: les **residències durant la COVID-19** i els espais amb aigües fecals. *(§1.4.3)*
+*Solució:* **C)** — la principal dificultat del risc biològic és la **detecció**: **no és habitual disposar d'aparells de mesura**. L'origen pot ser **accidental** (laboratoris) o **intencionat** (bioterrorisme), cosa que desmenteix «Que sempre té origen intencionat». Exemples del manual: les **residències durant la COVID-19** i els espais amb aigües fecals. *(§1.4.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -105,7 +105,7 @@ Assenyala la resposta **CORRECTA** sobre l'**efecte dòmino**:
 - C) És sinònim de propagació d'un incendi per convecció.
 - D) És un fenomen exclusivament teòric, sense mesures preventives associades.
 
-*Solució:* **A)** — l'**efecte dòmino** es produeix quan un primer incident **desencadena nous accidents en cadena**, per **radiació tèrmica**, **ones de sobrepressió** o **projeccions**. La **prevenció industrial** hi respon amb separacions de seguretat, parets tallafocs, dipòsits sectoritzats i sistemes automàtics, cosa que desmenteix D). L'operativa consisteix a actuar sobre les **fonts secundàries amenaçades** i **refredar estructures properes** (tancs, vàlvules, canonades), avaluant l'efecte de cada acció. *(§1.8)*
+*Solució:* **A)** — l'**efecte dòmino** es produeix quan un primer incident **desencadena nous accidents en cadena**, per **radiació tèrmica**, **ones de sobrepressió** o **projeccions**. La **prevenció industrial** hi respon amb separacions de seguretat, parets tallafocs, dipòsits sectoritzats i sistemes automàtics, cosa que desmenteix «És un fenomen exclusivament teòric, sense mesures preventives associades». L'operativa consisteix a actuar sobre les **fonts secundàries amenaçades** i **refredar estructures properes** (tancs, vàlvules, canonades), avaluant l'efecte de cada acció. *(§1.8)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -250,7 +250,7 @@ Amb quins mitjans es fa la **detecció biològica** al lloc de l'incident?
 - C) Amb espectròmetres portàtils Raman i FTIR.
 - D) Amb **proves ràpides** (tests d'antigen, PCR ràpides) i **sensors d'aire i superfície**.
 
-*Solució:* **D)** — la **detecció biològica** es fa amb **proves ràpides** —tests d'antigen, PCR ràpides— i **sensors d'aire i superfície**: les altres opcions són detecció **química** (A i C) i **radiològica** (B). Recorda que la principal dificultat del risc biològic és precisament que **no és habitual disposar d'aparells de mesura** al lloc. *(§2.3.1 · §2.3.3 · §1.4.3)*
+*Solució:* **D)** — la **detecció biològica** es fa amb **proves ràpides** —tests d'antigen, PCR ràpides— i **sensors d'aire i superfície**: les altres opcions són detecció **química** (tubs colorimètrics, tires de pH, Raman i FTIR) i **radiològica** (radiòmetres). Recorda que la principal dificultat del risc biològic és precisament que **no és habitual disposar d'aparells de mesura** al lloc. *(§2.3.1 · §2.3.3 · §1.4.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -753,7 +753,7 @@ Quina limitació té la descontaminació **per encapsulament**?
 - C) Que impedeix el transport dels objectes.
 - D) Que requereix grans quantitats d'aigua.
 
-*Solució:* **B)** — consisteix a embolicar o segellar els objectes en materials impermeables: evita la dispersió i **permet el transport** (per això C) és fals), però el problema queda ajornat. Els altres tipus: **a l'aire (venteig)** per a substàncies molt volàtils, **amb aigua** (la més habitual i versàtil; en **baix cabal cal recollir** l'aigua contaminada) i **química/biològica**. *(§5.3)*
+*Solució:* **B)** — consisteix a embolicar o segellar els objectes en materials impermeables: evita la dispersió i **permet el transport** (per això «Que impedeix el transport dels objectes» és fals), però el problema queda ajornat. Els altres tipus: **a l'aire (venteig)** per a substàncies molt volàtils, **amb aigua** (la més habitual i versàtil; en **baix cabal cal recollir** l'aigua contaminada) i **química/biològica**. *(§5.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

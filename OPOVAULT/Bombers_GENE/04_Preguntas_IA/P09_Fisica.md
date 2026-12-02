@@ -225,7 +225,7 @@ Un vehicle circula a 108 km/h. Quina distància recorre en 2 minuts, expressada 
 - C) 3.600 km.
 - D) 36 km.
 
-*Solució:* **A)** — tres canvis d'unitats encadenats: 108 km/h → 108 / 3,6 = **30 m/s**; 2 min → **120 s**; d = v · t = 30 · 120 = **3.600 m = 3,6 km**. (Drecera: 2 min són 1/30 d'hora → 108 / 30 = 3,6 km.) El distractor B) és multiplicar 108 · 2 sense convertir els minuts. *(§2.5 · §4.1.2)*
+*Solució:* **A)** — tres canvis d'unitats encadenats: 108 km/h → 108 / 3,6 = **30 m/s**; 2 min → **120 s**; d = v · t = 30 · 120 = **3.600 m = 3,6 km**. (Drecera: 2 min són 1/30 d'hora → 108 / 30 = 3,6 km.) El distractor «216 km» és multiplicar 108 · 2 sense convertir els minuts. *(§2.5 · §4.1.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -236,7 +236,7 @@ Una motobomba impulsa 1,2 m³/min d'aigua. Quants kg d'aigua mou en **mitja hora
 - C) 360 kg.
 - D) 36 kg.
 
-*Solució:* **B)** — tres passos: volum total = 1,2 · 30 min = **36 m³**; a litres, 36 · 1.000 = **36.000 L**; i com que és aigua, 1 L ≈ 1 kg → **36.000 kg**. El distractor A) és quedar-se a mitja hora comptada com si fossin 3 minuts. *(§2.3 · §2.5 · §3.1)*
+*Solució:* **B)** — tres passos: volum total = 1,2 · 30 min = **36 m³**; a litres, 36 · 1.000 = **36.000 L**; i com que és aigua, 1 L ≈ 1 kg → **36.000 kg**. El distractor «3.600 kg» és quedar-se a mitja hora comptada com si fossin 3 minuts. *(§2.3 · §2.5 · §3.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -258,7 +258,7 @@ Un dipòsit conté **2.500 litres** de gasoil. Quants kg pesa? (densitat del gas
 - C) 3.125 kg.
 - D) 2.000.000 kg.
 
-*Solució:* **A)** — la densitat va en kg/**m³** i el volum en **litres**, així que primer cal convertir: 2.500 L = **2,5 m³**; després massa = densitat · volum = 800 · 2,5 = **2.000 kg**. El distractor B) és aplicar l'equivalència de l'aigua (1 L = 1 kg) a un líquid que no ho és, i el C) és **dividir** per la densitat en comptes de multiplicar. *(§2.3 · §3.1)*
+*Solució:* **A)** — la densitat va en kg/**m³** i el volum en **litres**, així que primer cal convertir: 2.500 L = **2,5 m³**; després massa = densitat · volum = 800 · 2,5 = **2.000 kg**. El distractor «2.500 kg» és aplicar l'equivalència de l'aigua (1 L = 1 kg) a un líquid que no ho és, i el «3.125 kg» és **dividir** per la densitat en comptes de multiplicar. *(§2.3 · §3.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -269,7 +269,7 @@ Cal buidar un soterrani de 6 m × 5 m inundat amb **30 cm** d'aigua, amb una bom
 - C) 150 min.
 - D) 90 min.
 
-*Solució:* **B)** — 30 cm = **0,3 m**; volum = 6 · 5 · 0,3 = **9 m³** = **9.000 L**; temps = volum / cabal = 9.000 / 600 = **15 min**. El distractor D) surt de treballar amb la fondària en centímetres (6 · 5 · 30 = 900 → 900/10). *(§2.3 · §2.5)*
+*Solució:* **B)** — 30 cm = **0,3 m**; volum = 6 · 5 · 0,3 = **9 m³** = **9.000 L**; temps = volum / cabal = 9.000 / 600 = **15 min**. El distractor «90 min» surt de treballar amb la fondària en centímetres (6 · 5 · 30 = 900 → 900/10). *(§2.3 · §2.5)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -364,13 +364,13 @@ Quin és el volum d'un ortoedre (dipòsit rectangular) de 2 m × 3 m × 4 m?
 > **PAU** — ⬜ pendent · Feedback:
 
 **P09-GEO-07 · 🟡 Mitjà**
-Quin d'aquests triangles és un triangle rectangle?
-- A) 3 m – 4 m – 5 m.
-- B) 10 cm – 6 cm – 8 cm.
-- C) 9 mm – 15 mm – 12 mm.
-- D) Tots els anteriors.
+Quants d'aquests triangles són rectangles: 3 m – 4 m – 5 m · 10 cm – 6 cm – 8 cm · 9 mm – 15 mm – 12 mm?
+- A) Cap.
+- B) Només el primer.
+- C) Els dos primers.
+- D) Tots tres.
 
-*Solució:* **D)** — **tots** compleixen el teorema de Pitàgores i són, per tant, triangles rectangles: un triangle és rectangle si compleix Pitàgores amb el costat **més llarg** com a hipotenusa (que no té per què anar l'últim de la llista): 3²+4²=5²; 6²+8²=10²; 9²+12²=15². Tots tres són la terna 3-4-5 multiplicada per 1, 2 i 3. *(§3.2)*
+*Solució:* **D)** — **tots tres** compleixen el teorema de Pitàgores i són, per tant, triangles rectangles: un triangle és rectangle si compleix Pitàgores amb el costat **més llarg** com a hipotenusa (que no té per què anar l'últim de la llista): 3²+4²=5²; 6²+8²=10²; 9²+12²=15². Tots tres són la terna 3-4-5 multiplicada per 1, 2 i 3. *(§3.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -560,7 +560,7 @@ Quin és el vector que va del punt A = (2, 1) al punt B = (6, 4)?
 - C) (−4, −3.)
 - D) (3, 4.)
 
-*Solució:* **B)** — el vector que **uneix dos punts** es calcula **restant** l'origen de l'extrem: **AB = B − A** = (6−2, 4−1) = **(4, 3)**. El distractor A) és sumar-los (que és una altra operació: la suma de vectors); el C) és el vector **BA**, el mateix amb el sentit contrari; i el D) té les components intercanviades. *(§2.6.3)*
+*Solució:* **B)** — el vector que **uneix dos punts** es calcula **restant** l'origen de l'extrem: **AB = B − A** = (6−2, 4−1) = **(4, 3)**. El distractor «(8, 5.)» és sumar-los (que és una altra operació: la suma de vectors); el «(−4, −3.)» és el vector **BA**, el mateix amb el sentit contrari; i el «(3, 4.)» té les components intercanviades. *(§2.6.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -626,7 +626,7 @@ Un bomber és al punt A = (10, 5) i la víctima al punt B = (2, 20), en metres. 
 - C) (−8, 15) i 23 m.
 - D) (−8, 15) i 17 m.
 
-*Solució:* **D)** — dos passos. Primer el vector: **AB = B − A** = (2−10, 20−5) = **(−8, 15)** — el signe negatiu diu que cal desplaçar-se cap a l'esquerra i cap amunt. Després el mòdul, que és la distància: √((−8)² + 15²) = √(64 + 225) = √289 = **17 m** (triangle 8-15-17). El distractor A) és el vector **BA**; el B) és sumar els punts en comptes de restar-los; i el C) suma les components en valor absolut (8 + 15) en lloc d'aplicar Pitàgores. *(§2.6.3 · §3.2)*
+*Solució:* **D)** — dos passos. Primer el vector: **AB = B − A** = (2−10, 20−5) = **(−8, 15)** — el signe negatiu diu que cal desplaçar-se cap a l'esquerra i cap amunt. Després el mòdul, que és la distància: √((−8)² + 15²) = √(64 + 225) = √289 = **17 m** (triangle 8-15-17). El distractor «(8, −15) i 17 m» és el vector **BA**; el «(12, 25) i ≈ 27,7 m» és sumar els punts en comptes de restar-los; i el «(−8, 15) i 23 m» suma les components en valor absolut (8 + 15) en lloc d'aplicar Pitàgores. *(§2.6.3 · §3.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

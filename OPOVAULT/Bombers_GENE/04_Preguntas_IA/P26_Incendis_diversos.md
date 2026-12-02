@@ -72,7 +72,7 @@ Quina diferència operativa hi ha entre vehicles **lleugers** i **pesants**?
 - C) Els lleugers no tenen elements pressuritzats.
 - D) Els pesants tenen **més càrrega de foc**, dificultat d'accés, compartiments poc accessibles i **bateries i sistemes auxiliars addicionals** (hidràulics, elèctrics).
 
-*Solució:* **D)** — els **pesants** tenen **més càrrega de foc**, dificultat d'accés, **compartiments poc accessibles** i **bateries i sistemes auxiliars addicionals**. Els **lleugers** (turismes, furgonetes petites, motocicletes) tenen combustió ràpida pels plàstics i escumes, fums densos i tòxics, vessaments de combustible i risc d'activació d'**elements pressuritzats** (airbags, amortidors) — cosa que desmenteix C). *(§2.2.1)*
+*Solució:* **D)** — els **pesants** tenen **més càrrega de foc**, dificultat d'accés, **compartiments poc accessibles** i **bateries i sistemes auxiliars addicionals**. Els **lleugers** (turismes, furgonetes petites, motocicletes) tenen combustió ràpida pels plàstics i escumes, fums densos i tòxics, vessaments de combustible i risc d'activació d'**elements pressuritzats** (airbags, amortidors) — cosa que desmenteix «Els lleugers no tenen elements pressuritzats». *(§2.2.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

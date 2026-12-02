@@ -52,7 +52,7 @@ Quina és la massa molar aproximada de l'aigua? (H = 1,008 · O = 16,00)
 - C) 20 g/mol.
 - D) 10 g/mol.
 
-*Solució:* **A)** — la massa molar se suma segons la fórmula: M(H₂O) = 2·1,008 + 16,00 = **18,016 g/mol**. El distractor B) és oblidar-se dels dos hidrògens. *(§5.2)*
+*Solució:* **A)** — la massa molar se suma segons la fórmula: M(H₂O) = 2·1,008 + 16,00 = **18,016 g/mol**. El distractor «16 g/mol» és oblidar-se dels dos hidrògens. *(§5.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -74,7 +74,7 @@ A quantes entitats correspon 1 mol de substància?
 - C) 6,022·10²³.
 - D) 8,31·10²³.
 
-*Solució:* **C)** — és el **nombre d'Avogadro: 6,022·10²³** entitats (àtoms, molècules, ions…). El 22,4 del distractor B) és el volum molar en litres i el 8,31 del D) és la constant R en unitats del SI. *(§5.2)*
+*Solució:* **C)** — és el **nombre d'Avogadro: 6,022·10²³** entitats (àtoms, molècules, ions…). El 22,4 del distractor «22,4·10²³» és el volum molar en litres i el 8,31 de l'opció «8,31·10²³» és la constant R en unitats del SI. *(§5.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -85,7 +85,7 @@ Quants mols hi ha en 90 g d'aigua? (M = 18 g/mol)
 - C) 18 mol.
 - D) 5 mol.
 
-*Solució:* **D)** — n = m / M = 90 / 18 = **5 mol**. El distractor A) és **multiplicar** en comptes de dividir i el B) és dividir a l'inrevés (18/90). *(§5.2)*
+*Solució:* **D)** — n = m / M = 90 / 18 = **5 mol**. El distractor «1.620 mol» és **multiplicar** en comptes de dividir i el «0,2 mol» és dividir a l'inrevés (18/90). *(§5.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -186,7 +186,7 @@ Quin és el valor de la constant dels gasos (R) que fa servir el manual?
 - C) 6,022 L·atm/(mol·K.)
 - D) 0,0821 L·atm/(mol·K.)
 
-*Solució:* **D)** — a `P·V = n·R·T`, amb la pressió en atm i el volum en litres, **R = 0,0821 L·atm/(mol·K)**. El 8,31 del distractor A) és el mateix valor però en unitats del SI, **J/(mol·K)**, i el número no es pot barrejar amb les unitats de l'opció. *(§5.3 · §6.3.2)*
+*Solució:* **D)** — a `P·V = n·R·T`, amb la pressió en atm i el volum en litres, **R = 0,0821 L·atm/(mol·K)**. El 8,31 del distractor «8,31 L·atm/(mol·K.)» és el mateix valor però en unitats del SI, **J/(mol·K)**, i el número no es pot barrejar amb les unitats de l'opció. *(§5.3 · §6.3.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -219,7 +219,7 @@ Una ampolla rígida conté gas a **27 °C i 10 bar**. Si s'escalfa fins a **327 
 - C) 5 bar.
 - D) 20 bar.
 
-*Solució:* **D)** — llei de Gay-Lussac (volum constant): P₁/T₁ = P₂/T₂, i la temperatura **ha d'anar en Kelvin**: 27 °C = 300 K i 327 °C = 600 K. En doblar-se la temperatura absoluta, es dobla la pressió → **20 bar**. El distractor A) és l'error clàssic de treballar en graus Celsius (10 · 327/27 = 121). *(§6.3.4)*
+*Solució:* **D)** — llei de Gay-Lussac (volum constant): P₁/T₁ = P₂/T₂, i la temperatura **ha d'anar en Kelvin**: 27 °C = 300 K i 327 °C = 600 K. En doblar-se la temperatura absoluta, es dobla la pressió → **20 bar**. El distractor «121 bar» és l'error clàssic de treballar en graus Celsius (10 · 327/27 = 121). *(§6.3.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -298,7 +298,7 @@ A quants joules equival 1 caloria?
 - C) 4,18 J.
 - D) 1.000 J.
 
-*Solució:* **C)** — **1 cal = 4,18 J**. El 0,24 del distractor A) és la conversió inversa (1 J = 0,24 cal). *(§7.3)*
+*Solució:* **C)** — **1 cal = 4,18 J**. El 0,24 del distractor «0,24 J» és la conversió inversa (1 J = 0,24 cal). *(§7.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -320,7 +320,7 @@ Quanta calor cal per escalfar 2 kg d'aigua de 20 °C a 70 °C? (Ce = 1 cal/(g·�
 - C) 50 kcal.
 - D) 10 kcal.
 
-*Solució:* **B)** — calor sensible: Q = m · Ce · ΔT = 2.000 g · 1 · (70 − 20) = 100.000 cal = **100 kcal**. El distractor A) és fer servir la temperatura final (70) en comptes del **salt** de temperatura. *(§7.3.2)*
+*Solució:* **B)** — calor sensible: Q = m · Ce · ΔT = 2.000 g · 1 · (70 − 20) = 100.000 cal = **100 kcal**. El distractor «140 kcal» és fer servir la temperatura final (70) en comptes del **salt** de temperatura. *(§7.3.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -331,7 +331,7 @@ Quina és la calor latent de vaporització de l'aigua segons el manual 2026?
 - C) 539 cal/g.
 - D) 333 cal/g.
 
-*Solució:* **C)** — **539 cal/g (2.253 kJ/kg)**. El 79,7 cal/g del distractor A) és la calor latent de **fusió**, i el 540 del B) és el valor que feia servir el temari antic (el manual 2026 mana). *(§7.3.2)*
+*Solució:* **C)** — **539 cal/g (2.253 kJ/kg)**. El 79,7 cal/g del distractor «79,7 cal/g» és la calor latent de **fusió**, i el 540 de l'opció «540 cal/g» és el valor que feia servir el temari antic (el manual 2026 mana). *(§7.3.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -342,7 +342,7 @@ Quanta calor cal per convertir **1 kg d'aigua a 40 °C** en vapor a 100 °C? (Ce
 - C) 619 kcal.
 - D) 599 kcal.
 
-*Solució:* **D)** — són **dos passos**: primer escalfar fins al punt d'ebullició, Q₁ = 1.000 · 1 · (100 − 40) = 60.000 cal = **60 kcal**; després el canvi d'estat, Q₂ = 1.000 · 539 = 539.000 cal = **539 kcal**. Total = **599 kcal**. Els distractors A) i B) són quedar-se en un sol pas. Fixa't en la proporció: **vaporitzar costa gairebé 9 vegades més** que escalfar — per això l'aigua **polvoritzada** refreda molt millor que el raig. *(§7.3.2)*
+*Solució:* **D)** — són **dos passos**: primer escalfar fins al punt d'ebullició, Q₁ = 1.000 · 1 · (100 − 40) = 60.000 cal = **60 kcal**; després el canvi d'estat, Q₂ = 1.000 · 539 = 539.000 cal = **539 kcal**. Total = **599 kcal**. Els distractors «539 kcal» i «60 kcal» són quedar-se en un sol pas. Fixa't en la proporció: **vaporitzar costa gairebé 9 vegades més** que escalfar — per això l'aigua **polvoritzada** refreda molt millor que el raig. *(§7.3.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -478,7 +478,7 @@ Segons el manual, per què l'oli no es barreja amb l'aigua?
 - C) Perquè les molècules polars de l'aigua s'atreuen entre si i no deixen espai a les no polars.
 - D) Perquè l'oli té una tensió superficial més alta.
 
-*Solució:* **C)** — el manual ho diu explícitament: **no és l'oli que no es vol barrejar amb l'aigua, sinó l'aigua que no el deixa**. Les molècules polars s'atreuen entre si com imants i no deixen espai. Compte amb B): és a l'inrevés — l'**aigua** és polar i els **hidrocarburs** no ho són. *(§2.2)*
+*Solució:* **C)** — el manual ho diu explícitament: **no és l'oli que no es vol barrejar amb l'aigua, sinó l'aigua que no el deixa**. Les molècules polars s'atreuen entre si com imants i no deixen espai. Compte amb «Perquè l'oli és polar i l'aigua no ho és»: és a l'inrevés — l'**aigua** és polar i els **hidrocarburs** no ho són. *(§2.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -546,7 +546,7 @@ Quines propietats confereix l'enllaç metàl·lic?
 - C) Conductivitat elèctrica i tèrmica, ductilitat i mal·leabilitat.
 - D) La insolubilitat dels hidrocarburs en aigua.
 
-*Solució:* **C)** — als metalls els electrons més externs es mouen lliurement formant un **núvol electrònic** al voltant dels nuclis, i d'aquí surten la conductivitat, la ductilitat, la mal·leabilitat i sovint la duresa. El distractor A) és cosa del **pont d'hidrogen**. *(§3.1.3)*
+*Solució:* **C)** — als metalls els electrons més externs es mouen lliurement formant un **núvol electrònic** al voltant dels nuclis, i d'aquí surten la conductivitat, la ductilitat, la mal·leabilitat i sovint la duresa. El distractor «L'alt punt d'ebullició de l'aigua» és cosa del **pont d'hidrogen**. *(§3.1.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -603,7 +603,7 @@ Què estableix la llei de conservació de la massa?
 - C) Que en un sistema tancat la massa dels reactius és igual a la dels productes.
 - D) Que la massa augmenta amb la temperatura de la reacció.
 
-*Solució:* **C)** — és la **llei de Lavoisier (1789)**: la matèria no es crea ni es destrueix, només canvia de forma o combinació, i cal que el sistema sigui **tancat**. El distractor A) és la **llei de Proust**. *(§4.2)*
+*Solució:* **C)** — és la **llei de Lavoisier (1789)**: la matèria no es crea ni es destrueix, només canvia de forma o combinació, i cal que el sistema sigui **tancat**. El distractor «Que la relació entre les masses de les substàncies que intervenen és constant» és la **llei de Proust**. *(§4.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -737,7 +737,7 @@ Què és el **punt crític** d'una substància?
 - C) El punt on coexisteixen les tres fases.
 - D) La pressió mínima necessària per liquar un gas.
 
-*Solució:* **B)** — per sobre del punt crític la substància és **sempre gas**, per molta pressió que s'apliqui. Per això, per tenir nitrogen líquid, cal baixar de **−146,8 °C**. El distractor C) és el **punt triple**, que és una altra cosa. *(§6.2.2)*
+*Solució:* **B)** — per sobre del punt crític la substància és **sempre gas**, per molta pressió que s'apliqui. Per això, per tenir nitrogen líquid, cal baixar de **−146,8 °C**. El distractor «El punt on coexisteixen les tres fases» és el **punt triple**, que és una altra cosa. *(§6.2.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -838,7 +838,7 @@ Quina és la fórmula general dels alcans?
 - C) CnHₙ.
 - D) CnH₂ₙ₋₂.
 
-*Solució:* **A)** — els **alcans** són **saturats** (només enllaços senzills C–C), fórmula `CnH₂ₙ₊₂`, i el nom acaba en **–à** (metà, età, propà, butà). El distractor B) és la fórmula dels **alquens**. *(§8.1)*
+*Solució:* **A)** — els **alcans** són **saturats** (només enllaços senzills C–C), fórmula `CnH₂ₙ₊₂`, i el nom acaba en **–à** (metà, età, propà, butà). El distractor «CnH₂ₙ» és la fórmula dels **alquens**. *(§8.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -917,7 +917,7 @@ D'on prové la major part de la protecció tèrmica d'un EPI d'intervenció?
 - C) De la humitat que reté el teixit.
 - D) Del gruix i el pes del jaquetó.
 
-*Solució:* **B)** — l'**aire sec atrapat** entre jaquetó, polo d'intervenció i samarreta és un excel·lent aïllant. El parany és C): l'aire passa de bon aïllant a bon **conductor** quan té humitat — l'aigua és **20 vegades més conductora tèrmica** que l'aire. Per això en un foc confinat es poden patir cremades greus, malgrat l'EPI, en generar-se **vapor d'aigua** en tirar-hi aigua. *(§9.2)*
+*Solució:* **B)** — l'**aire sec atrapat** entre jaquetó, polo d'intervenció i samarreta és un excel·lent aïllant. El parany és «De la humitat que reté el teixit»: l'aire passa de bon aïllant a bon **conductor** quan té humitat — l'aigua és **20 vegades més conductora tèrmica** que l'aire. Per això en un foc confinat es poden patir cremades greus, malgrat l'EPI, en generar-se **vapor d'aigua** en tirar-hi aigua. *(§9.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

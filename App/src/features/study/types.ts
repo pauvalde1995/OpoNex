@@ -153,6 +153,9 @@ export type QuizQuestion = {
   explicacio?: string;
   citaFont?: string;         // apartado del temari, ej. "§2.5"
   dificultat?: Dificultat;
+  // Si les opcions s'han barrejat: ordre[i] = índex ORIGINAL (A–D del banc) de
+  // l'opció que es mostra a la posició i. Serveix per desar la lletra original.
+  ordre?: number[];
 };
 
 // Valoración de la pregunta por parte del usuario. Escala de valencia, no lista

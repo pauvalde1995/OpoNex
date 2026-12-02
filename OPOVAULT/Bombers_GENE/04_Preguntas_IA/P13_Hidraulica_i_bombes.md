@@ -52,7 +52,7 @@ Un cos exerceix una força de 300 N sobre una superfície de 0,5 m². Quina pres
 - C) 60 Pa.
 - D) 300 Pa.
 
-*Solució:* **B)** — P = F / S = 300 / 0,5 = 600 Pa. El distractor A) és l'error típic de **multiplicar** en comptes de dividir (300 · 0,5 = 150). *(§3.1)*
+*Solució:* **B)** — P = F / S = 300 / 0,5 = 600 Pa. El distractor «150 Pa» és l'error típic de **multiplicar** en comptes de dividir (300 · 0,5 = 150). *(§3.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -175,7 +175,7 @@ Un submarinista és a 20 m de fondària en **aigua de mar**. Quina pressió rela
 - C) 2,01 bar.
 - D) 20,5 bar.
 
-*Solució:* **C)** — cal fer servir la densitat de l'**aigua de mar (1.025 kg/m³)**, no la de l'aigua dolça: P = 1.025 · 9,8 · 20 = 200.900 Pa ≈ **2,01 bar**. El distractor B) és exactament el resultat d'usar 1.000 kg/m³. *(§3.2 · §2.1)*
+*Solució:* **C)** — cal fer servir la densitat de l'**aigua de mar (1.025 kg/m³)**, no la de l'aigua dolça: P = 1.025 · 9,8 · 20 = 200.900 Pa ≈ **2,01 bar**. El distractor «1,96 bar» és exactament el resultat d'usar 1.000 kg/m³. *(§3.2 · §2.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -197,7 +197,7 @@ Un objecte de 0,2 m³ queda totalment submergit en aigua dolça. Quina empenta r
 - C) 19.600 N.
 - D) 200 N.
 
-*Solució:* **B)** — principi d'Arquimedes: E = ρ · g · V = 1.000 · 9,8 · 0,2 = **1.960 N**. El distractor D) és quedar-se a la **massa** d'aigua desplaçada (200 kg) sense multiplicar per g. Fixa't que **no** intervé la densitat de l'objecte: l'empenta només depèn del fluid i del volum desplaçat. *(§3.4)*
+*Solució:* **B)** — principi d'Arquimedes: E = ρ · g · V = 1.000 · 9,8 · 0,2 = **1.960 N**. El distractor «200 N» és quedar-se a la **massa** d'aigua desplaçada (200 kg) sense multiplicar per g. Fixa't que **no** intervé la densitat de l'objecte: l'empenta només depèn del fluid i del volum desplaçat. *(§3.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -298,7 +298,7 @@ Quants litres d'aigua conté una instal·lació de **4 mànegues de 70 mm** de 2
 - C) 154 L.
 - D) 40 L.
 
-*Solució:* **A)** — una mànega de 70 mm de 20 m conté **77 L** (gairebé 4 L per metre lineal): 77 · 4 = **308 L**. El distractor B) són 4 mànegues de **45 mm** (30 L cada una) i el D), de **25 mm** (10 L cada una). *(§6.1.3)*
+*Solució:* **A)** — una mànega de 70 mm de 20 m conté **77 L** (gairebé 4 L per metre lineal): 77 · 4 = **308 L**. El distractor «120 L» són 4 mànegues de **45 mm** (30 L cada una) i el «40 L», de **25 mm** (10 L cada una). *(§6.1.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -355,7 +355,7 @@ Quina és la pressió dinàmica de l'aigua que circula a 10 m/s? (ρ = 1.000 kg/
 - C) 1,125 bar.
 - D) 5 bar.
 
-*Solució:* **B)** — P_din = ½·ρ·v² = 500 · 10² = 50.000 Pa = **0,5 bar**. Amb ρ = 1.000 la fórmula queda simplement `500 · v²`. Els distractors A) i C) són els valors de 6 m/s i 15 m/s de la taula del temari. *(§4.3)*
+*Solució:* **B)** — P_din = ½·ρ·v² = 500 · 10² = 50.000 Pa = **0,5 bar**. Amb ρ = 1.000 la fórmula queda simplement `500 · v²`. Els distractors «0,18 bar» i «1,125 bar» són els valors de 6 m/s i 15 m/s de la taula del temari. *(§4.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -366,7 +366,7 @@ Una llança situada **40 m per damunt** de la bomba necessita 6 bar a la punta. 
 - C) 10 bar.
 - D) 46 bar.
 
-*Solució:* **C)** — el desnivell es paga a raó d'**1 bar per cada 10 m**: 40 m = 4 bar de pressió potencial a vèncer. Sumats als 6 bar que demana la llança → **10 bar**. El distractor D) és sumar els metres als bars sense convertir. *(§4.3)*
+*Solució:* **C)** — el desnivell es paga a raó d'**1 bar per cada 10 m**: 40 m = 4 bar de pressió potencial a vèncer. Sumats als 6 bar que demana la llança → **10 bar**. El distractor «46 bar» és sumar els metres als bars sense convertir. *(§4.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -434,7 +434,7 @@ Una bomba dona **14 bar**. La instal·lació té **5 mànegues** amb 0,6 bar de 
 - C) 5 bar.
 - D) 9,5 bar.
 
-*Solució:* **B)** — les mànegues estan **en sèrie**, o sigui que les pèrdues se sumen: 5 · 0,6 = 3 bar. El desnivell ascendent són 30 m = 3 bar més. Total a restar: 6 bar → 14 − 6 = **8 bar**. El distractor A) oblida el desnivell i el C) compta el desnivell com si fossin 30 m.c.a. de pèrdua addicional. *(§4.4 · §4.3)*
+*Solució:* **B)** — les mànegues estan **en sèrie**, o sigui que les pèrdues se sumen: 5 · 0,6 = 3 bar. El desnivell ascendent són 30 m = 3 bar més. Total a restar: 6 bar → 14 − 6 = **8 bar**. El distractor «11 bar» oblida el desnivell i el «5 bar» compta el desnivell com si fossin 30 m.c.a. de pèrdua addicional. *(§4.4 · §4.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -526,7 +526,7 @@ Per què a 3.000 m d'altitud l'aigua bull a uns 90 °C i no a 100 °C?
 - C) Perquè la pressió de vapor de l'aigua augmenta amb l'altitud.
 - D) Perquè la pressió ambient és menor i la pressió de vapor s'hi iguala a menys temperatura.
 
-*Solució:* **D)** — el **punt d'ebullició** és la temperatura a la qual la pressió de vapor s'iguala a la **pressió de l'ambient**. Si l'ambient té menys pressió, l'igualem abans. El parany és C): la pressió de vapor depèn de la **temperatura** del líquid, no de l'altitud. *(§2.3)*
+*Solució:* **D)** — el **punt d'ebullició** és la temperatura a la qual la pressió de vapor s'iguala a la **pressió de l'ambient**. Si l'ambient té menys pressió, l'igualem abans. El parany és «Perquè la pressió de vapor de l'aigua augmenta amb l'altitud»: la pressió de vapor depèn de la **temperatura** del líquid, no de l'altitud. *(§2.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -570,7 +570,7 @@ Quin tipus de circulació de fluids és el més comú a bombers?
 - A) La forçada, en què el líquid és impulsat per una bomba.
 - B) La lliure, en què el fluid es mou per gravetat.
 - C) La lliure amb superfície lliure, com en rius i canals.
-- D) Cap de les dues: depèn del diàmetre de la conducció.
+- D) Cap en concret: depèn del diàmetre de la conducció.
 
 *Solució:* **A)** — la **circulació forçada** permet impulsar l'aigua a grans distàncies i superar desnivells, i és la més comuna en intervenció. La **lliure** es mou només per **gravetat** (un dipòsit elevat que descarrega cap a una planta baixa) i és **poc habitual** en emergències. *(§4.1.1)*
 
@@ -717,7 +717,7 @@ Com s'aconsegueix **més pressió** en una bomba centrífuga?
 - C) Tancant parcialment l'aspiració.
 - D) Substituint el rodet tancat per un d'obert.
 
-*Solució:* **B)** — és la **bomba de dues etapes**, repetible (**multietapa o multicel·lular**). El parany és A): un rodet amb més amplada axial (mateix diàmetre) dona **més cabal**, no més pressió. I el rodet obert de D) és més barat i admet sediments, però té **pitjor** rendiment. *(§5.1)*
+*Solució:* **B)** — és la **bomba de dues etapes**, repetible (**multietapa o multicel·lular**). El parany és «Fent el rodet més ample axialment»: un rodet amb més amplada axial (mateix diàmetre) dona **més cabal**, no més pressió. I el rodet obert de «Substituint el rodet tancat per un d'obert» és més barat i admet sediments, però té **pitjor** rendiment. *(§5.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -728,7 +728,7 @@ Què caracteritza una **turbobomba**?
 - C) L'acciona un motor hidràulic amb aigua, és submergible i no li cal encebament.
 - D) Està optimitzada per a cabals petits a molta alçada d'impulsió.
 
-*Solució:* **C)** — la turbobomba és un cas particular de **centrífuga** accionada per un **motor hidràulic amb aigua**. En ser submergible, no li cal encebament ni la limita l'alçada d'aspiració. Les habituals són per a esgotament: **grans cabals a poca alçada** (per això D) és fals). La turbina motora treballa a l'inrevés del rodet: l'aigua entra per la perifèria i surt pel centre. *(§5.1.1)*
+*Solució:* **C)** — la turbobomba és un cas particular de **centrífuga** accionada per un **motor hidràulic amb aigua**. En ser submergible, no li cal encebament ni la limita l'alçada d'aspiració. Les habituals són per a esgotament: **grans cabals a poca alçada** (per això «Està optimitzada per a cabals petits a molta alçada d'impulsió» és fals). La turbina motora treballa a l'inrevés del rodet: l'aigua entra per la perifèria i surt pel centre. *(§5.1.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -772,7 +772,7 @@ Què ens interessa **sobretot** d'un hidrant?
 - C) La seva velocitat de gir.
 - D) El diàmetre del ràcord de sortida.
 
-*Solució:* **A)** — la pressió ja l'aconseguim amb les nostres bombes; el que l'hidrant ha d'aportar és **cabal**. *Un hidrant que doni molta pressió en estàtic no implica que sigui bo:* n'hi ha que passen de 5 bar en estàtic però, en demanar aigua, cauen en picat i no donen més de **500 l/min** (canonada petita o llarga), davant d'un altre amb menys pressió estàtica que en subministra **2.500**. La seva corba és de l'estil de la d'una centrífuga, però només n'hi ha **una** (no hi ha velocitats de gir), per això C) no té sentit. *(§5.3.2)*
+*Solució:* **A)** — la pressió ja l'aconseguim amb les nostres bombes; el que l'hidrant ha d'aportar és **cabal**. *Un hidrant que doni molta pressió en estàtic no implica que sigui bo:* n'hi ha que passen de 5 bar en estàtic però, en demanar aigua, cauen en picat i no donen més de **500 l/min** (canonada petita o llarga), davant d'un altre amb menys pressió estàtica que en subministra **2.500**. La seva corba és de l'estil de la d'una centrífuga, però només n'hi ha **una** (no hi ha velocitats de gir), per això «La seva velocitat de gir» no té sentit. *(§5.3.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -884,7 +884,7 @@ Quina diferència hi ha entre una llança de **cabal variable** i una **selector
 - C) La selectora manté la pressió constant a la punta.
 - D) La variable només serveix per a incendis forestals.
 
-*Solució:* **B)** — a la de **cabal variable**, girant el capçal es modifiquen **simultàniament** el cabal i la forma. La **selectora** sol tenir **tres comandaments** independents: vàlvula de bola, capçal giratori i selector de cabal (amb una posició **FLUSH** de màxima obertura que **no és cabal de treball**, serveix per expulsar brutícia). El parany és C): la que manté la **pressió constant a la punta** és l'**automàtica**. *(§6.3.3)*
+*Solució:* **B)** — a la de **cabal variable**, girant el capçal es modifiquen **simultàniament** el cabal i la forma. La **selectora** sol tenir **tres comandaments** independents: vàlvula de bola, capçal giratori i selector de cabal (amb una posició **FLUSH** de màxima obertura que **no és cabal de treball**, serveix per expulsar brutícia). El parany és «La selectora manté la pressió constant a la punta»: la que manté la **pressió constant a la punta** és l'**automàtica**. *(§6.3.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

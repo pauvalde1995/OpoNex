@@ -397,7 +397,7 @@ Què és un **mur tallafocs** segons el manual?
 - C) La prolongació de la paret mitgera **1 metre per sobre de la coberta**.
 - D) El tancament perimetral d'un sector d'incendi.
 
-*Solució:* **C)** — i el manual n'ofereix una **alternativa**: una **franja longitudinal sota coberta** resistent al foc (que és l'opció B, per això no és la definició del mur tallafocs). A **façana** el criteri és el de distàncies mínimes entre obertures no resistents al foc; al RSCIEI, **1 m EIt/2**. *(§3.3)*
+*Solució:* **C)** — i el manual n'ofereix una **alternativa**: una **franja longitudinal sota coberta** resistent al foc (que és un dels distractors, per això no és la definició del mur tallafocs). A **façana** el criteri és el de distàncies mínimes entre obertures no resistents al foc; al RSCIEI, **1 m EIt/2**. *(§3.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

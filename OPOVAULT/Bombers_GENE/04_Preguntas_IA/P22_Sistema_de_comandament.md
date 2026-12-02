@@ -408,7 +408,7 @@ Què implica que l'estructura del SISCOM sigui **modular i escalable**?
 - C) Que cada funció ha de tenir un responsable diferent i exclusiu.
 - D) Que l'estructura la fixa la sala de coordinació abans de la sortida.
 
-*Solució:* **B)** — implica que només es despleguen les **posicions necessàries** i que el **CI assumeix les funcions no desplegades**, i que l'estructura **s'expandeix i es contrau** segons l'evolució. El **cap d'intervenció** determina l'estructura a desplegar segons els objectius i els recursos. I un matís que desmenteix C): cada funció ha de tenir un responsable, però **un mateix comandament pot assumir diferents funcions**. *(§4.5)*
+*Solució:* **B)** — implica que només es despleguen les **posicions necessàries** i que el **CI assumeix les funcions no desplegades**, i que l'estructura **s'expandeix i es contrau** segons l'evolució. El **cap d'intervenció** determina l'estructura a desplegar segons els objectius i els recursos. I un matís que desmenteix «Que cada funció ha de tenir un responsable diferent i exclusiu»: cada funció ha de tenir un responsable, però **un mateix comandament pot assumir diferents funcions**. *(§4.5)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

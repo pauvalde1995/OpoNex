@@ -476,7 +476,7 @@ Assenyala la resposta **CORRECTA** sobre els signes de **TCE**:
 - C) L'hematoma "ull de mapatxe" indica sempre una lesió ocular directa.
 - D) Davant sospita de TCE cal mobilitzar ràpidament la víctima per traslladar-la.
 
-*Solució:* **B)** — la pèrdua de consciència és indicador **encara que sigui breu** (per això A) és falsa), l'**"ull de mapatxe"** i l'hematoma retroauricular són signes de **fractura de base de crani**, i davant la mínima sospita cal **evitar mobilitzacions innecessàries**, **mantenir alineada la columna cervical** i assegurar l'XABCDE. *(§3.3)*
+*Solució:* **B)** — la pèrdua de consciència és indicador **encara que sigui breu** (per això «La pèrdua de consciència només és rellevant si dura més de cinc minuts» és falsa), l'**"ull de mapatxe"** i l'hematoma retroauricular són signes de **fractura de base de crani**, i davant la mínima sospita cal **evitar mobilitzacions innecessàries**, **mantenir alineada la columna cervical** i assegurar l'XABCDE. *(§3.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

@@ -14,3 +14,12 @@ export function shuffle<T>(items: readonly T[]): T[] {
   }
   return out;
 }
+
+/**
+ * Barreja les opcions d'una pregunta i recol·loca `correcta` (Pau, 02/12/2026):
+ * així no es memoritza «aquesta era la B». `ordre` guarda d'on ve cada opció.
+ */
+export function shuffleOptions<Q extends { opcions: string[]; correcta: number }>(q: Q): Q & { ordre: number[] } {
+  const ordre = shuffle(q.opcions.map((_, i) => i));
+  return { ...q, opcions: ordre.map(i => q.opcions[i]), correcta: ordre.indexOf(q.correcta), ordre };
+}

@@ -57,7 +57,7 @@ L'hidrogen té un límit inferior d'inflamabilitat del 4 % i un límit superior 
 - C) 71 %.
 - D) 4 %.
 
-*Solució:* **C)** — el rang és `RI = LSI − LII` = 75 − 4 = **71**. El distractor B) suma en comptes de restar. *(§5.3.2)*
+*Solució:* **C)** — el rang és `RI = LSI − LII` = 75 − 4 = **71**. El distractor «79 %» suma en comptes de restar. *(§5.3.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -79,7 +79,7 @@ Disposem de 300 litres de solució escumant i generem escuma amb un coeficient d
 - C) 320 litres, escuma de baixa expansió.
 - D) 6.000 litres, escuma de baixa expansió.
 
-*Solució:* **D)** — el coeficient d'expansió és el volum d'escuma dividit pel volum de barreja: 300 · 20 = **6.000 L**. Fins a 20:1 és **baixa expansió**. El distractor A) divideix en comptes de multiplicar. *(§13.2.2)*
+*Solució:* **D)** — el coeficient d'expansió és el volum d'escuma dividit pel volum de barreja: 300 · 20 = **6.000 L**. Fins a 20:1 és **baixa expansió**. El distractor «15 litres, escuma de mitjana expansió» divideix en comptes de multiplicar. *(§13.2.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -599,7 +599,7 @@ Si ens allunyem fins al doble de distància d'un front de flames, com varia la i
 - C) Es manté igual, la radiació no depèn de la distància.
 - D) Es redueix a una setzena part.
 
-*Solució:* **B)** — la intensitat rebuda és **inversament proporcional al quadrat de la distància** (`I ∝ 1/d²`): al doble de distància, la quarta part. El distractor D) confon aquesta llei amb la dependència `T⁴` de la temperatura. *(§9.1.3)*
+*Solució:* **B)** — la intensitat rebuda és **inversament proporcional al quadrat de la distància** (`I ∝ 1/d²`): al doble de distància, la quarta part. El distractor «Es redueix a una setzena part» confon aquesta llei amb la dependència `T⁴` de la temperatura. *(§9.1.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

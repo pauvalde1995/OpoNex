@@ -130,7 +130,7 @@ Què és un **risc laboral greu i imminent** segons l'article 4.4t?
 - C) El que sigui **probable racionalment** que es materialitzi en un **futur immediat** **i** pugui suposar un **dany greu** per a la salut dels treballadors.
 - D) El que sigui probable racionalment que es materialitzi en un futur immediat **o** pugui suposar un dany greu.
 
-*Solució:* **C)** — dues convocatòries hi van (`81/24#22` i `81/25#57`), i els distractors A), B) i D) són **literalment els tres paranys documentats**: canviar **probable → segur**, **immediat → mediat** i la **i → o** (les dues condicions són **acumulatives**). 🔑 Memoritza el trio: **probable racionalment · futur immediat · dany greu**. I `81/24#22` descarta «que **ja s'hagi produït** el dany»: si el dany ja hi és, **no és risc**. *(§1.1.3)*
+*Solució:* **C)** — dues convocatòries hi van (`81/24#22` i `81/25#57`), i els distractors «El que sigui segur racionalment que es materialitzi en un futur immediat i pugui suposar un dany greu», «El que sigui probable racionalment que es materialitzi en un futur mediat i pugui suposar un dany greu» i «El que sigui probable racionalment que es materialitzi en un futur immediat o pugui suposar un dany greu» són **literalment els tres paranys documentats**: canviar **probable → segur**, **immediat → mediat** i la **i → o** (les dues condicions són **acumulatives**). 🔑 Memoritza el trio: **probable racionalment · futur immediat · dany greu**. I `81/24#22` descarta «que **ja s'hagi produït** el dany»: si el dany ja hi és, **no és risc**. *(§1.1.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

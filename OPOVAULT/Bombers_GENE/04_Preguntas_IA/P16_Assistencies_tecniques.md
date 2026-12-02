@@ -656,7 +656,7 @@ Quina eina i quin criteri operatiu corresponen a una porta **cuirassada**?
 - C) **Serra o talladora, o accés alternatiu**: alta resistència, i **evitar la porta com a via primària** si és possible.
 - D) Palanca i mall: accés raonablement fàcil.
 
-*Solució:* **C)** — a la **cuirassada** li corresponen **serra o talladora**, o bé **accés alternatiu**: té alta resistència i el criteri és **evitar la porta com a via primària** si és possible. La taula és orientativa: la tria definitiva depèn de l'equipament, la configuració concreta i la urgència. Les altres opcions són **fullola** (A), **blindada** (B) i **fusta massissa** (D). *(§4.4)*
+*Solució:* **C)** — a la **cuirassada** li corresponen **serra o talladora**, o bé **accés alternatiu**: té alta resistència i el criteri és **evitar la porta com a via primària** si és possible. La taula és orientativa: la tria definitiva depèn de l'equipament, la configuració concreta i la urgència. Les altres opcions són **fullola**, **blindada** i **fusta massissa**. *(§4.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -757,7 +757,7 @@ Assenyala la resposta **CORRECTA** sobre l'ús d'**absorbents** en la neteja de 
 - C) Retenen el líquid, però la barreja absorbent-contaminant **manté el mateix potencial contaminant** i s'ha de recollir i gestionar correctament.
 - D) Només s'utilitzen amb combustibles, mai amb àcids o pintures.
 
-*Solució:* **C)** — els absorbents **retenen el líquid**, però la barreja absorbent-contaminant **manté el mateix potencial contaminant** i s'ha de **recollir i gestionar correctament**. És la tècnica més habitual per al **control inicial**. Els dos riscos d'un vessament a la via són la **seguretat viària** (paviment extremadament lliscant) i la **contaminació ambiental** (la pluja o el drenatge pot arrossegar additius i compostos tòxics). Amb àcids, pintures o inflamables el procediment és **anàleg**, cosa que desmenteix D). ⚠️ Els **grans vessaments** ja queden dins de les intervencions amb risc **NRBQ**. *(§5.3)*
+*Solució:* **C)** — els absorbents **retenen el líquid**, però la barreja absorbent-contaminant **manté el mateix potencial contaminant** i s'ha de **recollir i gestionar correctament**. És la tècnica més habitual per al **control inicial**. Els dos riscos d'un vessament a la via són la **seguretat viària** (paviment extremadament lliscant) i la **contaminació ambiental** (la pluja o el drenatge pot arrossegar additius i compostos tòxics). Amb àcids, pintures o inflamables el procediment és **anàleg**, cosa que desmenteix «Només s'utilitzen amb combustibles, mai amb àcids o pintures». ⚠️ Els **grans vessaments** ja queden dins de les intervencions amb risc **NRBQ**. *(§5.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

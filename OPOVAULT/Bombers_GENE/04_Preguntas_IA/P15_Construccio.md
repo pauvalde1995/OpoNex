@@ -72,7 +72,7 @@ En quins elements apareix principalment l'esforç de **compressió**?
 - C) En pals, mastelers i elements asimètrics.
 - D) En pilars, parets de càrrega, arcs, voltes i fonaments.
 
-*Solució:* **D)** — la **compressió** apareix principalment en **pilars, parets de càrrega, arcs, voltes i fonaments**: són elements **molt sensibles a qualsevol pèrdua de secció o degradació per temperatura**, precisament perquè treballen aixafats. Les altres opcions corresponen a tracció (A), tallant (B) i torsió (C). *(§2.4.2)*
+*Solució:* **D)** — la **compressió** apareix principalment en **pilars, parets de càrrega, arcs, voltes i fonaments**: són elements **molt sensibles a qualsevol pèrdua de secció o degradació per temperatura**, precisament perquè treballen aixafats. Les altres opcions corresponen a tracció, tallant i torsió. *(§2.4.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -83,7 +83,7 @@ Què és l'esforç de **flexió**?
 - C) La combinació de compressió i tracció en una peça que es corba.
 - D) El lliscament d'una part de l'element respecte de l'altra.
 
-*Solució:* **C)** — la **flexió** és la **combinació de compressió i tracció** en una peça que **es corba**: la cara còncava es comprimeix i la convexa s'estira. S'hi comporten bé l'**acer, la fusta i el formigó armat**, i és l'esforç dominant a **bigues, jàsseres i mènsules (balcons)**. Les altres opcions són torsió (A), vinclament (B) i tallant (D). *(§2.4.3)*
+*Solució:* **C)** — la **flexió** és la **combinació de compressió i tracció** en una peça que **es corba**: la cara còncava es comprimeix i la convexa s'estira. S'hi comporten bé l'**acer, la fusta i el formigó armat**, i és l'esforç dominant a **bigues, jàsseres i mènsules (balcons)**. Les altres opcions són torsió, vinclament i tallant. *(§2.4.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -261,7 +261,7 @@ Com es diferencien una **pasta**, un **morter** i un **formigó**?
 - C) Pasta = conglomerant + aigua · morter = conglomerant + aigua + sorra · formigó = conglomerant + aigua + àrids.
 - D) Pasta = calç · morter = guix · formigó = ciment.
 
-*Solució:* **C)** — la progressió és afegir càrrega: només aigua (**pasta**), aigua i **sorra** (**morter**), aigua i **àrids** (**formigó**). El conglomerant pot ser ciment, calç o guix en qualsevol dels tres casos, per això D) és fals. *(§3.1)*
+*Solució:* **C)** — la progressió és afegir càrrega: només aigua (**pasta**), aigua i **sorra** (**morter**), aigua i **àrids** (**formigó**). El conglomerant pot ser ciment, calç o guix en qualsevol dels tres casos, per això «Pasta = calç · morter = guix · formigó = ciment» és fals. *(§3.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -283,7 +283,7 @@ Quina diferència hi ha entre un maó **gero** i una **totxana**?
 - C) El gero és ceràmic i la totxana és de formigó.
 - D) El gero s'usa en envans i la totxana en murs estructurals.
 
-*Solució:* **B)** — les tres famílies del manual són **massís**, **calat (gero)** i **foradat (totxana)**. La distinció importa en intervenció: el grau de perforació de la peça condiciona la seva capacitat portant, i la **totxana** és de tancament, no d'estructura — per això D) està al revés. *(§3.3)*
+*Solució:* **B)** — les tres famílies del manual són **massís**, **calat (gero)** i **foradat (totxana)**. La distinció importa en intervenció: el grau de perforació de la peça condiciona la seva capacitat portant, i la **totxana** és de tancament, no d'estructura — per això «El gero s'usa en envans i la totxana en murs estructurals» està al revés. *(§3.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -305,7 +305,7 @@ Assenyala la resposta **CORRECTA** respecte a la fusta com a material de constru
 - C) Destaca per la seva bona relació resistència-pes i es fa servir en jàsseres, bigues, pilars i parets.
 - D) Resisteix malament la tracció i la flexió.
 
-*Solució:* **C)** — la fusta té una **bona relació resistència-pes** i és present tant en construcció tradicional com moderna (fusta **laminada** per a grans llums). Resisteix bé **tracció, flexió, torsió i tallant**, per això D) és fals. Formats: serrada, laminada i taulers. *(§3.4 · §2.4)*
+*Solució:* **C)** — la fusta té una **bona relació resistència-pes** i és present tant en construcció tradicional com moderna (fusta **laminada** per a grans llums). Resisteix bé **tracció, flexió, torsió i tallant**, per això «Resisteix malament la tracció i la flexió» és fals. Formats: serrada, laminada i taulers. *(§3.4 · §2.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -450,7 +450,7 @@ Quan es fa servir una **sabata correguda** en comptes d'una **sabata aïllada**?
 - C) Quan cal transmetre les càrregues a capes profundes del subsòl.
 - D) Quan cal retenir terres o sostenir un soterrani.
 
-*Solució:* **B)** — la **sabata correguda** es fa servir quan les càrregues **es distribueixen al llarg d'un mur**, en comptes de concentrar-se en punts. La **correguda** és un fonament **lineal**, típic dels **murs de càrrega** del sistema tradicional; l'**aïllada** és per a **pilars aïllats**, on cada pilar descansa sobre la seva. Les altres opcions descriuen la **llosa** (A), els **pilots** (C) i el **mur de contenció** (D). *(§4.1.1 · §4.1.2)*
+*Solució:* **B)** — la **sabata correguda** es fa servir quan les càrregues **es distribueixen al llarg d'un mur**, en comptes de concentrar-se en punts. La **correguda** és un fonament **lineal**, típic dels **murs de càrrega** del sistema tradicional; l'**aïllada** és per a **pilars aïllats**, on cada pilar descansa sobre la seva. Les altres opcions descriuen la **llosa**, els **pilots** i el **mur de contenció**. *(§4.1.1 · §4.1.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -494,7 +494,7 @@ Assenyala la resposta **CORRECTA** sobre els murs de contenció i les pantalles:
 - C) Només es poden fer servir en terrenys horitzontals.
 - D) Es classifiquen com a fonaments superficials, igual que les sabates.
 
-*Solució:* **A)** — el matís que cal retenir és el **doble paper**: contenen terres **i**, en el cas de les pantalles contínues, poden **portar càrrega vertical**. Per això B) és fals. S'empren precisament quan cal retenir terres, sostenir soterranis o treballar en **terrenys inclinats**, cosa que desmenteix C). *(§4.1.6)*
+*Solució:* **A)** — el matís que cal retenir és el **doble paper**: contenen terres **i**, en el cas de les pantalles contínues, poden **portar càrrega vertical**. Per això «Són sempre elements no estructurals, sense capacitat portant» és fals. S'empren precisament quan cal retenir terres, sostenir soterranis o treballar en **terrenys inclinats**, cosa que desmenteix «Només es poden fer servir en terrenys horitzontals». *(§4.1.6)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -885,7 +885,7 @@ Quin avantatge té la **fusta** enfront de l'acer en els pòrtics de grans llums
 - C) Que no es pot deformar.
 - D) Que permet llums més grans que qualsevol altre material.
 
-*Solució:* **B)** — l'avantatge de la **fusta** és que el seu comportament davant del foc és **més previsible**: la fusta es **carbonitza per fora** i conserva secció resistent a l'interior, cosa que dona un col·lapse anunciat en comptes de sobtat. Ara bé, **exigeix proteccions adequades** (per això A) és fals). La **laminada** permet grans llums amb pes reduït, però no és el material de llum màxima. *(§5.4.2)*
+*Solució:* **B)** — l'avantatge de la **fusta** és que el seu comportament davant del foc és **més previsible**: la fusta es **carbonitza per fora** i conserva secció resistent a l'interior, cosa que dona un col·lapse anunciat en comptes de sobtat. Ara bé, **exigeix proteccions adequades** (per això «Que no necessita cap tipus de protecció contra el foc» és fals). La **laminada** permet grans llums amb pes reduït, però no és el material de llum màxima. *(§5.4.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

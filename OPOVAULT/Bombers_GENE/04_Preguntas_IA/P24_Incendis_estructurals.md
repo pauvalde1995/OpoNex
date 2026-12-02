@@ -274,7 +274,7 @@ Assenyala la resposta **CORRECTA** sobre la lectura del fum:
 - C) El fum que surt per esquerdes, marcs de portes o teulades evidencia una **pressió interna elevada**.
 - D) El color del fum no aporta informació sobre els materials implicats.
 
-*Solució:* **C)** — el fum que surt per **esquerdes, marcs de portes o teulades** evidencia una **pressió interna elevada**. I el punt de sortida indica la ubicació aproximada del focus o la ruta del fum. El fum blanc pot ser tant vapor d'aigua (extinció) com un foc **que tot just comença** si és calent i turbulent, per això A) és fals; i el **lleuger i transparent** és propi d'un foc incipient, allunyat o ja extingit. *(§3.3.1 · §3.3.2 · §3.3.4)*
+*Solució:* **C)** — el fum que surt per **esquerdes, marcs de portes o teulades** evidencia una **pressió interna elevada**. I el punt de sortida indica la ubicació aproximada del focus o la ruta del fum. El fum blanc pot ser tant vapor d'aigua (extinció) com un foc **que tot just comença** si és calent i turbulent, per això «Un fum blanc sempre indica que l'incendi està controlat» és fals; i el **lleuger i transparent** és propi d'un foc incipient, allunyat o ja extingit. *(§3.3.1 · §3.3.2 · §3.3.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -632,7 +632,7 @@ Assenyala la resposta **CORRECTA** sobre la ventilació en incendis estructurals
 - C) Una ventilació mal coordinada només endarrereix l'extinció, sense altres conseqüències.
 - D) La ventilació natural i la VPP es poden aplicar simultàniament sense coordinació.
 
-*Solució:* **A)** — la ventilació ha d'estar **subordinada a l'extinció i autoritzada pel cap d'intervenció**; en cas de dubte, **esperar o aplicar antiventilació**. Mal coordinada pot **incrementar la potència** de l'incendi o provocar una **deflagració**, cosa que desmenteix C). Cal valorar sempre fase, geometria i vies de propagació. Ho resumeix una màxima del decàleg: **el foc respira; qui controla la ventilació controla l'incendi**. *(§4.4 · §5.8)*
+*Solució:* **A)** — la ventilació ha d'estar **subordinada a l'extinció i autoritzada pel cap d'intervenció**; en cas de dubte, **esperar o aplicar antiventilació**. Mal coordinada pot **incrementar la potència** de l'incendi o provocar una **deflagració**, cosa que desmenteix «Una ventilació mal coordinada només endarrereix l'extinció, sense altres conseqüències». Cal valorar sempre fase, geometria i vies de propagació. Ho resumeix una màxima del decàleg: **el foc respira; qui controla la ventilació controla l'incendi**. *(§4.4 · §5.8)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -922,7 +922,7 @@ Assenyala la resposta **CORRECTA** segons el decàleg de la intervenció en ince
 - C) Qualsevol obertura que es practiqui és ventilar, i cal identificar si l'incendi està limitat per **combustible** o per **ventilació**.
 - D) Un cop desplegada la línia, el cabal ja no condiciona la seguretat del binomi.
 
-*Solució:* **C)** — **qualsevol obertura que es practiqui és ventilar**, i cal **identificar si l'incendi està limitat per combustible o per ventilació**. El decàleg ho remarca: *qualsevol obertura que practiquis és ventilar*. També desmenteix explícitament A) (*l'absència de fum no indica absència d'incendi*) i B): les persones són la prioritat, **però el rescat potser no ha de ser la primera acció a executar** — de vegades cal posar aigua al motor de l'incendi primer. *(§5.8)*
+*Solució:* **C)** — **qualsevol obertura que es practiqui és ventilar**, i cal **identificar si l'incendi està limitat per combustible o per ventilació**. El decàleg ho remarca: *qualsevol obertura que practiquis és ventilar*. També desmenteix explícitament «L'absència de fum indica sempre absència d'incendi» (*l'absència de fum no indica absència d'incendi*) i «El rescat de les víctimes ha de ser sempre la primera acció a executar»: les persones són la prioritat, **però el rescat potser no ha de ser la primera acció a executar** — de vegades cal posar aigua al motor de l'incendi primer. *(§5.8)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

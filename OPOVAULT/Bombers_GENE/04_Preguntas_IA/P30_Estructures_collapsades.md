@@ -667,7 +667,7 @@ Assenyala la resposta **CORRECTA** sobre les zones de **refugi** (la S del LACES
 - C) Són zones **relativament estables** dins l'escenari, protegides d'un col·lapse secundari i **accessibles en pocs segons**, però **no substitueixen l'evacuació**.
 - D) Només poden ser vehicles blindats.
 
-*Solució:* **C)** — les **zones de refugi** són zones **relativament estables** dins l'escenari, **protegides d'un col·lapse secundari** i **accessibles en pocs segons**. Poden ser espais reforçats amb apuntalaments, racons protegits o vehicles blindats (per això D) és massa restrictiva). El matís de la darrera frase és el que fa la pregunta: **el refugi és un recurs de darrera instància**, no una alternativa a sortir. *(§6.4)*
+*Solució:* **C)** — les **zones de refugi** són zones **relativament estables** dins l'escenari, **protegides d'un col·lapse secundari** i **accessibles en pocs segons**. Poden ser espais reforçats amb apuntalaments, racons protegits o vehicles blindats (per això «Només poden ser vehicles blindats» és massa restrictiva). El matís de la darrera frase és el que fa la pregunta: **el refugi és un recurs de darrera instància**, no una alternativa a sortir. *(§6.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

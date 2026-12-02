@@ -52,7 +52,7 @@ Un aparell connectat a 230 V té una resistència de 23 Ω. Quina intensitat hi 
 - C) 0,1 A.
 - D) 253 A.
 
-*Solució:* **B)** — llei d'Ohm: I = V / R = 230 / 23 = **10 A**. El distractor A) és multiplicar en comptes de dividir i el C) és dividir a l'inrevés. *(§4.1)*
+*Solució:* **B)** — llei d'Ohm: I = V / R = 230 / 23 = **10 A**. El distractor «5.290 A» és multiplicar en comptes de dividir i el «0,1 A» és dividir a l'inrevés. *(§4.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -74,7 +74,7 @@ Un receptor connectat a 24 V consumeix 3 A. Quina resistència té?
 - C) 27 Ω.
 - D) 0,125 Ω.
 
-*Solució:* **A)** — R = V / I = 24 / 3 = **8 Ω**. El distractor B) és multiplicar (24 · 3) i el C) sumar. *(§4.1)*
+*Solució:* **A)** — R = V / I = 24 / 3 = **8 Ω**. El distractor «72 Ω» és multiplicar (24 · 3) i el «27 Ω» sumar. *(§4.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -131,7 +131,7 @@ Un aparell connectat a 230 V consumeix 10 A. Quina potència té?
 - C) 240 W.
 - D) 0,043 W.
 
-*Solució:* **A)** — P = V · I = 230 · 10 = **2.300 W** (2,3 kW). El distractor C) és sumar en comptes de multiplicar. *(§4.3)*
+*Solució:* **A)** — P = V · I = 230 · 10 = **2.300 W** (2,3 kW). El distractor «240 W» és sumar en comptes de multiplicar. *(§4.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -142,7 +142,7 @@ Un forn de 2.000 W funciona durant mitja hora. Quanta energia consumeix?
 - C) 1 kWh.
 - D) 1.000 kWh.
 
-*Solució:* **C)** — E = P · t = 2.000 W · 0,5 h = 1.000 Wh = **1 kWh**. El distractor A) és oblidar-se del temps i confondre la **potència** (2 kW, instantània) amb l'**energia** (1 kWh, acumulada). *(§3.6)*
+*Solució:* **C)** — E = P · t = 2.000 W · 0,5 h = 1.000 Wh = **1 kWh**. El distractor «2 kWh» és oblidar-se del temps i confondre la **potència** (2 kW, instantània) amb l'**energia** (1 kWh, acumulada). *(§3.6)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -164,7 +164,7 @@ Per una resistència de 4 Ω hi circulen 5 A. Quina potència dissipa?
 - C) 1,25 W.
 - D) 100 W.
 
-*Solució:* **D)** — combinant Ohm i potència: P = I² · R = 5² · 4 = 25 · 4 = **100 W**. El distractor A) és fer I · R (que dona la **tensió**, 20 V, no la potència). *(§4.3)*
+*Solució:* **D)** — combinant Ohm i potència: P = I² · R = 5² · 4 = 25 · 4 = **100 W**. El distractor «20 W» és fer I · R (que dona la **tensió**, 20 V, no la potència). *(§4.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -265,7 +265,7 @@ Tres resistències de 10, 20 i 30 Ω connectades **en sèrie**. Quina és la res
 - C) 20 Ω.
 - D) 60 Ω.
 
-*Solució:* **D)** — en sèrie se sumen directament: `R_total = R₁ + R₂ + R₃` = 10 + 20 + 30 = **60 Ω**. El distractor A) és el resultat d'aplicar-hi la fórmula del **paral·lel**. *(§5.2.1)*
+*Solució:* **D)** — en sèrie se sumen directament: `R_total = R₁ + R₂ + R₃` = 10 + 20 + 30 = **60 Ω**. El distractor «5,45 Ω» és el resultat d'aplicar-hi la fórmula del **paral·lel**. *(§5.2.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -276,7 +276,7 @@ Dues resistències de 10 Ω connectades **en paral·lel**. Quina és la resistè
 - C) 10 Ω.
 - D) 0,2 Ω.
 
-*Solució:* **B)** — `1/R_total = 1/10 + 1/10 = 2/10` → R_total = **5 Ω**. Regla de comprovació: en paral·lel, la resistència equivalent **sempre és menor que la més petita** del conjunt; si et surt més gran, t'has equivocat. El distractor A) és sumar-les com si fossin en sèrie. *(§5.2.2)*
+*Solució:* **B)** — `1/R_total = 1/10 + 1/10 = 2/10` → R_total = **5 Ω**. Regla de comprovació: en paral·lel, la resistència equivalent **sempre és menor que la més petita** del conjunt; si et surt més gran, t'has equivocat. El distractor «20 Ω» és sumar-les com si fossin en sèrie. *(§5.2.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -287,7 +287,7 @@ Un circuit de **120 V** té tres resistències **en sèrie** de 10, 20 i 30 Ω. 
 - C) 2 A.
 - D) 4 A.
 
-*Solució:* **C)** — dos passos: primer la resistència total (10 + 20 + 30 = 60 Ω) i després Ohm al conjunt: `I_total = V / R_total` = 120 / 60 = **2 A**. Els distractors surten d'aplicar Ohm a una sola resistència (120/10 = 12 A · 120/20 = 6 A · 120/30 = 4 A). *(§5.2.1)*
+*Solució:* **C)** — dos passos: primer la resistència total (10 + 20 + 30 = 60 Ω) i després Ohm al conjunt: `I_total = V / R_total` = 120 / 60 = **2 A**. Els distractors surten d'aplicar Ohm a una sola resistència (120/10 = 12 A · 120/20 = 6 A · 120/30 = 4 «12 A». *(§5.2.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -309,7 +309,7 @@ Dues resistències de **46 Ω** connectades **en paral·lel** s'alimenten a **23
 - C) **10 A**.
 - D) 20 A.
 
-*Solució:* **C)** — en **paral·lel** amb dues resistències **iguals**, la resistència equivalent és la **meitat**: `46 / 2 = 23 Ω`. Aplicant la llei d'Ohm, `I = V / R = 230 / 23 = **10 A**`. Els paranys són **sumar-les** com si fossin en sèrie (92 Ω → 2,5 A) o fer servir una sola resistència (46 Ω → 5 A). Comprovació ràpida: en paral·lel la resistència equivalent **sempre és menor que la més petita** del conjunt. *(§4.1 · §5.2)*
+*Solució:* **C)** — en **paral·lel** amb dues resistències **iguals**, la resistència equivalent és la **meitat**: `46 / 2 = 23 Ω`. Aplicant la llei d'Ohm, `I = V / R = 230 / 23 = **10 A**`. Els paranys són **sumar-les** com si fossin en sèrie (92 Ω → 2,5 «2,5 A» o fer servir una sola resistència (46 Ω → 5 «2,5 A». Comprovació ràpida: en paral·lel la resistència equivalent **sempre és menor que la més petita** del conjunt. *(§4.1 · §5.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -331,7 +331,7 @@ Un circuit alimentat a **24 V** té dues resistències de **6 Ω** connectades *
 - C) La font subministra 2 A, i per cada resistència de 6 Ω hi passen 2 A.
 - D) La font subministra 1,14 A, i per cada resistència de 6 Ω hi passen 1,14 A.
 
-*Solució:* **A)** — primer es redueix el paral·lel: `1/R = 1/6 + 1/6` → **3 Ω**. Després la sèrie: 3 + 9 = **12 Ω**. Per la llei d'Ohm, I = 24 / 12 = **2 A**. Aquesta intensitat arriba al paral·lel i es reparteix entre les dues branques, que són iguals: **1 A** per cadascuna. Els paranys: sumar el paral·lel com si fos una sèrie (6 + 6 + 9 = 21 Ω → 1,14 A); creure que en un paral·lel la intensitat és la mateixa a cada branca (2 A), quan el que es manté és la **tensió**; o fer servir 24 Ω de resistència total (1 A). *(§4.1 · §5.2)*
+*Solució:* **A)** — primer es redueix el paral·lel: `1/R = 1/6 + 1/6` → **3 Ω**. Després la sèrie: 3 + 9 = **12 Ω**. Per la llei d'Ohm, I = 24 / 12 = **2 A**. Aquesta intensitat arriba al paral·lel i es reparteix entre les dues branques, que són iguals: **1 A** per cadascuna. Els paranys: sumar el paral·lel com si fos una sèrie (6 + 6 + 9 = 21 Ω → 1,14 «La font subministra 2 A, i per cada resistència de 6 Ω hi passa 1 A»; creure que en un paral·lel la intensitat és la mateixa a cada branca (2 «La font subministra 2 A, i per cada resistència de 6 Ω hi passa 1 A», quan el que es manté és la **tensió**; o fer servir 24 Ω de resistència total (1 «La font subministra 2 A, i per cada resistència de 6 Ω hi passa 1 A». *(§4.1 · §5.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -491,7 +491,7 @@ A quants electrons equival 1 coulomb?
 - C) 6,24 × 10¹⁵.
 - D) 6,242 × 10¹⁸.
 
-*Solució:* **D)** — **6,242 × 10¹⁸** electrons, més de sis mil milions de milions. El distractor A) és el **nombre d'Avogadro**, que és de química (T10), i el B) és la càrrega d'un sol electró en coulombs. *(§3.1)*
+*Solució:* **D)** — **6,242 × 10¹⁸** electrons, més de sis mil milions de milions. El distractor «6,022 × 10²³» és el **nombre d'Avogadro**, que és de química (T10), i el «1,6 × 10⁻¹⁹» és la càrrega d'un sol electró en coulombs. *(§3.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -603,7 +603,7 @@ Si la tensió eficaç d'una xarxa monofàsica és de 230 V, quin és el valor de
 - C) 400 V.
 - D) 566 V.
 
-*Solució:* **A)** — l'ona sinusoïdal puja i baixa; els 230 V són el valor **eficaç**, i el pic és d'aproximadament **325 V**. Els 400 V i els 566 V del C) i el D) són la tensió de línia trifàsica i el seu pic. *(§7.2.1)*
+*Solució:* **A)** — l'ona sinusoïdal puja i baixa; els 230 V són el valor **eficaç**, i el pic és d'aproximadament **325 V**. Els 400 V i els 566 V de l'opció «400 V» i el «566 V» són la tensió de línia trifàsica i el seu pic. *(§7.2.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

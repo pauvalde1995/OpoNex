@@ -83,7 +83,7 @@ Què caracteritza els incendis de **sisena generació**?
 - C) La simultaneïtat de diversos grans incendis alhora.
 - D) Que són extremadament intensos, amb **dinàmica pròpia** ràpida i poc previsible, i poden superar qualsevol capacitat de resposta.
 
-*Solució:* **D)** — els de **sisena generació** són extremadament intensos, amb **dinàmica pròpia** ràpida i poc previsible, i **poden superar qualsevol capacitat de resposta**. Són els d'**a partir de 2016**, i la clau davant seu ja no és l'extinció sinó la **prevenció, l'adaptació del territori i la resiliència**. Les altres opcions són la primera (A), la quarta (B) i la cinquena generació (C). *(§1.4)*
+*Solució:* **D)** — els de **sisena generació** són extremadament intensos, amb **dinàmica pròpia** ràpida i poc previsible, i **poden superar qualsevol capacitat de resposta**. Són els d'**a partir de 2016**, i la clau davant seu ja no és l'extinció sinó la **prevenció, l'adaptació del territori i la resiliència**. Les altres opcions són la primera, la quarta i la cinquena generació. *(§1.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -173,7 +173,7 @@ Assenyala la resposta **CORRECTA** sobre la **cua** i l'**eix de propagació**:
 - C) L'eix de propagació uneix els dos flancs per la seva part més ampla.
 - D) La cua no cal controlar-la un cop superada pel front.
 
-*Solució:* **A)** — la **cua** és la part **posterior** i generalment la **menys activa**, i és l'únic lloc on —en incendis de baixa intensitat— es pot plantejar un atac directe. La cua es propaga **en direcció oposada al vent i al pendent**, però **s'ha de controlar per si augmenta d'intensitat**, cosa que desmenteix D). Determinar ràpidament l'**eix de propagació** és el que permet **predir per on evolucionarà** el foc. *(§2.1.3 · §2.1.4)*
+*Solució:* **A)** — la **cua** és la part **posterior** i generalment la **menys activa**, i és l'únic lloc on —en incendis de baixa intensitat— es pot plantejar un atac directe. La cua es propaga **en direcció oposada al vent i al pendent**, però **s'ha de controlar per si augmenta d'intensitat**, cosa que desmenteix «La cua no cal controlar-la un cop superada pel front». Determinar ràpidament l'**eix de propagació** és el que permet **predir per on evolucionarà** el foc. *(§2.1.3 · §2.1.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

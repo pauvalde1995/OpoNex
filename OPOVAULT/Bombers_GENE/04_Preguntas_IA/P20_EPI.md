@@ -241,7 +241,7 @@ Quina limitació té el **casc lleuger** enfront del pesant?
 - C) Que no és compatible amb protecció auditiva.
 - D) Que no admet frontals de llum.
 
-*Solució:* **B)** — la limitació del **casc lleuger** és que **no suporta flames intenses**: protegeix contra cops i **calor radiant moderada**, i és de **termoplàstics de poliamida reforçada amb fibra de vidre**, amb ulleres panoràmiques o visera i preparat per a protecció auditiva i frontals (per això C) i D) són falses). El **pesant** és tancat i envoltant (cap, cara, coll i orelles), amb **pantalla facial ampla i clatellera ignífuga** i compatible amb ERA. *(§2.3.1)*
+*Solució:* **B)** — la limitació del **casc lleuger** és que **no suporta flames intenses**: protegeix contra cops i **calor radiant moderada**, i és de **termoplàstics de poliamida reforçada amb fibra de vidre**, amb ulleres panoràmiques o visera i preparat per a protecció auditiva i frontals (per això «Que no és compatible amb protecció auditiva» i «Que no admet frontals de llum» són falses). El **pesant** és tancat i envoltant (cap, cara, coll i orelles), amb **pantalla facial ampla i clatellera ignífuga** i compatible amb ERA. *(§2.3.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -375,7 +375,7 @@ Quins complements corresponen al **risc per vies aèries**?
 - C) Granotes o bates impermeables i ulleres o pantalles facials.
 - D) Roba tèrmica, peces d'alta visibilitat i impermeables.
 
-*Solució:* **B)** — la distinció és important: l'**ERA** aporta aire net i les **filtrants** només depuren l'aire existent, per la qual cosa **no serveixen si falta oxigen**. Les altres opcions són els complements de risc **elèctric** (A), **biològic** (C) i **mediambiental i meteorològic** (D). *(§2.4.4)*
+*Solució:* **B)** — la distinció és important: l'**ERA** aporta aire net i les **filtrants** només depuren l'aire existent, per la qual cosa **no serveixen si falta oxigen**. Les altres opcions són els complements de risc **elèctric**, **biològic** i **mediambiental i meteorològic**. *(§2.4.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -713,7 +713,7 @@ Assenyala la resposta **CORRECTA** sobre els contaminants als EPI:
 - C) Només cal revisar l'EPI si la intervenció ha estat especialment exigent.
 - D) La contaminació dels EPI només afecta el propi usuari.
 
-*Solució:* **B)** — el manual desmenteix expressament les altres tres: el fum i les partícules poden **alliberar-se de nou hores després**, contaminant el parc, els vehicles i **l'ambient familiar** (per això D) és falsa), i cada EPI s'ha de revisar **just en finalitzar cada actuació**, **fins i tot en intervencions poc exigents** (per això C) ho és). *(§4.2.1)*
+*Solució:* **B)** — el manual desmenteix expressament les altres tres: el fum i les partícules poden **alliberar-se de nou hores després**, contaminant el parc, els vehicles i **l'ambient familiar** (per això «La contaminació dels EPI només afecta el propi usuari» és falsa), i cada EPI s'ha de revisar **just en finalitzar cada actuació**, **fins i tot en intervencions poc exigents** (per això «Només cal revisar l'EPI si la intervenció ha estat especialment exigent» ho és). *(§4.2.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

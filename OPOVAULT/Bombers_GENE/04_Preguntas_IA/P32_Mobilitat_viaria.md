@@ -159,7 +159,7 @@ Quin dels següents sistemes és de **seguretat activa**?
 - C) El reposacaps.
 - D) L'estructura deformable d'absorció d'energia.
 
-*Solució:* **A)** — la clau és **el moment en què actua**: l'activa treballa **abans** (evitar l'accident), la passiva **durant** (reduir lesions) i la terciària **després** (facilitar el rescat). B), C) i D) són seguretat **passiva**. *(§2.1.4)*
+*Solució:* **A)** — la clau és **el moment en què actua**: l'activa treballa **abans** (evitar l'accident), la passiva **durant** (reduir lesions) i la terciària **després** (facilitar el rescat). «L'airbag», «El reposacaps» i «L'estructura deformable d'absorció d'energia» són seguretat **passiva**. *(§2.1.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 **P32-VEH-09 · 🔴 Avançat**

@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { shuffle } from '@/shared/utils/shuffle';
+import { shuffle, shuffleOptions } from '@/shared/utils/shuffle';
 import { pickSimulacre } from '@/features/study/simulacreMix';
 import { View, Text, StyleSheet, ScrollView, TouchableOpacity, Modal, ActivityIndicator, useWindowDimensions } from 'react-native';
 import Animated, { useSharedValue, useAnimatedStyle, withTiming } from 'react-native-reanimated';
@@ -132,8 +132,12 @@ export default function TestRunScreen() {
 
   // Es barreja UN cop per pool: si `pendingSet` arriba més tard, només es filtra
   // i l'ordre es manté (abans es tornava a barrejar a mig test).
-  // L'examen oficial NO es barreja: va en l'ordre en què va sortir
-  const shuffledPool = useMemo(() => (pool ? (isOfi ? pool : shuffle(pool)) : null), [pool, isOfi]);
+  // L'examen oficial NO es barreja: va en l'ordre en què va sortir.
+  // A la resta també es barregen les OPCIONS de cada pregunta (un cop per test).
+  const shuffledPool = useMemo(
+    () => (pool ? (isOfi ? pool : shuffle(pool).map(shuffleOptions)) : null),
+    [pool, isOfi],
+  );
   const byCodi = useMemo(() => new Map((pool ?? []).map(q => [q.codi, q])), [pool]);
 
   const { questions, wanted } = useMemo(() => {

@@ -80,7 +80,7 @@ Un parc és a la coordenada UTM (425.000, 4.594.000) i un altre a (428.000, 4.59
 - C) 3.000 m.
 - D) 4.000 m.
 
-*Solució:* **A)** — la gran virtut de l'UTM és que és una quadrícula **en metres**, així que s'hi aplica **Pitàgores** directament: ΔX = 3.000 m, ΔY = 4.000 m → d = √(3.000² + 4.000²) = √25.000.000 = **5.000 m** (el triangle 3-4-5). El distractor B) és **sumar** els dos increments en comptes d'aplicar Pitàgores. *(§2.2.2)*
+*Solució:* **A)** — la gran virtut de l'UTM és que és una quadrícula **en metres**, així que s'hi aplica **Pitàgores** directament: ΔX = 3.000 m, ΔY = 4.000 m → d = √(3.000² + 4.000²) = √25.000.000 = **5.000 m** (el triangle 3-4-5). El distractor «7.000 m» és **sumar** els dos increments en comptes d'aplicar Pitàgores. *(§2.2.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -161,7 +161,7 @@ Quin és el principal inconvenient de la projecció **cilíndrica normal** de Me
 - C) Que la distorsió és molt gran a les zones allunyades de l'equador.
 - D) Que només cobreix l'hemisferi nord.
 
-*Solució:* **C)** — el principal inconvenient és que la **distorsió és molt gran a les zones allunyades de l'equador**. La va proposar **Gerardus Mercator** al **segle XVI**, pensada precisament per a la navegació oceànica (o sigui que A) és fals). La **transversal de Mercator** és la variant que ho corregeix: en comptes d'un sol cilindre vertical, disposa **diversos cilindres d'eix horitzontal** girats entre si, de manera que a cadascun només s'hi projecta la porció que millor hi encaixa. *(§2.1)*
+*Solució:* **C)** — el principal inconvenient és que la **distorsió és molt gran a les zones allunyades de l'equador**. La va proposar **Gerardus Mercator** al **segle XVI**, pensada precisament per a la navegació oceànica (o sigui que «Que no serveix per a la navegació marítima» és fals). La **transversal de Mercator** és la variant que ho corregeix: en comptes d'un sol cilindre vertical, disposa **diversos cilindres d'eix horitzontal** girats entre si, de manera que a cadascun només s'hi projecta la porció que millor hi encaixa. *(§2.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -183,7 +183,7 @@ Assenyala la resposta **CORRECTA** sobre l'evolució dels datums a Espanya i Eur
 - C) Espanya i Europa feien servir l'**ED50** i la navegació per satèl·lit el **WGS84**, amb diferències de fins a **200 m**; la UE va adoptar l'**ETRS89**, gairebé idèntic al WGS84.
 - D) L'ETRS89 va substituir el WGS84 a tot el món.
 
-*Solució:* **C)** — aquella diferència de fins a **200 m** és la que provocava desajustos entre mapes i GPS. L'**ETRS89** (1989) és avui l'oficial **a Europa** —no a tot el món, per això D) és fals— i encara circulen mapes antics amb altres datums. *(§2.2.3)*
+*Solució:* **C)** — aquella diferència de fins a **200 m** és la que provocava desajustos entre mapes i GPS. L'**ETRS89** (1989) és avui l'oficial **a Europa** —no a tot el món, per això «L'ETRS89 va substituir el WGS84 a tot el món» és fals— i encara circulen mapes antics amb altres datums. *(§2.2.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -385,7 +385,7 @@ Què és l'**equidistància** d'un mapa?
 - C) La separació **vertical** entre corbes de nivell consecutives.
 - D) La distància entre el mapa i el terreny segons l'escala.
 
-*Solució:* **C)** — l'**equidistància** és la separació **vertical** entre corbes de nivell consecutives. És la separació **en altitud**, i **ha de venir indicada al mapa**. Està relacionada amb l'escala per no sobrecarregar-lo: a la COE, que és 1:25.000, l'equidistància és de **10 m**. El parany és A): la distància **horitzontal** entre corbes no és constant — és justament el que indica el pendent. *(§2.3.3 · §5)*
+*Solució:* **C)** — l'**equidistància** és la separació **vertical** entre corbes de nivell consecutives. És la separació **en altitud**, i **ha de venir indicada al mapa**. Està relacionada amb l'escala per no sobrecarregar-lo: a la COE, que és 1:25.000, l'equidistància és de **10 m**. El parany és «La distància horitzontal entre dues corbes de nivell consecutives»: la distància **horitzontal** entre corbes no és constant — és justament el que indica el pendent. *(§2.3.3 · §5)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -407,7 +407,7 @@ Cada quantes corbes es dibuixa una **corba mestra** i com es representa?
 - C) Cada 5 corbes, amb traç més gruixut i sovint amb la cota altimètrica.
 - D) No hi ha cap regla: depèn de cada cartògraf.
 
-*Solució:* **C)** — les corbes normals es representen amb línia **fina de color marró**; les **mestres**, cada **5**, amb traç gruixut. En zones planes s'hi poden afegir **corbes auxiliars** amb traç **discontinu**, que és el que descriu (a mitges) el distractor A). *(§2.3.3)*
+*Solució:* **C)** — les corbes normals es representen amb línia **fina de color marró**; les **mestres**, cada **5**, amb traç gruixut. En zones planes s'hi poden afegir **corbes auxiliars** amb traç **discontinu**, que és el que descriu (a mitges) el distractor «Cada 2 corbes, amb traç discontinu». *(§2.3.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -462,7 +462,7 @@ Què és l'**ombrejat** d'un mapa?
 - C) L'enfosquiment d'àrees com si el terreny estigués il·luminat des d'una direcció, per crear sensació tridimensional.
 - D) La representació de les zones d'ombra reals segons l'hora del dia.
 
-*Solució:* **C)** — l'**ombrejat** és l'enfosquiment d'àrees com si el terreny estigués **il·luminat des d'una direcció**, per crear **sensació tridimensional**. La font de llum se situa generalment al **nord-oest**, però ⚠️ aquesta orientació és **totalment arbitrària** i no correspon a cap posició real del sol: l'únic objectiu és que el relleu es llegeixi bé. Per això D) és fals. *(§2.3.5)*
+*Solució:* **C)** — l'**ombrejat** és l'enfosquiment d'àrees com si el terreny estigués **il·luminat des d'una direcció**, per crear **sensació tridimensional**. La font de llum se situa generalment al **nord-oest**, però ⚠️ aquesta orientació és **totalment arbitrària** i no correspon a cap posició real del sol: l'únic objectiu és que el relleu es llegeixi bé. Per això «La representació de les zones d'ombra reals segons l'hora del dia» és fals. *(§2.3.5)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -607,7 +607,7 @@ Com es localitza l'**Estrella Polar** a partir de l'Ossa Major?
 - C) És la que tanca el mànec del "Carro".
 - D) Cal esperar que es posi l'Ossa Major per veure-la.
 
-*Solució:* **B)** — les **dues estrelles de l'extrem de la «cullera»** hi apunten, a una distància **quatre vegades** superior a la que les separa. La Polar assenyala directament el **nord geogràfic** (no el magnètic) i resta fixa. És de **segona magnitud**, o sigui **no gaire brillant** —per això A) és fals—, però es reconeix bé perquè al voltant no hi ha altres estels brillants. Si l'Ossa Major no és visible, la **bisectriu** de qualsevol dels dos angles de la "W" de **Cassiopea** hi apunta aproximadament. *(§3.2.3)*
+*Solució:* **B)** — les **dues estrelles de l'extrem de la «cullera»** hi apunten, a una distància **quatre vegades** superior a la que les separa. La Polar assenyala directament el **nord geogràfic** (no el magnètic) i resta fixa. És de **segona magnitud**, o sigui **no gaire brillant** —per això «És l'estrella més brillant de la constel·lació» és fals—, però es reconeix bé perquè al voltant no hi ha altres estels brillants. Si l'Ossa Major no és visible, la **bisectriu** de qualsevol dels dos angles de la "W" de **Cassiopea** hi apunta aproximadament. *(§3.2.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -796,7 +796,7 @@ Quina diferència hi ha entre un programari **visor de mapes** i un **navegador*
 - C) El navegador només existeix integrat als vehicles.
 - D) Són el mateix producte amb dos noms comercials.
 
-*Solució:* **A)** — el navegador és **un pas més enllà**: mapes digitals + GPS + programari que calcula i guia. Hi afegeix informació en temps real (hora d'arribada, límits de velocitat, embussos) i guiatge per pantalla, veu o realitat augmentada. Els **navegadors de vehicles** en són el cas integrat, però no l'únic — per això C) és fals. *(§3 · §4.4.1 · §4.4.2 · §4.5)*
+*Solució:* **A)** — el navegador és **un pas més enllà**: mapes digitals + GPS + programari que calcula i guia. Hi afegeix informació en temps real (hora d'arribada, límits de velocitat, embussos) i guiatge per pantalla, veu o realitat augmentada. Els **navegadors de vehicles** en són el cas integrat, però no l'únic — per això «El navegador només existeix integrat als vehicles» és fals. *(§3 · §4.4.1 · §4.4.2 · §4.5)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -897,7 +897,7 @@ Què caracteritza un camí **secundari** a la COE?
 - C) Que no és accessible a vehicles pesats.
 - D) Que no s'han revisat les seves característiques.
 
-*Solució:* **B)** — es representa amb línia **groga amb puntejat verd** (més groc que verd). El **primari** és el de categoria superior; el **terciari** (creuament segur **impossible**, amplada mínima **3 m**, alternança de groc i verd fosc) i la D), els **no classificats** (traç **negre continu**, cal revisar-los abans d'entrar-hi). *(§5.2.1)*
+*Solució:* **B)** — es representa amb línia **groga amb puntejat verd** (més groc que verd). El **primari** és el de categoria superior; el **terciari** (creuament segur **impossible**, amplada mínima **3 m**, alternança de groc i verd fosc) i la «Que no s'han revisat les seves característiques», els **no classificats** (traç **negre continu**, cal revisar-los abans d'entrar-hi). *(§5.2.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -941,7 +941,7 @@ Com es representen les carreteres a la COE?
 - C) Totes en negre, per no confondre-les amb els camins.
 - D) En verd les autovies i en groc la resta.
 
-*Solució:* **A)** — en **blau** les autopistes i autovies, i en **vermell** les nacionals, comarcals i locals. És una representació **específica de bombers** que **no segueix** la de l'ICGC (per això B) és fals). La simplificació de colors té una raó operativa: facilitar la lectura de les **pistes i camins forestals**, que són el que de debò condiciona l'aproximació. *(§5.2.4)*
+*Solució:* **A)** — en **blau** les autopistes i autovies, i en **vermell** les nacionals, comarcals i locals. És una representació **específica de bombers** que **no segueix** la de l'ICGC (per això «Seguint exactament la simbologia de l'ICGC» és fals). La simplificació de colors té una raó operativa: facilitar la lectura de les **pistes i camins forestals**, que són el que de debò condiciona l'aproximació. *(§5.2.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -963,7 +963,7 @@ Com s'obté la coordenada UTM d'un punt sobre un mapa de la COE?
 - C) Mesurant la distància en X i Y a la **cantonada inferior esquerra** del quadrat i sumant-la als valors de l'origen del quadrat.
 - D) Comptant el nombre de quadrats des del marge esquerre del full.
 
-*Solució:* **C)** — es mesura la distància en **X i Y a la cantonada inferior esquerra** del quadrat i se suma als **valors de l'origen** del quadrat. La quadrícula sobreimpresa coincideix amb les **coordenades UTM quilomètriques**, i a la vora exterior hi ha la coordenada en metres de cada línia. Un truc pràctic: dividir el quadrat en **10 parts**, de manera que una desena són **100 m**. ⚠️ Les **coordenades geogràfiques** també hi són a les vores, però **no coincideixen amb cap quadrícula**, per això A) és fals. *(§5.2.5)*
+*Solució:* **C)** — es mesura la distància en **X i Y a la cantonada inferior esquerra** del quadrat i se suma als **valors de l'origen** del quadrat. La quadrícula sobreimpresa coincideix amb les **coordenades UTM quilomètriques**, i a la vora exterior hi ha la coordenada en metres de cada línia. Un truc pràctic: dividir el quadrat en **10 parts**, de manera que una desena són **100 m**. ⚠️ Les **coordenades geogràfiques** també hi són a les vores, però **no coincideixen amb cap quadrícula**, per això «Llegint directament les coordenades geogràfiques de les vores, que coincideixen amb la quadrícula» és fals. *(§5.2.5)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -1097,7 +1097,7 @@ Assenyala la resposta **CORRECTA** sobre les eines d'un SIG:
 - C) Els atributs són el nom que rep cada capa temàtica.
 - D) Permeten editar elements gràfics sobre el mapa (maniobres, accessos, zones d'evacuació) que altres usuaris poden consultar i actualitzar de forma **simultània**.
 
-*Solució:* **D)** — les eines d'un SIG permeten **editar elements gràfics sobre el mapa** —maniobres, accessos, zones d'evacuació— que **altres usuaris poden consultar i actualitzar de forma simultània**. Aquesta dimensió **col·laborativa** és el gran avantatge en emergències. La resta d'eines: cerca d'actuacions urgents, **seguiment en temps real** d'unitats, **rastre** (registra els moviments —no calcula rutes, per això B) és fals), **conversions de coordenades**, **filtres de gestió de flotes** i **anàlisi de població**. Els **atributs** són la informació addicional associada als **elements puntuals**, no el nom de les capes. *(§6.3 · §6.4 · §6.5)*
+*Solució:* **D)** — les eines d'un SIG permeten **editar elements gràfics sobre el mapa** —maniobres, accessos, zones d'evacuació— que **altres usuaris poden consultar i actualitzar de forma simultània**. Aquesta dimensió **col·laborativa** és el gran avantatge en emergències. La resta d'eines: cerca d'actuacions urgents, **seguiment en temps real** d'unitats, **rastre** (registra els moviments —no calcula rutes, per això «La funció de rastre calcula la ruta òptima fins a la destinació» és fals), **conversions de coordenades**, **filtres de gestió de flotes** i **anàlisi de població**. Els **atributs** són la informació addicional associada als **elements puntuals**, no el nom de les capes. *(§6.3 · §6.4 · §6.5)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

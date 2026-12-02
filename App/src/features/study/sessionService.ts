@@ -56,7 +56,8 @@ export async function saveSession(
       return {
         session_id: sessionId,
         question_id: q.id,
-        chosen: a.chosen === null ? null : LETTERS[a.chosen],
+        // Es desa la lletra ORIGINAL del banc, no la de pantalla (opcions barrejades)
+        chosen: a.chosen === null ? null : LETTERS[q.ordre?.[a.chosen] ?? a.chosen],
         is_correct: a.correct,
         ms_spent: Math.round(a.msSpent),
         valoracio: a.valoracio ?? null,

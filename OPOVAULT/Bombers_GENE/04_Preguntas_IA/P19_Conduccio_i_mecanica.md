@@ -230,7 +230,7 @@ Quina tècnica de conducció es recomana en camins forestals?
 - C) Aturar-se a mitja pujada per valorar el terreny abans de continuar.
 - D) Suau, progressiva i anticipada: **marxa llarga amb revolucions baixes** per aprofitar la inèrcia, sense frenades ni acceleracions brusques, i **fre motor** en baixades prolongades.
 
-*Solució:* **D)** — el **fre motor** evita el **sobreescalfament dels frens** (per això B) és fals) i **no cal aturar-se a mitja pujada** (C), perquè després costa molt tornar a arrencar. *(§4.1.4)*
+*Solució:* **D)** — el **fre motor** evita el **sobreescalfament dels frens** (per això «Frenar amb el pedal en les baixades llargues, per controlar millor la velocitat» és fals) i **no cal aturar-se a mitja pujada**, perquè després costa molt tornar a arrencar. *(§4.1.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -388,7 +388,7 @@ Quina funció fa el **pont diferencial** dins la cadena cinemàtica?
 - C) Transmet el moviment de la caixa de canvis cap als eixos.
 - D) **Reparteix la força entre les dues rodes motrius i permet que girin a velocitats diferents**, cosa important en corbes.
 
-*Solució:* **D)** — el **pont diferencial** **reparteix la força entre les dues rodes motrius i permet que girin a velocitats diferents**, cosa imprescindible en corbes. Les altres opcions són l'**embragatge** (A), la **caixa de canvis** (B) i el **palier i arbre de transmissió** (D). La cadena completa: motor → embragatge → caixa de canvis → palier i arbre → pont diferencial → rodes. *(§5.1)*
+*Solució:* **D)** — el **pont diferencial** **reparteix la força entre les dues rodes motrius i permet que girin a velocitats diferents**, cosa imprescindible en corbes. Les altres opcions són l'**embragatge**, la **caixa de canvis** i el **palier i arbre de transmissió**. La cadena completa: motor → embragatge → caixa de canvis → palier i arbre → pont diferencial → rodes. *(§5.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -757,7 +757,7 @@ Assenyala la resposta **CORRECTA** sobre els criteris generals de seguretat en l
 - C) L'ús del cinturó és obligatori per a **tots els ocupants durant tot el trajecte, sense excepció**; de fet, molts accidents a Bombers es produeixen en **trajectes no urgents**.
 - D) L'EPI complet s'ha de vestir sempre abans de sortir del parc, sense excepció.
 
-*Solució:* **C)** — el dada dels trajectes no urgents és la que dona pes a la norma. La resta: **prohibit descordar-se el cinturó durant la marxa** (A) · el conductor **no pot usar taps ni protectors d'oïda**, perquè ha de percebre els senyals i sorolls (B) · i és el **cap de sortida** qui valora si cal tot l'EPI abans o es completa al lloc (D). *(§6.2)*
+*Solució:* **C)** — el dada dels trajectes no urgents és la que dona pes a la norma. La resta: **prohibit descordar-se el cinturó durant la marxa** · el conductor **no pot usar taps ni protectors d'oïda**, perquè ha de percebre els senyals i sorolls · i és el **cap de sortida** qui valora si cal tot l'EPI abans o es completa al lloc. *(§6.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

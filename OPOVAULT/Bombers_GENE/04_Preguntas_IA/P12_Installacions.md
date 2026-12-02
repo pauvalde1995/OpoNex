@@ -49,7 +49,7 @@ Quin tipus de corrent s'utilitza majoritàriament en la generació, el transport
 - C) Corrent altern trifàsic.
 - D) Corrent continu d'alta tensió (HVDC.)
 
-*Solució:* **C)** — **corrent altern (AC) trifàsic** en les tres etapes. L'HVDC del distractor D) existeix, però és excepcional: una de les interconnexions amb França a l'Empordà, soterrada. *(§2.1.1 · §2.2.3)*
+*Solució:* **C)** — **corrent altern (AC) trifàsic** en les tres etapes. L'HVDC del distractor «Corrent continu d'alta tensió (HVDC.)» existeix, però és excepcional: una de les interconnexions amb França a l'Empordà, soterrada. *(§2.1.1 · §2.2.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -71,7 +71,7 @@ Segons el **REBT**, on és la frontera entre alta i baixa tensió?
 - C) A 230 V.
 - D) Més d'1 kV en AC és alta tensió; menys de 1.000 V en AC, baixa tensió.
 
-*Solució:* **D)** — la frontera del **REBT** és **més d'1 kV en AC** per a l'alta tensió i **menys de 1.000 V en AC** per a la baixa. El REBT només estableix aquestes dues categories. Els **66 kV** del distractor B) són la frontera entre alta i mitja tensió, però això ja és una distinció pròpia de la **xarxa de transport i distribució**, no del reglament. *(§2.2.2)*
+*Solució:* **D)** — la frontera del **REBT** és **més d'1 kV en AC** per a l'alta tensió i **menys de 1.000 V en AC** per a la baixa. El REBT només estableix aquestes dues categories. Els **66 kV** del distractor «A 66 kV» són la frontera entre alta i mitja tensió, però això ja és una distinció pròpia de la **xarxa de transport i distribució**, no del reglament. *(§2.2.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -216,7 +216,7 @@ Què diferencia una instal·lació **aïllada** d'una d'**autoconsum**?
 - C) L'aïllada no pot tenir bateries.
 - D) La d'autoconsum no pot injectar excedents a la xarxa.
 
-*Solució:* **A)** — l'**aïllada** funciona de manera autònoma i depèn de les seves pròpies fonts (fotovoltaica amb acumulació, grups electrògens). L'**autoconsum** consumeix primer l'energia pròpia i complementa amb la xarxa, i pot **compensar els excedents** injectant-los (per això D) és fals). *(§2.1.2 · §2.1.3)*
+*Solució:* **A)** — l'**aïllada** funciona de manera autònoma i depèn de les seves pròpies fonts (fotovoltaica amb acumulació, grups electrògens). L'**autoconsum** consumeix primer l'energia pròpia i complementa amb la xarxa, i pot **compensar els excedents** injectant-los (per això «La d'autoconsum no pot injectar excedents a la xarxa» és fals). *(§2.1.2 · §2.1.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -328,7 +328,7 @@ Com podem reconèixer si un cable d'un pal de catenària és un **conductor acti
 - C) Perquè és el que va per sota de tot, just sobre la via.
 - D) Perquè emet un brunzit audible des de terra.
 
-*Solució:* **A)** — la presència d'**aïlladors** és la clau d'identificació. El **feeder** (línia d'alimentació) penja d'aïlladors i va per sobre de tot; el **conductor de terra** va fixat directament a l'estructura del pal, sense aïlladors. El distractor C) descriu la **catenària**, que efectivament és el conjunt més baix, però l'alçada per si sola no diu si un cable està en tensió. ⚠️ En intervenció, **es tracten tots com si estiguessin en tensió** fins que la companyia ferroviària confirmi el tall i la posada a terra. *(§2.1.4.1)*
+*Solució:* **A)** — la presència d'**aïlladors** és la clau d'identificació. El **feeder** (línia d'alimentació) penja d'aïlladors i va per sobre de tot; el **conductor de terra** va fixat directament a l'estructura del pal, sense aïlladors. El distractor «Perquè és el que va per sota de tot, just sobre la via» descriu la **catenària**, que efectivament és el conjunt més baix, però l'alçada per si sola no diu si un cable està en tensió. ⚠️ En intervenció, **es tracten tots com si estiguessin en tensió** fins que la companyia ferroviària confirmi el tall i la posada a terra. *(§2.1.4.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -407,7 +407,7 @@ Quants conductors trobem habitualment a la xarxa de distribució de **baixa tens
 - C) 6: dos circuits trifàsics.
 - D) **4**: tres fases més neutre (o només 2 si ja s'ha separat a monofàsica.)
 
-*Solució:* **D)** — a baixa tensió hi ha habitualment **4 conductors** —tres fases més neutre—, o només 2 si ja s'ha separat a monofàsica: a **baixa tensió** es distribueixen tres fases **més neutre**. El distractor A) és el cas de la **mitja tensió**, que va en trifàsica **sense neutre** i per tant té sempre **3 cables** (o 6 si hi ha dos circuits). Saber comptar-los ajuda a distingir els cables elèctrics dels de comunicacions. *(§2.2.3 · §2.2.4)*
+*Solució:* **D)** — a baixa tensió hi ha habitualment **4 conductors** —tres fases més neutre—, o només 2 si ja s'ha separat a monofàsica: a **baixa tensió** es distribueixen tres fases **més neutre**. El distractor «3: tres fases sense neutre» és el cas de la **mitja tensió**, que va en trifàsica **sense neutre** i per tant té sempre **3 cables** (o 6 si hi ha dos circuits). Saber comptar-los ajuda a distingir els cables elèctrics dels de comunicacions. *(§2.2.3 · §2.2.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -541,7 +541,7 @@ Quina d'aquestes afirmacions sobre els diferencials és correcta?
 - C) Funcionen igual encara que no hi hagi presa de terra de les masses.
 - D) Només protegeixen **aigües avall**, i la **xarxa de distribució no n'utilitza.**
 
-*Solució:* **D)** — els diferencials **només protegeixen aigües avall**, i la **xarxa de distribució no n'utilitza**. El diferencial no detecta res del que hi ha **abans** del seu punt d'instal·lació. I la protecció de les persones no depèn només d'ell, sinó del **conjunt**: neutre connectat a terra **+** diferencial **+** presa de terra de les masses — per això C) és fals. *(§2.3.3)*
+*Solució:* **D)** — els diferencials **només protegeixen aigües avall**, i la **xarxa de distribució no n'utilitza**. El diferencial no detecta res del que hi ha **abans** del seu punt d'instal·lació. I la protecció de les persones no depèn només d'ell, sinó del **conjunt**: neutre connectat a terra **+** diferencial **+** presa de terra de les masses — per això «Funcionen igual encara que no hi hagi presa de terra de les masses» és fals. *(§2.3.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -708,7 +708,7 @@ Quina diferència hi ha entre un **discriminador de tensió** i un **voltímetre
 - C) El voltímetre només es pot fer servir en instal·lacions de baixa tensió.
 - D) El discriminador indica **al voltant de quins nivells** de voltatge ens trobem; el voltímetre dona un **valor precís.**
 
-*Solució:* **D)** — **tots dos requereixen tocar físicament el conductor** amb les puntes de prova (per això A) és fals): el que no cal tocar és el **detector sense contacte**. El discriminador ho mostra sobre una escala lluminosa i sol detectar també DC amb polaritat i continuïtat; el **voltímetre o multímetre** dona el valor exacte i incorpora resistència, intensitat, freqüència… Cal seleccionar-hi el tipus de corrent (AC o DC) i un **rang d'escala superior** al que s'espera mesurar. *(§2.4.3 · §2.4.4)*
+*Solució:* **D)** — **tots dos requereixen tocar físicament el conductor** amb les puntes de prova (per això «El discriminador no necessita tocar el conductor i el voltímetre sí» és fals): el que no cal tocar és el **detector sense contacte**. El discriminador ho mostra sobre una escala lluminosa i sol detectar també DC amb polaritat i continuïtat; el **voltímetre o multímetre** dona el valor exacte i incorpora resistència, intensitat, freqüència… Cal seleccionar-hi el tipus de corrent (AC o DC) i un **rang d'escala superior** al que s'espera mesurar. *(§2.4.3 · §2.4.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -787,7 +787,7 @@ Quina d'aquestes afirmacions sobre els EPI davant el risc elèctric és correcta
 - C) El casc d'intervenció pesant aïlla fins a 1.000 V.
 - D) Les botes d'intervenció no aporten cap resistència addicional.
 
-*Solució:* **A)** — els guants de cuir **no** tenen consideració de dielèctrics, i menys encara mullats: per a treballs amb tensió calen **guants dielèctrics de la classe adequada al voltatge**. Les botes altes de cuir **sí** que tenen sola dielèctrica, que és resistència addicional en el camí del corrent (per això D) és fals). *(§2.6.2)*
+*Solució:* **A)** — els guants de cuir **no** tenen consideració de dielèctrics, i menys encara mullats: per a treballs amb tensió calen **guants dielèctrics de la classe adequada al voltatge**. Les botes altes de cuir **sí** que tenen sola dielèctrica, que és resistència addicional en el camí del corrent (per això «Les botes d'intervenció no aporten cap resistència addicional» és fals). *(§2.6.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -910,7 +910,7 @@ Cada quant i com han de ser les sortides de ventilació de les clavegueres?
 - C) Cada 15 m, amb alçada mínima de 9 m.
 - D) **Cada 250 m**, amb una **alçada mínima de 9 m** i un **diàmetre inferior a 20 cm.**
 
-*Solució:* **D)** — les sortides de ventilació van **cada 250 m**, amb una **alçada mínima de 9 m** i un **diàmetre inferior a 20 cm**. La ventilació evita l'acumulació de gasos als col·lectors; la diferència de temperatura entre l'interior (més estable) i l'exterior genera corrents d'aire continus. És **imprescindible** en dipòsits de bombeig, entrades a depuradores i dipòsits de llots. Els **15 metres** del distractor C) són la distància entre **registres**, una altra cosa. *(§3.2.1)*
+*Solució:* **D)** — les sortides de ventilació van **cada 250 m**, amb una **alçada mínima de 9 m** i un **diàmetre inferior a 20 cm**. La ventilació evita l'acumulació de gasos als col·lectors; la diferència de temperatura entre l'interior (més estable) i l'exterior genera corrents d'aire continus. És **imprescindible** en dipòsits de bombeig, entrades a depuradores i dipòsits de llots. Els **15 metres** del distractor «Cada 15 m, amb alçada mínima de 9 m» són la distància entre **registres**, una altra cosa. *(§3.2.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -921,7 +921,7 @@ Quins elements inclou l'**escomesa** d'aigua d'un edifici?
 - C) **Clau o collet de presa, tub d'escomesa i clau de tall exterior.**
 - D) Baixants, arqueta de peu de baixant i col·lector.
 
-*Solució:* **C)** — l'escomesa és la **connexió amb la xarxa exterior**: el **collet de presa** connecta amb la canonada de distribució, el **tub d'escomesa** uneix la presa amb la clau general, i la **clau de tall exterior** ha de ser accessible **des de fora de la propietat**. Els elements del distractor A) són de l'armari del comptador i els del D), de la xarxa de sanejament. *(§3.1.1)*
+*Solució:* **C)** — l'escomesa és la **connexió amb la xarxa exterior**: el **collet de presa** connecta amb la canonada de distribució, el **tub d'escomesa** uneix la presa amb la clau general, i la **clau de tall exterior** ha de ser accessible **des de fora de la propietat**. Els elements del distractor «Comptador, filtre i vàlvula de retenció» són de l'armari del comptador i els de l'opció «Baixants, arqueta de peu de baixant i col·lector», de la xarxa de sanejament. *(§3.1.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -932,7 +932,7 @@ Quins tres elements ha d'incloure la **base** d'un muntant o ascendent?
 - C) Purgador automàtic, manòmetre i clau de pas.
 - D) Clau de tall general, filtre i comptador.
 
-*Solució:* **B)** — la **base** d'un muntant ha d'incloure **vàlvula de retenció**, **clau de tall de manteniment** i **clau de pas amb aixeta o tap de buidatge**. A la **base**, aquests tres. A la **part superior** és on s'instal·len els dispositius de **purga** automàtics o manuals (per això C) barreja les dues posicions). Els muntants han d'anar en recintes o buits accessibles, compartits només amb altres instal·lacions d'aigua. *(§3.1.8)*
+*Solució:* **B)** — la **base** d'un muntant ha d'incloure **vàlvula de retenció**, **clau de tall de manteniment** i **clau de pas amb aixeta o tap de buidatge**. A la **base**, aquests tres. A la **part superior** és on s'instal·len els dispositius de **purga** automàtics o manuals (per això «Purgador automàtic, manòmetre i clau de pas» barreja les dues posicions). Els muntants han d'anar en recintes o buits accessibles, compartits només amb altres instal·lacions d'aigua. *(§3.1.8)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -1022,7 +1022,7 @@ Quina afirmació sobre el gas natural és correcta?
 - C) Té una olor característica pròpia que permet detectar-lo.
 - D) És més dens que l'aire i s'acumula arran de terra.
 
-*Solució:* **A)** — les dues meitats importen: **no és tòxic**, però **asfixia** desplaçant l'oxigen. I és **menys dens que l'aire** (per això D) és fals): en una fuita tendeix a **pujar** i acumular-se a la part alta del recinte. *(§4.2)*
+*Solució:* **A)** — les dues meitats importen: **no és tòxic**, però **asfixia** desplaçant l'oxigen. I és **menys dens que l'aire** (per això «És més dens que l'aire i s'acumula arran de terra» és fals): en una fuita tendeix a **pujar** i acumular-se a la part alta del recinte. *(§4.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -1044,7 +1044,7 @@ Quina pressió màxima pot arribar a l'usuari final?
 - C) **0,4 bars.**
 - D) 0,05 bars.
 
-*Solució:* **C)** — la **distribució** pot operar fins a 4 bars en trams principals, però la pressió que **arriba als usuaris finals ha de ser ≤ 0,4 bars**. Els **0,05 bars** del distractor D) són la pressió aproximada a la qual es fa el **consum domèstic**, que és un pas més enllà (després del regulador). *(§4.2)*
+*Solució:* **C)** — la **distribució** pot operar fins a 4 bars en trams principals, però la pressió que **arriba als usuaris finals ha de ser ≤ 0,4 bars**. Els **0,05 bars** del distractor «0,05 bars» són la pressió aproximada a la qual es fa el **consum domèstic**, que és un pas més enllà (després del regulador). *(§4.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
