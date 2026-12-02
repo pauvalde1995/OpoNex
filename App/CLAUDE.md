@@ -183,9 +183,7 @@ react-native-svg                               logo SVG + círculo animado
 react-native-reanimated                        animaciones (plugin incluido en babel-preset-expo en SDK 53)
 @tabler/icons-react-native                     todos los iconos
 expo-haptics                                   feedback táctil (instalado)
-expo-linear-gradient                           disponible para uso futuro
 @react-native-async-storage/async-storage      almacenamiento persistente
-expo-secure-store                              almacenamiento seguro (tokens)
 @react-native-community/slider                 slider nativo (rangos, volumen)
 react-native-safe-area-context
 ```
