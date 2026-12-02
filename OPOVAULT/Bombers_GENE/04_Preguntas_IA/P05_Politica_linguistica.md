@@ -249,7 +249,7 @@ Quins **drets lingüístics** reconeix l'article 4.1?
 A qui es pot adreçar una persona per **garantir** els seus drets lingüístics (art. 4.2 i 4.3)?
 - A) Únicament als jutjats i tribunals.
 - B) Al Síndic de Greuges, en exclusiva.
-- C) A l'Oficina de Garanties Lingüístiques del Departament de Cultura, que pot imposar sancions.
+- C) Al Consell Social de la Llengua Catalana, que pot imposar sancions a qui vulneri els drets.
 - D) Als **jutjats i tribunals**, i a l'**Administració de la Generalitat i al Síndic de Greuges**.
 
 *Solució:* **D)** — s'hi pot adreçar als **jutjats i tribunals** per obtenir-ne la protecció judicial, i a l'**Administració de la Generalitat i al Síndic de Greuges** per la via de garantia: són **dues vies**: la **judicial** i l'**administrativa/de garantia**. *(§1.1.3)*

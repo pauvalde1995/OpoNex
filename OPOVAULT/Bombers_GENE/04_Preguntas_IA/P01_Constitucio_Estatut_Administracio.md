@@ -210,7 +210,7 @@ Quants articles té el títol I de la Constitució i quants el títol VIII?
 
 **P01-TP-01 · 🔴 Avançat**
 Quines **garanties jurídiques** garanteix la Constitució a l'article 9.3?
-- A) Legalitat, jerarquia, publicitat, **irretroactivitat de les sancionadores no favorables** i interdicció de l'arbitrarietat.
+- A) Legalitat, jerarquia, publicitat, irretroactivitat de les sancionadores no favorables, seguretat jurídica, responsabilitat i interdicció de l'arbitrarietat.
 - B) Legalitat, jerarquia normativa, publicitat, irretroactivitat de les disposicions sancionadores no favorables o restrictives de drets **col·lectius**, seguretat jurídica i responsabilitat.
 - C) Legalitat, jerarquia, publicitat, **retroactivitat** de les disposicions favorables, seguretat jurídica i interdicció de l'arbitrarietat.
 - D) Legalitat, eficàcia, jerarquia, coordinació, seguretat jurídica i responsabilitat.
@@ -861,7 +861,7 @@ Quin àmbit **supervisa** el Síndic de Greuges?
 - A) L'Administració de la Generalitat, exclusivament.
 - B) La Generalitat i l'Administració **local**, col·laborant amb el **Defensor del Poble**.
 - C) L'Administració de la Generalitat i la de l'Estat a Catalunya.
-- D) Totes les administracions públiques i les empreses concessionàries de serveis públics de Catalunya.
+- D) La Generalitat i l'Administració local, però no les empreses privades que gestionen serveis públics.
 
 *Solució:* **B)** — **defensa els drets i les llibertats** davant l'Administració, és **elegit pel Parlament per majoria de 3/5** i té un mandat de **9 anys** segons la seva llei. *(§6.5)*
 

@@ -124,7 +124,7 @@ Què aporta el marc normatiu als procediments de Bombers?
 - A) L'exempció de responsabilitat en cas d'accident durant un salvament.
 - B) La determinació dels efectius mínims per a cada tipus de maniobra.
 - C) Reforça la **formació específica, els equips certificats i la planificació prèvia**.
-- D) L'obligació de fer servir sempre proteccions col·lectives abans que cap EPI individual.
+- D) Una exempció general de la Llei 31/1995 per a totes les intervencions en alçada.
 
 *Solució:* **C)** — el marc normatiu reforça la necessitat de **formació específica, equips certificats i planificació prèvia**, i dona **suport legal** als procediments: el marc no substitueix el criteri professional: el fonamenta. *(§2.1)*
 
@@ -580,7 +580,7 @@ Assenyala la resposta CORRECTA sobre les intervencions amb autoescala (AEA):
 
 **P33-ASC-01 · 🟡 Mitjà**
 Quines són les causes freqüents d'intervenció en ascensors?
-- A) La sobrecàrrega de la cabina per excés de passatgers o de mercaderies.
+- A) Les inspeccions periòdiques obligatòries que fa l'empresa mantenidora de l'aparell.
 - B) Exclusivament els talls de subministrament elèctric.
 - C) La manca de manteniment periòdic obligatori.
 - D) Avaries, talls de corrent, errors de control i usuaris amb angoixa.

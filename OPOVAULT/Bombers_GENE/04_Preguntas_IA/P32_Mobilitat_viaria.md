@@ -269,7 +269,7 @@ Quins elements mecànics cal localitzar en un autobús accidentat?
 - A) Únicament les bateries.
 - B) Les **bateries**, el **polsador d'aturada del motor** i les **canonades** i **dipòsits**.
 - C) El pantògraf i el transformador.
-- D) El desconnector exterior de 24 V, els calderins i el sistema de basculació de la cabina.
+- D) El tacògraf, la caixa negra de dades i el sistema de climatització del sostre.
 
 *Solució:* **B)** — cal localitzar les **bateries** —de posició variable—, el **polsador d'aturada del motor** —al tauler o a la part posterior— i les **canonades de refrigeració, carburant i oli**. Són elements de **risc en impacte o incendi**. Les **butaques** solen anar cargolades als laterals i al terra, amb cinturons de **dos o tres punts**. La disposició en compartiments amb seients enfrontats correspon als **trens**, no als autobusos. *(§2.2.7)*
 

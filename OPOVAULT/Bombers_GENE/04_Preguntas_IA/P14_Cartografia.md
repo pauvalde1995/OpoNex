@@ -670,7 +670,7 @@ Per on surt i per on es pon el sol al solstici d'hivern?
 On és aproximadament el sol a les 15:00 hores solars?
 - A) Al sud-est.
 - B) Al sud.
-- C) A l'oest-sud-oest.
+- C) Al nord-oest.
 - D) Al sud-oest.
 
 *Solució:* **D)** — de manera aproximada, en hores solars: **6:00 a l'est**, **9:00 al SE**, **12:00 al sud**, **15:00 al SO** i **18:00 a l'oest**. *(§3.2.1)*

@@ -195,7 +195,7 @@ Quins són els **signes premonitoris** d'un col·lapse secundari?
 - A) **Caiguda de pols, sorolls secs i canvis en les esquerdes**.
 - B) L'augment de la temperatura ambient a la zona de treball.
 - C) L'aparició d'humitats als paraments verticals.
-- D) La deformació lenta i visible dels puntals ja col·locats.
+- D) El canvi de color de la runa quan s'asseca després de regar-la.
 
 *Solució:* **A)** — els signes premonitoris són **caiguda de pols, sorolls secs, moviments de runa i canvis en les esquerdes**. El col·lapse secundari és **sobtat i imprevisible**, i és habitual en edificacions antigues (murs de càrrega, bigues de fusta). La resposta són la **detecció precoç**, el **sanejament d'elements inestables** i els **apuntalaments**. *(§2.1.3)*
 

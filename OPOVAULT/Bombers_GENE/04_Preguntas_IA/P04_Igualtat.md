@@ -1188,7 +1188,7 @@ A qui obliga l'article 15 a aprovar un **pla d'igualtat**?
 **P04-MEC-04 · 🔴 Avançat**
 A quins òrgans **NO** s'aplica el principi de **representació paritària** (art. 12)?
 - A) Als tribunals i òrgans tècnics de selecció.
-- B) Als òrgans col·legiats de les entitats privades que gestionen serveis públics.
+- B) Als òrgans col·legiats de govern de la Generalitat i a les comissions de valoració de mèrits.
 - C) Als òrgans consultius de la Generalitat.
 - D) Als de **promoció dels drets i interessos d'un dels dos sexes**.
 

@@ -124,7 +124,7 @@ Quins gasos tòxics destaca el manual en un incendi de vehicle?
 
 **P26-VEH-02 · 🟡 Mitjà**
 Per què els sistemes de seguretat d'un vehicle esdevenen una amenaça en un incendi?
-- A) Perquè impedeixen l'obertura de les portes des de l'exterior del vehicle.
+- A) Perquè l'ABS bloqueja les rodes i impedeix moure el vehicle de lloc.
 - B) Perquè **airbags i pretensors poden activar-se per la calor**.
 - C) Perquè bloquegen l'accés al compartiment del motor.
 - D) Perquè desactiven automàticament el tallament del corrent.
@@ -648,7 +648,7 @@ Indica la resposta **INCORRECTA** pel que fa al comportament segons el contingut
 **P26-CONT-10 · 🔴 Avançat**
 Quins riscos afegeixen els contenidors **soterrats i semisoterrats**?
 - A) El degoteig de plàstic fos que encén vehicles i façanes properes.
-- B) La projecció de fragments de vidre per xoc tèrmic dins de l'estructura soterrada.
+- B) Que no es poden mullar perquè l'aigua provoca un curtcircuit a l'enllumenat del carrer.
 - C) L'acumulació de gasos a les zones baixes per efecte del gas pesant.
 - D) Els **sistemes hidràulics i elèctrics** i el risc d'**atrapament**.
 

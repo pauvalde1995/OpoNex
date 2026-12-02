@@ -385,7 +385,7 @@ Per què la **saturació del sòl** després de dies de pluja augmenta el risc?
 - A) Perquè afebleix els fonaments dels edificis propers a la llera i en provoca el col·lapse.
 - B) Perquè la nova pluja es converteix en **escorrentia directa** i **accelera la crescuda**.
 - C) Perquè impedeix el funcionament de les basses de laminació.
-- D) Perquè fa pujar el nivell de la capa freàtica per sobre de la llera i inunda els soterranis.
+- D) Perquè el sòl mullat reflecteix la radiació solar i fa augmentar la pluja convectiva.
 
 *Solució:* **B)** — amb el sòl **saturat**, qualsevol nova precipitació es transforma en **escorrentia directa** i **accelera la crescuda**, de manera que hi pot haver desbordaments **fins i tot amb pluges moderades**. És el primer dels factors acumulatius que poden transformar una situació gestionable en **emergència greu**. *(§3.3)*
 

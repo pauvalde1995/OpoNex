@@ -817,7 +817,7 @@ Quin temps dels delegats de prevenció **NO** s'imputa al crèdit d'hores (art. 
 - A) Les **reunions del comitè**, les convocades per l'empresariat sobre prevenció i certes visites.
 - B) Únicament el de les reunions del comitè de seguretat i salut.
 - C) Cap: tot el temps dedicat a funcions de prevenció s'imputa al crèdit d'hores mensuals retribuïdes de l'art. 68 ET.
-- D) El de la formació preventiva rebuda, el de les visites de la Inspecció i el de la redacció dels informes al comitè.
+- D) El de la redacció d'informes, el de les consultes als treballadors i el de les reunions amb els sindicats.
 
 *Solució:* **A)** — **no** s'imputa al crèdit d'hores el temps de les **reunions del comitè** ni el de **qualsevol reunió convocada per l'empresariat** en matèria de prevenció: aquest temps és **de treball efectiu**. La resta computa dins del **crèdit d'hores** mensuals retribuïdes de l'art. 68 ET, i l'empresariat ha de proporcionar-los els **mitjans i la formació** necessaris. *(§1.6.3)*
 

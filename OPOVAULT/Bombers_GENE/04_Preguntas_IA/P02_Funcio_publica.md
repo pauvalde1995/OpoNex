@@ -460,7 +460,7 @@ Quin permís correspon per **trasllat de domicili sense canvi de residència**?
 
 **P02-JORN-09 · 🔴 Avançat**
 Què modifica la **Llei 11/2026** en matèria de **conciliació**?
-- A) Amplia el permís per assumptes particulars a 9 dies i el fa extensible a les parelles estables acreditades.
+- A) Amplia el permís per assumptes particulars a 12 dies i el fa extensible a les parelles estables acreditades.
 - B) Que la conciliació de la **Llei 8/2006** valgui per a **parelles estables** i per a l'**acolliment permanent o preadoptiu**.
 - C) Suprimeix la reducció de jornada per guarda legal.
 - D) Trasllada al TREBEP tota la regulació catalana de la conciliació, que deixa de ser competència pròpia de la Generalitat.
@@ -732,7 +732,7 @@ Quins requisits té l'**excedència voluntària per interès particular**?
 Quan procedeix l'**excedència forçosa**?
 - A) Per **reducció de llocs** sense vacant, o si un suspès ferm demana el reingrés sense vacant.
 - B) Quan el funcionari passa a ocupar un càrrec polític.
-- C) Quan se li suprimeix el lloc per reorganització i no obté cap destinació en el termini previst.
+- C) Quan la demana el funcionari per tenir cura d'un fill menor de tres anys, amb reserva del lloc.
 - D) Quan es declara la incompatibilitat amb un segon lloc del sector públic.
 
 *Solució:* **A)** `[art. 90]` — l'**excedència forçosa** procedeix per **reducció de llocs** sense vacant amb dotació, o quan un suspès ferm demana el reingrés i no hi ha vacant. És la pregunta oficial `81/25#98`. S'hi perceben les **retribucions bàsiques** (+ ajut familiar) i **computa** a efectes de drets passius i triennis, amb **reingrés preferent** i **obligació de participar** en els concursos de trasllats adequats. La situació amb què més es confon és l'**expectativa de destinació**. *(§4.6)*
