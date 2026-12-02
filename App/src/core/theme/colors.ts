@@ -124,18 +124,6 @@ export const FitColors = {
   aquatic:       '#5CC8F2',   // = blueLight: aigua
 } as const;
 
-export const StudyColors = {
-  background:    '#F7F5F0',
-  surface:       '#FFFFFF',
-  accent:        Colors.teal,
-  accentMuted:   'rgba(0,212,168,0.1)',
-  text:          '#1A1A1A',
-  textSecondary: '#6B7280',
-  border:        '#E5E1D8',
-  success:       '#16A34A',
-  error:         '#DC2626',
-} as const;
-
 export const SharedColors = {
   white:       '#FFFFFF',
   black:       '#000000',

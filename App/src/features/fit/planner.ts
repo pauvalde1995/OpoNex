@@ -81,13 +81,6 @@ export const STUDY_SUBJECTS: { num: number; title: string }[] =
 
 export const GOLDEN_COLOR = Colors.gold;
 
-// Día dorado — tiene tant entrenament/simulacro com estudi planificat
-export function isGoldenDay(entries: PlanEntry[]): boolean {
-  const hasActivity = entries.some(e => e.type === 'fit' || e.type === 'simulacro');
-  const hasStudy    = entries.some(e => e.type === 'study' || e.type === 'simulacro');
-  return hasActivity && hasStudy;
-}
-
 // ── Fet / no fet ────────────────────────────────────────────────────────────
 // Relax no es marca: no és una tasca, és un permís.
 export const isTickable = (e: PlanEntry) => e.type !== 'rest';
@@ -176,12 +169,6 @@ export function dateAt(offset: number, day: number): Date {
 export function weekDayOf(relDay: number): { week: number; day: number } {
   const abs = todayIndex() + relDay;
   return { week: Math.floor(abs / 7), day: ((abs % 7) + 7) % 7 };
-}
-
-export function dateForDay(i: number, weekOffset = 0): string {
-  const day = mondayOf(weekOffset);
-  day.setDate(day.getDate() + i);
-  return day.toLocaleDateString('ca-ES', { day: 'numeric', month: 'short' });
 }
 
 // ── Marcar sola la tasca d'AVUI (24/11/2026, Pau) ───────────────────────────

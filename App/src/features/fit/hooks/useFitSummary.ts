@@ -61,14 +61,6 @@ const NO_MARKS = { vegetacio: null, estructural: null, aquatic: null };
 const EMPTY: FitSummary = { mark: null, weekSessions: 0, lastWeekSessions: 0, hasPrior: false, totalSessions: 0, marks: NO_MARKS, planned: { week: 0, toDate: 0 } };
 const TOTAL_WEEKS = 104;
 
-export function sessionsBetween(scores: FitScores, from: string, to: string): number {
-  const days = new Set<string>();
-  for (const k of EXERCISE_KEYS) {
-    for (const e of scores[k]) if (e.date >= from && e.date < to) days.add(e.date);
-  }
-  return days.size;
-}
-
 export function useFitSummary(): FitSummary & { reload: () => void } {
   const [sum, setSum] = useState<FitSummary>(EMPTY);
   const load = useCallback(() => {

@@ -74,14 +74,6 @@ export async function appendResult(r: Omit<TestResult, 'id' | 'date'>): Promise<
   return next;
 }
 
-/** Borra un resultado. Misma razón que en el registro de horas: si el usuario
- *  no puede corregir un test fantasma, deja de fiarse de sus propios números. */
-export async function removeResult(id: string): Promise<TestResult[]> {
-  const next = (await readResults()).filter(r => r.id !== id);
-  try { await AsyncStorage.setItem(KEY, JSON.stringify(next)); } catch { /* noop */ }
-  return next;
-}
-
 // ── Derivados ───────────────────────────────────────────────────────────────
 
 const round1 = (n: number) => Math.round(n * 10) / 10;

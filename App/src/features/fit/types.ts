@@ -364,24 +364,6 @@ export function fmtMark(m: number, decimals = 1): string {
   return m.toFixed(decimals).replace('.', ',');
 }
 
-// Accepta "3:45", "3'45", "3.45", "3 45" o "345" → 225. null si no és un temps vàlid.
-export function parseTime(raw: string): number | null {
-  const t = raw.trim();
-  if (!t) return null;
-  const parts = t.split(/[:'.,\s"]+/).filter(Boolean);
-  let m: number, s: number;
-  if (parts.length === 2) {
-    m = Number(parts[0]); s = Number(parts[1]);
-  } else if (parts.length === 1 && /^\d{3,4}$/.test(parts[0])) {
-    m = Number(parts[0].slice(0, -2)); s = Number(parts[0].slice(-2));
-  } else {
-    return null;
-  }
-  if (!Number.isInteger(m) || !Number.isInteger(s) || s >= 60 || m < 0) return null;
-  const total = m * 60 + s;
-  return total > 0 && total < 20 * 60 ? total : null;
-}
-
 // ─── Evolució per període (dies · setmanes · mesos) ──────────────────────────
 
 export type Period = 'day' | 'week' | 'month';

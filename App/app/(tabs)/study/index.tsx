@@ -12,8 +12,7 @@ import { useRouter } from 'expo-router';
 import { MOCK_BLOCS, MOCK_TEMES } from '@/features/study/mock';
 import { testAverage, simulacreAverage, questionsStats, blocsWithProgress, buildPersonalStats } from '@/features/study/resultsLog';
 import { useTestResults } from '@/features/study/hooks/useTestResults';
-import { getProfile, createProfile, profileFromSession, type LocalProfile } from '@/features/study/profileService';
-import { WelcomeModal } from '@/features/study/components/WelcomeModal';
+import { getProfile, profileFromSession } from '@/features/study/profileService';
 import { useStudyHours } from '@/features/study/hooks/useStudyHours';
 import type { StudyStats } from '@/features/study/types';
 
@@ -24,21 +23,14 @@ export default function StudyPage() {
 
   // Horas, semana y racha salen del log de horas; las medias de notas, del log
   // de resultados. Todo real: ya no queda nada mock en esta pantalla.
-  const { stats: hours, goalHours, add, setGoal } = useStudyHours();
+  const { stats: hours, goalHours, add } = useStudyHours();
   const { results } = useTestResults();
 
-  // Bienvenida: se pide una vez. `undefined` = aún leyendo el dispositivo;
-  // `null` = no hay perfil y hay que preguntar.
-  const [profile, setProfile] = useState<LocalProfile | null | undefined>(undefined);
-  // Amb compte no es pregunta: el perfil surt de la sessió (veure `profileFromSession`).
+  // El perfil d'Estudi (user:profile) surt del compte: el test el fa servir per
+  // atribuir les sessions. Si el dispositiu encara no el té, es pren de la sessió.
   useEffect(() => {
-    void (async () => setProfile((await getProfile()) ?? (await profileFromSession())))();
+    void (async () => { if (!(await getProfile())) await profileFromSession(); })();
   }, []);
-
-  const onWelcome = async (alias: string, goalHours: number) => {
-    setProfile(await createProfile(alias));
-    await setGoal(goalHours);
-  };
 
   const stats = useMemo<StudyStats>(() => ({
     ...hours,
@@ -88,7 +80,6 @@ export default function StudyPage() {
 
       {/* només configura: en començar salta a /focus, que és qui cronometra i registra */}
       <TimerModal visible={timerOpen} onClose={() => setTimerOpen(false)} />
-      <WelcomeModal visible={profile === null} onSubmit={onWelcome} />
     </SafeAreaView>
   );
 }

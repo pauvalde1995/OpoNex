@@ -30,14 +30,6 @@ export type SurfaceOverride = {
   border: string;     // borde sutil
 };
 
-// Override concreto de temari listo para pasar por props (sobre `TEMARI.card`).
-export const TEMARI_SURFACE: SurfaceOverride = {
-  recessed: TEMARI.bg,
-  field:    TEMARI.elevated,
-  raised:   TEMARI.card,
-  border:   TEMARI.border,
-};
-
 // Variante con los campos HUNDIDOS en vez de elevados: conserva la jerarquía
 // cuando el contenedor ya es una card.
 export const TEMARI_SURFACE_DEEP: SurfaceOverride = {

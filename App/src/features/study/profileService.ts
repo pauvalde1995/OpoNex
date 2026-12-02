@@ -1,16 +1,9 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { supabase, isSupabaseConfigured } from '@/core/supabase';
-import { uuid } from '@/core/utils/uuid';
+import { supabase } from '@/core/supabase';
 
-// Identidad del usuario durante la fase de validación: un ALIAS, sin contraseña.
-//
-// El `id` lo genera el cliente y se guarda en el dispositivo. Es a propósito:
-// la política RLS de `profiles` solo permite INSERT, no SELECT, así que Postgres
-// no puede devolvernos la fila recién creada. Generándolo aquí no hace falta.
-//
-// ⚠️ Esto NO es autenticación: no demuestra nada y cualquiera puede escribir el
-// alias de otro. Sirve para saber a quién preguntar en persona, no para
-// proteger nada. Antes de abrir al público, Supabase Auth.
+// Perfil d'Estudi al dispositiu: { id = auth.uid(), alias }. El perfil de la BD
+// el crea i el manté `authService`; el build d'àlies sense compte ja no existeix
+// (i des de la migració 24 `anon` no pot escriure).
 
 const KEY = 'user:profile';
 
@@ -44,46 +37,5 @@ export async function profileFromSession(): Promise<LocalProfile | null> {
     return profile;
   } catch {
     return null;
-  }
-}
-
-/**
- * Crea el perfil y lo guarda en el dispositivo. Si Supabase falla, se guarda
- * igual en local: quedarse sin poder hacer un test porque no hay red sería
- * peor que perder la atribución de quién lo hizo.
- */
-export async function createProfile(alias: string): Promise<LocalProfile> {
-  const profile: LocalProfile = { id: uuid(), alias: alias.trim() };
-  await ensureProfile(profile);
-  await AsyncStorage.setItem(KEY, JSON.stringify(profile));
-  return profile;
-}
-
-/**
- * Se asegura de que el perfil existe en Supabase. Se llama en cada guardado, no
- * solo al crearlo.
- *
- * 🔴 Por qué en cada guardado: si el alta falló la primera vez (sin cobertura,
- * o porque alguien vació la tabla), el perfil viviría solo en el dispositivo y
- * **todas** las sesiones siguientes serían rechazadas por la clave foránea —
- * en silencio, con el usuario creyendo que su feedback se está guardando.
- *
- * ⚠️ Es un INSERT normal, no un upsert: `ON CONFLICT` —incluso `DO NOTHING`—
- * exige permiso de SELECT sobre la tabla, y dárselo a `anon` le dejaría listar
- * los alias de todo el mundo. Así que se inserta y se trata la violación de
- * clave única (23505) como lo que es: el perfil ya estaba, que es el objetivo.
- */
-const ALREADY_EXISTS = '23505';
-
-export async function ensureProfile(profile: LocalProfile): Promise<void> {
-  if (!isSupabaseConfigured || !supabase) return;
-  // Con cuenta (20/11/2026) el perfil lo crea y lo mantiene `authService`
-  // (id = auth.uid()). Este INSERT de alias es solo para el build sin login:
-  // como `authenticated` lo rechazaría la RLS (falta user_id).
-  const { data } = await supabase.auth.getSession();
-  if (data.session) return;
-  const { error } = await supabase.from('profiles').insert(profile);
-  if (error && error.code !== ALREADY_EXISTS) {
-    console.warn('[profile] no se ha podido registrar:', error.message);
   }
 }

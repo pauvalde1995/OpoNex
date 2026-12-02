@@ -58,8 +58,6 @@ export type StudyTema = {
   defaultPreguntes: number;  // nº de preguntas por defecto del tema
 };
 
-// Configuración de lanzamiento de test (vista Temari)
-export type TestType = 'entreno' | 'simulacre';
 export type SimulacreSize = 'complet' | 'mig';
 
 // ── Propósitos de test (pantalla /study/test) ──
@@ -71,7 +69,6 @@ export type TestPurpose = 'test' | 'repas' | 'simulacre' | 'oficial' | 'vocabula
 // 5 → 70 de 5 en 5 (23/11/2026): 70 = la mida de l'examen
 export const QUESTION_COUNTS = [5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70] as const;
 export const DEFAULT_TEMA_PREGUNTES = 10;
-export const DEFAULT_BLOC_PREGUNTES = 15;
 
 // Lo que ve el desplegable de "Preguntes". "Totes" se quitó el 23/11/2026 (Pau):
 // nació para que los amigos barrieran el banco entero, y como opción para

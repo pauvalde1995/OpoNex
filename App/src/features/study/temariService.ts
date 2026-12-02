@@ -1,5 +1,5 @@
 import { supabase, isSupabaseConfigured } from '@/core/supabase';
-import { readCache, writeCache } from './cache';
+import { readCache, writeCache, cacheAge } from './cache';
 
 // Las secciones del temario, de Supabase. Gemelo de `questionsService`: la app
 // no lleva el temario dentro — se sirve, y así corregir una errata o subir la
@@ -15,12 +15,22 @@ export type TemariSeccio = {
 
 // Una clave por tema: es la unidad que se lee y la que se cachea.
 const CK = (tema: number) => `temari:t${tema}`;
+const FRESH_MS = 24 * 3600 * 1000;
 
 // ⚠️ Un tema son ~40 KB de texto en ~54 filas. Se piden TODAS de una vez (una
 // petición por tema) y no por páginas: el usuario va a hacer scroll por el tema
 // entero, así que paginar solo añadiría esperas a mitad de lectura.
 export async function fetchTema(tema: number): Promise<TemariSeccio[]> {
   if (!isSupabaseConfigured || !supabase) return [];
+
+  // Egress (02/12/2026): un tema llegit fa menys de 24 h es serveix del
+  // dispositiu sense tornar-lo a baixar (des de la llista de correcció s'obre
+  // el mateix tema molts cops seguits). Una errata corregida arriba l'endemà.
+  const at = await cacheAge(CK(tema));
+  if (at && Date.now() - at < FRESH_MS) {
+    const cached = await readCache<TemariSeccio[]>(CK(tema));
+    if (cached?.length) return cached;
+  }
 
   try {
     const { data, error } = await supabase

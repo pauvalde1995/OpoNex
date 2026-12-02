@@ -1,6 +1,6 @@
 import { supabase, isSupabaseConfigured, type OptionLetter } from '@/core/supabase';
 import { uuid } from '@/core/utils/uuid';
-import { ensureProfile, type LocalProfile } from './profileService';
+import type { LocalProfile } from './profileService';
 import type { QuizAnswer, QuizQuestion } from './types';
 
 // Guarda lo que el usuario ha hecho en un test: la SESIÓN y sus RESPUESTAS, de
@@ -36,10 +36,6 @@ export async function saveSession(
   r: SessionResult,
 ): Promise<void> {
   if (!isSupabaseConfigured || !supabase) return;
-
-  // El perfil PRIMERO: si no existe en la BD, la clave foránea tumbaría la
-  // sesión entera. Es idempotente, así que llamarlo siempre no cuesta nada.
-  if (profile) await ensureProfile(profile);
 
   // Solo las preguntas de Supabase tienen uuid; las mock no, y sin él la clave
   // foránea no cuadraría — por eso se descartan más abajo.

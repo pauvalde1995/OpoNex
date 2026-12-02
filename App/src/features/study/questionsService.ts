@@ -1,6 +1,7 @@
 import { supabase, isSupabaseConfigured, type QuestionRow } from '@/core/supabase';
 import { readCacheMany, writeCacheMany, cacheKeys, cacheAge } from './cache';
 import type { QuizQuestion } from './types';
+import { TEMA_INDEX } from './mock';
 
 // Fuente de las preguntas del test. Habla con Supabase; si no está configurado
 // (sin `.env`), cae a las 12 mock para que la app siga arrancando.
@@ -123,15 +124,46 @@ export async function fetchQuestionsWithSource(temes: number[] = [], tipus: Ques
   }
 
   try {
-    const questions = await fromNetwork(temes, tipus);
-    // Guardar no debe poder tumbar una carga que YA salió bien.
-    cacheWrite(temes, questions, tipus).catch(() => {});
-    return { questions, source: 'xarxa' };
+    // 🔴 Egress (02/12/2026): abans es baixava el pool sencer a CADA test (un
+    // simulacre ≈ 3,5 MB). Ara una consulta de ~50 bytes diu la versió del banc
+    // i només es baixen els temes que no són al dispositiu o que han canviat.
+    const stamp = await bankStamp();
+    const wanted = temes.length ? temes : TEMA_INDEX.map(t => t.numero);
+    const keys = wanted.map(t => CK(t, tipus));
+    const stamps = await readStamps();
+    const hit = await readCacheMany<QuizQuestion[]>(keys.filter(k => stamps[k] === stamp));
+    const missing = wanted.filter(t => !hit.has(CK(t, tipus)));
+
+    let fresh: QuizQuestion[] = [];
+    if (missing.length) {
+      // Tots els temes = sense filtre (una consulta menys llarga que un IN de 34)
+      fresh = await fromNetwork(missing.length === wanted.length && !temes.length ? [] : missing, tipus);
+      await cacheWrite(missing, fresh, tipus).catch(() => {});
+      for (const t of missing) stamps[CK(t, tipus)] = stamp;
+      writeCacheMany([[STAMPS_KEY, stamps]]).catch(() => {});
+    }
+    return { questions: [...[...hit.values()].flat(), ...fresh], source: 'xarxa' };
   } catch (e) {
     const cached = await fromCache(temes, tipus);
     if (cached) return { ...cached, source: 'cache' };
     throw e;   // sin red y sin caché no hay nada que servir: que lo diga la UI
   }
+}
+
+// Versió del banc: nº de preguntes servibles + l'última modificació. Qualsevol
+// pujada de l'ETL (update → trigger `touch_updated_at`), alta o baixa la canvia.
+const STAMPS_KEY = 'questions:stamps';
+async function bankStamp(): Promise<string> {
+  const { data, count, error } = await supabase!
+    .from('questions_servibles')
+    .select('updated_at', { count: 'exact' })
+    .order('updated_at', { ascending: false })
+    .limit(1);
+  if (error) throw new Error(error.message);
+  return `${count ?? 0}|${(data?.[0] as { updated_at?: string } | undefined)?.updated_at ?? ''}`;
+}
+async function readStamps(): Promise<Record<string, string>> {
+  return (await readCacheMany<Record<string, string>>([STAMPS_KEY])).get(STAMPS_KEY) ?? {};
 }
 
 /** Igual, para quien no necesita saber de dónde vienen. */
