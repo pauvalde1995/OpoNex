@@ -589,8 +589,14 @@ en el `Repàs`, porque no haber contestado no es haber resuelto. El param es
 - Al acabar: horas a `study:hoursLog` (**una sola vez por sesión** — guard por `id` en el provider) + haptic + **`SessionCelebration`**: la MISMA celebración que Fit al guardar marcas (`CelebrationOverlay` compartido, cambia el acento a teal). Salta igual si el pomodoro/temporizador se agota solo que si el usuario le da a *Guardar el temps*, y **vive en el layout raíz**: la sesión puede acabar con el foco minimizado, así que la recompensa no puede depender de qué pantalla se esté mirando.
 - **Tema opcional** (`TemaField` + `TemaPickerModal`, compartidos por `TimerModal` y `AddHoursModal`): decir qué tema estudias enriquece el registro, pero **nunca frena**. Discreto (borde discontinuo, texto atenuado, "Sense tema" siempre a mano) — la sesión arranca igual sin tocarlo. El log guarda solo el **número** de tema; el nombre lo resuelve `temaLabel` (`TEMA_INDEX` en `mock.ts`).
 
+### Marca — Opovers (03/12/2026)
+- Interruptor **`BRAND`** a `src/core/config.ts` (`'opovers'` ara; `'opodelta'` i `'oponex'` es conserven). `BRAND_NAME` per als textos.
+- Símbol = **V** (la X partida): `\` teal = Study · `/` taronja = Fit (`BRAND_MARK` a `OpoNexLogo.tsx`; també `ModuleMark`).
+- Logotip «opo·V·ers» en minúscules: **un sol SVG** amb els contorns de Barlow SemiBold (`components/wordmark.ts`, generat amb fontTools; amb `<Text>`+`<Svg>` la V quedava baixa a Android). V de traç 136. `alignOnV` centra la V sota el símbol (splash).
+- Icones PNG (`assets/images`) generades amb la V. `app.json`: `name` = Opovers; slug/package/scheme segueixen `oponex` (canviar-los = app nova a Android).
+
 ### Iconos de módulo — `ModuleMark` (`ServiceIcons.tsx`)
-La **X de OpoNex** con un brazo encendido: `/` naranja = Fit · `\` teal = Study. El otro brazo queda al 20%. Usa colores de **UI** (`Colors.orange/teal`), no los de marca. Es el icono de cabecera de Fit y Study (42px, **sin fondo**: el chip de color codificaba el módulo dos veces).
+El **símbolo de la marca** (hoy la V; antes la X de OpoNex) con un brazo encendido: `/` naranja = Fit · `\` teal = Study. El otro brazo queda al 20%. Usa colores de **UI** (`Colors.orange/teal`), no los de marca. Es el icono de cabecera de Fit y Study (42px, **sin fondo**: el chip de color codificaba el módulo dos veces).
 Constantes: `LIVE_ALPHA = 0.85` · `DIM_ALPHA = 0.2`.
 
 ---
