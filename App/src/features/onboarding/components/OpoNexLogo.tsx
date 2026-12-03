@@ -31,7 +31,8 @@ const MARKS: Record<'opodelta' | 'opovers', BrandMark> = {
 // Letras = contornos de Barlow SemiBold (fontTools, 03/12/2026). La V: alta como
 // la x (511) con el mismo overshoot que la «o», trazo ≈ el palo de la letra.
 const WORDMARK = {
-  w: 3625, h: 730, viewBox: '0 -530 3625 730', stroke: 108,
+  w: 3625, h: 730, vx: 1954,   // vx = eje de la V
+  viewBox: '0 -530 3625 730', stroke: 108,
   vL: 'M1744 -465 L1954 -46',
   vR: 'M2164 -465 L1954 -46',
   opo: 'M64 -143Q47 -197 47 -257Q47 -321 63 -371Q86 -441 143 -480Q200 -519 280 -519Q356 -519 412 -480Q467 -441 490 -372Q508 -324 508 -258Q508 -195 491 -144Q468 -73 412 -32Q356 8 279 8Q200 8 144 -32Q87 -72 64 -143ZM381 -172Q391 -205 391 -256Q391 -310 381 -340Q370 -378 343 -398Q316 -419 277 -419Q240 -419 213 -398Q186 -378 174 -340Q164 -305 164 -256Q164 -207 174 -172Q185 -134 212 -113Q240 -92 279 -92Q316 -92 342 -113Q369 -134 381 -172ZM1069 -254Q1069 -183 1052 -132Q1030 -66 982 -29Q933 8 859 8Q788 8 745 -43Q743 -45 741 -44Q739 -43 739 -40V177Q739 182 736 186Q732 189 727 189H635Q630 189 626 186Q623 182 623 177V-499Q623 -504 626 -508Q630 -511 635 -511H727Q732 -511 736 -508Q739 -504 739 -499V-469Q739 -466 741 -465Q743 -464 745 -467Q789 -519 860 -519Q931 -519 980 -482Q1029 -445 1051 -379Q1069 -328 1069 -254ZM951 -256Q951 -329 927 -371Q899 -420 842 -420Q790 -420 764 -372Q741 -333 741 -256Q741 -177 766 -136Q792 -92 841 -92Q894 -92 921 -134Q951 -180 951 -256ZM1183 -143Q1166 -197 1166 -257Q1166 -321 1182 -371Q1205 -441 1262 -480Q1319 -519 1399 -519Q1475 -519 1530 -480Q1586 -441 1609 -372Q1627 -324 1627 -258Q1627 -195 1610 -144Q1587 -73 1531 -32Q1475 8 1398 8Q1319 8 1262 -32Q1206 -72 1183 -143ZM1500 -172Q1510 -205 1510 -256Q1510 -310 1500 -340Q1489 -378 1462 -398Q1435 -419 1396 -419Q1359 -419 1332 -398Q1305 -378 1293 -340Q1283 -305 1283 -256Q1283 -207 1293 -172Q1304 -134 1332 -113Q1359 -92 1398 -92Q1435 -92 1462 -113Q1488 -134 1500 -172Z',
@@ -51,13 +52,15 @@ export const OPONEX_COLORS = {
 
 type Variant = 'white' | 'whiteIcon' | 'split';
 type Props = {
+  /** Centra la V (y no la palabra) en el eje: para ir debajo del símbolo (splash). */
+  alignOnV?: boolean;
   size?:    number;
   variant?: Variant;
   onLight?: boolean;
   mono?:    boolean;
 };
 
-export function OponexLogo({ size = 32, variant = 'split', onLight = false, mono = false }: Props) {
+export function OponexLogo({ size = 32, variant = 'split', onLight = false, mono = false, alignOnV = false }: Props) {
   const C = OPONEX_COLORS;
   const base   = onLight ? C.textOnLight : C.textOnDark;
   const teal   = onLight ? C.tealOnLight : C.tealOnDark;
@@ -75,13 +78,18 @@ export function OponexLogo({ size = 32, variant = 'split', onLight = false, mono
   if (BRAND === 'opovers') {
     const opo = mono ? base : variant === 'split' ? teal : base;
     const ers = mono ? base : variant === 'split' ? orange : base;
+    // La V cae a la derecha del centro de la palabra: con alignOnV se añade el
+    // doble de ese desvío como padding a la derecha y, centrada, la V queda en el eje.
+    const vShift = alignOnV ? 2 * size * (WORDMARK.vx - WORDMARK.w / 2) / 1000 : 0;
     return (
+      <View style={{ paddingRight: vShift }}>
       <Svg width={size * WORDMARK.w / 1000} height={size * WORDMARK.h / 1000} viewBox={WORDMARK.viewBox}>
         <Path d={WORDMARK.opo} fill={opo} />
         <Path d={WORDMARK.vL} fill="none" stroke={mono ? base : teal}   strokeWidth={WORDMARK.stroke} strokeLinecap="round" />
         <Path d={WORDMARK.vR} fill="none" stroke={mono ? base : orange} strokeWidth={WORDMARK.stroke} strokeLinecap="round" />
         <Path d={WORDMARK.ers} fill={ers} />
       </Svg>
+      </View>
     );
   }
 

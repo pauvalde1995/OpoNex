@@ -113,7 +113,7 @@ function SplashStep({ onNext, onLogin }: { onNext: () => void; onLogin: () => vo
           <OponexMark size={84} />
         </View>
         <View style={{ marginBottom: 18 }}>
-          <OponexLogo variant="split" size={44} />
+          <OponexLogo variant="split" size={44} alignOnV />
         </View>
         <View style={styles.subtitleRow}>
           <View style={styles.dotOrange} />
