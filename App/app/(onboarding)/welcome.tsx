@@ -191,10 +191,10 @@ function OposicionStep(props: StepProps) {
           <View style={styles.cuerpoInfo}>
             <Text style={styles.cuerpoName}>Mossos d&apos;Esquadra</Text>
             <Text style={styles.cuerpoDesc}>Prova física i temari oficial</Text>
-          </View>
-          <View style={styles.cuerpoCheck} />
-          <View style={styles.badgeSoon}>
-            <Text style={styles.badgeSoonText}>Properament</Text>
+            {/* Bloquejat: l'etiqueta va sota el text (abans es sobreposava al cercle) */}
+            <View style={styles.badgeSoon}>
+              <Text style={styles.badgeSoonText}>Properament</Text>
+            </View>
           </View>
         </View>
       </View>
@@ -353,7 +353,7 @@ function ObjetivosStep(props: StepProps & {
         <FieldLabel>Entrenaments / setmana</FieldLabel>
         <View style={styles.sliderCard}>
           <View style={styles.sliderTop}>
-            <Text style={styles.sliderSubLabel}>Dies</Text>
+            <Text style={styles.sliderSubLabel}>Entrenaments</Text>
             <Text style={[styles.sliderValue, { color: Colors.orange }]}>{trainH}</Text>
           </View>
           <RangeSlider
@@ -369,9 +369,9 @@ function ObjetivosStep(props: StepProps & {
             <Text style={styles.sliderRangeText}>{FIT_GOAL_MAX}</Text>
           </View>
         </View>
-        {/* Entrenaments i no hores: Fit encara no registra hores, i el que sí
-            sap és quins dies has apuntat marques */}
-        <Text style={styles.fieldHint}>Quants dies a la setmana vols entrenar. És l&apos;objectiu de l&apos;anell d&apos;Entrenament.</Text>
+        {/* Entrenaments i no hores: Fit encara no registra hores. Fins a 14 perquè
+            es pot entrenar més d'un cop al dia (Pau, 03/12/2026) */}
+        <Text style={styles.fieldHint}>Quants entrenaments vols fer a la setmana (pots fer-ne més d&apos;un al dia). El pots canviar quan vulguis.</Text>
       </View>
 
       <View style={sh.field}>
@@ -888,7 +888,7 @@ const styles = StyleSheet.create({
   },
   cuerpoCheckSelected: { backgroundColor: Colors.blue, borderColor: Colors.blue },
   badgeSoon: {
-    position: 'absolute', top: 10, right: 10,
+    alignSelf: 'flex-start', marginTop: 8,
     backgroundColor: 'rgba(10,74,140,0.3)',
     borderWidth: 1, borderColor: Colors.border,
     borderRadius: 6, paddingHorizontal: 8, paddingVertical: 3,

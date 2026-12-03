@@ -57,7 +57,7 @@ export type OnboardingData = {
   edat: number | null;
   oposicio: Oposicio;
   objectiuEstudi: number;
-  objectiuFit: number;          // ENTRENAMENTS per setmana (1–7), no hores — des del 20/11/2026
+  objectiuFit: number;          // ENTRENAMENTS per setmana (1–14), no hores — des del 20/11/2026
   oposicionsFetes: OposicionsFetes;
 };
 
@@ -74,10 +74,10 @@ export const EDAT_MIN = 16;
 export const EDAT_MAX = 70;
 export const PASSWORD_MIN = 6;         // mínimo por defecto de Supabase Auth
 export const FIT_GOAL_MIN = 1;
-export const FIT_GOAL_MAX = 7;         // un entrenament = un dia amb marques
+export const FIT_GOAL_MAX = 14;        // 03/12/2026: es pot entrenar més d'un cop al dia (migració 25)
 export const FIT_GOAL_DEFAULT = 4;
 
-/** Objectiu d'entrenaments setmanals, dins de 1–7 (els perfils d'abans guardaven hores). */
+/** Objectiu d'entrenaments setmanals, dins de 1–14 (els perfils d'abans guardaven hores). */
 export function fitGoalOf(info: { objectiuFit: number } | null): number {
   if (!info) return FIT_GOAL_DEFAULT;
   return Math.min(FIT_GOAL_MAX, Math.max(FIT_GOAL_MIN, Math.round(info.objectiuFit)));

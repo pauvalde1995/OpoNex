@@ -85,7 +85,7 @@ export default function LoginScreen() {
               <Text style={s.label}>Contrasenya</Text>
               <TextField
                 icon={c => <IconLock size={16} color={c} />}
-                placeholder="••••••••"
+                placeholder="Escriu la teva contrasenya"
                 value={password}
                 onChangeText={setPassword}
                 password
