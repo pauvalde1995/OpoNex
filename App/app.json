@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "OpoNex",
+    "name": "Opovers",
     "slug": "oponex",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -44,7 +44,7 @@
       [
         "expo-location",
         {
-          "locationWhenInUsePermission": "OpoNex fa servir la teva ubicació per mostrar els gimnasos més propers i situar-ne un de nou al mapa."
+          "locationWhenInUsePermission": "Opovers fa servir la teva ubicació per mostrar els gimnasos més propers i situar-ne un de nou al mapa."
         }
       ]
     ],

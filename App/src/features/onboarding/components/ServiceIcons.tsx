@@ -14,6 +14,7 @@
 import React from 'react';
 import Svg, { Path, Circle, Line } from 'react-native-svg';
 import { Colors } from '@/core/theme/colors';
+import { BRAND_MARK } from './OpoNexLogo';
 
 type IconProps = { size?: number; color?: string };
 
@@ -38,6 +39,23 @@ type ModuleMarkProps = { module: 'fit' | 'study'; size?: number };
 
 export function ModuleMark({ module, size = 30 }: ModuleMarkProps) {
   const isFit = module === 'fit';
+  // Marca de dos brazos (V de Opovers o Δ de OpoDelta, ver OpoNexLogo)
+  if (BRAND_MARK) {
+    return (
+      <Svg width={size} height={size} viewBox="0 0 100 100">
+        <Path
+          d={BRAND_MARK.study} fill="none"
+          stroke={Colors.teal} strokeOpacity={isFit ? DIM_ALPHA : LIVE_ALPHA}
+          strokeWidth={BRAND_MARK.stroke} strokeLinecap="round" strokeLinejoin="round"
+        />
+        <Path
+          d={BRAND_MARK.fit} fill="none"
+          stroke={Colors.orange} strokeOpacity={isFit ? LIVE_ALPHA : DIM_ALPHA}
+          strokeWidth={BRAND_MARK.stroke} strokeLinecap="round" strokeLinejoin="round"
+        />
+      </Svg>
+    );
+  }
   return (
     <Svg width={size} height={size} viewBox="0 0 100 100">
       {/* "\" — Study */}

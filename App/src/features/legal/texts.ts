@@ -6,6 +6,8 @@
 //   2. Que ho revisi algú que en sàpiga (RGPD / LOPDGDD / LSSI).
 //   3. Si l'app comença a recollir alguna dada nova, afegir-la aquí.
 
+import { BRAND_NAME } from '@/core/config';
+
 export type LegalDoc = 'avis' | 'privacitat' | 'termes' | 'cookies';
 
 export type LegalSection = { title?: string; body: string[] };
@@ -26,7 +28,7 @@ export const LEGAL_TEXTS: Record<LegalDoc, LegalText> = {
       {
         title: 'Titular',
         body: [
-          `OpoNex és una aplicació per preparar oposicions. En compliment de la Llei 34/2002 de serveis de la societat de la informació (LSSI), el titular és ${RESPONSABLE}, amb NIF ${NIF} i domicili a ${ADRECA}. Contacte: ${CONTACTE}.`,
+          `${BRAND_NAME} és una aplicació per preparar oposicions. En compliment de la Llei 34/2002 de serveis de la societat de la informació (LSSI), el titular és ${RESPONSABLE}, amb NIF ${NIF} i domicili a ${ADRECA}. Contacte: ${CONTACTE}.`,
         ],
       },
       {
@@ -38,13 +40,13 @@ export const LEGAL_TEXTS: Record<LegalDoc, LegalText> = {
       {
         title: 'Sense vinculació oficial',
         body: [
-          "OpoNex no té cap relació amb la Generalitat de Catalunya, amb el cos de Bombers ni amb cap tribunal d'oposicions. Les preguntes, el temari i les notes que dona l'app són material de pràctica: no garanteixen cap resultat a l'examen. La informació oficial és la que publica el DOGC.",
+          `${BRAND_NAME} no té cap relació amb la Generalitat de Catalunya, amb el cos de Bombers ni amb cap tribunal d'oposicions. Les preguntes, el temari i les notes que dona l'app són material de pràctica: no garanteixen cap resultat a l'examen. La informació oficial és la que publica el DOGC.`,
         ],
       },
       {
         title: 'Propietat intel·lectual',
         body: [
-          "Els textos, les preguntes, el disseny i el logotip d'OpoNex són del titular. Els textos legals i normatius que s'hi citen són de domini públic. No es permet copiar ni distribuir el contingut de l'app sense permís.",
+          `Els textos, les preguntes, el disseny i el logotip d'${BRAND_NAME} són del titular. Els textos legals i normatius que s'hi citen són de domini públic. No es permet copiar ni distribuir el contingut de l'app sense permís.`,
         ],
       },
       {
@@ -126,7 +128,7 @@ export const LEGAL_TEXTS: Record<LegalDoc, LegalText> = {
       {
         title: 'El servei',
         body: [
-          "OpoNex és, de moment, gratuït i està en fase de proves. Les funcions poden canviar, aparèixer o desaparèixer, i hi pot haver errors o interrupcions.",
+          `${BRAND_NAME} és, de moment, gratuït i està en fase de proves. Les funcions poden canviar, aparèixer o desaparèixer, i hi pot haver errors o interrupcions.`,
           "Les dades que només es guarden al mòbil (hores, marques, planificació, resultats) es poden perdre si desinstal·les l'app o canvies de mòbil.",
         ],
       },
@@ -145,7 +147,7 @@ export const LEGAL_TEXTS: Record<LegalDoc, LegalText> = {
       {
         title: 'Entrenament físic',
         body: [
-          "Les proves físiques són exigents. Abans d'entrenar-les, assegura't que estàs en condicions de fer-ho i, si tens dubtes, consulta un professional. OpoNex només en registra els temps: no és un pla d'entrenament ni un consell mèdic.",
+          `Les proves físiques són exigents. Abans d'entrenar-les, assegura't que estàs en condicions de fer-ho i, si tens dubtes, consulta un professional. ${BRAND_NAME} només en registra els temps: no és un pla d'entrenament ni un consell mèdic.`,
         ],
       },
       {
@@ -167,7 +169,7 @@ export const LEGAL_TEXTS: Record<LegalDoc, LegalText> = {
     sections: [
       {
         body: [
-          "OpoNex no fa servir cookies de publicitat, d'analítica ni de seguiment.",
+          `${BRAND_NAME} no fa servir cookies de publicitat, d'analítica ni de seguiment.`,
           "A la versió web, l'app guarda al navegador (emmagatzematge local) la sessió iniciada i les teves dades d'ús: hores, marques i resultats. És imprescindible perquè l'app funcioni i no es comparteix amb tercers. Pots esborrar-ho des de la configuració del navegador; en fer-ho, es tancarà la sessió i es perdran les dades que només es guarden al dispositiu.",
         ],
       },

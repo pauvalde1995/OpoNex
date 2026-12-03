@@ -1,4 +1,5 @@
 import { useCallback, useState } from 'react';
+import { BRAND_NAME } from '@/core/config';
 import {
   View, Text, StyleSheet, TouchableOpacity, ScrollView, TextInput, ActivityIndicator, Share, Platform,
 } from 'react-native';
@@ -171,7 +172,7 @@ export default function GuardiaScreen() {
   }
 
   async function share(g: Guardia) {
-    const msg = `Entra al meu Torn «${g.name}» a OpoNex amb el codi ${g.code}`;
+    const msg = `Entra al meu Torn «${g.name}» a ${BRAND_NAME} amb el codi ${g.code}`;
     if (Platform.OS === 'web') {
       try { await navigator.clipboard.writeText(msg); setCopied(g.id); setTimeout(() => setCopied(null), 2000); } catch { /* sense permís */ }
       return;

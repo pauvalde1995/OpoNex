@@ -1,4 +1,5 @@
 import { useCallback, useState } from 'react';
+import { BRAND_NAME } from '@/core/config';
 import { View, Text, StyleSheet, TouchableOpacity, ScrollView, Switch } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import {
@@ -291,8 +292,8 @@ export default function PerfilPage() {
 
         {/* Versión app */}
         <View style={s.versionBlock}>
-          <Text style={s.versionText}>OpoNex · v1.0.0</Text>
-          <Text style={s.versionSub}>© 2026 OpoNex. Tots els drets reservats.</Text>
+          <Text style={s.versionText}>{BRAND_NAME} · v1.0.0</Text>
+          <Text style={s.versionSub}>© 2026 {BRAND_NAME}. Tots els drets reservats.</Text>
         </View>
 
       </ScrollView>

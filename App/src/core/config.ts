@@ -41,3 +41,20 @@ export const SHOW_OFICIAL = false;
  * segueixen existint. `true` la torna a mostrar a la correcció de cada pregunta.
  */
 export const SHOW_QUESTION_FEEDBACK = false;
+
+/**
+ * 🔴 MARCA (Pau, 02/12/2026).
+ *
+ * OpoNex xoca amb oponex.es (plataforma d'oposicions encara no llançada), així
+ * que provem **OpoDelta** (Δ = progrés). 03/12: **Opovers** (V = la X partida en dos;
+ * ⚠️ «Opoverso» és marca registrada a l'OEPM, cl. 41 i 9: risc d'oposició en
+ * registrar-la). Les marques anteriors es queden senceres:
+ * tornar a `'oponex'` recupera el nom i la X sense tocar res més.
+ * Decisió final quan es compili: candidats i comprovacions a la memòria `canvi_nom`.
+ * ⚠️ `app.json` (nom de l'app, permís d'ubicació) i les icones PNG no segueixen
+ * aquest interruptor: es canvien a mà el dia que es decideixi.
+ */
+export const BRAND: 'oponex' | 'opodelta' | 'opovers' = 'opovers';   // 03/12: Pau tria Opovers
+
+/** Nom visible de la marca, per als textos («Entra al meu Torn… a Opovers»). */
+export const BRAND_NAME = BRAND === 'opovers' ? 'Opovers' : BRAND === 'opodelta' ? 'OpoDelta' : 'OpoNex';
