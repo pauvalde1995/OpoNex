@@ -46,6 +46,15 @@
         {
           "locationWhenInUsePermission": "Opovers fa servir la teva ubicació per mostrar els gimnasos més propers i situar-ne un de nou al mapa."
         }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "enableProguardInReleaseBuilds": true,
+            "enableShrinkResourcesInReleaseBuilds": true
+          }
+        }
       ]
     ],
     "experiments": {
