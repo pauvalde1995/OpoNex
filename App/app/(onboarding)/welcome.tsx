@@ -116,9 +116,10 @@ function SplashStep({ onNext, onLogin }: { onNext: () => void; onLogin: () => vo
           <OponexLogo variant="split" size={44} alignOnV />
         </View>
         <View style={styles.subtitleRow}>
-          <View style={styles.dotOrange} />
-          <Text style={styles.subtitleText}>ACONSEGUEIX LA TEVA PLAÇA</Text>
+          {/* Verd a l'esquerra i taronja a la dreta, com «opo·V·ers» */}
           <View style={styles.dotTeal} />
+          <Text style={styles.subtitleText}>ACONSEGUEIX LA TEVA PLAÇA</Text>
+          <View style={styles.dotOrange} />
         </View>
       </View>
 
