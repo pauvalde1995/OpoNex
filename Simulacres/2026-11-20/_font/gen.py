@@ -46,6 +46,10 @@ DIF_DUR = {"🟡": 0.10, "🔴": 0.50, "⚫": 0.40}
 # cap pregunta ja sortida al S1 ni al S2 (llista a usades_S1_S2.txt, treta dels PDF de solucions)
 SIMS["S3"] = dict(SIMS["S1"], titol="Simulacre 3 · Temari complet", dif=DIF_MOLT,
                   exclou=os.path.join(HERE, "usades_S1_S2.txt"))
+# S4 (04/12/2026): mateix repartiment de temes, dificultat DIF_DUR i sense cap pregunta
+# del S1, el S2 ni el S3. Llavor 4857: lletres equilibrades i cap parella de preguntes quasi iguals
+SIMS["S4"] = dict(SIMS["S1"], titol="Simulacre 4 · Temari complet", dif=DIF_DUR,
+                  exclou=" ".join(os.path.join(HERE, f) for f in ("usades_S1_S2.txt", "usades_S3.txt")))
 
 
 def dif_targets(quota, mix):
@@ -116,7 +120,8 @@ def build(key, seed):
     s = SIMS[key]
     assert sum(s["quota"].values()) == s["n"], (key, sum(s["quota"].values()))
     rng = random.Random(seed)
-    used = set(open(s["exclou"]).read().split()) if s.get("exclou") else set()
+    # "exclou": un o més fitxers (separats per espai) amb IDs ja sortits
+    used = {i for f in s.get("exclou", "").split() for i in open(f).read().split()}
     main, res = [], []
     # "dif": barreja de dificultat. Si no n'hi ha (S1, S2), es tria sense mirar-la i el
     # resultat és idèntic al dels PDF del 20/11/2026.
@@ -270,7 +275,8 @@ if __name__ == "__main__":
     jobs = [(a.split(":")[0], int(a.split(":")[1])) for a in sys.argv[2:]] or [("S1", 10), ("S2", 3297)]
     for key, seed in jobs:
         s, main, res = build(key, seed)
-        slug = {"S1": "Simulacre_1_Temari_complet", "S2": "Simulacre_2_FQEH", "S3": "Simulacre_3_Temari_complet"}[key]
+        slug = {"S1": "Simulacre_1_Temari_complet", "S2": "Simulacre_2_FQEH", "S3": "Simulacre_3_Temari_complet",
+                "S4": "Simulacre_4_Temari_complet"}[key]
         open(f"{outdir}/{slug}.html", "w").write(exam_html(s, main, res))
         open(f"{outdir}/{slug}_SOLUCIONS.html", "w").write(sol_html(s, main, res))
         c = collections.Counter(q["ans"] for q in main)
