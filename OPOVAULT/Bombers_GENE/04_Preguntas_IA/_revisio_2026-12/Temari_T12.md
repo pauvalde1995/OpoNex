@@ -1,0 +1,13 @@
+# Revisió temari T12 · Instal·lacions (PDF MAN.GRAL.007, 45 p.) — només informe
+
+- [1] §4.2 (PDF p.41) · **Taula d'imatge de la xarxa de gas, absent de la nota**: APB >16 bar (16 kg/cm², fins 45 bar) transport · APA 4–16 bar · MPB 0,4–4 bar · MPA 0,05–0,4 bar (alimentació a consumidors via regulador exterior) · BP ≤0,05 bar (consumidors directes). Coherent amb el text (16/4/0,4/0,05) però aporta les **sigles APB/APA/MPB/MPA/BP** i els noms «alta/mitja/baixa pressió». Proposta `> ➕` o `> ⚠️` a §4.2: «**Classificació per pressió (taula del manual):** APB > 16 bar · APA 4–16 bar · MPB 0,4–4 bar · MPA 0,05–0,4 bar · BP ≤ 0,05 bar.» · Preguntes: cap en depèn; les de pressions (P12-GAS-04…GAS-12) són compatibles amb la taula.
+- [1/2] §2.2.2 (PDF p.12) · **Esquema de la xarxa elèctrica**: «transport 220 kV i 400 kV», «distribució ≤ 132 kV», «consum industrial fins a 12,5 kV», «consum domèstic 220 V». Contradiu lleument el text (MT 1–66 kV, domèstic 230 V). No és al text. Proposta: no afegir-ho (és un dibuix antic i el ➕ RD 223/2008 ja cobreix 66–220 kV); només cal saber que existeix. · Preguntes: P12-XAR-03, XAR-04, XAR-05 i les d'aïlladors segueixen el text; cap menciona 132 kV ni 12,5 kV.
+- [1] §2.2.3 (PDF p.14) · Imatge amb **alçades de torre per tensió** (45 kV ≈ 9 m · 66 kV ≈ 13–15 m · 110–132 kV ≈ 20–25 m · 220 kV ≈ 30–50 m · 330–420 kV ≈ 55–60 m). Només il·lustra «més alta = més tensió». Proposta: no afegir. · Cap pregunta en depèn.
+- [1] §2.3.5 (PDF p.24) · Esquema del quadre: IGA → sobretensions → 2 diferencials → circuits **C1, C2, C3, C4, C6** (dif. 1) i **C7, C9, C12** (dif. 2). El text no diu què és cada Cn. Proposta: no afegir (el manual no els defineix; només «mínim IGA + un diferencial», ja a la nota).
+- [4] §2.3.1 (PDF p.20) · Sigles **NH** (ganiveta), **BUC** i **PIA** (= magnetotèrmic) surten al manual; revisar que la nota les desplega — la nota en té 1–2 mencions i el banc no les usa. Sense risc d'examen alt.
+- Resta d'imatges (fotos de fusibles, magnetotèrmics, diferencials, eines dielèctriques, guants, escales de vàlvules, arquetes, UD-125, circuit obert/estanc): sense informació nova respecte al text.
+- Dues xifres incompatibles: **cap** de nova (66 kV/1 kV AT ja cobert pel ➕ de §2.2.2; 0,4 bar usuari / 0,05 bar consum / 4 bar distribució són coherents). Dada contra norma: **cap** segura.
+
+## Dubtes per a Pau
+1. Vols afegir la taula APB/APA/MPB/MPA/BP a §4.2? És l'únic contingut oficial que només viu a la imatge (p.41); una pregunta de «com es diuen les xarxes de gas per pressió» no es podria respondre amb la nota actual.
+2. L'esquema p.12 (≤132 kV, 12,5 kV, 220 V) discrepa del text: el deixem fora (proposta) o s'afegeix un ⚠️ de discrepància?

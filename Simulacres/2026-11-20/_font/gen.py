@@ -41,6 +41,9 @@ DIF_DEFAULT = {"🟡": 0.30, "🔴": 0.70}
 DIF_MOLT = {"🟡": 0.20, "🔴": 0.50, "⚫": 0.30}
 # S4 en endavant (01/12/2026, Pau): més dur — el S3 encara va sortir per sobre del 5.
 DIF_DUR = {"🟡": 0.10, "🔴": 0.50, "⚫": 0.40}
+# Des de la revisió del banc (09/12/2026, feedback d'en Ferran) l'escala és nova: l'antic ⚫ ara és
+# 🔴, l'antic 🔴 és 🟡 i hi ha 15 ⚫ noves per tema, més dures. Per a S5 en endavant.
+DIF_2026_12 = {"🟡": 0.20, "🔴": 0.50, "⚫": 0.30}
 
 # S3 (25/11/2026): mateix repartiment de temes que el S1, dificultat DIF_MOLT i sense
 # cap pregunta ja sortida al S1 ni al S2 (llista a usades_S1_S2.txt, treta dels PDF de solucions)
@@ -50,6 +53,9 @@ SIMS["S3"] = dict(SIMS["S1"], titol="Simulacre 3 · Temari complet", dif=DIF_MOL
 # del S1, el S2 ni el S3. Llavor 4857: lletres equilibrades i cap parella de preguntes quasi iguals
 SIMS["S4"] = dict(SIMS["S1"], titol="Simulacre 4 · Temari complet", dif=DIF_DUR,
                   exclou=" ".join(os.path.join(HERE, f) for f in ("usades_S1_S2.txt", "usades_S3.txt")))
+# S5: escala nova (DIF_2026_12) i sense cap pregunta del S1–S4
+SIMS["S5"] = dict(SIMS["S1"], titol="Simulacre 5 · Temari complet", dif=DIF_2026_12,
+                  exclou=" ".join(os.path.join(HERE, f) for f in ("usades_S1_S2.txt", "usades_S3.txt", "usades_S4.txt")))
 
 
 def dif_targets(quota, mix):
@@ -197,7 +203,7 @@ LETTERS = "ABCD"
 
 
 def header(s, sub):
-    return f"""<div class=head><div class=brand>OpoNex · Bombers de la Generalitat · Bomber/a de primera</div>
+    return f"""<div class=head><div class=brand>Opovers · Bombers de la Generalitat · Bomber/a de primera</div>
 <h1>{s['titol']}</h1><div class=sub>{sub}</div></div>"""
 
 
@@ -276,7 +282,7 @@ if __name__ == "__main__":
     for key, seed in jobs:
         s, main, res = build(key, seed)
         slug = {"S1": "Simulacre_1_Temari_complet", "S2": "Simulacre_2_FQEH", "S3": "Simulacre_3_Temari_complet",
-                "S4": "Simulacre_4_Temari_complet"}[key]
+                "S4": "Simulacre_4_Temari_complet", "S5": "Simulacre_5_Temari_complet"}[key]
         open(f"{outdir}/{slug}.html", "w").write(exam_html(s, main, res))
         open(f"{outdir}/{slug}_SOLUCIONS.html", "w").write(sol_html(s, main, res))
         c = collections.Counter(q["ans"] for q in main)
