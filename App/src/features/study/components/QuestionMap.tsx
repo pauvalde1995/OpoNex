@@ -1,4 +1,5 @@
 import { View, Text, StyleSheet, Modal, Pressable, TouchableOpacity, ScrollView } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { IconX } from '@tabler/icons-react-native';
 import { Colors, alpha, inkOn } from '@/core/theme/colors';
 
@@ -26,12 +27,13 @@ type Props = {
 export function QuestionMap({ visible, total, current, isAnswered, onGo, onClose, onFinish, finishLabel = 'Finalitzar el simulacre' }: Props) {
   const answered = Array.from({ length: total }, (_, i) => i).filter(isAnswered).length;
   const blanques = total - answered;
+  const insets = useSafeAreaInsets();   // Android de vora a vora: que el botó no quedi sota la barra
 
   return (
     <Modal visible={visible} transparent animationType="fade" onRequestClose={onClose}>
       <Pressable style={s.backdrop} onPress={onClose}>
         {/* El panel come el toque: sin esto, tocar dentro cerraría el mapa. */}
-        <Pressable style={s.panel} onPress={() => {}}>
+        <Pressable style={[s.panel, { paddingBottom: 16 + insets.bottom }]} onPress={() => {}}>
           <View style={s.head}>
             <View style={s.headMain}>
               <Text style={s.title}>Les teves preguntes</Text>

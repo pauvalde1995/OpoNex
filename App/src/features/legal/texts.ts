@@ -13,7 +13,7 @@ export type LegalDoc = 'avis' | 'privacitat' | 'termes' | 'cookies';
 export type LegalSection = { title?: string; body: string[] };
 export type LegalText = { title: string; updated: string; sections: LegalSection[] };
 
-const UPDATED = '23 de novembre de 2026';
+const UPDATED = '4 de desembre de 2026';
 
 const RESPONSABLE = '[Nom i cognoms del titular]';
 const NIF = '[NIF]';
@@ -101,7 +101,7 @@ export const LEGAL_TEXTS: Record<LegalDoc, LegalText> = {
       {
         title: 'Quant de temps',
         body: [
-          "Mentre tinguis el compte. Si l'esborres, eliminem les dades personals; les respostes i valoracions es poden conservar de forma anònima, sense res que t'identifiqui, per mantenir les estadístiques de les preguntes.",
+          "Mentre tinguis el compte. El pots esborrar quan vulguis des de l'app (Perfil → Esborrar el compte), sense haver-nos d'escriure. Si l'esborres, eliminem les dades personals; les respostes i valoracions es poden conservar de forma anònima, sense res que t'identifiqui, per mantenir les estadístiques de les preguntes.",
         ],
       },
       {
@@ -129,7 +129,7 @@ export const LEGAL_TEXTS: Record<LegalDoc, LegalText> = {
         title: 'El servei',
         body: [
           `${BRAND_NAME} és, de moment, gratuït i està en fase de proves. Les funcions poden canviar, aparèixer o desaparèixer, i hi pot haver errors o interrupcions.`,
-          "Les dades que només es guarden al mòbil (hores, marques, planificació, resultats) es poden perdre si desinstal·les l'app o canvies de mòbil.",
+          "Les teves hores, marques, planificació i resultats es guarden al compte i els recuperes en qualsevol mòbil en iniciar sessió.",
         ],
       },
       {
@@ -141,7 +141,8 @@ export const LEGAL_TEXTS: Record<LegalDoc, LegalText> = {
       {
         title: 'Ús correcte',
         body: [
-          "Els comentaris a les preguntes han de ser respectuosos i servir per millorar-les. Podem esborrar comentaris inadequats i tancar comptes que facin un mal ús de l'app.",
+          "Els comentaris a les preguntes han de ser respectuosos i servir per millorar-les.",
+          `No hi tolerem noms ofensius ni usuaris abusius. Si en veus algun, escriu-nos a ${CONTACTE}: si cal, canviarem el nom o tancarem el compte.`,
         ],
       },
       {

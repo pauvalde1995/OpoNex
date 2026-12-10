@@ -318,6 +318,21 @@ export function syncAccount(uid: string): Promise<void> {
 }
 
 /**
+ * En CREAR un compte (Pau, 10/12/2026): les dades del dispositiu sense propietari
+ * (fetes sense sessió) NO passen al compte nou, que ha de començar net. Abans les
+ * adoptava i un compte acabat de fer sortia amb el Planning ple. Entrar amb un compte
+ * que ja existeix les continua adoptant (`syncAccount`).
+ */
+export async function discardOrphanData(): Promise<void> {
+  await serial(async () => {
+    const m = await loadMeta();
+    if (m.owner !== null) return;
+    await retire(m);
+    await saveMeta();
+  });
+}
+
+/**
  * En tancar sessió: es puja el pendent (si es pot) i les dades surten del
  * dispositiu — el següent que entri no les ha de veure. Si no s'han pogut pujar,
  * queden apart i tornen quan aquest compte torni a entrar aquí.

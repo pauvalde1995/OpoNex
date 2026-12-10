@@ -25,19 +25,23 @@
 // componente.** Todo sale de aquí o de `temariTheme.ts` (que a su vez deriva de
 // aquí). Cada hex suelto se queda descolgado en el siguiente cambio de paleta.
 
+// 🔄 10/12/2026 — PROVA B (Pau, Inici · 3 proves, `App/.design/inici_proves.html`): tot
+// un esglaó més fosc i menys cian, entre el VIU i l'opció «Net». Mesurat: surface/fons
+// 1,58 → 1,35 (encara > 1,2), raised/fons 1,99 → 1,63; els textos hi GUANYEN contrast
+// (textMuted sobre raised 4,76 → 5,63; textVeryMuted 3,49 → 4,12).
 export const Colors = {
-  bgDark:       '#020B18',   // fondo principal
-  bgBreak:      '#07151B',   // fondo del DESCANSO en /focus — mismo tono, un
+  bgDark:       '#03101C',   // fondo principal (10/12/2026: era #020B18 — prova B de Pau)
+  bgBreak:      '#081A25',   // fondo del DESCANSO en /focus — mismo tono, un
                              // peldaño por encima del fondo. ⚠️ Queda a 1,06:
                              // se nota porque el cambio es en el tiempo, no
                              // porque las dos superficies convivan.
-  surface:      '#0C384B',   // tarjetas / inputs
-  surfaceRaised:'#11485F',   // caja elevada SIN borde (opciones de test) — el
+  surface:      '#0B2E3F',   // tarjetas / inputs (10/12/2026: era #0C384B)
+  surfaceRaised:'#0F3C52',   // caja elevada SIN borde (opciones de test) — el
                              // relieve lo da el tono, no una línea
-  surfaceSunken:'#07212C',   // hueco DENTRO de una caja elevada (chip de lletra,
+  surfaceSunken:'#061B27',   // hueco DENTRO de una caja elevada (chip de lletra,
                              // camp de comentari): más oscuro que el fondo
-  divider:      '#14516C',   // separadores — visibles sobre la caja
-  border:       '#195D7B',   // bordes — definen el canto de la caja
+  divider:      '#13445C',   // separadores — visibles sobre la caja
+  border:       '#164A61',   // bordes — definen el canto de la caja
   borderActive: '#0090C8',   // bordes activos / focus
 
   blue:         '#0090C8',   // cyan — Fit, CTAs, active states
@@ -89,6 +93,15 @@ export const Colors = {
 export function alpha(hex: string, a: number): string {
   const n = parseInt(hex.slice(1), 16);
   return `rgba(${(n >> 16) & 255},${(n >> 8) & 255},${n & 255},${a})`;
+}
+
+/** Barreja OPACA de dos colors #RRGGBB (t = pes de `b`). Per tintar una caixa sense
+ *  que el fons de sota hi traspassi (alpha() deixaria veure el bgDark) — 10/12/2026 */
+export function mix(a: string, b: string, t: number): string {
+  const p = (h: string) => parseInt(h.slice(1), 16);
+  const [x, y] = [p(a), p(b)];
+  const c = (sh: number) => Math.round(((x >> sh) & 255) * (1 - t) + ((y >> sh) & 255) * t);
+  return `#${((c(16) << 16) | (c(8) << 8) | c(0)).toString(16).padStart(6, '0')}`;
 }
 
 /**

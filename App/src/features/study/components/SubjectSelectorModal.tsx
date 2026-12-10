@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Modal, View, Text, StyleSheet, TextInput, TouchableOpacity, ScrollView, Pressable } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import {
   IconSearch, IconX, IconChevronDown, IconChevronRight, IconCheck,
 } from '@tabler/icons-react-native';
@@ -24,6 +25,7 @@ type Props = {
 type CheckState = 'on' | 'off' | 'partial';
 
 export function SubjectSelectorModal({ visible, blocs, temesByBloc, initial, onClose, onApply }: Props) {
+  const insets = useSafeAreaInsets();   // Android de vora a vora (SDK 54)
   const allTemes = useMemo(() => blocs.flatMap(b => b.temes), [blocs]);
   const total    = allTemes.length;
   const [query,    setQuery]    = useState('');
@@ -78,7 +80,7 @@ export function SubjectSelectorModal({ visible, blocs, temesByBloc, initial, onC
     <Modal visible={visible} transparent animationType="slide" onRequestClose={onClose}>
       <View style={s.overlay}>
         <Pressable style={s.backdrop} onPress={onClose} />
-        <View style={s.sheet}>
+        <View style={[s.sheet, { paddingBottom: 18 + insets.bottom }]}>
           {/* header */}
           <View style={s.head}>
             <Text style={s.title}>Selecciona temes</Text>

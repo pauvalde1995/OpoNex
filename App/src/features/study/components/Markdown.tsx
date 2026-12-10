@@ -110,9 +110,9 @@ export function Markdown({ source, spot, onSpotLayout }: Props) {
 
           case 'quote':
             return (
-              <View key={k} style={s.quote} {...report(k)}>
-                <Text style={s.quoteText}>
-                  <Marked text={b.text} style={s.quoteText} sentence={at(k) ? spot?.sentence : undefined} />
+              <View key={k} style={[s.quote, b.tone === 'warn' && s.quoteWarn, b.tone === 'plus' && s.quotePlus]} {...report(k)}>
+                <Text style={[s.quoteText, b.tone && s.quoteTextTone]}>
+                  <Marked text={b.text} style={[s.quoteText, b.tone && s.quoteTextTone]} sentence={at(k) ? spot?.sentence : undefined} />
                 </Text>
               </View>
             );
@@ -176,6 +176,12 @@ const s = StyleSheet.create({
 
   quote:     { borderLeftWidth: 2, borderLeftColor: Colors.teal, paddingLeft: 11, paddingVertical: 2 },
   quoteText: { fontFamily: 'Barlow-Regular', fontSize: 14, lineHeight: 20, color: Colors.textDim },
+  // ⚠️ discrepància/errada del temari oficial: ambre (el «notable», no el vermell
+  // d'error — no alarmar) amb un tint de fons perquè es vegi en passar.
+  quoteWarn: { borderLeftColor: Colors.amber, backgroundColor: alpha(Colors.amber, 0.08), borderRadius: 6, paddingVertical: 7, paddingRight: 10 },
+  // ➕ complement fora del manual
+  quotePlus: { borderLeftColor: Colors.blueLight, backgroundColor: alpha(Colors.blueLight, 0.07), borderRadius: 6, paddingVertical: 7, paddingRight: 10 },
+  quoteTextTone: { color: Colors.textSecondary },
 
   codeBlock: { backgroundColor: Colors.surfaceSunken, borderRadius: 9, padding: 11 },
   codeText:  { fontFamily: 'Barlow-Medium', fontSize: 13.5, lineHeight: 20, color: Colors.textSecondary },

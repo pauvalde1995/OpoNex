@@ -1,13 +1,14 @@
 import type { Dificultat, QuizQuestion } from './types';
 
-// Repartiment de dificultat del Simulacre (Pau, 01/12/2026): 0 % bàsiques ·
-// 10 % mitjanes · 50 % difícils · 40 % molt difícils. Abans el simulacre de
-// l'app agafava preguntes a l'atzar i sortia més fàcil que els de paper.
-// El mateix criteri que `DIF_DUR` al generador de PDF (Simulacres/_font/gen.py).
+// Repartiment de dificultat del Simulacre. 🔄 09/12/2026 (revisió del banc amb en
+// Ferran): l'escala va baixar un nivell (antic ⚫→🔴, 🔴→🟡, 🟡→🟢) i cada tema té
+// 15 ⚫ noves, així que el repartiment passa a **20 % mitjanes · 50 % difícils ·
+// 30 % molt difícils** (abans 10/50/40 amb l'escala vella). El mateix criteri que
+// `DIF_2026_12` al generador de PDF (Simulacres/2026-11-20/_font/gen.py).
 export const SIMULACRE_MIX: [Dificultat, number][] = [
-  ['molt_dificil', 0.4],
+  ['molt_dificil', 0.3],
   ['avancat', 0.5],
-  ['mitja', 0.1],
+  ['mitja', 0.2],
 ];
 
 // Del pool JA BARREJAT tria `n` preguntes respectant el repartiment. Si d'un

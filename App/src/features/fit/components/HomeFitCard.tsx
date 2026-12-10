@@ -4,6 +4,7 @@ import { useRouter, useFocusEffect } from 'expo-router';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { IconChevronRight, IconTrophy } from '@tabler/icons-react-native';
 import { Colors } from '@/core/theme';
+import { cardTheme } from '@/core/theme/moduleTint';
 import { FitIcon } from '@/features/onboarding/components/ServiceIcons';
 import { OponexMark } from '@/features/onboarding/components/OpoNexLogo';
 import { homeCardStyles } from '@/features/study/components/HomeStudyCard';
@@ -15,7 +16,9 @@ import { myRankSpots, type RankSpot } from '../services/guardia';
 // Caixa d'ENTRENAMENT de l'Inici (Pau, 29/11/2026). Les sessions ja surten al hero: aquí,
 // la NOTA física (global + cada prova) i la teva POSICIÓ a cada Torn i a la Comunitat.
 // 🔜 Sistema de punts: el casc de la categoria anirà al costat de la nota
-const tint = Colors.orange;
+const T = cardTheme('fit');
+const tint = T.accent;
+const headTint = T.head ? Colors.bgDark : tint;   // sobre la franja, en fosc
 
 // Ordinals en català: 1r, 2n, 3r, 4t, 5è…
 const ord = (n: number) => `${n}${n === 1 || n === 3 ? 'r' : n === 2 ? 'n' : n === 4 ? 't' : 'è'}`;
@@ -36,10 +39,10 @@ export function HomeFitCard({ mark, marks }: { mark: number | null; marks: Recor
     <TouchableOpacity style={s.card} activeOpacity={0.85} onPress={() => router.push('/fit')}>
       <View style={s.head}>
         <View style={s.titleRow}>
-          <FitIcon size={15} color={tint} />
-          <Text style={[s.title, { color: tint }]}>ENTRENAMENT</Text>
+          <FitIcon size={15} color={headTint} />
+          <Text style={[s.title, { color: headTint }]}>ENTRENAMENT</Text>
         </View>
-        <IconChevronRight size={11} color={Colors.textVeryMuted} />
+        <View style={s.chev}><IconChevronRight size={11} color={T.head ? Colors.bgDark : T.muted} /></View>
       </View>
 
       {/* Bloc de dalt d'alçada fixa (com a Estudi): les ratlles divisòries s'alineen */}
@@ -47,7 +50,7 @@ export function HomeFitCard({ mark, marks }: { mark: number | null; marks: Recor
       {/* Nota global (color de medalla, com a Fit) */}
       <View style={s.markRow}>
         <Text style={s.label}>Nota física</Text>
-        <Text style={[s.big, { color: mark === null ? Colors.textMuted : markColor(mark) }]}>{mark === null ? '—' : fmtMark(mark)}</Text>
+        <Text style={[s.big, { color: mark === null ? T.muted : T.onCell ? markColor(mark) : T.text }]}>{mark === null ? '—' : fmtMark(mark)}</Text>
       </View>
 
       {/* Cada prova: icona del seu color + nota */}
@@ -57,8 +60,8 @@ export function HomeFitCard({ mark, marks }: { mark: number | null; marks: Recor
           const m = marks[k];
           return (
             <View key={k} style={s.ex}>
-              <I size={13} color={EXERCISE_COLOR[k]} />
-              <Text style={[s.exVal, m === null && { color: Colors.textVeryMuted }]}>{m === null ? '—' : fmtMark(m)}</Text>
+              <I size={13} color={T.onCell ? EXERCISE_COLOR[k] : T.text} />
+              <Text style={[s.exVal, m === null && { color: T.muted }]}>{m === null ? '—' : fmtMark(m)}</Text>
             </View>
           );
         })}
@@ -85,7 +88,7 @@ export function HomeFitCard({ mark, marks }: { mark: number | null; marks: Recor
             ))}
             {!spots.inTorn ? (
               <TouchableOpacity style={s.rankRow} activeOpacity={0.7} onPress={() => router.push('/fit/guardia')}>
-                <IconTrophy size={13} color={Colors.textMuted} />
+                <IconTrophy size={13} color={T.muted} />
                 <Text style={s.hint} numberOfLines={1}>Uneix-te a un Torn</Text>
               </TouchableOpacity>
             ) : null}
@@ -107,13 +110,13 @@ export function HomeFitCard({ mark, marks }: { mark: number | null; marks: Recor
 }
 
 const s = StyleSheet.create({
-  ...homeCardStyles,
+  ...homeCardStyles(T),
   exRow:   { flexDirection: 'row', gap: 4 },
   // cada prova en una cel·la (icona a sobre, nota a sota): omple l'alçada com la minigràfica d'Estudi
-  ex:      { flex: 1, alignItems: 'center', gap: 2, paddingVertical: 4, borderRadius: 8, backgroundColor: Colors.surfaceSunken },
-  exVal:   { fontFamily: 'BarlowCondensed-Bold', fontSize: 15, lineHeight: 17, color: Colors.textSecondary },
+  ex:      { flex: 1, alignItems: 'center', gap: 2, paddingVertical: 4, borderRadius: 8, backgroundColor: T.cell },
+  exVal:   { fontFamily: 'BarlowCondensed-Bold', fontSize: 15, lineHeight: 17, color: T.text },
   rank:    { gap: 5 },
   rankRow: { flexDirection: 'row', alignItems: 'baseline', gap: 5 },
-  rankPos: { fontFamily: 'BarlowCondensed-Bold', fontSize: 18, lineHeight: 20, color: Colors.textPrimary },
-  rankOf:  { flex: 1, fontFamily: 'Barlow-Regular', fontSize: 11, color: Colors.textMuted },
+  rankPos: { fontFamily: 'BarlowCondensed-Bold', fontSize: 18, lineHeight: 20, color: T.text },
+  rankOf:  { flex: 1, fontFamily: 'Barlow-Regular', fontSize: 11, color: T.dim },
 });

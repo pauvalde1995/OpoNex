@@ -22,7 +22,7 @@ import { OnboardingNav } from '@/features/onboarding/components/OnboardingNav';
 import { TextField } from '@/features/onboarding/components/TextField';
 import {
   signUp, isValidEmail, isAliasAvailable, FIT_GOAL_MIN, FIT_GOAL_MAX, FIT_GOAL_DEFAULT,
-  ALIAS_MIN, ALIAS_MAX, NOM_MAX, COGNOMS_MAX, EDAT_MIN, EDAT_MAX, PASSWORD_MIN,
+  isAliasOffensive, ALIAS_MIN, ALIAS_MAX, NOM_MAX, COGNOMS_MAX, EDAT_MIN, EDAT_MAX, PASSWORD_MIN,
   type Genere, type OposicionsFetes, type OnboardingData,
 } from '@/features/auth/services/authService';
 
@@ -211,7 +211,7 @@ function edatOk(e: string)   { if (!e.trim()) return true; const n = parseEdat(e
 
 // Estat del nom: 'checking' mentre es pregunta a la BD; 'unknown' = sense
 // resposta (sense xarxa) → no bloqueja, l'índex únic té l'última paraula.
-type AliasState = 'idle' | 'checking' | 'free' | 'taken' | 'unknown';
+type AliasState = 'idle' | 'checking' | 'free' | 'taken' | 'unknown' | 'offensive';
 
 function PerfilStep(props: StepProps & {
   aliasState: AliasState;
@@ -278,8 +278,9 @@ function PerfilStep(props: StepProps & {
             autoCapitalize="words"
             autoCorrect={false}
             textContentType="nickname"
-            invalid={aliasState === 'taken'}
+            invalid={aliasState === 'taken' || aliasState === 'offensive'}
           />
+          {aliasState === 'offensive' && <Text style={styles.fieldError}>Aquest nom no està permès. Tria&apos;n un altre.</Text>}
           {aliasState === 'taken' && <Text style={styles.fieldError}>Aquest nom ja està agafat. Prova&apos;n un altre.</Text>}
           {aliasState === 'free' && <Text style={styles.fieldOk}>Disponible</Text>}
           {aliasState === 'checking' && <Text style={styles.fieldHint}>Comprovant…</Text>}
@@ -539,6 +540,9 @@ const CIRCUMFERENCE = 2 * Math.PI * RADIUS;
 function BuildingProfileStep({ onDone }: { onDone: () => void }) {
   const progressAnim = useRef(new Animated.Value(0)).current;
   const [percent, setPercent] = useState(0);
+  // Ref: si el pare passa una funció nova a cada render, l'animació no es reinicia
+  const done = useRef(onDone);
+  done.current = onDone;
 
   useEffect(() => {
     Animated.timing(progressAnim, {
@@ -552,10 +556,10 @@ function BuildingProfileStep({ onDone }: { onDone: () => void }) {
     const interval = setInterval(() => {
       p = Math.min(100, p + 2);
       setPercent(p);
-      if (p >= 100) { clearInterval(interval); setTimeout(onDone, 400); }
+      if (p >= 100) { clearInterval(interval); setTimeout(() => done.current(), 400); }
     }, 56);
     return () => clearInterval(interval);
-  }, []);
+  }, [progressAnim]);
 
   const strokeDashoffset = progressAnim.interpolate({
     inputRange: [0, 1],
@@ -624,6 +628,7 @@ export default function OnboardingScreen() {
   const seq = useRef(0);
   useEffect(() => {
     if (!aliasOk(alias)) { setAliasState('idle'); return; }
+    if (isAliasOffensive(alias)) { setAliasState('offensive'); return; }
     const n = ++seq.current;
     setAliasState('checking');
     const t = setTimeout(() => {

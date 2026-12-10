@@ -1,5 +1,6 @@
 import { View, StyleSheet } from 'react-native';
 import { Tabs } from 'expo-router';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { IconHome, IconUsers, IconUser } from '@tabler/icons-react-native';
 import { FitIcon, StudyIcon } from '@/features/onboarding/components/ServiceIcons';
 import { SessionPill } from '@/features/study/components/SessionPill';
@@ -18,8 +19,10 @@ const TAB_BAR_STYLE = {
   elevation: 0,
   shadowOpacity: 0,
   paddingTop: 6,
-  height: 62,
 };
+// 04/12/2026 (SDK 54): Android 16 és sempre de vora a vora. Amb l'alçada fixa de 62
+// les icones quedaven sota la barra de navegació del sistema: se li suma l'inset.
+const TAB_BAR_H = 62;
 
 function tabIcon(Icon: React.ComponentType<{ size: number; color: string }>) {
   const TabBarIcon = ({ color }: { color: string; focused: boolean }) => (
@@ -47,6 +50,7 @@ function resetToRootOnPress(target: 'fit' | 'study') {
 }
 
 export default function TabLayout() {
+  const insets = useSafeAreaInsets();
   return (
     // La píldora flota sobre la tab bar en TODAS las tabs: una sesión de estudio en
     // curso no puede desaparecer de vista porque te vayas a mirar tus marcas de Fit.
@@ -56,7 +60,7 @@ export default function TabLayout() {
         headerShown: false,
         // el fons de l'escena per defecte és el del tema clar (gris gairebé blanc)
         sceneStyle: { backgroundColor: Colors.bgDark },
-        tabBarStyle: TAB_BAR_STYLE,
+        tabBarStyle: { ...TAB_BAR_STYLE, height: TAB_BAR_H + insets.bottom, paddingBottom: insets.bottom },
         tabBarActiveTintColor: Colors.blue,
         // El gris de antes (#1A4060) quedaba a 1,8 de contraste: la pestaña
         // inactiva era ilegible con poco brillo.

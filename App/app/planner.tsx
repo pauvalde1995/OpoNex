@@ -213,7 +213,7 @@ function EntryBar({ entry, onRemove, isMoving = false, isNew = false, onStartMov
       scale.value   = withSpring(1, { damping: 14, stiffness: 220 });
       opacity.value = withTiming(1, { duration: 180 });
     }
-  }, [isNew]);
+  }, [isNew, scale, opacity]);
 
   const animStyle = useAnimatedStyle(() => ({
     transform: [{ scale: scale.value }],
@@ -534,7 +534,7 @@ function DayRow({ canTick, armedId, onToggleDone, exam, dayIndex, weekOffset, en
         withTiming(0, { duration: 700 }),
       );
     }
-  }, [showGoldenReward]);
+  }, [showGoldenReward, glowOpacity]);
   const glowStyle = useAnimatedStyle(() => ({ opacity: glowOpacity.value }));
 
   if (isTarget) {

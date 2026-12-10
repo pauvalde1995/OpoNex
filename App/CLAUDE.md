@@ -50,23 +50,25 @@ Excepciones deliberadas, y son sólo tres:
 
 ### La escala de superficies: PETROLI VIU
 
-El fondo es `#020B18` y **no se toca**. Encima van cinco peldaños en el tono **198°** (petroli,
+🔄 **10/12/2026 — PROVA B (Pau):** tota l'escala un esglaó més fosca i menys cian (mostres a `App/.design/inici_proves.html`); el fons també canvia. Valors nous a la taula; contrastos mesurats: surface/fons 1,35 · raised/fons 1,63 (> 1,2), i els textos hi guanyen. A l'Inici, compte enrere en **Space Grotesk** 58 px (`SpaceGrotesk-Bold`, `@expo-google-fonts/space-grotesk`).
+
+El fondo era `#020B18`. Encima van cinco peldaños en el tono **198°** (petroli,
 tirando a cian: queda a 30° del teal, así que la familia se lee unida en vez de como dos azules
 distintos), elegido sobre seis candidatos y afinado a la variante **viu** (+16 de saturación).
 
 | token | valor | para qué |
 |---|---|---|
-| `bgDark` | `#020B18` | el suelo de toda la app |
-| `bgBreak` | `#07151B` | fondo del descanso en `/focus` |
-| `surfaceSunken` | `#07212C` | hueco DENTRO de una caja (chip de letra, campo de comentario) |
-| `surface` | `#0C384B` | tarjetas e inputs |
-| `surfaceRaised` | `#11485F` | caja elevada SIN borde (opciones de test) — el relieve lo da el tono |
-| `divider` · `border` | `#14516C` · `#195D7B` | separadores · canto de la caja |
+| `bgDark` | `#03101C` | el suelo de toda la app |
+| `bgBreak` | `#081A25` | fondo del descanso en `/focus` |
+| `surfaceSunken` | `#061B27` | hueco DENTRO de una caja (chip de letra, campo de comentario) |
+| `surface` | `#0B2E3F` | tarjetas e inputs |
+| `surfaceRaised` | `#0F3C52` | caja elevada SIN borde (opciones de test) — el relieve lo da el tono |
+| `divider` · `border` | `#13445C` · `#164A61` | separadores · canto de la caja |
 
 🔴 **Dos reglas medidas que hay que respetar al tocar esto:**
 - **Por debajo de 1,2 de contraste el ojo no separa dos superficies.** La caja estaba a 1,07 y
-  con el móvil a poco brillo no se veía. Hoy `surface` está a **1,58** y `surfaceRaised` a
-  **1,99** del fondo.
+  con el móvil a poco brillo no se veía. Hoy (prova B) `surface` está a **1,35** y `surfaceRaised` a
+  **1,63** del fondo.
 - **Cambiar la saturación de las superficies obliga a recalcular los textos.** Al saturar, el
   texto de encima pierde contraste: `textMuted` cayó a 4,49 (mínimo legible 4,5) y hubo que
   subir los tres apagados. Verificar siempre `textDim` / `textMuted` / `textVeryMuted` sobre
@@ -589,6 +591,23 @@ en el `Repàs`, porque no haber contestado no es haber resuelto. El param es
 - Al acabar: horas a `study:hoursLog` (**una sola vez por sesión** — guard por `id` en el provider) + haptic + **`SessionCelebration`**: la MISMA celebración que Fit al guardar marcas (`CelebrationOverlay` compartido, cambia el acento a teal). Salta igual si el pomodoro/temporizador se agota solo que si el usuario le da a *Guardar el temps*, y **vive en el layout raíz**: la sesión puede acabar con el foco minimizado, así que la recompensa no puede depender de qué pantalla se esté mirando.
 - **Tema opcional** (`TemaField` + `TemaPickerModal`, compartidos por `TimerModal` y `AddHoursModal`): decir qué tema estudias enriquece el registro, pero **nunca frena**. Discreto (borde discontinuo, texto atenuado, "Sense tema" siempre a mano) — la sesión arranca igual sin tocarlo. El log guarda solo el **número** de tema; el nombre lo resuelve `temaLabel` (`TEMA_INDEX` en `mock.ts`).
 
+### Botigues — Google Play i App Store (04/12/2026)
+
+- **Expo SDK 54** (RN 0.81, expo-router 6, Reanimated 4 + `react-native-worklets`): Google Play
+  exigeix target **API 36** des del 31/08/2026 i SDK 53 apuntava a 35. Android 16 és sempre
+  **de vora a vora**: tot el que va enganxat a baix ha de sumar `useSafeAreaInsets().bottom`
+  (tab bar, `SessionPill`, fulls de `QuestionMap` i `SubjectSelectorModal`).
+- **Esborrar el compte** dins l'app (Perfil → Esborrar el compte, cal escriure ESBORRAR):
+  `deleteAccount()` → RPC `esborrar_compte()` (`26_botigues.sql`) i `AsyncStorage.clear()`.
+- **Recuperar la contrasenya** amb CODI, no amb enllaç (login → «Has oblidat la contrasenya?»):
+  la plantilla «Reset Password» de Supabase ha de portar `{{ .Token }}`.
+- **Noms d'usuari** (App Store 1.2): filtre de noms ofensius `isAliasOffensive()`. Denunciar i
+  bloquejar es va fer i es va TREURE el 04/12 (Pau: només es veuen noms i marques). Si una
+  revisió ho demana, és recuperable de l'historial del git (ReportModal + moderation.ts).
+- Treta la fila «Notificacions» de Perfil: era un interruptor que no feia res (Apple ho rebutja).
+- `app.json`: `ITSAppUsesNonExemptEncryption: false`, `privacyManifests` d'iOS i
+  `blockedPermissions` d'Android. `eas.json`: perfil `production` amb claus i `autoIncrement`.
+
 ### Marca — Opovers (03/12/2026)
 - Interruptor **`BRAND`** a `src/core/config.ts` (`'opovers'` ara; `'opodelta'` i `'oponex'` es conserven). `BRAND_NAME` per als textos.
 - Símbol = **V** (la X partida): `\` teal = Study · `/` taronja = Fit (`BRAND_MARK` a `OpoNexLogo.tsx`; també `ModuleMark`).
@@ -629,7 +648,7 @@ Constantes: `LIVE_ALPHA = 0.85` · `DIM_ALPHA = 0.2`.
 - **useRef con TypeScript strict**: siempre `useRef<T | undefined>(undefined)` — `useRef<T>()` sin valor inicial falla en strict mode
 
 ### Tema oscuro y escala de elevación
-Toda la app usa fondo oscuro `Colors.bgDark` `#020B18` — incluido **Study** (Fit y Study comparten el dark). `StudyColors` (fondo claro `#F7F5F0`) existe en `colors.ts` pero **no se usa**; las pantallas Study importan `Colors`/`Colors.teal`, no `StudyColors`.
+Toda la app usa fondo oscuro `Colors.bgDark` `#03101C` — incluido **Study** (Fit y Study comparten el dark). `StudyColors` (fondo claro `#F7F5F0`) existe en `colors.ts` pero **no se usa**; las pantallas Study importan `Colors`/`Colors.teal`, no `StudyColors`.
 
 🔴 **Las superficies son PETROLI (198°), no el azul del fondo (215°)** — cambio del 06/09/2026.
 Motivo medido: la caja estaba a **1,07** de contraste con el fondo, y **por debajo de 1,2 el ojo
@@ -637,7 +656,7 @@ no separa dos superficies**: con el móvil a poco brillo las cajas no se veían.
 
 | Capa | Hex | Separación del fondo |
 |---|---|---|
-| `bgDark` | `#020B18` | — (no se toca) |
+| `bgDark` | `#03101C` | — |
 | `surfaceSunken` | `#0B1F28` | 1,17 — hueco DENTRO de una caja |
 | `surface` | `#133544` | **1,52** |
 | `surfaceRaised` | `#1A4456` | 1,89 |
@@ -806,7 +825,7 @@ darkAccentColor entreno: '#B84E14'
 | 11 | **"Mode estricte"** — opción para quien SÍ quiera que salir de la app le rompa la sesión (el opuesto voluntario del modelo actual). Decidir: ¿rompe la sesión o solo la pausa? ¿se guardan las horas hechas hasta ese momento? ¿dónde se activa — no hay pantalla de ajustes todavía? ¿por sesión (en el `TimerModal`) o preferencia global? | `SessionProvider.tsx` + `TimerModal` | ⬜ Pendiente — decisión de producto |
 | 12 | **Sesión visible fuera de Study**: la `SessionPill` ya flota sobre el tab bar. Falta decidir si el **Dashboard** debe mostrar la sesión en curso de forma más rica (p. ej. dentro de `AhoraCard`) | `app/(tabs)/index.tsx` | ⬜ Pendiente |
 | 13 | **i18n** — la app es **monolingüe en català** a propósito. Cuando esté acabada: extraer las cadenas a ficheros de traducción y añadir el selector **Català / Español / English** | Cross-app | ⬜ Pendiente — después del MVP |
-| 14 | **Horas de Fit** — Study tiene `study:hoursLog`; Fit no tiene equivalente, así que las horas de entreno del dashboard (5h/6h) y la racha "solo estudio" siguen hardcodeadas | `src/features/fit/` | ⬜ Pendiente |
+| 14 | **Horas de Fit** — el hero del Inici ya cuenta **entrenamientos** (no horas inventadas). La **racha (flama) se ha quitado** el 10/12/2026: en su lugar, los **punts d'avui** (ver § Sistema de PUNTS). Horas de verdad, cuando llegue Strava | `src/features/fit/` + Inici | ✅ Hecho 10/12/2026 |
 | 16 | **Estadístiques de parcials** (Pau, 24/11/2026) — mostrar on es perd temps a cada prova a partir de `splits` (`partsOf`). Comparar a les fronteres comunes entre agrupacions diferents | `fit/` (secció de cada prova) | ✅ 1a versió 25/11 — barres de trams (vegeu «Gràfics de cada prova») |
 | 15b | 🎨 **Refinar el cian de las superficies** — la escala petroli (198°) está aplicada y la dirección convence, pero el tono concreto queda por afinar. Los datos para iterar están en `App/.design/_*.json` (fuentes incrustadas + candidatos ya medidos) | `src/core/theme/colors.ts` | 🟡 Siguiente sesión |
 | 15 | **Saltar de la pregunta al temario.** Al corregir, el bloque de información ya muestra la referencia (`T9 · Física · §2.5`), pero es **texto muerto**: debería llevarte a esa sección del temari para aclarar la duda en el momento o repasar el resto del apartado. Requiere antes tres cosas que hoy no existen: (a) el **contenido del temari dentro de la app** — hoy solo vive en `OPOVAULT/.../01_Temario/*.md`; (b) una **pantalla de lectura** del tema; (c) que los `§` sean **anclas navegables**, no una cadena suelta. Decidir además si es una pantalla completa o una hoja inferior que no te saque del test (mejor lo segundo: salir del test a mitad rompería la sesión) | `app/test-run.tsx` + `study/` (nueva) | ⬜ Pendiente |
@@ -973,4 +992,8 @@ Lògica pura a `src/features/rank/rank.ts` (`evaluate`, `ritmeNeeded`), lectura 
 - **Sync**: `rank:state` té fusió pròpia (`mergeRank` a `core/sync/merge.ts`): guanya el `start` més antic. Sense això, un dispositiu nou creava «Bomber des d'avui» abans de baixar el compte i, per ser el més nou, trepitjava el casc real.
 - La celebració d'ascens va dins un `Modal` (dins la fila del hero quedava retallada) + vibració d'èxit en natiu.
 - 💡 **PROPOSTA APARCADA — llindars de ritme DINÀMICS** (Pau, 30/11/2026: «quan l'app ja estigui en funcionament»). Amb **< 100 opositors actius**, llindars fixos (els d'ara). A partir de **100**, el ritme BASE de cada casc = percentil del ritme de la comunitat de les últimes 4 setmanes: **Caporal p40 · Sergent p65 · Oficial p85 · Inspector p95**. La nota mínima NO canvia mai (6/7/8/9) i el descompte per nota s'aplica igual. Cal: publicar el ritme de cada usuari a Supabase (p. ex. columna a `fit_summary`) + una funció SQL que torni els percentils; `evaluate` ja rep els llindars de `RANKS` (passar-los com a paràmetre).
+- **PUNTS D'AVUI a la caixa AVUI de l'Inici** (10/12/2026, Pau — substitueix la flama de la ratxa: massa KPI): «11 / 33 pts» + barra daurada. Reals = `RankView.todayPoints` (els mateixos `pointEvents`, data = avui). Possibles = `planPotential` (Planning d'avui sencer): dia actiu +5 · cada tasca +5 · estudi h×4 · entreno = nota actual de cada prova ×2 (sense marca, 5) · simulacre teòric = mitjana de simulacres ×6. Els tests dins d'una tasca d'estudi no sumen al possible. Es pot passar del possible. Sense res planificat, només els reals. Tocar → `RankModal`. Color daurat (no el del casc: el Caporal és vermell i la regla de no alarmar ho prohibeix).
+- **RankModal (10/12/2026, Pau)**: a dalt, casc actual (petit) → **PRÒXIM casc** (gran); la taula de cascos i «com es guanyen punts» van darrere el botó **«Cascos i punts»** de la capçalera (vista dins el mateix modal, ‹ per tornar).
+- **Enhorabona per tasca (10/12/2026, Pau)**: marcar QUALSEVOL tasca del Planning (`usePlanTicks.markDone`) treu `TaskDoneToast` (1,4 s, centre): tick del color de la tasca + «Ben fet!» + «+N pts» (tasca +5, estudi + h×4). Si la tasca tanca el dia, surt només «DIA COMPLET!».
+- **Caixes Estudi / Entrenament de l'Inici** (10/12/2026, Pau, provisional «de moment»): opció **G** = caixa normal + **franja del títol** del color del mòdul (títol centrat, en fosc). Colors a `src/core/theme/moduleTint.ts` (`cardTheme`, `HOME_CARD_TINT` = D · F · G; mostres A–F a `App/.design/caixes_mostres.html`). `homeCardStyles` ara és una funció del tema.
 - 🔜 Casc al costat de cada membre al Rànquing.

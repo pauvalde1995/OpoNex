@@ -1,11 +1,11 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import { Modal, View, Text, StyleSheet, TouchableOpacity, Pressable, Platform, ActivityIndicator } from 'react-native';
-import { IconX, IconMinus, IconPlus, IconUser, IconMars, IconVenus, IconCake, IconAt, IconId } from '@tabler/icons-react-native';
+import { IconX, IconMinus, IconPlus, IconUser, IconMars, IconVenus, IconCake, IconAt, IconId, IconTrash } from '@tabler/icons-react-native';
 import * as Haptics from 'expo-haptics';
 import { Colors, alpha } from '@/core/theme/colors';
 import { TextField } from '@/features/onboarding/components/TextField';
 import { WheelPicker } from '@/features/study/components/WheelPicker';
-import { hasAliasConflict, onAliasConflict, resolveAliasConflict, isAliasAvailable } from '../services/authService';
+import { hasAliasConflict, onAliasConflict, resolveAliasConflict, isAliasAvailable, deleteAccount } from '../services/authService';
 import { ALIAS_MAX, NOM_MAX, COGNOMS_MAX, EDAT_MIN, EDAT_MAX, FETES_LABEL, type Genere, type OnboardingData, type OposicionsFetes } from '../services/authService';
 
 // Edició del perfil des de Perfil (23/11/2026). Modals i no pantalles (regla 5):
@@ -337,7 +337,57 @@ export function ExamDateModal({ visible, title, value, minDate, minLabel, accent
   );
 }
 
+// ── Esborrar el compte (04/12/2026, Google Play i App Store) ──────────────────
+// Irreversible: es demana escriure ESBORRAR perquè no passi per un toc distret.
+const DELETE_WORD = 'ESBORRAR';
+
+export function DeleteAccountModal({ visible, onClose, onDeleted }: {
+  visible: boolean; onClose: () => void; onDeleted: () => void;
+}) {
+  const [word, setWord] = useState('');
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  useEffect(() => { if (visible) { setWord(''); setError(null); } }, [visible]);
+
+  const confirm = async () => {
+    setBusy(true);
+    setError(null);
+    const r = await deleteAccount();
+    setBusy(false);
+    if (r.status === 'error') { setError(r.message); return; }
+    onClose();
+    onDeleted();
+  };
+
+  return (
+    <Shell visible={visible} title="Esborrar el compte" onClose={busy ? () => {} : onClose}>
+      <Text style={s.body}>
+        S&apos;esborraran el compte i totes les teves dades: perfil, marques, hores, tests, planificació i
+        Torns. No es pot desfer.
+      </Text>
+      <Text style={s.hint}>
+        Les respostes als tests es conserven de forma anònima, sense res que t&apos;identifiqui, per a les
+        estadístiques de les preguntes.
+      </Text>
+      <View style={s.field}>
+        <Text style={s.label}>Per confirmar-ho, escriu {DELETE_WORD}</Text>
+        <TextField icon={c => <IconTrash size={16} color={c} />} value={word} onChangeText={setWord} placeholder={DELETE_WORD} autoCapitalize="characters" autoCorrect={false} />
+      </View>
+      {error && <Text style={s.error}>{error}</Text>}
+      <TouchableOpacity
+        style={[s.danger, (word.trim().toUpperCase() !== DELETE_WORD || busy) && s.confirmOff]}
+        onPress={() => void confirm()} disabled={word.trim().toUpperCase() !== DELETE_WORD || busy} activeOpacity={0.85}
+      >
+        {busy ? <ActivityIndicator color={Colors.onError} /> : <Text style={s.dangerText}>Esborrar definitivament</Text>}
+      </TouchableOpacity>
+    </Shell>
+  );
+}
+
 const s = StyleSheet.create({
+  body:       { fontFamily: 'Barlow-Regular', fontSize: 14, lineHeight: 20, color: Colors.textSecondary },
+  danger:     { backgroundColor: Colors.error, borderRadius: 14, paddingVertical: 15, alignItems: 'center' },
+  dangerText: { fontFamily: 'Barlow-SemiBold', fontSize: 15, color: Colors.onError },
   nameRow: { flexDirection: 'row', gap: 10 },
   wheels:     { flexDirection: 'row', gap: 8 },
   wheelDay:   { flex: 1 },

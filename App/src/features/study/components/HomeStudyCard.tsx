@@ -2,6 +2,7 @@ import { View, Text, StyleSheet, TouchableOpacity } from 'react-native';
 import { useRouter } from 'expo-router';
 import { IconChevronRight, IconClipboardCheck } from '@tabler/icons-react-native';
 import { Colors } from '@/core/theme';
+import { cardTheme, type CardTheme } from '@/core/theme/moduleTint';
 import { StudyIcon } from '@/features/onboarding/components/ServiceIcons';
 import { STUDY_SUBJECTS } from '@/features/fit/planner';
 import { fmtMark } from '@/features/fit/types';
@@ -11,7 +12,9 @@ import { testAverage, simulacreAverage, weakestTema, questionsStats, type TestRe
 // estàs (nota dels tests sobre quantes preguntes) i QUÈ et toca (el tema més fluix, amb
 // un test ràpid). El tema fluix va en neutre: res de vermell (no alarmar)
 const QUICK_N = 10;
-const tint = Colors.teal;
+const T = cardTheme('study');
+const tint = T.accent;
+const headTint = T.head ? Colors.bgDark : tint;   // sobre la franja, en fosc
 const fmtInt = (n: number) => n.toLocaleString('ca-ES');
 
 export function HomeStudyCard({ results }: { results: TestResult[] }) {
@@ -29,10 +32,10 @@ export function HomeStudyCard({ results }: { results: TestResult[] }) {
     <TouchableOpacity style={s.card} activeOpacity={0.85} onPress={() => router.push('/study')}>
       <View style={s.head}>
         <View style={s.titleRow}>
-          <StudyIcon size={15} color={tint} />
-          <Text style={[s.title, { color: tint }]}>ESTUDI</Text>
+          <StudyIcon size={15} color={headTint} />
+          <Text style={[s.title, { color: headTint }]}>ESTUDI</Text>
         </View>
-        <IconChevronRight size={11} color={Colors.textVeryMuted} />
+        <View style={s.chev}><IconChevronRight size={11} color={T.head ? Colors.bgDark : T.muted} /></View>
       </View>
 
       {/* Bloc de dalt d'ALÇADA FIXA, igual que a la caixa d'Entrenament: les dues ratlles
@@ -44,7 +47,7 @@ export function HomeStudyCard({ results }: { results: TestResult[] }) {
         {marks.map((m, i) => (
           <View key={m.label} style={[s.markCell, i > 0 && s.markCellSep]}>
             <Text style={s.label}>{m.label}</Text>
-            <Text style={[s.big, { color: m.value === null ? Colors.textMuted : tint }]}>{m.value === null ? '—' : fmtMark(m.value)}</Text>
+            <Text style={[s.big, { color: m.value === null ? T.muted : tint }]}>{m.value === null ? '—' : fmtMark(m.value)}</Text>
           </View>
         ))}
       </View>
@@ -90,30 +93,36 @@ export function HomeStudyCard({ results }: { results: TestResult[] }) {
   );
 }
 
-export const homeCardStyles = StyleSheet.create({
-  card:      { flex: 1, backgroundColor: Colors.surface, borderRadius: 14, borderWidth: 1, borderColor: Colors.border, paddingHorizontal: 10, paddingVertical: 10, gap: 6 },
-  head:      { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
+// Estils comuns de les dues caixes, amb els colors del seu tint (`cardTheme`)
+export const homeCardStyles = (T: CardTheme) => StyleSheet.create({
+  card:      { flex: 1, backgroundColor: T.bg, borderRadius: 14, borderWidth: 1, borderColor: T.border, paddingHorizontal: 10, paddingVertical: 10, gap: 6 },
+  head:      { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between',
+    // G: franja de color a tota l'amplada (surt del padding de la caixa)
+    ...(T.head ? { backgroundColor: T.head, marginHorizontal: -10, marginTop: -10, paddingHorizontal: 10, paddingVertical: 7, borderTopLeftRadius: 13, borderTopRightRadius: 13,
+      justifyContent: 'center' } : {}) },   // títol CENTRAT a la franja (Pau, 10/12/2026)
+  // La fletxa queda a la dreta sense descentrar el títol
+  chev:      T.head ? { position: 'absolute', right: 10 } : {},
   titleRow:  { flexDirection: 'row', alignItems: 'center', gap: 5 },
   title:     { fontFamily: 'Barlow-SemiBold', fontSize: 10, letterSpacing: 1.5 },
   markRow:   { flexDirection: 'row', alignItems: 'baseline', justifyContent: 'space-between', marginTop: 2 },
-  label:     { fontFamily: 'Barlow-SemiBold', fontSize: 10, letterSpacing: 0.5, textTransform: 'uppercase', color: Colors.textMuted },
+  label:     { fontFamily: 'Barlow-SemiBold', fontSize: 10, letterSpacing: 0.5, textTransform: 'uppercase', color: T.muted },
   big:       { fontFamily: 'BarlowCondensed-Bold', fontSize: 30, lineHeight: 32 },
-  sub:       { fontFamily: 'Barlow-Regular', fontSize: 11, color: Colors.textMuted },
-  subStrong: { fontFamily: 'Barlow-SemiBold', color: Colors.textSecondary },
-  divider:   { height: 1, backgroundColor: Colors.divider },
+  sub:       { fontFamily: 'Barlow-Regular', fontSize: 11, color: T.muted },
+  subStrong: { fontFamily: 'Barlow-SemiBold', color: T.dim },
+  divider:   { height: 1, backgroundColor: T.divider },
   top:       { height: 96, justifyContent: 'space-between' },
-  hint:      { fontFamily: 'Barlow-Regular', fontSize: 11, color: Colors.textMuted },
-  btn:       { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 5, borderRadius: 8, paddingVertical: 6, backgroundColor: Colors.surfaceSunken },
+  hint:      { fontFamily: 'Barlow-Regular', fontSize: 11, color: T.muted },
+  btn:       { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 5, borderRadius: 8, paddingVertical: 6, backgroundColor: T.cell },
   btnTxt:    { fontFamily: 'Barlow-SemiBold', fontSize: 12 },
 });
 
 const s = StyleSheet.create({
-  ...homeCardStyles,
+  ...homeCardStyles(T),
   marks:       { flexDirection: 'row', marginTop: 4 },
   markCell:    { flex: 1, gap: 2 },
-  markCellSep: { borderLeftWidth: 1, borderLeftColor: Colors.divider, paddingLeft: 8 },
+  markCellSep: { borderLeftWidth: 1, borderLeftColor: T.divider, paddingLeft: 8 },
   weak:       { gap: 5 },
   weakRow:    { flexDirection: 'row', alignItems: 'baseline', gap: 6 },
-  weakTema:   { flex: 1, fontFamily: 'Barlow-Medium', fontSize: 12, color: Colors.textSecondary },
-  weakNota:   { fontFamily: 'BarlowCondensed-Bold', fontSize: 16, color: Colors.textSecondary },
+  weakTema:   { flex: 1, fontFamily: 'Barlow-Medium', fontSize: 12, color: T.dim },
+  weakNota:   { fontFamily: 'BarlowCondensed-Bold', fontSize: 16, color: T.text },
 });

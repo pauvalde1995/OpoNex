@@ -3,9 +3,11 @@ import { useFocusEffect } from 'expo-router';
 import * as Haptics from 'expo-haptics';
 import { IconMedal } from '@tabler/icons-react-native';
 import {
-  DAY_FULL, GOLDEN_COLOR, dateAt, dayComplete, isTickable,
+  DAY_FULL, ENTRY_COLORS, GOLDEN_COLOR, dateAt, dayComplete, isTickable,
   type PlanEntry, type WeekPlan,
 } from '../planner';
+import { TaskDoneToast, type TaskToast } from '../components/TaskDoneToast';
+import { POINTS } from '@/features/rank/rank';
 import { StudyDoneModal } from '../components/StudyDoneModal';
 import { DayConfirmModal } from '../components/DayConfirmModal';
 import { CelebrationOverlay } from '@/shared/components/CelebrationOverlay';
@@ -31,6 +33,7 @@ export function usePlanTicks({ weeks, persistWeek, onChanged, onDayComplete }: {
   const [studyAsk, setStudyAsk]   = useState<{ w: number; d: number; entry: PlanEntry } | null>(null);
   const [celebrate, setCelebrate] = useState<DayRef | null>(null);
   const [dayOpen, setDayOpen]     = useState<DayRef | null>(null);
+  const [toast, setToast]         = useState<TaskToast | null>(null);
   // Desmarcar costa 2 tocs (Pau, 23/11/2026): el 1r "arma" la tasca (el tick canvia
   // a ↺ uns segons) i només el 2n la desmarca. Marcar continua sent 1 toc.
   const [armedId, setArmedId]     = useState<string | null>(null);
@@ -60,6 +63,10 @@ export function usePlanTicks({ weeks, persistWeek, onChanged, onDayComplete }: {
       onDayComplete?.(w, d);
       setDayOpen(null);
       setTimeout(() => setCelebrate({ w, d }), 450);   // deixa veure abans les estrelles
+    } else {
+      // Enhorabona de cada tasca (Pau, 10/12/2026); el dia complet ja té la seva
+      const pts = (entry.auto ? 0 : POINTS.task) + Math.round((extra.doneHours ?? 0) * POINTS.studyHour);
+      setToast({ key: Date.now(), label: entry.label, color: ENTRY_COLORS[entry.type], pts });
     }
   }
 
@@ -127,6 +134,7 @@ export function usePlanTicks({ weeks, persistWeek, onChanged, onDayComplete }: {
         onConfirm={h => void confirmStudy(h)}
         onCancel={() => setStudyAsk(null)}
       />
+      {toast && <TaskDoneToast toast={toast} onDone={() => setToast(null)} />}
       {celebrate && (
         <CelebrationOverlay
           icon={<IconMedal size={40} color={GOLDEN_COLOR} />}

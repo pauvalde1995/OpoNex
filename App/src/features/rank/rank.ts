@@ -3,10 +3,10 @@ import type { TestResult } from '@/features/study/resultsLog';
 import { notaOf, simulacreAverage, testAverage } from '@/features/study/resultsLog';
 import { isoDate, type HourEntry } from '@/features/study/hoursLog';
 import {
-  EXERCISE_KEYS, countsForMark, entryMark, computeGlobalMark,
-  type Barem, type FitScores,
+  EXERCISE_KEYS, countsForMark, entryMark, computeGlobalMark, currentOfficial,
+  type Barem, type FitScores, type ExerciseKey,
 } from '@/features/fit/types';
-import { dateAt, isTickable, type WeekPlan } from '@/features/fit/planner';
+import { dateAt, isTickable, isFitSession, provesOf, todayIndex, type PlanEntry, type WeekPlan } from '@/features/fit/planner';
 
 // ─── SISTEMA DE PUNTS I CASCOS (Pau, 30/11/2026) ─────────────────────────────
 // El casc és GLOBAL (Estudi + Fit). Per tenir-lo calen DUES coses:
@@ -185,11 +185,39 @@ export function rankNotes(inp: RankInput): RankNotes {
   return { study, fit: fit === null ? null : Math.round(fit * 10) / 10, global };
 }
 
+// Nota que s'espera treure en una prova: la que compta ara; sense marca, un 5 (Pau, 10/12/2026)
+const EXPECTED_NOTA = 5;
+
+/** PUNTS POSSIBLES AVUI (Pau, 10/12/2026): el que donaria el Planning d'avui fet sencer.
+ *  Estudi = hores × 4 + tasca · Entreno = tasca + nota habitual de cada prova × 2 ·
+ *  Simulacre teòric = nota dels teus simulacres × 6 + tasca · + dia actiu si hi ha res.
+ *  Els tests de dins d'una tasca d'estudi no s'hi compten (no se sap quina nota trauràs) */
+export function planPotential(inp: RankInput, entries: PlanEntry[]): number {
+  const tasks = entries.filter(e => isTickable(e) && !e.auto);
+  if (tasks.length === 0) return 0;
+  const markOf = (k: ExerciseKey) => {
+    const e = inp.barem ? currentOfficial(k, inp.scores[k] ?? []) : undefined;
+    return e && inp.barem ? entryMark(k, inp.barem, e) : EXPECTED_NOTA;
+  };
+  const simNota = simulacreAverage(inp.results) ?? testAverage(inp.results) ?? EXPECTED_NOTA;
+  let p = POINTS.activeDay;
+  for (const e of tasks) {
+    p += POINTS.task;
+    if (e.type === 'study') p += (e.hours ?? 0) * POINTS.studyHour;
+    else if (isFitSession(e)) {
+      for (const k of provesOf(e)) p += markOf(k as ExerciseKey) * POINTS.markPerNota;
+    } else if (e.type === 'simulacro') p += simNota * POINTS.simulacrePerNota;
+  }
+  return Math.round(p);
+}
+
 export type RankView = {
   state: RankState;
   ritme: number;               // punts/setmana (mitjana de 4)
   weekPoints: number;          // aquesta setmana (des de dilluns)
   breakdown: Record<PointKind, number>;   // últimes 4 setmanes
+  todayPoints: number;         // punts reals guanyats avui
+  todayPotential: number;      // punts que dona el Planning d'avui si es fa tot (0 = res planificat)
   notes: RankNotes;
   changed: 'up' | 'down' | null;
 };
@@ -212,6 +240,8 @@ export function evaluate(inp: RankInput, prev: RankState | null, now = new Date(
 
   const monIso = weekOf(today);
   const weekPoints = ev.filter(e => e.date >= monIso).reduce((s, e) => s + e.points, 0);
+  const todayPoints = ev.filter(e => e.date === today).reduce((s, e) => s + e.points, 0);
+  const todayPotential = planPotential(inp, (inp.weeks[0]?.[todayIndex()] ?? []) as PlanEntry[]);
   const breakdown = { study: 0, task: 0, activeDay: 0, test: 0, simulacre: 0, mark: 0 } as Record<PointKind, number>;
   for (const e of ev) breakdown[e.kind] += e.points;
 
@@ -242,6 +272,6 @@ export function evaluate(inp: RankInput, prev: RankState | null, now = new Date(
       ...state, level, seen: Math.min(state.seen, level) as Level,
       ...(ritmeDrop || changed === 'up' ? { lastChange: today } : {}),
     },
-    ritme, weekPoints, breakdown, notes, changed,
+    ritme, weekPoints, breakdown, todayPoints, todayPotential, notes, changed,
   };
 }

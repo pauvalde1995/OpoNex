@@ -1,9 +1,9 @@
 import { useCallback, useState } from 'react';
 import { BRAND_NAME } from '@/core/config';
-import { View, Text, StyleSheet, TouchableOpacity, ScrollView, Switch } from 'react-native';
+import { View, Text, StyleSheet, TouchableOpacity, ScrollView } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import {
-  IconUser, IconChevronRight, IconBell, IconClipboardCheck,
+  IconUser, IconChevronRight, IconClipboardCheck, IconTrash,
   IconCalendar, IconLogout,
   IconScale, IconLock, IconFileText, IconCookie, IconPencil, IconRun,
 } from '@tabler/icons-react-native';
@@ -18,7 +18,7 @@ import { HelmetIcon } from '@/shared/components/HelmetIcon';
 import { useRank } from '@/features/rank/useRank';
 import { RANKS } from '@/features/rank/rank';
 import { RankModal } from '@/features/rank/components/RankModal';
-import { EditProfileModal, GoalModal, ExamDateModal, ExperienceModal } from '@/features/auth/components/ProfileModals';
+import { EditProfileModal, GoalModal, ExamDateModal, ExperienceModal, DeleteAccountModal } from '@/features/auth/components/ProfileModals';
 import {
   readPhysicalExamDate, savePhysicalExamDate, readTheoryExamDate, saveTheoryExamDate,
   fmtExamDate, todayIso, THEORY_EXAM_DEFAULT,
@@ -59,7 +59,6 @@ function Row({
 }
 
 export default function PerfilPage() {
-  const [notifs, setNotifs] = useState(true);
   const router = useRouter();
   const loaded = useUserInfo();
   // Després d'editar es mostra el valor nou sense esperar a tornar a la pantalla
@@ -104,6 +103,8 @@ export default function PerfilPage() {
   const { rank } = useRank();
   const [rankOpen, setRankOpen] = useState(false);
   const rankInfo = rank ? RANKS[rank.state.level] : null;
+
+  const [deleteOpen, setDeleteOpen] = useState(false);
 
   const logout = async () => {
     await signOut();
@@ -233,23 +234,15 @@ export default function PerfilPage() {
         {/* ── Configuración ── */}
         <Text style={s.sectionLabel}>CONFIGURACIÓ</Text>
         <View style={s.card}>
-          <View style={s.row}>
-            <View style={s.rowLabelRow}>
-              <IconBell size={13} color={Colors.textMuted} />
-              <Text style={s.rowLabel}>Notificacions</Text>
-            </View>
-            <Switch
-              value={notifs}
-              onValueChange={setNotifs}
-              trackColor={{ false: Colors.border, true: `${Colors.teal}66` }}
-              thumbColor={notifs ? Colors.teal : Colors.textMuted}
-              ios_backgroundColor={Colors.border}
-            />
-          </View>
-          <View style={s.divider} />
           <TouchableOpacity style={s.logoutRow} activeOpacity={0.7} onPress={() => void logout()}>
             <IconLogout size={14} color={Colors.error} />
             <Text style={s.logoutText}>Tancar sessió</Text>
+          </TouchableOpacity>
+          <View style={s.divider} />
+          {/* Obligatori a Google Play i l'App Store (04/12/2026) */}
+          <TouchableOpacity style={s.logoutRow} activeOpacity={0.7} onPress={() => setDeleteOpen(true)}>
+            <IconTrash size={14} color={Colors.textMuted} />
+            <Text style={s.deleteText}>Esborrar el compte</Text>
           </TouchableOpacity>
         </View>
 
@@ -340,6 +333,7 @@ export default function PerfilPage() {
         onSave={async iso => { await savePhysicalExamDate(iso); setPhysDate(iso); }}
       />
       {rank && <RankModal visible={rankOpen} onClose={() => setRankOpen(false)} rank={rank} />}
+      <DeleteAccountModal visible={deleteOpen} onClose={() => setDeleteOpen(false)} onDeleted={() => router.replace('/welcome')} />
     </SafeAreaView>
   );
 }
@@ -379,6 +373,7 @@ const s = StyleSheet.create({
 
   logoutRow:  { flexDirection: 'row', alignItems: 'center', gap: 8, paddingVertical: 13 },
   logoutText: { fontFamily: 'Barlow-SemiBold', fontSize: 13, color: Colors.error },
+  deleteText: { fontFamily: 'Barlow-Medium', fontSize: 13, color: Colors.textMuted },
 
   legalRow:     { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingVertical: 13 },
 

@@ -1,6 +1,8 @@
+import { useState } from 'react';
 import { Modal, View, Text, StyleSheet, TouchableOpacity, Pressable, ScrollView } from 'react-native';
-import { IconX } from '@tabler/icons-react-native';
+import { IconX, IconArrowRight, IconChevronLeft, IconInfoCircle } from '@tabler/icons-react-native';
 import { Colors, alpha } from '@/core/theme';
+import { SharedColors } from '@/core/theme/colors';
 import { HelmetIcon } from '@/shared/components/HelmetIcon';
 import {
   RANKS, POINTS, WEEK_CAP, TEST_MIN_Q, DOWN_RITME, NOTA_DISCOUNT, NOTA_DISCOUNT_FROM, ritmeNeeded, ritmeToKeep,
@@ -9,6 +11,8 @@ import {
 
 // El teu casc (Pau, 30/11/2026): s'obre tocant la icona del casc a l'Inici. Diu on ets,
 // què et falta per al següent i, a sota, com funciona el sistema. Modal, no pantalla (regla 5)
+// 🔄 10/12/2026 (Pau): a dalt de tot, el PRÒXIM casc (és el que mou). La taula de cascos
+// i com es guanyen punts passen a un botó «Cascos i punts» (vista dins el mateix modal)
 
 const fmt = (n: number) => n.toFixed(1).replace('.', ',');
 
@@ -35,23 +39,48 @@ export function RankModal({ visible, onClose, rank }: { visible: boolean; onClos
   const keep = ritmeToKeep(lvl, nota);
   const keepWarn = lvl > 0 && rank.ritme < keep * 1.25;
   const notaOk = next ? nota !== null && nota > next.nota : true;
+  const [info, setInfo] = useState(false);
+  const close = () => { setInfo(false); onClose(); };
 
   return (
-    <Modal visible={visible} transparent animationType="fade" onRequestClose={onClose}>
-      <Pressable style={s.backdrop} onPress={onClose}>
+    <Modal visible={visible} transparent animationType="fade" onRequestClose={close}>
+      <Pressable style={s.backdrop} onPress={close}>
         <Pressable style={s.card} onPress={() => {}}>
           <View style={s.header}>
-            <Text style={s.title}>EL TEU CASC</Text>
-            <TouchableOpacity onPress={onClose} hitSlop={10}><IconX size={18} color={Colors.textMuted} /></TouchableOpacity>
+            {info ? (
+              <TouchableOpacity style={s.headBtn} onPress={() => setInfo(false)} hitSlop={10}>
+                <IconChevronLeft size={16} color={Colors.textMuted} />
+                <Text style={s.title}>CASCOS I PUNTS</Text>
+              </TouchableOpacity>
+            ) : <Text style={s.title}>EL TEU CASC</Text>}
+            <View style={s.headBtn}>
+              {!info && (
+                <TouchableOpacity style={s.infoBtn} onPress={() => setInfo(true)} hitSlop={8}>
+                  <IconInfoCircle size={14} color={Colors.blueLight} />
+                  <Text style={s.infoTxt}>Cascos i punts</Text>
+                </TouchableOpacity>
+              )}
+              <TouchableOpacity onPress={close} hitSlop={10}><IconX size={18} color={Colors.textMuted} /></TouchableOpacity>
+            </View>
           </View>
 
           <ScrollView contentContainerStyle={{ gap: 14 }} showsVerticalScrollIndicator={false}>
-            {/* On ets */}
-            <View style={s.hero}>
-              <HelmetIcon size={64} color={cur.color} />
-              <Text style={s.rankName}>{cur.name}</Text>
-              <Text style={s.small}>+{rank.weekPoints} punts aquesta setmana</Text>
+          {!info && <>
+            {/* On ets (gran, blanc) → el pròxim casc al costat, en petit (Pau, 10/12/2026) */}
+            <View style={s.heroRow}>
+              <View style={s.heroCell}>
+                <HelmetIcon size={64} color={cur.color} />
+                <Text style={s.rankName}>{cur.name}</Text>
+              </View>
+              {next && <>
+                <IconArrowRight size={18} color={Colors.textMuted} />
+                <View style={s.heroCell}>
+                  <HelmetIcon size={40} color={next.color} />
+                  <Text style={s.nextName}>{next.name}</Text>
+                </View>
+              </>}
             </View>
+            <Text style={[s.small, { textAlign: 'center', marginTop: -6 }]}>+{rank.weekPoints} punts aquesta setmana</Text>
 
             {keepWarn && (
               <View style={s.keep}>
@@ -90,6 +119,9 @@ export function RankModal({ visible, onClose, rank }: { visible: boolean; onClos
               ))}
             </View>
 
+          </>}
+
+          {info && <>
             {/* Com funciona */}
             <View style={s.box}>
               <Text style={s.boxTitle}>COM ES GUANYEN PUNTS</Text>
@@ -99,7 +131,10 @@ export function RankModal({ visible, onClose, rank }: { visible: boolean; onClos
               <Rule txt={`Test de ${TEST_MIN_Q}+ preguntes (màx. ${WEEK_CAP.tests}/setm.)`} pts="+ nota" />
               <Rule txt={`Simulacre (màx. ${WEEK_CAP.simulacres}/setm.)`} pts={`+ nota × ${POINTS.simulacrePerNota}`} />
               <Rule txt={`Marca física, millor de cada prova i dia (màx. ${WEEK_CAP.marks}/setm.)`} pts={`+ nota × ${POINTS.markPerNota}`} />
-              <Text style={s.small}>El ritme és la mitjana de punts per setmana de les últimes 4 setmanes. Les hores dels tests no sumen com a estudi: ja puntuen per nota.</Text>
+              <View style={s.paras}>
+                <Text style={s.small}><Text style={s.em}>El ritme</Text> és la mitjana de punts per setmana de les últimes 4 setmanes.</Text>
+                <Text style={s.small}>Les hores dels tests no sumen com a estudi: ja puntuen per nota.</Text>
+              </View>
             </View>
 
             <View style={s.box}>
@@ -119,12 +154,16 @@ export function RankModal({ visible, onClose, rank }: { visible: boolean; onClos
                   <Text style={[s.value, s.col]}>{i === 0 ? '—' : `> ${r.nota}`}</Text>
                 </View>
               ))}
-              <Text style={s.small}>
-                Per pujar cal la NOTA per sobre del mínim i el ritme. Com més nota, menys ritme et cal: −{Math.round(NOTA_DISCOUNT * 100)} % per cada punt per sobre del {NOTA_DISCOUNT_FROM}.
-                Nota = mitjana d&apos;estudi (últims 3 simulacres, o tests si no n&apos;has fet) i de la nota física.
-                Baixes si la nota cau per sota del mínim del teu casc, o si el ritme cau per sota del {Math.round(DOWN_RITME * 100)} % del que et cal (per ritme, com a molt un casc per setmana).
-              </Text>
+              {/* En paràgrafs curts: tot junt costava de llegir (Pau, 10/12/2026) */}
+              <View style={s.paras}>
+                <Text style={s.small}><Text style={s.em}>Per pujar</Text> cal la nota per sobre del mínim i el ritme.</Text>
+                <Text style={s.small}>Com més nota, menys ritme et cal: −{Math.round(NOTA_DISCOUNT * 100)} % per cada punt per sobre del {NOTA_DISCOUNT_FROM}.</Text>
+                <Text style={s.small}><Text style={s.em}>La nota</Text> és la mitjana de la d&apos;estudi (últims 3 simulacres, o tests si no n&apos;has fet) i la física.</Text>
+                <Text style={s.small}><Text style={s.em}>Baixes</Text> si la nota cau per sota del mínim del teu casc, o si el ritme cau per sota del {Math.round(DOWN_RITME * 100)} % del que et cal.</Text>
+                <Text style={s.small}>Per ritme, com a molt un casc per setmana.</Text>
+              </View>
             </View>
+          </>}
           </ScrollView>
         </Pressable>
       </Pressable>
@@ -150,8 +189,16 @@ const s = StyleSheet.create({
   },
   header:   { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   title:    { fontFamily: 'Barlow-SemiBold', fontSize: 11, letterSpacing: 2, color: Colors.textMuted },
-  hero:     { alignItems: 'center', gap: 4 },
-  rankName: { fontFamily: 'BarlowCondensed-Bold', fontSize: 28, color: Colors.textPrimary, letterSpacing: 1 },
+  heroRow:  { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 18 },
+  heroCell: { alignItems: 'center', gap: 2, minWidth: 90 },
+  nextName: { fontFamily: 'BarlowCondensed-Bold', fontSize: 16, color: Colors.textDim, letterSpacing: 0.5 },
+  paras:    { gap: 6, marginTop: 2 },
+  em:       { fontFamily: 'Barlow-SemiBold', color: Colors.textDim },
+  headBtn:  { flexDirection: 'row', alignItems: 'center', gap: 10 },
+  // Fons blau propi (Pau, 10/12/2026): és informació; abans només vora i es confonia
+  infoBtn:  { flexDirection: 'row', alignItems: 'center', gap: 4, backgroundColor: alpha(Colors.blue, 0.22), borderRadius: 999, paddingHorizontal: 10, paddingVertical: 5 },
+  infoTxt:  { fontFamily: 'Barlow-SemiBold', fontSize: 11, color: Colors.blueLight },
+  rankName: { fontFamily: 'BarlowCondensed-Bold', fontSize: 28, color: SharedColors.white, letterSpacing: 1 },
   box:      { backgroundColor: Colors.surfaceSunken, borderRadius: 12, padding: 12, gap: 6 },
   boxTitle: { fontFamily: 'Barlow-SemiBold', fontSize: 9, letterSpacing: 1.5, color: Colors.textMuted, marginBottom: 2 },
   row:      { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 8 },

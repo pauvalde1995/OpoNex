@@ -271,6 +271,9 @@ export type Database = {
       guardia_nou_codi:   { Args: { p_guardia: string }; Returns: string };
       // 12_user_data.sql — puja claus; només guanyen les més noves
       user_data_put: { Args: { rows: { key: string; value: string | null; updated_at: string }[] }; Returns: undefined };
+      // 26_botigues.sql (04/12/2026)
+      esborrar_compte: { Args: Record<string, never>; Returns: undefined };
+
     };
     Enums: Record<string, never>;
     CompositeTypes: Record<string, never>;

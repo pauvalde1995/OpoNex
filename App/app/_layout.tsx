@@ -23,6 +23,8 @@ export default function RootLayout() {
     'Barlow-Regular':       require('../assets/fonts/Barlow-Regular.ttf'),
     'Barlow-Medium':        require('../assets/fonts/Barlow-Medium.ttf'),
     'Barlow-SemiBold':      require('../assets/fonts/Barlow-SemiBold.ttf'),
+    // Xifres del compte enrere de l'Inici (Pau, 10/12/2026 — proposta 3)
+    'SpaceGrotesk-Bold':    require('@expo-google-fonts/space-grotesk/700Bold/SpaceGrotesk_700Bold.ttf'),
     Barlow_600SemiBold,
     Barlow_700Bold,
   });

@@ -1,0 +1,111 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Inici · 3 proves</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;padding:28px;background:#0E1116;color:#fff;font-family:Barlow,sans-serif}
+h1{font:700 30px 'Barlow Condensed';letter-spacing:1px;margin:0 0 4px} .intro{color:#9aa4b2;font-size:13px;margin:0 0 24px;line-height:1.5}
+.grid{display:flex;gap:28px;align-items:flex-start} .col{width:390px}
+.pname{font:700 22px 'Barlow Condensed';letter-spacing:1px} .psub{color:#9aa4b2;font-size:12px;height:36px;margin:4px 0 10px}
+.phone{width:390px;min-height:844px;border-radius:28px;overflow:hidden;padding:12px 12px 0;box-sizing:border-box;display:flex;flex-direction:column;gap:9px;color:#CAF0F8}
+.card{background:var(--surf);border:1px solid var(--bd);border-radius:14px;padding:10px}
+.lab{font:600 10.5px Barlow;letter-spacing:2px;color:#8FB3C4} .mark{font:700 18px 'Barlow Condensed';color:#00D4A8}
+.hrow{display:flex;justify-content:space-between;align-items:center} .helm{display:flex}
+.cd{display:flex;justify-content:center;align-items:flex-start;gap:16px;margin:6px 0 10px;text-align:center} .cd div{display:flex;flex-direction:column;align-items:center}
+.cd span{font:600 9.5px Barlow;letter-spacing:2px;color:#5C8496;margin-top:4px} .cd em{font-style:normal;color:#5C8496}
+.cdcur b{font:700 38px/1 'Barlow Condensed';color:#F5B83D} .cdcur em{font-size:22px;margin-top:4px}
+.cdp3 b{font:700 60px/0.95 'Space Grotesk';color:#F5B83D;letter-spacing:-2px} .cdp3 em{font-size:30px;margin-top:6px} .cdp3{margin:10px 0 14px}
+.stats{display:flex;gap:8px} .stat{flex:1;padding:9px;text-align:center;background:var(--sunk);border:1px solid var(--bd);border-radius:10px}
+.sv{font:700 24px/1 'Barlow Condensed'} .sv small{font-size:14px} .sl{font-size:10px;color:#8FB3C4;margin:4px 0 6px} .sp{font-size:9.5px;color:#8FB3C4;margin-top:5px;font-weight:600}
+.trk{height:4px;border-radius:3px;overflow:hidden;margin:0 auto;background:rgba(255,255,255,.08)} .trk div{height:100%}
+.hrow2{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.pts{display:flex;flex-direction:column;align-items:flex-end;gap:3px;font:700 12px 'Barlow Condensed';color:#F5B83D} .pts b{font-size:16px}
+.task{display:flex;justify-content:space-between;align-items:center;padding:0 8px;height:36px;margin-top:5px;font-weight:600;font-size:13px;color:var(--c);
+  background:color-mix(in srgb,var(--c) 13%,transparent);border-left:3px solid var(--c);border-radius:6px} .task small{margin-left:4px}
+.btns{display:flex;gap:6px} .btns i{width:28px;height:26px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px}
+.btns .f{background:var(--c);color:#06131B} .btns .o{border:1px solid color-mix(in srgb,var(--c) 45%,transparent)}
+.seg{display:flex;border-radius:9px;padding:2px;font-size:11px;background:var(--sunk)} .seg b,.seg span{padding:3px 9px;border-radius:7px} .seg b{background:var(--bd)} .seg span{color:#5C8496}
+.plan{display:flex;gap:10px;padding:4px 0 8px;border-top:1px solid rgba(255,255,255,.06)} .plan>div{flex:1;display:flex;flex-direction:column;gap:5px;padding-top:6px}
+.pd{font:700 12px Barlow} .pd small{color:#00D4A8;font:600 8.5px Barlow;letter-spacing:1.5px}
+.pt{font-size:11px;font-weight:600;padding:5px 7px;border-radius:5px;color:var(--c);background:color-mix(in srgb,var(--c) 10%,transparent);border-left:2px solid var(--c)}
+.pplus{font-size:11px;padding:5px 8px;border-radius:7px;border:1px solid var(--bd);width:fit-content}
+.week{display:flex;justify-content:space-between;padding:6px 4px 0;border-top:1px solid rgba(255,255,255,.06)} .week div{display:flex;flex-direction:column;align-items:center;gap:5px;font-size:9.5px;color:#5C8496}
+.week i{width:8px;height:8px;border-radius:50%;border:1.5px solid #5C8496;box-sizing:border-box} .week i.done{background:#00D4A8;border-color:#00D4A8} .week i.on{border-color:#CAF0F8}
+.mods{display:flex;gap:9px} .mod{flex:1;display:flex;flex-direction:column;gap:6px;border-color:color-mix(in srgb,var(--c) 35%,var(--bd))}
+.band{margin:-10px -10px 2px;padding:7px 10px;border-radius:13px 13px 0 0;background:var(--c);color:#06131B;font:600 10px Barlow;letter-spacing:1.5px;text-align:center;position:relative}
+.band i{position:absolute;right:10px;font-style:normal}
+.two{display:flex} .two>div{flex:1} .two>div+div{border-left:1px solid rgba(255,255,255,.08);padding-left:8px}
+.ml{font:600 9.5px Barlow;letter-spacing:.5px;color:#5C8496} .mv{font:700 30px/1 'Barlow Condensed'}
+.ms{font-size:11px;color:#5C8496} .ms b{color:#8FB3C4} .hr{height:1px;background:rgba(255,255,255,.07)}
+.weak{display:flex;justify-content:space-between;font-size:12px;color:#8FB3C4} .weak>b{font:700 16px 'Barlow Condensed'}
+.mbtn{margin-top:auto;text-align:center;border-radius:8px;padding:6px;font-weight:600;font-size:12px;background:var(--sunk)}
+.nf{display:flex;justify-content:space-between;align-items:flex-end} .ex{display:flex;gap:4px} .ex div{flex:1;text-align:center;border-radius:8px;padding:4px 0;font:700 15px 'Barlow Condensed';background:var(--sunk);display:flex;flex-direction:column} .ex span{font-size:9px}
+.rk{font-size:11px;color:#8FB3C4} .rk b{font:700 17px 'Barlow Condensed';color:#CAF0F8}
+.tabs{display:flex;justify-content:space-around;margin:auto -12px 0;padding:10px 0 18px;border-top:1px solid rgba(255,255,255,.06)} .tabs div{display:flex;flex-direction:column;align-items:center;gap:5px;font-size:10.5px;font-weight:600;color:#5C8496}
+.tabs i{width:18px;height:18px;border-radius:6px;background:currentColor;opacity:.5} .tabs .on{color:#00D4A8} .tabs .on i{opacity:1}
+</style></head><body><h1>INICI · 3 PROVES</h1>
+<p class="intro">A i B: compte enrere de la proposta 3 (Space Grotesk, 60 px) i casc frontal una mica més gran. Només canvia el fons de les caixes. Dades d'exemple.</p>
+<div class="grid"><div class="col"><div class="pname">ACTUAL</div><div class="psub">L'Inici d'avui.</div>
+<div class="phone cur" style="background:#020B18;--surf:#0C384B;--bd:#195D7B;--sunk:#020B18">
+ <div class="card"><div class="hrow"><span class="mark">V</span><span class="lab">PER A L'EXAMEN TEÒRIC</span><span class="helm"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M3 15c0-5 4-8 9-8 4 0 7 2 8 5l2 1v2z" fill="#F5B83D"/><rect x="2" y="15" width="21" height="2.4" rx="1.2" fill="#F5B83D"/></svg></span></div><div class="cd cdcur"><div><b>01</b><span>MESOS</span></div><em>:</em><div><b>20</b><span>DIES</span></div></div>
+  <div class="stats"><div class="stat"><div class="sv" style="color:#00D4A8">12,5<small>h</small></div><div class="sl">Estudi aquesta setmana</div><div class="trk" style="width:100%"><div style="width:83%;background:#00D4A8"></div></div><div class="sp">12,5/15h planificat</div></div><div class="stat"><div class="sv" style="color:#E8651A">3<small></small></div><div class="sl">Entrenaments aquesta setmana</div><div class="trk" style="width:100%"><div style="width:75%;background:#E8651A"></div></div><div class="sp">3/4 planificat</div></div></div></div>
+ <div class="card"><div class="hrow2"><span class="lab">AVUI</span><span class="pts"><span><b>32</b> / 45 pts</span><div class="trk" style="width:56px"><div style="width:71%;background:#F5B83D"></div></div></span></div>
+  <div class="task" style="--c:#00D4A8"><span>📖 T8 · Teoria del foc <small>2h</small></span><span class="btns"><i class="o">✓</i><i class="f">▶</i></span></div>
+  <div class="task" style="--c:#E8651A"><span>🌲 I. Vegetació</span><span class="btns"><i class="f">⏱</i></span></div></div>
+ <div class="card"><div class="hrow2"><span class="lab">🗓 PLANIFICACIÓ</span><span class="seg"><b>Setmana</b><span>Mes</span></span></div>
+  <div class="plan"><div><div class="pd"><small>AVUI</small> Dj 10</div><div class="pt" style="--c:#00D4A8">T8 · Teoria del… <small>2h</small></div><div class="pt" style="--c:#E8651A">I. Vegetació</div></div>
+   <div><div class="pd"><small>DEMÀ</small> Dv 11</div><div class="pplus">+ Planificar</div></div></div>
+  <div class="week"><div><span>Dl</span><i class="done"></i></div><div><span>Dt</span><i class="done"></i></div><div><span>Dc</span><i class=""></i></div><div><span>Dj</span><i class="on"></i></div><div><span>Dv</span><i class=""></i></div><div><span>Ds</span><i class=""></i></div><div><span>Dg</span><i class=""></i></div></div></div>
+ <div class="mods">
+  <div class="card mod" style="--c:#00D4A8"><div class="band">📖 ESTUDI<i>›</i></div>
+   <div class="two"><div><div class="ml">TESTS</div><div class="mv" style="color:#00D4A8">6,4</div></div><div><div class="ml">SIMULACRES</div><div class="mv" style="color:#00D4A8">5,8</div></div></div>
+   <div class="ms"><b>142</b> preguntes contestades</div><div class="hr"></div>
+   <div class="ml">MÉS FLUIX</div><div class="weak"><span><b style="color:#00D4A8">T13</b> Hidràulica</span><b>4,2</b></div><div class="mbtn" style="color:#00D4A8">📋 Test ràpid</div></div>
+  <div class="card mod" style="--c:#E8651A"><div class="band">🏋 ENTRENAMENT<i>›</i></div>
+   <div class="nf"><div class="ml">NOTA FÍSICA</div><div class="mv" style="color:#CAF0F8">6,9</div></div>
+   <div class="ex"><div><span style="color:#7CC47F">●</span>7,2</div><div><span style="color:#E9A55A">●</span>6,5</div><div><span style="color:#5CC8F2">●</span>7,0</div></div>
+   <div class="hr"></div><div class="ml">RÀNQUING</div><div class="rk">🏆 <b>3r</b> de 12 · Torn Manresa</div><div class="rk"><b>18è</b> de 240 · Comunitat</div></div></div>
+ <div class="tabs"><div class="on"><i></i>Inici</div><div class=""><i></i>Fit</div><div class=""><i></i>Study</div><div class=""><i></i>Rànquing</div><div class=""><i></i>Perfil</div></div>
+</div></div><div class="col"><div class="pname">PROVA A · fons de l'opció 1</div><div class="psub">Caixes #0A2533 (més fosc i menys cian), fons de pantalla #041420.</div>
+<div class="phone a" style="background:#041420;--surf:#0A2533;--bd:#123A4C;--sunk:#06192A">
+ <div class="card"><div class="hrow"><span class="mark">V</span><span class="lab">PER A L'EXAMEN TEÒRIC</span><span class="helm"><svg width="30" height="30" viewBox="0 0 24 24"><path d="M4 16 a8 8 0 0 1 16 0 z" fill="#F5B83D"/><rect x="2" y="16" width="20" height="3" rx="1.5" fill="#F5B83D"/>
+<path d="M12 9.5v5M9.5 12h5" stroke="#07131B" stroke-width="1.8" stroke-linecap="round"/></svg></span></div><div class="cd cdp3"><div><b>01</b><span>MESOS</span></div><em>:</em><div><b>20</b><span>DIES</span></div></div>
+  <div class="stats"><div class="stat"><div class="sv" style="color:#00D4A8">12,5<small>h</small></div><div class="sl">Estudi aquesta setmana</div><div class="trk" style="width:100%"><div style="width:83%;background:#00D4A8"></div></div><div class="sp">12,5/15h planificat</div></div><div class="stat"><div class="sv" style="color:#E8651A">3<small></small></div><div class="sl">Entrenaments aquesta setmana</div><div class="trk" style="width:100%"><div style="width:75%;background:#E8651A"></div></div><div class="sp">3/4 planificat</div></div></div></div>
+ <div class="card"><div class="hrow2"><span class="lab">AVUI</span><span class="pts"><span><b>32</b> / 45 pts</span><div class="trk" style="width:56px"><div style="width:71%;background:#F5B83D"></div></div></span></div>
+  <div class="task" style="--c:#00D4A8"><span>📖 T8 · Teoria del foc <small>2h</small></span><span class="btns"><i class="o">✓</i><i class="f">▶</i></span></div>
+  <div class="task" style="--c:#E8651A"><span>🌲 I. Vegetació</span><span class="btns"><i class="f">⏱</i></span></div></div>
+ <div class="card"><div class="hrow2"><span class="lab">🗓 PLANIFICACIÓ</span><span class="seg"><b>Setmana</b><span>Mes</span></span></div>
+  <div class="plan"><div><div class="pd"><small>AVUI</small> Dj 10</div><div class="pt" style="--c:#00D4A8">T8 · Teoria del… <small>2h</small></div><div class="pt" style="--c:#E8651A">I. Vegetació</div></div>
+   <div><div class="pd"><small>DEMÀ</small> Dv 11</div><div class="pplus">+ Planificar</div></div></div>
+  <div class="week"><div><span>Dl</span><i class="done"></i></div><div><span>Dt</span><i class="done"></i></div><div><span>Dc</span><i class=""></i></div><div><span>Dj</span><i class="on"></i></div><div><span>Dv</span><i class=""></i></div><div><span>Ds</span><i class=""></i></div><div><span>Dg</span><i class=""></i></div></div></div>
+ <div class="mods">
+  <div class="card mod" style="--c:#00D4A8"><div class="band">📖 ESTUDI<i>›</i></div>
+   <div class="two"><div><div class="ml">TESTS</div><div class="mv" style="color:#00D4A8">6,4</div></div><div><div class="ml">SIMULACRES</div><div class="mv" style="color:#00D4A8">5,8</div></div></div>
+   <div class="ms"><b>142</b> preguntes contestades</div><div class="hr"></div>
+   <div class="ml">MÉS FLUIX</div><div class="weak"><span><b style="color:#00D4A8">T13</b> Hidràulica</span><b>4,2</b></div><div class="mbtn" style="color:#00D4A8">📋 Test ràpid</div></div>
+  <div class="card mod" style="--c:#E8651A"><div class="band">🏋 ENTRENAMENT<i>›</i></div>
+   <div class="nf"><div class="ml">NOTA FÍSICA</div><div class="mv" style="color:#CAF0F8">6,9</div></div>
+   <div class="ex"><div><span style="color:#7CC47F">●</span>7,2</div><div><span style="color:#E9A55A">●</span>6,5</div><div><span style="color:#5CC8F2">●</span>7,0</div></div>
+   <div class="hr"></div><div class="ml">RÀNQUING</div><div class="rk">🏆 <b>3r</b> de 12 · Torn Manresa</div><div class="rk"><b>18è</b> de 240 · Comunitat</div></div></div>
+ <div class="tabs"><div class="on"><i></i>Inici</div><div class=""><i></i>Fit</div><div class=""><i></i>Study</div><div class=""><i></i>Rànquing</div><div class=""><i></i>Perfil</div></div>
+</div></div><div class="col"><div class="pname">PROVA B · entremig</div><div class="psub">Caixes #0B2E3F (entre l'actual i l'opció 1), fons #03101C.</div>
+<div class="phone b" style="background:#03101C;--surf:#0B2E3F;--bd:#164A61;--sunk:#041422">
+ <div class="card"><div class="hrow"><span class="mark">V</span><span class="lab">PER A L'EXAMEN TEÒRIC</span><span class="helm"><svg width="30" height="30" viewBox="0 0 24 24"><path d="M4 16 a8 8 0 0 1 16 0 z" fill="#F5B83D"/><rect x="2" y="16" width="20" height="3" rx="1.5" fill="#F5B83D"/>
+<path d="M12 9.5v5M9.5 12h5" stroke="#07131B" stroke-width="1.8" stroke-linecap="round"/></svg></span></div><div class="cd cdp3"><div><b>01</b><span>MESOS</span></div><em>:</em><div><b>20</b><span>DIES</span></div></div>
+  <div class="stats"><div class="stat"><div class="sv" style="color:#00D4A8">12,5<small>h</small></div><div class="sl">Estudi aquesta setmana</div><div class="trk" style="width:100%"><div style="width:83%;background:#00D4A8"></div></div><div class="sp">12,5/15h planificat</div></div><div class="stat"><div class="sv" style="color:#E8651A">3<small></small></div><div class="sl">Entrenaments aquesta setmana</div><div class="trk" style="width:100%"><div style="width:75%;background:#E8651A"></div></div><div class="sp">3/4 planificat</div></div></div></div>
+ <div class="card"><div class="hrow2"><span class="lab">AVUI</span><span class="pts"><span><b>32</b> / 45 pts</span><div class="trk" style="width:56px"><div style="width:71%;background:#F5B83D"></div></div></span></div>
+  <div class="task" style="--c:#00D4A8"><span>📖 T8 · Teoria del foc <small>2h</small></span><span class="btns"><i class="o">✓</i><i class="f">▶</i></span></div>
+  <div class="task" style="--c:#E8651A"><span>🌲 I. Vegetació</span><span class="btns"><i class="f">⏱</i></span></div></div>
+ <div class="card"><div class="hrow2"><span class="lab">🗓 PLANIFICACIÓ</span><span class="seg"><b>Setmana</b><span>Mes</span></span></div>
+  <div class="plan"><div><div class="pd"><small>AVUI</small> Dj 10</div><div class="pt" style="--c:#00D4A8">T8 · Teoria del… <small>2h</small></div><div class="pt" style="--c:#E8651A">I. Vegetació</div></div>
+   <div><div class="pd"><small>DEMÀ</small> Dv 11</div><div class="pplus">+ Planificar</div></div></div>
+  <div class="week"><div><span>Dl</span><i class="done"></i></div><div><span>Dt</span><i class="done"></i></div><div><span>Dc</span><i class=""></i></div><div><span>Dj</span><i class="on"></i></div><div><span>Dv</span><i class=""></i></div><div><span>Ds</span><i class=""></i></div><div><span>Dg</span><i class=""></i></div></div></div>
+ <div class="mods">
+  <div class="card mod" style="--c:#00D4A8"><div class="band">📖 ESTUDI<i>›</i></div>
+   <div class="two"><div><div class="ml">TESTS</div><div class="mv" style="color:#00D4A8">6,4</div></div><div><div class="ml">SIMULACRES</div><div class="mv" style="color:#00D4A8">5,8</div></div></div>
+   <div class="ms"><b>142</b> preguntes contestades</div><div class="hr"></div>
+   <div class="ml">MÉS FLUIX</div><div class="weak"><span><b style="color:#00D4A8">T13</b> Hidràulica</span><b>4,2</b></div><div class="mbtn" style="color:#00D4A8">📋 Test ràpid</div></div>
+  <div class="card mod" style="--c:#E8651A"><div class="band">🏋 ENTRENAMENT<i>›</i></div>
+   <div class="nf"><div class="ml">NOTA FÍSICA</div><div class="mv" style="color:#CAF0F8">6,9</div></div>
+   <div class="ex"><div><span style="color:#7CC47F">●</span>7,2</div><div><span style="color:#E9A55A">●</span>6,5</div><div><span style="color:#5CC8F2">●</span>7,0</div></div>
+   <div class="hr"></div><div class="ml">RÀNQUING</div><div class="rk">🏆 <b>3r</b> de 12 · Torn Manresa</div><div class="rk"><b>18è</b> de 240 · Comunitat</div></div></div>
+ <div class="tabs"><div class="on"><i></i>Inici</div><div class=""><i></i>Fit</div><div class=""><i></i>Study</div><div class=""><i></i>Rànquing</div><div class=""><i></i>Perfil</div></div>
+</div></div></div></body></html>

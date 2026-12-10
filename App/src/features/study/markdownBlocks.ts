@@ -5,10 +5,20 @@ export type Block =
   | { kind: 'p'; text: string }
   | { kind: 'ul'; items: string[] }
   | { kind: 'ol'; items: string[] }
-  | { kind: 'quote'; text: string }
+  | { kind: 'quote'; text: string; tone?: QuoteTone }
   | { kind: 'table'; head: string[]; rows: string[][] }
   | { kind: 'code'; text: string }
   | { kind: 'hr' };
+
+// To d'una cita, segons el seu primer caràcter (convenció del vault, 09/12/2026):
+//   ⚠️ → avís (discrepància o errada del temari oficial) · ➕ → complement fora del manual
+export type QuoteTone = 'warn' | 'plus';
+
+function quoteTone(text: string): QuoteTone | undefined {
+  if (text.startsWith('⚠')) return 'warn';
+  if (text.startsWith('➕')) return 'plus';
+  return undefined;
+}
 
 const WIKI = /\[\[([^\]|]+)(?:\|[^\]]+)?\]\]/g;
 
@@ -79,7 +89,8 @@ export function parseBlocks(src: string): Block[] {
         body.push(lines[i].trim().replace(/^>\s?/, '').replace(/^\[!\w+\]\s*/, ''));
         i++;
       }
-      out.push({ kind: 'quote', text: cleanInline(body.join(' ').trim()) });
+      const text = cleanInline(body.join(' ').trim());
+      out.push({ kind: 'quote', text, tone: quoteTone(text) });
       continue;
     }
 

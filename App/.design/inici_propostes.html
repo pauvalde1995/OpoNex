@@ -1,0 +1,231 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Inici · 3 propostes d'estil</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;padding:28px;background:#0E1116;color:#fff;font-family:Inter,sans-serif}
+h1{font:700 30px 'Barlow Condensed';letter-spacing:1px;margin:0 0 4px} .intro{color:#9aa4b2;font-size:13px;margin:0 0 24px;max-width:1200px;line-height:1.5}
+.grid{display:flex;gap:28px;align-items:flex-start}
+.col{width:390px} .pname{font:700 22px 'Barlow Condensed';letter-spacing:1px} .psub{color:#9aa4b2;font-size:12px;line-height:1.45;height:52px;margin:4px 0 10px}
+.cur img{width:390px;border-radius:28px;display:block}
+.tabs{margin-top:auto!important}
+.phone{width:390px;min-height:844px;padding-bottom:0;border-radius:28px;overflow:hidden;padding:14px 12px 0;box-sizing:border-box;display:flex;flex-direction:column;gap:10px;position:relative}
+.hrow{display:flex;justify-content:space-between;align-items:center}
+.cd{display:flex;justify-content:center;align-items:flex-start;gap:18px;margin:10px 0 12px;text-align:center}
+.cd div{display:flex;flex-direction:column;align-items:center} .cd span{font-size:9.5px;font-weight:600;margin-top:4px} .cd em{font-style:normal;margin-top:6px}
+.stats{display:flex;gap:8px} .stat{flex:1;padding:10px;text-align:center}
+.sv small{font-size:16px;margin-left:1px} .sl{font-size:10.5px;margin:4px 0 7px} .sp{font-size:10px;margin-top:5px}
+.trk{height:4px;border-radius:3px;overflow:hidden;margin:0 auto} .trk div{height:100%;border-radius:3px}
+.hrow2{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.pts{display:flex;flex-direction:column;align-items:flex-end;gap:3px}
+.task{display:flex;justify-content:space-between;align-items:center;padding:0 8px;height:38px;margin-top:6px;font-weight:600;font-size:13px}
+.task small{opacity:.8;margin-left:4px} .btns{display:flex;gap:6px} .btns i{width:30px;height:28px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:12px}
+.seg{display:flex;border-radius:10px;padding:2px;font-size:11px} .seg b,.seg span{padding:4px 10px;border-radius:8px}
+.plan{display:flex;gap:10px;padding:2px 0 8px} .plan > div{flex:1;display:flex;flex-direction:column;gap:5px}
+.pt{font-size:11.5px;font-weight:600;padding:5px 7px;border-radius:6px} .pt small{opacity:.8} .pplus{font-size:11.5px;padding:5px 8px;border-radius:8px;width:fit-content}
+.week{display:flex;justify-content:space-between;padding:6px 4px 0} .week div{display:flex;flex-direction:column;align-items:center;gap:5px;font-size:10px}
+.week i{width:9px;height:9px;border-radius:50%;box-sizing:border-box}
+.mods{display:flex;gap:10px}
+.mod{flex:1;display:flex;flex-direction:column;gap:6px;overflow:hidden}
+.two{display:flex;gap:10px} .two>div{flex:1} .two>div+div{border-left:1px solid rgba(255,255,255,.08);padding-left:10px}
+.ms{font-size:11px} .hr{height:1px;margin:2px 0}
+.weak{display:flex;justify-content:space-between;font-size:12px} .weak > b{font-size:16px}
+.mbtn{margin-top:auto;text-align:center;border-radius:10px;padding:8px;font-weight:600;font-size:12px}
+.nf{display:flex;justify-content:space-between;align-items:flex-end} .ex{display:flex;gap:4px} .ex div{flex:1;text-align:center;border-radius:9px;padding:6px 0;font-weight:700;font-size:15px;display:flex;flex-direction:column;gap:2px} .ex span{font-size:9px}
+.rk{font-size:11px}
+.tabs{display:flex;justify-content:space-around;margin:0 -12px;padding:10px 0 18px} .tabs div{display:flex;flex-direction:column;align-items:center;gap:5px;font-size:10.5px;font-weight:600}
+.tabs i{width:18px;height:18px;border-radius:6px;background:currentColor;opacity:.55} .tabs .on i{opacity:1}
+
+.p1{background:#041420;font-family:'Barlow';color:#EAF6FA}
+.p1 .card{background:#0A2533;border-radius:20px;border:none;box-shadow:0 1px 0 rgba(255,255,255,.04) inset;padding:12px;}
+.p1 .lab{font:600 10.5px/1 'Barlow';letter-spacing:2.2px;color:#5F7F8D}
+.p1 .mark{font:700 18px 'Barlow Condensed';color:#2DD4BF} .p1 .helm{color:#F5C451}
+.p1 .cd b{font:700 68px/0.95 'Barlow Condensed';color:#F5C451;letter-spacing:0}
+.p1 .cd em{color:#5F7F8D;font-size:34px} .p1 .cd span{color:#5F7F8D;letter-spacing:2.2px}
+.p1 .stat{background:#061A26;border-radius:14px;}
+.p1 .sv{font:700 30px/1 'Barlow Condensed';color:var(--c)} .p1 .sl{color:#9DB8C4} .p1 .sp{color:#5F7F8D}
+.p1 .trk{background:rgba(255,255,255,.06)}
+.p1 .pts{font:700 13px 'Barlow Condensed';color:#F5C451} .p1 .pts b{font-size:18px}
+.p1 .task{background:color-mix(in srgb,var(--c) 14%,transparent);border-left:3px solid var(--c);border-radius:12px;color:var(--c)}
+.p1 .btns .f{background:var(--c);color:#06131B} .p1 .btns .o{border:1px solid color-mix(in srgb,var(--c) 50%,transparent)}
+.p1 .seg{background:#061A26} .p1 .seg b{background:#0A2533;color:#EAF6FA} .p1 .seg span{color:#5F7F8D}
+.p1 .pd{font:700 14px 'Barlow Condensed'} .p1 .pd small{color:#2DD4BF;font:600 9px 'Barlow';letter-spacing:1.5px}
+.p1 .pt{color:var(--c);background:color-mix(in srgb,var(--c) 10%,transparent);border-left:2px solid var(--c)}
+.p1 .pplus{border:1px dashed rgba(255,255,255,.06);color:#9DB8C4}
+.p1 .week span{color:#5F7F8D} .p1 .week i{border:1.5px solid #5F7F8D} .p1 .week i.done{background:#2DD4BF;border-color:#2DD4BF}
+.p1 .week i.half{background:linear-gradient(90deg,#2DD4BF 50%,transparent 50%);border-color:#2DD4BF} .p1 .week i.on{border-color:#EAF6FA;box-shadow:0 0 0 3px rgba(255,255,255,.06)}
+.p1 .mod{}
+.p1 .band{display:flex;justify-content:center;position:relative;font:600 11px/1 'Barlow';letter-spacing:2.2px;color:var(--c);padding:2px 0 8px;border-bottom:2px solid var(--c);margin-bottom:4px} .p1 .band i{position:absolute;right:0;font-style:normal;color:#5F7F8D}
+
+.p1 .ml{font:600 9.5px 'Barlow';letter-spacing:1.2px;color:#5F7F8D}
+.p1 .mv{font:700 32px/1 'Barlow Condensed'} .p1 .ms{color:#5F7F8D} .p1 .ms b{color:#EAF6FA}
+.p1 .hr{background:rgba(255,255,255,.06)} .p1 .weak{color:#9DB8C4} .p1 .weak > b{color:#EAF6FA;font-family:'Barlow Condensed'}
+.p1 .mbtn{background:#061A26} .p1 .ex div{background:#061A26;font-family:'Barlow Condensed'}
+.p1 .rk{color:#9DB8C4} .p1 .rk b{color:#EAF6FA;font:700 16px 'Barlow Condensed'}
+.p1 .tabs{border-top:1px solid rgba(255,255,255,.06);background:rgba(0,0,0,.25)} .p1 .tabs div{color:#5F7F8D} .p1 .tabs .on{color:#2DD4BF}
+.p1 .tabs .on i{background:#2DD4BF}
+
+.p2{background:#07090D;font-family:'Inter';color:#F4F6F8}
+.p2 .card{background:#11151C;border-radius:16px;border:1px solid rgba(255,255,255,.06);box-shadow:none;padding:12px;}
+.p2 .lab{font:600 10.5px/1 'Inter';letter-spacing:1.6px;color:#6B7480}
+.p2 .mark{font:700 18px 'Barlow Condensed';color:#2EE59D} .p2 .helm{color:#FFC940}
+.p2 .cd b{font:700 76px/0.95 'Barlow Condensed';color:#F4F6F8;letter-spacing:0}
+.p2 .cd em{color:#6B7480;font-size:38px} .p2 .cd span{color:#6B7480;letter-spacing:1.6px}
+.p2 .stat{background:#0B0E13;border-radius:10px;border-top:3px solid var(--c);}
+.p2 .sv{font:700 30px/1 'Barlow Condensed';color:var(--c)} .p2 .sl{color:#A3ACB9} .p2 .sp{color:#6B7480}
+.p2 .trk{background:rgba(255,255,255,.07)}
+.p2 .pts{font:700 13px 'Barlow Condensed';color:#FFC940} .p2 .pts b{font-size:18px}
+.p2 .task{background:color-mix(in srgb,var(--c) 14%,transparent);border-left:3px solid var(--c);border-radius:8px;color:var(--c)}
+.p2 .btns .f{background:var(--c);color:#06131B} .p2 .btns .o{border:1px solid color-mix(in srgb,var(--c) 50%,transparent)}
+.p2 .seg{background:#0B0E13} .p2 .seg b{background:#232A35;color:#F4F6F8} .p2 .seg span{color:#6B7480}
+.p2 .pd{font:700 14px 'Barlow Condensed'} .p2 .pd small{color:#2EE59D;font:600 9px 'Inter';letter-spacing:1.5px}
+.p2 .pt{color:var(--c);background:color-mix(in srgb,var(--c) 10%,transparent);border-left:2px solid var(--c)}
+.p2 .pplus{border:1px dashed rgba(255,255,255,.07);color:#A3ACB9}
+.p2 .week span{color:#6B7480} .p2 .week i{border:1.5px solid #6B7480} .p2 .week i.done{background:#2EE59D;border-color:#2EE59D}
+.p2 .week i.half{background:linear-gradient(90deg,#2EE59D 50%,transparent 50%);border-color:#2EE59D} .p2 .week i.on{border-color:#F4F6F8;box-shadow:0 0 0 3px rgba(255,255,255,.07)}
+.p2 .mod{border-color:color-mix(in srgb,var(--c) 35%,transparent);}
+.p2 .band{margin:-12px -12px 4px;padding:8px 12px;border-radius:15px 15px 0 0;display:flex;justify-content:center;position:relative;
+      font:600 11px/1 'Barlow Condensed';letter-spacing:1.6px;color:#071018} .p2 .band i{position:absolute;right:12px;font-style:normal;opacity:.7}
+.p2 .band{background:var(--c)}
+.p2 .ml{font:600 9.5px 'Inter';letter-spacing:1.2px;color:#6B7480}
+.p2 .mv{font:700 32px/1 'Barlow Condensed'} .p2 .ms{color:#6B7480} .p2 .ms b{color:#F4F6F8}
+.p2 .hr{background:rgba(255,255,255,.07)} .p2 .weak{color:#A3ACB9} .p2 .weak > b{color:#F4F6F8;font-family:'Barlow Condensed'}
+.p2 .mbtn{background:#0B0E13} .p2 .ex div{background:#0B0E13;font-family:'Barlow Condensed'}
+.p2 .rk{color:#A3ACB9} .p2 .rk b{color:#F4F6F8;font:700 16px 'Barlow Condensed'}
+.p2 .tabs{border-top:1px solid rgba(255,255,255,.07);background:#0B0E13} .p2 .tabs div{color:#6B7480} .p2 .tabs .on{color:#F4F6F8}
+.p2 .tabs .on i{background:#FF6A2B}
+
+.p3{background:linear-gradient(180deg,#06202E 0%,#03111B 45%,#020A12 100%);font-family:'Inter';color:#F1F7F9}
+.p3 .card{background:rgba(255,255,255,.045);border-radius:22px;border:1px solid rgba(255,255,255,.08);box-shadow:0 10px 30px rgba(0,0,0,.35);padding:12px;backdrop-filter:blur(10px);}
+.p3 .lab{font:600 10.5px/1 'Inter';letter-spacing:2px;color:#6E8A96}
+.p3 .mark{font:700 18px 'Space Grotesk';color:#5EEAD4} .p3 .helm{color:#F2CC6B}
+.p3 .cd b{font:700 60px/0.95 'Space Grotesk';color:#F2CC6B;letter-spacing:-2px}
+.p3 .cd em{color:#6E8A96;font-size:30px} .p3 .cd span{color:#6E8A96;letter-spacing:2px}
+.p3 .stat{background:rgba(0,0,0,.22);border-radius:16px;}
+.p3 .sv{font:700 30px/1 'Space Grotesk';color:var(--c)} .p3 .sl{color:#A9C1CA} .p3 .sp{color:#6E8A96}
+.p3 .trk{background:rgba(255,255,255,.08)}
+.p3 .pts{font:700 13px 'Space Grotesk';color:#F2CC6B} .p3 .pts b{font-size:18px}
+.p3 .task{background:color-mix(in srgb,var(--c) 10%,transparent);border-left:3px solid var(--c);border-radius:14px;color:var(--c)}
+.p3 .btns .f{background:var(--c);color:#06131B} .p3 .btns .o{border:1px solid color-mix(in srgb,var(--c) 50%,transparent)}
+.p3 .seg{background:rgba(0,0,0,.22)} .p3 .seg b{background:rgba(255,255,255,.045);color:#F1F7F9} .p3 .seg span{color:#6E8A96}
+.p3 .pd{font:700 14px 'Space Grotesk'} .p3 .pd small{color:#5EEAD4;font:600 9px 'Inter';letter-spacing:1.5px}
+.p3 .pt{color:var(--c);background:color-mix(in srgb,var(--c) 10%,transparent);border-left:2px solid var(--c)}
+.p3 .pplus{border:1px dashed rgba(255,255,255,.08);color:#A9C1CA}
+.p3 .week span{color:#6E8A96} .p3 .week i{border:1.5px solid #6E8A96} .p3 .week i.done{background:#5EEAD4;border-color:#5EEAD4}
+.p3 .week i.half{background:linear-gradient(90deg,#5EEAD4 50%,transparent 50%);border-color:#5EEAD4} .p3 .week i.on{border-color:#F1F7F9;box-shadow:0 0 0 3px rgba(255,255,255,.08)}
+.p3 .mod{border-color:color-mix(in srgb,var(--c) 35%,transparent);}
+.p3 .band{margin:-12px -12px 4px;padding:9px 12px;border-radius:21px 21px 0 0;display:flex;justify-content:center;position:relative;
+          background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--c) 30%,transparent),transparent)!important;font:600 11px/1 'Space Grotesk';letter-spacing:2px;color:var(--c)} .p3 .band i{position:absolute;right:12px;font-style:normal;color:#6E8A96}
+.p3 .band{background:var(--c)}
+.p3 .ml{font:600 9.5px 'Inter';letter-spacing:1.2px;color:#6E8A96}
+.p3 .mv{font:700 32px/1 'Space Grotesk'} .p3 .ms{color:#6E8A96} .p3 .ms b{color:#F1F7F9}
+.p3 .hr{background:rgba(255,255,255,.08)} .p3 .weak{color:#A9C1CA} .p3 .weak > b{color:#F1F7F9;font-family:'Space Grotesk'}
+.p3 .mbtn{background:rgba(0,0,0,.22)} .p3 .ex div{background:rgba(0,0,0,.22);font-family:'Space Grotesk'}
+.p3 .rk{color:#A9C1CA} .p3 .rk b{color:#F1F7F9;font:700 16px 'Space Grotesk'}
+.p3 .tabs{border-top:1px solid rgba(255,255,255,.08);background:rgba(0,0,0,.25)} .p3 .tabs div{color:#6E8A96} .p3 .tabs .on{color:#5EEAD4}
+.p3 .tabs .on i{background:#5EEAD4}
+</style></head><body>
+<h1>INICI · 3 PROPOSTES D'ESTIL</h1>
+<p class="intro">Mateixa organització que ara (hero · Avui · Planificació · Estudi + Entrenament · barra de pestanyes). Canvia només l'estil: colors (també el d'Estudi i el de Fit), tipus i mides de lletra, vores, espais. Dades d'exemple.</p>
+<div class="grid"><div class="col cur"><div class="pname">ARA</div><div class="psub">L'Inici d'avui (opció G), com a referència.</div><img src="inici_actual.png"></div>
+
+<div class="col"><div class="pname">1 · NET</div><div class="psub">Mateixa identitat petroli, menys soroll: sense vores, més aire, jerarquia per mida i no per color.</div>
+<div class="phone p1">
+ <div class="card hero">
+   <div class="hrow"><span class="mark">V</span><span class="lab">PER A L'EXAMEN TEÒRIC</span><span class="helm">⛑</span></div>
+   <div class="cd"><div><b>01</b><span>MESOS</span></div><em>:</em><div><b>20</b><span>DIES</span></div></div>
+   <div class="stats"><div class="stat" style="--c:#2DD4BF">
+        <div class="sv">12,5<small>h</small></div><div class="sl">Estudi aquesta setmana</div><div class="trk" style="width:100%"><div style="width:83%;background:#2DD4BF"></div></div><div class="sp">12,5 / 15 h planificat</div></div><div class="stat" style="--c:#F97316">
+        <div class="sv">3<small></small></div><div class="sl">Entrenaments aquesta setmana</div><div class="trk" style="width:100%"><div style="width:75%;background:#F97316"></div></div><div class="sp">3 / 4 planificat</div></div></div>
+ </div>
+ <div class="card">
+   <div class="hrow2"><span class="lab">AVUI</span><span class="pts"><span><b>32</b> / 45 pts</span><div class="trk" style="width:64px"><div style="width:71%;background:#F5C451"></div></div></span></div>
+   <div class="task" style="--c:#2DD4BF"><span>📖 T8 · Teoria del foc <small>2h</small></span><span class="btns"><i class="o">✓</i><i class="f">▶</i></span></div>
+   <div class="task" style="--c:#F97316"><span>🌲 I. Vegetació</span><span class="btns"><i class="f">⏱</i></span></div>
+ </div>
+ <div class="card">
+   <div class="hrow2"><span class="lab">PLANIFICACIÓ</span><span class="seg"><b>Setmana</b><span>Mes</span></span></div>
+   <div class="plan"><div><div class="pd"><small>AVUI</small> Dj 10</div><div class="pt" style="--c:#2DD4BF">T8 · Teoria del… <small>2h</small></div><div class="pt" style="--c:#F97316">I. Vegetació</div></div>
+     <div><div class="pd"><small>DEMÀ</small> Dv 11</div><div class="pplus">+ Planificar</div></div></div>
+   <div class="week"><div><span>Dl</span><i class="done"></i></div><div><span>Dt</span><i class="done"></i></div><div><span>Dc</span><i class="half"></i></div><div><span>Dj</span><i class="on"></i></div><div><span>Dv</span><i class=""></i></div><div><span>Ds</span><i class=""></i></div><div><span>Dg</span><i class=""></i></div></div>
+ </div>
+ <div class="mods">
+  <div class="card mod" style="--c:#2DD4BF"><div class="band"><span>📖 ESTUDI</span><i>›</i></div>
+    <div class="two"><div><div class="ml">TESTS</div><div class="mv" style="color:#2DD4BF">6,4</div></div><div><div class="ml">SIMULACRES</div><div class="mv" style="color:#2DD4BF">5,8</div></div></div>
+    <div class="ms"><b>142</b> preguntes · +36 setm.</div><div class="hr"></div>
+    <div class="ml">MÉS FLUIX</div><div class="weak"><span><b style="color:#2DD4BF">T13</b> Hidràulica</span><b>4,2</b></div>
+    <div class="mbtn" style="color:#2DD4BF">📋 Test ràpid</div></div>
+  <div class="card mod" style="--c:#F97316"><div class="band"><span>🏋 ENTRENAMENT</span><i>›</i></div>
+    <div class="nf"><div class="ml">NOTA FÍSICA</div><div class="mv" style="color:#F5C451">6,9</div></div>
+    <div class="ex"><div><span style="color:#7CC47F">●</span>7,2</div><div><span style="color:#E9A55A">●</span>6,5</div><div><span style="color:#5CC8F2">●</span>7,0</div></div>
+    <div class="hr"></div><div class="ml">RÀNQUING</div>
+    <div class="rk"><b>3r</b> de 12 · Torn Manresa</div><div class="rk"><b>18è</b> de 240 · Comunitat</div></div>
+ </div>
+ <div class="tabs"><div class="on"><i></i>Inici</div><div class=""><i></i>Fit</div><div class=""><i></i>Study</div><div class=""><i></i>Rànquing</div><div class=""><i></i>Perfil</div></div>
+</div></div>
+<div class="col"><div class="pname">2 · ESPORTIU</div><div class="psub">Gairebé negre, colors més vius (verd menta i taronja intens), números grans i condensats, text en Inter.</div>
+<div class="phone p2">
+ <div class="card hero">
+   <div class="hrow"><span class="mark">V</span><span class="lab">PER A L'EXAMEN TEÒRIC</span><span class="helm">⛑</span></div>
+   <div class="cd"><div><b>01</b><span>MESOS</span></div><em>:</em><div><b>20</b><span>DIES</span></div></div>
+   <div class="stats"><div class="stat" style="--c:#2EE59D">
+        <div class="sv">12,5<small>h</small></div><div class="sl">Estudi aquesta setmana</div><div class="trk" style="width:100%"><div style="width:83%;background:#2EE59D"></div></div><div class="sp">12,5 / 15 h planificat</div></div><div class="stat" style="--c:#FF6A2B">
+        <div class="sv">3<small></small></div><div class="sl">Entrenaments aquesta setmana</div><div class="trk" style="width:100%"><div style="width:75%;background:#FF6A2B"></div></div><div class="sp">3 / 4 planificat</div></div></div>
+ </div>
+ <div class="card">
+   <div class="hrow2"><span class="lab">AVUI</span><span class="pts"><span><b>32</b> / 45 pts</span><div class="trk" style="width:64px"><div style="width:71%;background:#FFC940"></div></div></span></div>
+   <div class="task" style="--c:#2EE59D"><span>📖 T8 · Teoria del foc <small>2h</small></span><span class="btns"><i class="o">✓</i><i class="f">▶</i></span></div>
+   <div class="task" style="--c:#FF6A2B"><span>🌲 I. Vegetació</span><span class="btns"><i class="f">⏱</i></span></div>
+ </div>
+ <div class="card">
+   <div class="hrow2"><span class="lab">PLANIFICACIÓ</span><span class="seg"><b>Setmana</b><span>Mes</span></span></div>
+   <div class="plan"><div><div class="pd"><small>AVUI</small> Dj 10</div><div class="pt" style="--c:#2EE59D">T8 · Teoria del… <small>2h</small></div><div class="pt" style="--c:#FF6A2B">I. Vegetació</div></div>
+     <div><div class="pd"><small>DEMÀ</small> Dv 11</div><div class="pplus">+ Planificar</div></div></div>
+   <div class="week"><div><span>Dl</span><i class="done"></i></div><div><span>Dt</span><i class="done"></i></div><div><span>Dc</span><i class="half"></i></div><div><span>Dj</span><i class="on"></i></div><div><span>Dv</span><i class=""></i></div><div><span>Ds</span><i class=""></i></div><div><span>Dg</span><i class=""></i></div></div>
+ </div>
+ <div class="mods">
+  <div class="card mod" style="--c:#2EE59D"><div class="band"><span>📖 ESTUDI</span><i>›</i></div>
+    <div class="two"><div><div class="ml">TESTS</div><div class="mv" style="color:#2EE59D">6,4</div></div><div><div class="ml">SIMULACRES</div><div class="mv" style="color:#2EE59D">5,8</div></div></div>
+    <div class="ms"><b>142</b> preguntes · +36 setm.</div><div class="hr"></div>
+    <div class="ml">MÉS FLUIX</div><div class="weak"><span><b style="color:#2EE59D">T13</b> Hidràulica</span><b>4,2</b></div>
+    <div class="mbtn" style="color:#2EE59D">📋 Test ràpid</div></div>
+  <div class="card mod" style="--c:#FF6A2B"><div class="band"><span>🏋 ENTRENAMENT</span><i>›</i></div>
+    <div class="nf"><div class="ml">NOTA FÍSICA</div><div class="mv" style="color:#FFC940">6,9</div></div>
+    <div class="ex"><div><span style="color:#7CC47F">●</span>7,2</div><div><span style="color:#E9A55A">●</span>6,5</div><div><span style="color:#5CC8F2">●</span>7,0</div></div>
+    <div class="hr"></div><div class="ml">RÀNQUING</div>
+    <div class="rk"><b>3r</b> de 12 · Torn Manresa</div><div class="rk"><b>18è</b> de 240 · Comunitat</div></div>
+ </div>
+ <div class="tabs"><div class="on"><i></i>Inici</div><div class=""><i></i>Fit</div><div class=""><i></i>Study</div><div class=""><i></i>Rànquing</div><div class=""><i></i>Perfil</div></div>
+</div></div>
+<div class="col"><div class="pname">3 · PREMIUM</div><div class="psub">Petroli profund amb degradats subtils i vidre; xifres en Space Grotesk, colors més suaus i elegants.</div>
+<div class="phone p3">
+ <div class="card hero">
+   <div class="hrow"><span class="mark">V</span><span class="lab">PER A L'EXAMEN TEÒRIC</span><span class="helm">⛑</span></div>
+   <div class="cd"><div><b>01</b><span>MESOS</span></div><em>:</em><div><b>20</b><span>DIES</span></div></div>
+   <div class="stats"><div class="stat" style="--c:#5EEAD4">
+        <div class="sv">12,5<small>h</small></div><div class="sl">Estudi aquesta setmana</div><div class="trk" style="width:100%"><div style="width:83%;background:#5EEAD4"></div></div><div class="sp">12,5 / 15 h planificat</div></div><div class="stat" style="--c:#FB923C">
+        <div class="sv">3<small></small></div><div class="sl">Entrenaments aquesta setmana</div><div class="trk" style="width:100%"><div style="width:75%;background:#FB923C"></div></div><div class="sp">3 / 4 planificat</div></div></div>
+ </div>
+ <div class="card">
+   <div class="hrow2"><span class="lab">AVUI</span><span class="pts"><span><b>32</b> / 45 pts</span><div class="trk" style="width:64px"><div style="width:71%;background:#F2CC6B"></div></div></span></div>
+   <div class="task" style="--c:#5EEAD4"><span>📖 T8 · Teoria del foc <small>2h</small></span><span class="btns"><i class="o">✓</i><i class="f">▶</i></span></div>
+   <div class="task" style="--c:#FB923C"><span>🌲 I. Vegetació</span><span class="btns"><i class="f">⏱</i></span></div>
+ </div>
+ <div class="card">
+   <div class="hrow2"><span class="lab">PLANIFICACIÓ</span><span class="seg"><b>Setmana</b><span>Mes</span></span></div>
+   <div class="plan"><div><div class="pd"><small>AVUI</small> Dj 10</div><div class="pt" style="--c:#5EEAD4">T8 · Teoria del… <small>2h</small></div><div class="pt" style="--c:#FB923C">I. Vegetació</div></div>
+     <div><div class="pd"><small>DEMÀ</small> Dv 11</div><div class="pplus">+ Planificar</div></div></div>
+   <div class="week"><div><span>Dl</span><i class="done"></i></div><div><span>Dt</span><i class="done"></i></div><div><span>Dc</span><i class="half"></i></div><div><span>Dj</span><i class="on"></i></div><div><span>Dv</span><i class=""></i></div><div><span>Ds</span><i class=""></i></div><div><span>Dg</span><i class=""></i></div></div>
+ </div>
+ <div class="mods">
+  <div class="card mod" style="--c:#5EEAD4"><div class="band"><span>📖 ESTUDI</span><i>›</i></div>
+    <div class="two"><div><div class="ml">TESTS</div><div class="mv" style="color:#5EEAD4">6,4</div></div><div><div class="ml">SIMULACRES</div><div class="mv" style="color:#5EEAD4">5,8</div></div></div>
+    <div class="ms"><b>142</b> preguntes · +36 setm.</div><div class="hr"></div>
+    <div class="ml">MÉS FLUIX</div><div class="weak"><span><b style="color:#5EEAD4">T13</b> Hidràulica</span><b>4,2</b></div>
+    <div class="mbtn" style="color:#5EEAD4">📋 Test ràpid</div></div>
+  <div class="card mod" style="--c:#FB923C"><div class="band"><span>🏋 ENTRENAMENT</span><i>›</i></div>
+    <div class="nf"><div class="ml">NOTA FÍSICA</div><div class="mv" style="color:#F2CC6B">6,9</div></div>
+    <div class="ex"><div><span style="color:#7CC47F">●</span>7,2</div><div><span style="color:#E9A55A">●</span>6,5</div><div><span style="color:#5CC8F2">●</span>7,0</div></div>
+    <div class="hr"></div><div class="ml">RÀNQUING</div>
+    <div class="rk"><b>3r</b> de 12 · Torn Manresa</div><div class="rk"><b>18è</b> de 240 · Comunitat</div></div>
+ </div>
+ <div class="tabs"><div class="on"><i></i>Inici</div><div class=""><i></i>Fit</div><div class=""><i></i>Study</div><div class=""><i></i>Rànquing</div><div class=""><i></i>Perfil</div></div>
+</div></div></div></body></html>

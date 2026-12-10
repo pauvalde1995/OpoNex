@@ -1,5 +1,5 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { syncAccount, signOutUserData, withTimeout } from '@/core/sync/userData';
+import { syncAccount, signOutUserData, discardOrphanData, withTimeout } from '@/core/sync/userData';
 import type { AuthError, Session } from '@supabase/supabase-js';
 import { supabase, isSupabaseConfigured } from '@/core/supabase';
 import { BAREM_KEY } from '@/features/fit/types';
@@ -213,6 +213,7 @@ export function onAliasConflict(cb: (on: boolean) => void): () => void {
 export async function resolveAliasConflict(alias: string): Promise<string | null> {
   const clean = alias.trim();
   if (clean.length < ALIAS_MIN) return `Mínim ${ALIAS_MIN} caràcters.`;
+  if (isAliasOffensive(clean)) return ALIAS_OFFENSIVE_MSG;
   if ((await isAliasAvailable(clean)) === false) return "Aquest nickname també està agafat.";
   const session = await getSession();
   const base = (await readPending()) ?? (await readUserInfo()) ?? (await onboardingFromAccount());
@@ -252,6 +253,7 @@ export async function updateProfile(
   if (patch.alias !== undefined) {
     const alias = patch.alias.trim();
     if (alias.length < ALIAS_MIN) return { ok: false, error: `Mínim ${ALIAS_MIN} caràcters.` };
+    if (isAliasOffensive(alias)) return { ok: false, error: ALIAS_OFFENSIVE_MSG };
     next.alias = alias;
     if (alias.toLowerCase() !== current.alias.trim().toLowerCase()) {
       const free = await isAliasAvailable(alias);
@@ -282,6 +284,33 @@ export async function isAliasAvailable(alias: string): Promise<boolean | null> {
     return null;
   }
 }
+
+// Filtre de noms ofensius (04/12/2026, App Store 1.2). Llista curta i deliberada
+// (català i castellà): el que se n'escapi es resol amb les denúncies del rànquing.
+// Sense accents i amb els números «leet» desfets (p0rn0 → porno).
+//  · LLARGUES: es busquen DINS del nom (pauGilipollas).
+//  · CURTES: només com a paraula sencera, perquè surten dins de noms normals
+//    (diPUTAdo, PENElope, mariCARmen, VERGAra, POLLAstre).
+const BAD_INSIDE = [
+  'hijodeputa', 'filldeputa', 'putamadre', 'gilipolla', 'imbecil', 'subnormal', 'retrasado', 'maricon',
+  'bollera', 'travelo', 'mierda', 'cabron', 'collons', 'follar', 'porno', 'hitler', 'negrata', 'sudaca',
+  'violador', 'pedofil', 'pederasta', 'mamada', 'chupamela', 'xupamela', 'pollon',
+];
+const BAD_WORD = ['puta', 'puto', 'putes', 'merda', 'polla', 'verga', 'zorra', 'guarra', 'coño', 'cony', 'culo', 'pene', 'nazi', 'kkk', 'marica'];
+const fold = (t: string) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+  .replace(/0/g, 'o').replace(/1/g, 'i').replace(/3/g, 'e').replace(/4/g, 'a').replace(/5/g, 's').replace(/7/g, 't');
+const INSIDE = BAD_INSIDE.map(fold);
+const WORD = new Set(BAD_WORD.map(w => fold(w).replace(/[^a-z]/g, '')));
+
+/** El nom d'usuari conté una paraula ofensiva? */
+export function isAliasOffensive(alias: string): boolean {
+  // Paraules: es parteix per separadors i per majúscules (PauPuta → pau · puta)
+  const words = alias.replace(/([a-zà-ÿ])([A-ZÀ-Ý])/g, '$1 $2').split(/[^A-Za-zÀ-ÿ0-9]+/).map(w => fold(w).replace(/[^a-z]/g, ''));
+  if (words.some(w => WORD.has(w))) return true;
+  const all = fold(alias).replace(/[^a-z]/g, '');
+  return INSIDE.some(w => all.includes(w));
+}
+export const ALIAS_OFFENSIVE_MSG = 'Aquest nom no està permès. Tria\'n un altre.';
 
 export const ALIAS_TAKEN_MSG = "Aquest nom d'usuari ja està agafat. Torna enrere i tria'n un altre.";
 
@@ -321,6 +350,7 @@ export async function signUp(email: string, password: string, d: OnboardingData)
   // Es torna a mirar just abans de crear el compte: entre el pas de Perfil i
   // aquí algú altre l'hauria pogut agafar, i un compte sense perfil vàlid
   // quedaria penjat.
+  if (isAliasOffensive(d.alias)) return { status: 'error', message: ALIAS_OFFENSIVE_MSG };
   if ((await isAliasAvailable(d.alias)) === false) return { status: 'error', message: ALIAS_TAKEN_MSG };
   await saveOnboardingLocal(d);
   try {
@@ -338,6 +368,10 @@ export async function signUp(email: string, password: string, d: OnboardingData)
     if (data.user && data.user.identities?.length === 0) {
       return { status: 'error', message: 'Ja hi ha un compte amb aquest correu. Inicia sessió.' };
     }
+    // Compte NOU: comença net (fora les dades del dispositiu sense propietari); el
+    // barem i l'objectiu de l'onboarding es tornen a escriure (Pau, 10/12/2026)
+    await discardOrphanData();
+    await applyLocally(d);
     if (!data.session || !data.user) return { status: 'confirm' };
     await syncProfile(data.user.id);
     await withTimeout(syncAccount(data.user.id), 6000);
@@ -372,6 +406,46 @@ export async function signOut(): Promise<void> {
   if (supabase) await supabase.auth.signOut().catch(() => undefined);
   await AsyncStorage.multiRemove([LOCAL_PROFILE_KEY, PENDING_KEY, USER_INFO_KEY]);
   await setAliasConflict(false);
+}
+
+/**
+ * Esborra el compte i TOTES les dades del dispositiu (04/12/2026, requisit de
+ * Google Play i l'App Store). Al servidor ho fa `esborrar_compte()` (26_botigues.sql).
+ * Res no es puja abans: el compte deixa d'existir, no té sentit sincronitzar.
+ */
+export async function deleteAccount(): Promise<AuthResult> {
+  if (!supabase) return { status: 'error', message: 'No hi ha connexió amb el servidor.' };
+  const { error } = await supabase.rpc('esborrar_compte');
+  if (error) return { status: 'error', message: message(error) };
+  await supabase.auth.signOut({ scope: 'local' }).catch(() => undefined);
+  await AsyncStorage.clear().catch(() => undefined);
+  await setAliasConflict(false);
+  return { status: 'ok' };
+}
+
+// ── Recuperar la contrasenya (04/12/2026) ──────────────────────────────────
+// Amb CODI i no amb enllaç: un enllaç hauria d'obrir l'app (deep link) i al web o
+// des d'un altre dispositiu no funcionaria. 🔴 Cal que la plantilla «Reset Password»
+// de Supabase (Authentication → Emails) porti {{ .Token }}.
+
+/** Envia el codi de recuperació al correu. */
+export async function requestPasswordReset(email: string): Promise<AuthResult> {
+  if (!supabase) return { status: 'error', message: 'No hi ha connexió amb el servidor.' };
+  const { error } = await supabase.auth.resetPasswordForEmail(email.trim().toLowerCase());
+  return error ? { status: 'error', message: message(error) } : { status: 'ok' };
+}
+
+/** Comprova el codi i posa la contrasenya nova. Si va bé, la sessió queda iniciada. */
+export async function resetPasswordWithCode(email: string, code: string, password: string): Promise<AuthResult> {
+  if (!supabase) return { status: 'error', message: 'No hi ha connexió amb el servidor.' };
+  const { error } = await supabase.auth.verifyOtp({ email: email.trim().toLowerCase(), token: code.trim(), type: 'recovery' });
+  if (error) {
+    const c = (error as AuthError).code;
+    return { status: 'error', message: c === 'otp_expired' || /token|otp/i.test(error.message)
+      ? 'El codi no és correcte o ha caducat. Demana\'n un de nou.' : message(error) };
+  }
+  const { error: e2 } = await supabase.auth.updateUser({ password });
+  return e2 ? { status: 'error', message: message(e2) } : { status: 'ok' };
 }
 
 export async function readUserInfo(): Promise<OnboardingData | null> {
