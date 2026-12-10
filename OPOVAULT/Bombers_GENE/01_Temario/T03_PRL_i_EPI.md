@@ -372,7 +372,13 @@ de **falta** segons el règim disciplinari dels funcionaris públics.
 
 **Assumpció personal (art. 30.5).** 🔴 A les empreses de **fins a 10 treballadors**,
 **l'empresari pot assumir personalment** aquestes funcions, sempre que **desenvolupi de forma
-habitual la seva activitat al centre de treball** i **tingui la capacitat necessària**.
+habitual la seva activitat al centre de treball** i **tingui la capacitat necessària**. La
+mateixa possibilitat la té l'empresari que, complint aquests requisits, ocupi **fins a 25
+treballadors**, sempre que l'empresa tingui **un únic centre de treball**.
+
+> ⚠️ **Modificat per la Llei 14/2013 (d'emprenedors):** el límit de **25 treballadors amb un
+> sol centre** el va afegir aquesta llei; el text consolidat del BOE (actualitzat el 09/04/2026)
+> el recull. Material que només digui «fins a 10» està incomplet.
 
 **Garanties dels treballadors designats (art. 30.4).** No poden **patir cap perjudici** per
 aquesta activitat, gaudeixen de les garanties dels representants dels treballadors i han de
@@ -485,7 +491,7 @@ L'empresariat ha de proporcionar-los els **mitjans i la formació** necessaris.
 > - **Comitè de seguretat i salut** = **òrgan paritari**, obligatori a partir de **50**
 >   treballadors, es reuneix **trimestralment**.
 > - Xifres que es creuen: **6** (llindar de participació per representants, art. 34) · **50**
->   (comitè **i** primer tram de 2 delegats) · **10** (assumpció personal per l'empresari).
+>   (comitè **i** primer tram de 2 delegats) · **10** (assumpció personal per l'empresari; **25** si té un sol centre).
 
 ### 1.6.5. Col·laboració amb la Inspecció de Treball (art. 40)
 Els treballadors i els seus representants **poden recórrer a la Inspecció de Treball i
@@ -511,6 +517,8 @@ seguretat i salut** i al **delegat de prevenció**.
   les condicions de seguretat i salut. *(Avui **INSST**, abans INSHT.)*
 - **Art. 9 · Inspecció de Treball i Seguretat Social** — funció de **vigilància i control** de la
   normativa de PRL; pot **proposar sancions** i, si escau, la **paralització** (art. 44, §1.8).
+  També **assessora i informa** empreses i treballadors sobre com complir millor la normativa
+  (art. 9.1.b).
 - **Art. 10 · Administracions competents en matèria sanitària** i **art. 11 · Coordinació
   administrativa** — articulen sanitat, treball i indústria.
 - **Art. 12 · Participació d'empresaris i treballadors** i **art. 13 · Comissió Nacional de
@@ -813,6 +821,7 @@ Tema sense fórmules: el que es pregunta són **xifres, terminis i llindars**.
 |:--:|---|---|
 | **6** treballadors | A partir d'aquí la participació es canalitza pels **representants** | Llei 31/1995, art. 34.1 |
 | **10** treballadors | Fins aquí l'**empresari pot assumir personalment** la prevenció | art. 30.5 |
+| **25** treballadors | Fins aquí també, si l'empresa té **un únic centre de treball** | art. 30.5 (Llei 14/2013) |
 | **30** treballadors | Fins aquí, **1 delegat** = el **delegat de personal** | art. 35.2 |
 | **31–49** | **1 delegat**, elegit pels delegats de personal | art. 35.2 |
 | **50** treballadors | 🔴 **2 delegats** **i** obligació de **comitè de seguretat i salut** | arts. 35.2 i 38.2 |
@@ -943,7 +952,7 @@ Tema sense fórmules: el que es pregunta són **xifres, terminis i llindars**.
 |---|---|---|
 | **Categories d'EPI** | **Reglament (UE) 2016/425, Annex I** | 🔴 **NO són al RD 773/1997** (verificat: 0 ocurrències de «categor» en tot el RD). Mateix parany que les euroclasses atribuïdes al RD 842/2013 quan són al DB-SI (→ [[T23_Prevencio_incendis\|T23]]) |
 | **Definició de categoria II** | «Riscos **diferents** dels de I i III» | L'examen (`81/19.1#95`) la parafraseja com «grau mitjà o elevat sense conseqüències mortals o irreversibles». Equivalent, però **no literal** |
-| **Assumpció personal per l'empresari** | **Fins a 10** treballadors (art. 30.5) | La xifra la va apujar la **Llei 25/2009**; textos antics diuen **6**. ⚠️ Material desactualitzat pot donar 6 |
+| **Assumpció personal per l'empresari** | **Fins a 10** treballadors, o **fins a 25** amb un únic centre (art. 30.5) | El 10 el va fixar la **Llei 25/2009** (textos antics diuen **6**) i el 25 l'afegeix la **Llei 14/2013**. ⚠️ Material desactualitzat pot donar 6, o només 10 |
 | **Dues paralitzacions** | Art. **21.3** (representants) vs art. **44** (inspector) | Són **mecanismes diferents**; és fàcil que una pregunta els creui |
 | **Sancions derogades** | Arts. **45–52** derogats pel RDL 5/2000 | El règim sancionador viu ara a la **LISOS**, no a la Llei 31/1995 |
 | **Nombre de delegats a 1.500 treballadors** | **5** (tram 1.001–2.000) | La pregunta que ho demanava (`81/21#31`) **va ser anul·lada** per citar una «Llei 31/1985» inexistent |
@@ -959,4 +968,6 @@ Tema sense fórmules: el que es pregunta són **xifres, terminis i llindars**.
 2026-07-19 (2a passada) · Bloc C reescrit sencer contra el text OFICIAL de les bases (abans es basava en el resum de _Index_Temari.md): de 3 apartats passa a 7 (§9–§15). AFEGIT §9 normativa desplegament, §11 tipus d'EPI (annex II), §12 aspectes, §13 categories + mòduls d'avaluació, §14 marcatge, §15 informació.
 2026-07-26 (creuament del banc) · Revisades les 15 preguntes oficials tagejades tema 3: 11 cobertes pel cos (citades a l'Annex), 4 fora de l'abast 2026 (3 toxicologia VLA/TLV-TWA/DL50 = 81/19.2#19, 81/21#47, 81/23#59 → T27/T20; 1 regles d'or elèctriques 81/21#51 → T11). Cap pregunta de PRL/EPI mal tagejada sota altre tema (verificat per keywords). Afegida clau d'examen del comitè trimestral (81/19.2#75) i documentats els 4 IDs fora d'abast a l'Annex. CONCLUSIÓ: cap forat dins l'abast real de T3.
 2026-07-26 · REESTRUCTURAT segons l'esquema de Pau (revisió V1): de 3 blocs A/B/C a 2 seccions numerades — (1) Llei 31/1995 amb 1.1–1.6 (objecte/àmbit/definicions · principis · equips de treball i mitjans de protecció · drets i obligacions · serveis de prevenció · informació, consulta i participació) i (2) EPI amb 2.1–2.4 (tipus i aspectes · categories · marcatge · informació). Art. 17 (equips de treball) tret com a apartat propi 1.3. Numeració de subseccions 1.1.1…, actualitzades TOTES les referències internes §N. EXHAUSTIVITAT: afegits els capítols de la Llei que no demanen les bases però hi són — 1.7 Política de prevenció i organismes (Cap. II, arts. 5–13: INSST art. 8, Inspecció art. 9, Comissió Nacional art. 13) i 1.8 Fabricants i responsabilitats (Cap. VI–VII, arts. 41–54: obligacions fabricants art. 41, paralització per l'inspector art. 44, derogació d'infraccions per RDL 5/2000). Annex ampliat amb secció «Què falta als Annexos» (RD 39/1997, RDL 5/2000/LISOS, normes EN). Fórmules: +fila 10 anys declaració UE i +fila 7 capítols de la Llei.
+2026-12-10 · Passada impugnador P03: art. 30.5 posat al dia amb la Llei 14/2013 (fins a 25 treballadors si l'empresa té un únic centre de treball), verificat al consolidat del BOE (09/04/2026). Tocats §1.5, el requadre de xifres, la taula de xifres i la de discrepàncies. Al banc, SERV-01 i SERV-06 ajustades.
+2026-12-10 · §1.7: afegida la funció d'assessorament i informació de la Inspecció (art. 9.1.b), que el banc ja pregunta (P03-ORG-05).
 -->

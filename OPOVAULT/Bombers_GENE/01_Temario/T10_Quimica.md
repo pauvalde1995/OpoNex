@@ -147,6 +147,8 @@ Una **reacció química** és un procés mitjançant el qual una o més substàn
 #### 4.1.1. Reacció de síntesi
 Unió de dues o més substàncies simples per formar un compost més complex: **A + B → AB**. *Exemple aplicat (compostos extintors):* l'hidròxid de calci (calç viva apagada) es forma quan la calç viva reacciona amb aigua: **CaO + nH₂O → Ca(OH)₂**. Aquest hidròxid s'empra en pastes extinguidores per neutralitzar gasos àcids i calor.
 
+> ⚠️ **Errada al temari oficial:** el manual diu «hidròxid de calci (calç viva apagada)»; el correcte és **calç apagada** = Ca(OH)₂. La **calç viva** és l'òxid de calci (CaO), el reactiu de la mateixa equació.
+
 #### 4.1.2. Reacció de descomposició
 Un compost es divideix en dues o més substàncies més simples, sovint per acció de calor (**piròlisi**): **AB → A + B**. *Exemple en incendis (degradació tèrmica de materials orgànics):* C₆H₁₀O₅ (cel·lulosa) →(T↑)→ CxHy + CO + CO₂ + … Aquest procés genera gasos inflamables i fum tòxic, clau per a l'anàlisi de la cinètica de l'incendi i la ventilació de fum.
 
@@ -239,6 +241,8 @@ En qualsevol líquid, algunes molècules de la superfície passen a l'estat gas�
 El coneixement del punt crític és important en els gasos que es transporten liquats (per tenir el nitrogen líquid, la seva temperatura ha de ser inferior a −146,8 °C). El punt crític s'utilitza per classificar els gasos des del punt de vista físic:
 - **Gasos comprimits** (Tc inferior a −10 °C)
 - **Gasos liquats** (Tc entre −10 i 70 °C)
+
+> ⚠️ **Discrepància al temari oficial:** la classificació diu liquats = Tc entre −10 i 70 °C (§6.2.2) · la taula del mateix apartat dona al **butà** Tc = 152 °C, i el butà és el gas liquat típic: amb aquesta regla no quedaria classificat. A l'examen, no aplicar la regla dels 70 °C a gasos amb Tc > 70 °C com el butà.
 
 ### 6.3. Estat gasós
 
@@ -678,5 +682,6 @@ Les partícules dels líquids estan sotmeses a forces de les partícules veïnes
 2026-07-17 · Redacció inicial des del manual MAN.GRAL.004 (V.1, 01/02/2026). Text complet, exemples inclosos; netejat d'artefactes d'extracció i fórmules reconstruïdes. Figures genuïnament visuals marcades amb 📄.
 2026-07-18 · Afegides les tres seccions complementàries (convenció 8 del PLAN): `## Fórmules i xifres clau` amb la taula de **reaccions químiques** (11 tipus + combustió de metà i propà) que és la font de l'eina de tests de reaccions de l'app, més fórmules, constants, punt crític i densitats; `## Vocabulari` (~90 termes en 5 taules); `## Annex` (delta des de _Arxiu_Antic/T11: 28 entrades C + 5 D + 6 discrepàncies). L'Annex és més curt del normal perquè el manual GRAL.004 ja és molt complet, però conté 3 blocs sencers absents: àcids i bases, dissolucions i la classificació ADR dels gasos (aquesta última marcada com a rellevant per a T27).
 2026-11-21 · Aplicades les correccions oficials de la Guia Orientativa (`00_Raw/New/CORRECCIONS_GUIA_ORIENTATIVA_CONTINGUTS.pdf`).
+2026-12-09 · Errates (feedback Pau): §4.1.1 bloc ⚠️ Errada (calç apagada, no «calç viva apagada»); §6.2.2 bloc ⚠️ Discrepància (classificació física dels gasos vs Tc del butà, 152 °C).
 -->
 

@@ -3,7 +3,7 @@ tema: 4
 titol: Igualtat
 bloc: "A · Legislació general"
 font: "[[llei_19_2020.pdf]] · [[protocol-assetjament-sexual-2023.pdf]] · [[llei_17_2015.pdf]]"
-font_codi: Llei 19/2020 · Protocol d'assetjament (AdG 28/03/2023) · Llei 17/2015
+font_codi: Llei 19/2020 (vigència 10/11/2026) · Protocol d'assetjament (AdG 28/03/2023) · Llei 17/2015 (vigència 10/11/2026) · Llei 11/2026 (DOGC 9706, 13/07/2026; art. 77 i DA 23a, vigents des del 14/07/2026) · Llei 15/2026 (de 6 de novembre; vigent des del 10/11/2026)
 estat: revisat
 revisat: "2026-07-27 (V1 ✅ Pau — feedback aplicat i donat per bo)"
 preguntes: "[[P04_Igualtat]]"
@@ -31,6 +31,14 @@ fidelitat: alta (definicions literals; recorregut dels títols/capítols que cit
 > **Protocol d'assetjament**; **(3)** Llei 17/2015 pels seus **capítols I, III i IV**. Només
 > s'hi redacta el que les bases acoten (regla de Pau: *el que les bases no demanen NO es
 > redacta*); el que en queda fora es registra a l'[[#Annex|Annex]].
+>
+> ⚠️ **Llei 11/2026** (de mesures, DOGC 9706, 13/07/2026; **vigent des del 14/07/2026**) i
+> **Llei 15/2026**, de 6 de novembre (terminologia de discapacitat; **vigent des del 10/11/2026**)
+> modifiquen les dues lleis: **19/2020** — l'Organisme de Protecció i Promoció passa a ser
+> l'**Oficina d'Igualtat de Tracte i No-discriminació** (art. 77 i DA 23a de la 11/2026: art. 28.2,
+> arts. 33–36, 49, 51 i DA/DT/DF), i canvien l'**art. 1.3.i** i l'**art. 4.g** (15/2026) · **17/2015**
+> — art. 47.a.3r (15/2026). Cap recompte canvia. Cada apartat afectat diu el text vigent i porta a
+> sota un bloc ⚠️ amb el que deia abans *(regla R-DISCREPÀNCIA)*.
 
 ## Índex
 
@@ -72,7 +80,7 @@ fidelitat: alta (definicions literals; recorregut dels títols/capítols que cit
 
 # 1. Llei 19/2020, de 30 de desembre, d'igualtat de tracte i no-discriminació
 
-> Text consolidat DOGC 8307, **vigència 01/01/2022**. És la llei **general**: protegeix
+> Text consolidat DOGC 8307, **vigència 10/11/2026** (ja inclou les lleis 11/2026 i 15/2026). És la llei **general**: protegeix
 > davant de **qualsevol** motiu de discriminació. La 17/2015 (secció 3) és l'especial **per raó
 > de sexe**. N'entren els **títols I, II i III** (queden fora el IV, d'instruments, i el V, de
 > sancions → [[#Annex|Annex]]).
@@ -104,10 +112,16 @@ discriminació que prengui per pretext:
 | f | **Ideologia, opinió política** o d'altra índole o **conviccions ètiques** |
 | g | **Conviccions religioses**, i qualsevol manifestació d'**islamofòbia, cristianofòbia o judeofòbia** |
 | h | **Condició social o econòmica, situació administrativa, professió o condició de privació de llibertat**, i qualsevol manifestació d'**aporofòbia** o d'odi a les persones sense llar |
-| i | **Discapacitat** física, sensorial, intel·lectual o mental o altres tipus de **diversitat funcional** |
+| i | **Discapacitat** física, sensorial, intel·lectual o **psicosocial**, **pluridiscapacitat** o altres tipus de **diversitat de capacitats funcionals o de circumstàncies equiparables** |
 | j | **Alteracions de la salut, estat serològic o característiques genètiques** |
 | k | **Aspecte físic o indumentària** |
 | l | **Qualsevol altra característica**, circumstància o manifestació de la condició humana, **real o atribuïda**, reconeguda pels instruments de dret internacional |
+
+> ⚠️ **Modificat per la Llei 15/2026 (vigent des del 10/11/2026):** abans deia (lletra i)
+> «Discapacitat física, sensorial, intel·lectual o **mental** o altres tipus de **diversitat
+> funcional**» · ara diu «Discapacitat física, sensorial, intel·lectual o **psicosocial,
+> pluridiscapacitat** o altres tipus de **diversitat de capacitats funcionals o de circumstàncies
+> equiparables**» (art. 3 de la 15/2026). Continuen sent **12 motius** (a–l).
 
 > [!tip] Clau d'examen — l'objecte de la llei
 > `81/24#33` pregunta l'objecte i la correcta és la **transcripció literal de l'art. 1.1**
@@ -165,7 +179,12 @@ ordre alfabètic. Les que cauen i les que fan de **distractor**:
 *(La resta són **fòbies i ismes** definits un a un: antisemitisme, bifòbia, capacitisme,
 edatisme, estigmatització, homofòbia, racisme, romafòbia/antigitanisme, transfòbia, xenofòbia;
 més **feminicidis i violències masclistes**, **ordre de discriminar** i **situació
-administrativa**.)*
+administrativa**.)* El **capacitisme** (g) és *«l'aversió o la discriminació contra les persones
+amb discapacitat»*.
+
+> ⚠️ **Modificat per la Llei 15/2026 (vigent des del 10/11/2026):** abans deia (lletra g)
+> capacitisme = aversió o discriminació contra les persones amb **diversitat funcional** · ara diu
+> **amb discapacitat** (art. 4 de la 15/2026). Continuen sent **30 definicions** (a–d′).
 
 > [!warning] 🔴 CLAU D'EXAMEN DEL TEMA — els distractors surten del MATEIX article
 > Les **dues** preguntes oficials sobre «accions positives» construeixen els distractors amb
@@ -252,6 +271,18 @@ pública. El Govern ha de garantir la no-discriminació via **Inspecció de Treb
 **Promoció** del dret (27) · **planificació estratègica** (28) · **col·laboració entre
 institucions** (29) · **estadístiques i estudis** (30) · **subvencions públiques i
 contractació** (31) · **formació** (32).
+
+**Art. 28 · Pla per a la igualtat de tracte i la no-discriminació** (**quadriennal**, 28.4). Qui
+hi fa què (28.2): el **departament competent en no-discriminació** el prepara, en fa el seguiment
+i l'avaluació (amb participació de les organitzacions socials); l'**Oficina d'Igualtat de Tracte
+i No-discriminació** en fa l'**anàlisi i la redacció**; i el **Govern** l'**aprova**.
+
+> ⚠️ **Modificat per la Llei 11/2026 (vigent des del 14/07/2026):** abans deia que l'anàlisi i
+> la redacció del Pla eren de l'**Organisme de Protecció i Promoció de la Igualtat de Tracte i la
+> No-discriminació** · ara diu l'**Oficina d'Igualtat de Tracte i No-discriminació** (DA 23a de la
+> 11/2026: totes les referències a l'Organisme s'entenen fetes a l'Oficina). L'Oficina és
+> l'òrgan del **títol IV** (art. 33, fora de les bases → [[#Annex|Annex]]); no confondre-la amb
+> la **Comissió** de l'art. 3, que no canvia.
 
 ---
 
@@ -419,7 +450,7 @@ Si el departament decideix **no** incoar expedient o no adoptar les mesures, **h
 
 # 3. Llei 17/2015, de 21 de juliol, d'igualtat efectiva de dones i homes
 
-> Text consolidat DOGC 6919, **vigència 18/03/2023**. És la llei **especial per raó de sexe**.
+> Text consolidat DOGC 6919, **vigència 10/11/2026** (ja inclou la Llei 15/2026). És la llei **especial per raó de sexe**.
 > N'entren els **capítols I, III i IV** (queden fora el II, de competències, i el V, de
 > compliment → [[#Annex|Annex]]).
 
@@ -563,8 +594,8 @@ Trenta-nou articles (18–56) repartits en **set seccions**:
 |---|---|:--:|
 | **Primera** | **Participació política i social** de les dones | 18–20 |
 | **Segona** | **Educació, cultura i coneixement** — coeducació, lleure, jocs i joguines, manifestacions culturals, mitjans, TIC, universitats i recerca, esports, **valor econòmic del treball domèstic** | 21–31 |
-| **Tercera** | **Treball, ocupació i empresa** — promoció de la igualtat, **distintiu català d'excel·lència**, **plans d'igualtat a les empreses**, convenis col·lectius, **responsable sindical d'igualtat**, Inspecció de Treball, **PRL a l'empresa** | 32–45 |
-| **Quarta** | **Polítiques socials** — usos del temps, benestar i família, salut, dones del món rural, cooperació, **tràfic i explotació sexual** | 46–52 |
+| **Tercera** | **Treball, ocupació i empresa** — promoció de la igualtat, **distintiu català d'excel·lència**, **plans d'igualtat a les empreses**, convenis col·lectius, **responsable sindical d'igualtat**, Inspecció de Treball, PRL a l'empresa *(⚠️ arts. 33, 40 i 44 i part dels 36, 39 i 41 [No vigent], vegeu sota)* | 32–45 |
+| **Quarta** | **Polítiques socials** — usos del temps, benestar i família (47), salut, dones del món rural, cooperació, **tràfic i explotació sexual** | 46–52 |
 | **Cinquena** | **Medi ambient, urbanisme, habitatge i mobilitat** | 53 |
 | **Sisena** | 🔴 **Justícia i seguretat** | 54–55 |
 | **Setena** | **Estadístiques i estudis** | 56 |
@@ -576,13 +607,23 @@ perspectiva de gènere en les **enquestes de victimització**, en les **diagnosi
 espais públics** i en les mesures de prevenció i protecció; i establir mesures per **erradicar la
 violència masclista a nivell comunitari**.
 
-**Art. 44 · Prevenció de riscos laborals a l'empresa** — enllaça amb [[T03_PRL_i_EPI|T3]]: la
-perspectiva de gènere s'ha d'incorporar a l'avaluació de riscos i a la vigilància de la salut.
+> ⚠️ **Modificat per la Llei 15/2026 (vigent des del 10/11/2026):** abans deia (art. 47.a.3r,
+> benestar social) garantir la igualtat efectiva de dones i homes **amb diversitat funcional** ·
+> ara diu **amb discapacitat** (art. 7 de la 15/2026). El nombre d'articles i de seccions no canvia.
 
-> [!warning] ⚠️ Article derogat
-> L'**art. 33** («Prevenció de l'assetjament sexual i de l'assetjament per raó de sexe a les
-> empreses») consta **[No vigent]** al text consolidat. **No s'ha de citar com a vigent**; la
-> matèria es regeix avui per la normativa estatal de plans d'igualtat i pels protocols.
+> [!warning] ⚠️ Articles anul·lats pel Tribunal Constitucional (STC 159/2016)
+> La **STC 159/2016, de 22 de setembre** (recurs 2257-2016), va declarar **inconstitucionals i
+> nuls** els **arts. 33, 40 i 44** sencers i els **apartats 36.1, 36.3, 36.4, 39.1–3 i 41.2–4**,
+> tots de la secció tercera. Al consolidat consten **[No vigent]**. **No s'han de citar com a
+> vigents**:
+> - **Art. 33** · prevenció de l'assetjament sexual i per raó de sexe **a les empreses**.
+> - **Art. 44** · prevenció de riscos laborals **a l'empresa** (perspectiva de gènere a
+>   l'avaluació de riscos). ⚖️ *Correcció del 10/12/2026: fins ara la nota el donava per vigent
+>   i l'enllaçava amb [[T03_PRL_i_EPI|T3]].*
+> - **Art. 40** · presència de dones i homes en la negociació col·lectiva.
+> - **Arts. 36, 39 i 41**: en queden vigents el **36.2** (afavorir plans d'igualtat a les
+>   empreses no obligades), el **36.5** (Registre Públic de Plans d'Igualtat), el **39.4**
+>   (formació sindical amb perspectiva de gènere) i el **41.1** (igualtat en els ERO).
 
 ---
 
@@ -615,6 +656,9 @@ Tema sense fórmules: xifres, percentatges i recomptes.
 | **Finalitats** de la 17/2015 | **11** (a–k) | 17/2015, art. 1.2 |
 | **Seccions** del capítol IV | **7** | 17/2015, cap. IV |
 
+*Cap d'aquests recomptes no canvia amb les lleis 11/2026 i 15/2026 (comprovat al consolidat del
+10/11/2026).*
+
 ### Quina llei és quina
 
 | | **Llei 19/2020** | **Llei 17/2015** |
@@ -623,7 +667,7 @@ Tema sense fórmules: xifres, percentatges i recomptes.
 | **Verbs de l'objecte** | **Garantir** i **erradicar** | **Establir i regular** mecanismes i recursos |
 | **Estructura** | **Títols** (I–V); n'entren **I, II i III** | **Capítols** (I–V); n'entren **I, III i IV** |
 | **Definicions** | Art. **4** (30) | Art. **2** (16) |
-| **Consolidat** | DOGC 8307, vigència **01/01/2022** | DOGC 6919, vigència **18/03/2023** |
+| **Consolidat** | DOGC 8307, vigència **10/11/2026** | DOGC 6919, vigència **10/11/2026** |
 
 **I el Protocol:** no és una llei sinó un **acord**. Aprovat per **Acord de Govern del
 28/03/2023**, que ratifica la **Mesa General de Negociació del 09/03/2023**. Àmbit: **laboral**,
@@ -649,6 +693,8 @@ l'Administració de la Generalitat. És l'únic dels tres documents que dona **t
 | **Discriminació de segon ordre** | Contra qui **defensa** persones discriminades | §1.1.3 |
 | **Victimització secundària** | Maltractament **addicional** pels **dèficits de les intervencions** dels organismes | §1.1.3 |
 | **Represàlia discriminatòria** | **Tracte advers de l'Administració** per haver denunciat o col·laborat | §1.1.3 |
+| **Capacitisme** | Aversió o discriminació contra les persones **amb discapacitat** (art. 4.g; abans «amb diversitat funcional», Llei 15/2026) | §1.1.3 |
+| **Oficina d'Igualtat de Tracte i No-discriminació** 🆕 | Òrgan **unipersonal i independent** que vetlla pel compliment de la 19/2020; **analitza i redacta** el Pla per a la igualtat de tracte (art. 28.2). Substitueix l'**Organisme de Protecció i Promoció** (Llei 11/2026) | §1.3.2 |
 | **Interseccionalitat** | Perspectiva des de la qual s'aborda la **discriminació múltiple** | §1.3.1 |
 | **Inversió de la càrrega de la prova** | Amb **indicis racionals i fonamentats**, correspon a l'altra part provar que no hi va haver discriminació | §1.3.1 |
 | **Coeducació** | Acció educativa/educadora que potencia la **igualtat real d'oportunitats** ⚠️ definida a **les dues lleis** amb matisos diferents | §1.1.3 · §3.1.2 |
@@ -685,8 +731,9 @@ l'Administració de la Generalitat. És l'únic dels tres documents que dona **t
 | Entrada | Per què és aquí | Cat. | Pregunta |
 |---|---|:--:|---|
 | **Llei 5/2008**, del dret de les dones a erradicar la violència masclista | **No és a les bases de T4**, però la 17/2015 s'hi remet per a les definicions d'assetjament (art. 2.o i 2.p) i un distractor oficial en surt (`81/23#100`) | C | `81/23#100` |
-| **Títol IV (19/2020)** · instruments de protecció i promoció (Comissió, Centre de memòria, protocols i campanyes) | Fora de les bases (només entren I–III) | — | — |
-| **Títol V (19/2020)** · règim d'infraccions i sancions (arts. 42+) | Fora de les bases | — | — |
+| **Títol IV (19/2020)** · instruments de protecció i promoció (**Oficina d'Igualtat de Tracte i No-discriminació**, Comissió, Centre de memòria, protocols i campanyes) | Fora de les bases (només entren I–III). ⚠️ **Art. 33 reescrit per la Llei 11/2026** (art. 77): l'**Organisme de Protecció i Promoció** passa a ser l'**Oficina**, òrgan administratiu **unipersonal** amb **plena independència**, adscrit al departament d'igualtat sense integrar-s'hi i que **ret comptes davant el Parlament**; titular **funcionari de carrera** triat per convocatòria pública, nomenat pel conseller, mandat de **5 anys** reelegible. Desapareixen el comitè d'experts i la comissió parlamentària de seguiment de l'antic 33.4. Arts. 34–36: només el nom | C | — |
+| **Títol V (19/2020)** · règim d'infraccions i sancions (arts. 42+) | Fora de les bases. Arts. 49 i 51 i DA/DT/DF: on deia «Organisme» ara diu **Oficina** (Llei 11/2026) | — | — |
+| **Llei 11/2026** (art. 77 i DA 23a) i **Llei 15/2026** (arts. 2–4 i 7) | Normes modificadores ja recollides al consolidat del 10/11/2026 i integrades al cos amb blocs ⚠️ (19/2020: arts. 1.3.i, 4.g i 28.2; 17/2015: art. 47.a.3r) | C | — |
 | **Capítol II (17/2015)** · competències i organització administrativa (art. 5+) | Fora de les bases (només entren I, III i IV) | — | — |
 | **Capítol V (17/2015)** · mesures per garantir el compliment de la llei | Fora de les bases | — | — |
 
@@ -714,7 +761,9 @@ Electricitat (tema 13) quan és una pregunta d'igualtat (17/2015) → hauria d'a
 
 | Punt | Situació | Observació |
 |---|---|---|
-| **Art. 33 de la 17/2015** | **[No vigent]** al consolidat | No citar-lo com a vigent (§3.3) |
+| **Arts. 33 i 44 de la 17/2015** (i 40, 36.1/3/4, 39.1–3, 41.2–4) | **[No vigent]** al consolidat: **STC 159/2016** els va declarar inconstitucionals i nuls | No citar-los com a vigents (§3.3). ⚖️ Fins al 10/12/2026 la nota donava l'art. 44 per vigent |
+| ⚖️ **Lleis 11/2026 i 15/2026** | Els consolidats antics (19/2020: 01/01/2022 · 17/2015: 18/03/2023) **no les recullen** | La nota diu el text **vigent** (consolidats del 10/11/2026) i deixa el **text anterior** en blocs ⚠️ (Organisme → **Oficina**; «mental / diversitat funcional» → «psicosocial / discapacitat»). Una pregunta feta amb el text vell pot donar l'altra resposta |
+| **DA 23a.2 de la Llei 11/2026** | Les referències de la 19/2020 a la **Llei 11/2014** (LGTBI) s'entenen fetes a la **Llei 13/2025**, dels drets de les persones LGBTI | El consolidat **no ho reflecteix** a la lletra (encara diu 11/2014). Tampoc ha canviat la rúbrica del capítol I del títol IV («Organisme…») |
 | **Cita de `81/24#38`** | L'examen diu «Llei **15/2017**» | La real és la **17/2015**. Verificat que l'examen ho diu així; **no anul·lada** → `valida` |
 | **`81/23#15`** (pla d'igualtat) | **Anul·lada** pel tribunal | ⚠️ El «2 anys» de l'art. 15 és **termini d'aprovació**, no de renovació |
 | **`81/23#100`** (objecte 17/2015) | **Mal tagejada** com a tema 13 (Electricitat) | És una pregunta d'igualtat → T4 |
@@ -732,4 +781,5 @@ Electricitat (tema 13) quan és una pregunta d'igualtat (17/2015) → hauria d'a
 2026-07-19 · Redacció inicial. Segona nota del bloc legal, amb el criteri de profunditat acordat (recorregut de l'articulat que citen les bases, definicions i xifres literals). Fonts: Llei 19/2020 i Llei 17/2015, consolidades en català, ja als Annexos. Estructura en 3 blocs (una llei per bloc + el Protocol). RESPECTAT L'ACOTAMENT DE LES BASES: de la 19/2020 només títols I-III (fora el IV d'instruments i el V de sancions); de la 17/2015 només capítols I, III i IV (fora el II de competències i el V de compliment) — el que en queda fora s'ha registrat a l'Annex per traçabilitat. Creuades les 8 preguntes oficials (6 consolidat + 2 hold-out): totes queden respostes. 🔴 TROBALLA PRINCIPAL, i és el patró que defineix aquest tema: el tribunal construeix TOTS els distractors amb ALTRES DEFINICIONS DEL MATEIX ARTICLE (art. 4 de la 19/2020 i art. 2 de la 17/2015), verificat una a una a 81/23#14, 81/25#26 i 81/24#38 — per tant no n'hi ha prou de saber una definició, cal distingir-la de les veïnes. Segona troballa: el distractor c) de 81/25#31 («ús no sexista ni ANDROCÈNTRIC del llenguatge») és el Vuitè principi amb UNA PARAULA CANVIADA (la llei diu «ni estereotipat»). Detectat també que l'art. 33 de la 17/2015 consta [No vigent], i que l'art. 16.3 és el que obliga a incloure aquesta matèria als temaris d'accés a l'ocupació pública. 🔴 §12 PROTOCOL D'ASSETJAMENT NO REDACTAT: les bases l'exigeixen però no tenim la font vigent. Es va localitzar i DESCARTAR un protocol de la DG de Funció Pública amb títol gairebé idèntic perquè és anterior a les dues lleis.
 2026-07-20 · REORDENACIÓ I TANCAMENT DEL FORAT. Dos canvis demanats per Pau. (1) ORDRE DELS BLOCS = ordre literal de les bases: Bloc A Llei 19/2020 · Bloc B Protocol · Bloc C Llei 17/2015 (abans el Protocol anava l'últim). Renumerades les seccions de la 17/2015 de §7-§11 a §8-§12. (2) REGLA DE PAU: «si no està a les bases, no ho posis». Retirades de l'Annex les files del títol IV i V de la 19/2020, dels capítols II i V de la 17/2015 i de la LO 3/2007 estatal. Es conserva la Llei 5/2008 perquè hi ha una pregunta oficial que l'hi porta (81/23#100). (3) §7 PROTOCOL REDACTAT des de protocol-assetjament-sexual-2023.pdf (Acord de Govern del 28/03/2023). 🔴 TROBALLA: el Protocol NO cita ni la 19/2020 ni la 17/2015. Punts més preguntables: els tres terminis (5/15/10 dies hàbils), que un sol fet aïllat prou greu ja és assetjament, que qui decideix si una conducta és no desitjada és la persona afectada, i que l'assetjament amb danys a la salut és ACCIDENT LABORAL.
 2026-07-26 · REESTRUCTURAT segons l'esquema de Pau: de 3 blocs A/B/C a 3 seccions numerades — (1) Llei 19/2020 pels títols I/II/III amb subseccions 1.1.1…, (2) Protocol amb 2.1–2.8, (3) Llei 17/2015 pels capítols I/III/IV amb subseccions 3.1.1… Actualitzades TOTES les referències internes §N. Reafegides a l'Annex, com a files informatives, els títols/capítols que queden fora de les bases (respectant la regla de Pau: es llisten, no es redacten). CREUAMENT DEL BANC: 8 preguntes d'igualtat (tema 4: 3, tema 5: 3, + 81/23#100 mal tagejada a tema 13, + 81/23#15 anul·lada) — totes cobertes; cap forat. Afegides cites 81/21#94 (§3.1.1) i marcada la mala classificació de 81/23#100. Fonts totes presents als Annexos (llei_19_2020, llei_17_2015, protocol-assetjament-sexual-2023): no en falta cap.
+2026-12-10 · Lleis 11/2026 (DOGC 9706, 13/07/2026; vigent 14/07/2026; art. 77 i DA 23a) i 15/2026 (de 6 de novembre; vigent 10/11/2026) incorporades des dels consolidats del 10/11/2026 de la 19/2020 i la 17/2015. §1.1.1 motiu i (psicosocial, pluridiscapacitat, diversitat de capacitats funcionals); §1.1.3 capacitisme (art. 4.g: «amb discapacitat»); §1.3.2 art. 28 (Pla quadriennal; l'Oficina d'Igualtat de Tracte i No-discriminació, abans l'Organisme, l'analitza i redacta); §3.3 art. 47.a.3r. Blocs ⚠️ «abans deia · ara diu». Recomptes comprovats, sense canvis (12 motius, 30 i 16 definicions, 16 àmbits, 11 finalitats, 8 principis, 7 seccions). ⚖️ CORRECCIÓ: l'art. 44 de la 17/2015 (PRL a l'empresa) es donava per vigent i és nul per la STC 159/2016, com el 33 (que no és «derogat» sinó anul·lat), el 40 i parts dels 36, 39 i 41 → bloc nou a §3.3. Dates de consolidat, Fórmules, Vocabulari (Capacitisme, Oficina) i Annex actualitzats. Informe: 04_Preguntas_IA/_revisio_2026-12/T04_Lleis_2026.md.
 -->

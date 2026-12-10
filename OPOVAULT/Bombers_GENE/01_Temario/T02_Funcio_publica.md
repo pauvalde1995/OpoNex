@@ -421,7 +421,7 @@ Els llocs reservats a funcionaris es proveeixen per **concurs** o **lliure desig
 
 ### 5.2. Sistemes extraordinaris de provisió `[RD 123/1997, art. 6]`
 
-Els **vuit** sistemes extraordinaris (per a situacions d'urgència, necessitat o reorganització) `[RD 123/1997, art. 6]`:
+Els **nou** sistemes extraordinaris (per a situacions d'urgència, necessitat o reorganització) `[RD 123/1997, art. 6]`:
 
 1. **Comissió de serveis** — destinació temporal a un altre lloc **amb reserva** del propi; voluntària o forçosa; es perceben les retribucions del **lloc ocupat**. Màxim **2 anys**. `[RD 123/1997, art. 101 · DL 1/97, art. 85.3]`
 2. **Encàrrec de funcions** — nomenament directe per cobrir temporalment **llocs de comandament** vacants o el titular dels quals està absent; màxim **6 mesos** prorrogables. `[RD 123/1997, art. 106]`
@@ -430,7 +430,8 @@ Els **vuit** sistemes extraordinaris (per a situacions d'urgència, necessitat o
 5. **Redistribució d'efectius** — adscripció a **un altre lloc vacant** de la mateixa RLT per raons d'urgència o necessitat del servei. `[DL 1/97, art. 67]`
 6. **Reassignació d'efectius** — mesura de racionalització (dins d'un **pla d'ocupació**) que reassigna el funcionari a un lloc quan el seu ha estat suprimit. `[DL 1/97, art. 68–69]`
 7. **Trasllat interdepartamental** — canvi de lloc entre departaments per necessitats organitzatives. `[RD 123/1997, art. 6]`
-8. **Permuta de llocs de treball** — **intercanvi voluntari** de destinació entre **dos funcionaris** que compleixin els requisits dels llocs respectius. `[RD 123/1997, art. 6]`
+8. **Mobilitat per trasllat de llocs de treball** — lletra **g** de l'art. 6 (el Reglament la llista sense desenvolupar-la en aquest article). `[RD 123/1997, art. 6.g]`
+9. **Permuta de llocs de treball** — **intercanvi voluntari** de destinació entre **dos funcionaris** que compleixin els requisits dels llocs respectius. `[RD 123/1997, art. 6]`
 
 ### 5.3. Mobilitat dels funcionaris
 
@@ -630,5 +631,6 @@ Les faltes i sancions s'**inscriuen al Registre General de Personal** (es cancel
 2026-07-25 · Reestructuració completa des de l'articulat consolidat (DL 1/97 + TREBEP + RD 123/1997), esquema de 7 blocs de Pau; novetats Llei 11/2026 en vermell.
 2026-07-26 · Aplicats els comentaris > PAU de la revisió V1: índex amb links per subsecció; adquisició/pèrdua de la condició (funcionari i interí, DL art.34-37 + TREBEP art.62-64); competència Estatut art.136 (exclusiva/compartida); àmbit i exclusions en llista; detall Llei 11/2026 art.44 conciliació; retribució de permisos i llicències; vacances 22 dies hàbils (TREBEP art.50, dissabtes no hàbils); promoció interna vertical/horitzontal amb exemples de bombers; taula comparativa situacions administratives DL↔TREBEP art.85; vuit sistemes extraordinaris de provisió; falta vs sanció. Bloc 6 Incompatibilitats reescrit sencer des de la Llei 21/1987 (incorporada a l'annex) — resolt el forat de font.
 2026-07-26 (creuament del banc) · Revisades les 12 preguntes tagejades tema 2: 10 reals totes cobertes, 2 mal tagejades (81/23#85 BLEVE i 81/23#95 NFPA-704 = química → T10/T27). Omplerts 2 forats detectats: requisits d'accés (DL art.45 / TREBEP art.56, discrepància edat 18 vs 16 → 81/19.2#16) i tolerància dels superiors com a falta greu (DL art.116 → 81/24#45). Afegides cites d'examen a §1.2, §7.4 i secció «Creuament amb el banc». Cap forat dins l'abast de T2.
+2026-12-10 · §5.2: els sistemes extraordinaris són NOU (art. 6 a–i del RD 123/1997); faltava la g) mobilitat per trasllat de llocs de treball.
 -->
 

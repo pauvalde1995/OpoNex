@@ -72,6 +72,8 @@ El terme **"accions"** fa referència a totes les forces o influències externes
 - **Variables:** com l'ocupació de persones, el mobiliari, el vent o la neu.
 - **Accidentals:** com explosions, impactes o sismes.
 
+> ⚠️ **Discrepància al temari oficial:** el manual diu «explosions, impactes o sismes» (§2.2) · el CTE DB-SE-AE (Annex C) diu que les accidentals són **sisme, incendi i impacte** (sense explosió). A l'examen, si la pregunta segueix el manual, explosió compta com a accidental.
+
 Segons la seva naturalesa, direcció i intensitat, poden comprometre l'equilibri dels sistemes estructurals si no han estat previstes o si les condicions de l'edificació s'han alterat.
 
 ### 2.3. Reaccions
@@ -152,6 +154,8 @@ Els **fonaments** transmeten totes les càrregues de l'edifici al terreny, garan
 #### 4.1.1. Sabatilles aïllades
 S'utilitzen quan les càrregues es concentren en punts concrets (generalment **pilars aïllats**). Cada pilar descansa sobre una sabata independent que reparteix el pes al terreny. Habituals en edificis de pilars i forjats.
 
+> ⚠️ **Errada al temari oficial:** el manual diu «sabatilles aïllades»; el terme correcte és **sabates aïllades** (com diu la llista del §4 i el mateix paràgraf).
+
 #### 4.1.2. Sabates corregudes
 Fonaments **lineals** utilitzats quan les càrregues es distribueixen al llarg d'un **mur**. Típics dels murs de càrrega del sistema tradicional; donen continuïtat i estabilitat a tota la paret estructural.
 
@@ -173,6 +177,8 @@ Els elements verticals suporten les càrregues dels forjats, jàsseres i coberte
 #### 4.2.1. Murs de càrrega
 Elements verticals continus que suporten directament els sostres i la coberta. Típics dels sistemes tradicionals. *Característiques:* grans gruixos (**20–60 cm**), materials habituals (maó massís, pedra, tapial, formigó antic); donen estabilitat a través de la seva massa i la trava amb altres murs. *Riscos:* alt risc en reformes que han eliminat parts del mur; degradació per humitats o corrosió de biguetes metàl·liques encastades; fallada sobtada en zones amb obertures grans o llindes febles.
 
+> ⚠️ **Discrepància al temari oficial:** gruix dels murs de càrrega **20–60 cm** (§4.2.1) · **30–60 cm** al sistema tradicional de murs de càrrega (§5.4.1). A l'examen, desconfia d'una pregunta que depengui del mínim exacte.
+
 #### 4.2.2. Pilars
 Elements verticals **puntuals** que concentren i transmeten les càrregues dels forjats. Formen part del **sistema porticat**, el més habitual en edificacions modernes. *Materials:* formigó armat (el més comú), acer (naus industrials, edificis lleugers), fusta (equipaments o edificis antics renovats). *Riscos:* en incendi, la pèrdua de resistència del formigó i de l'acer pot provocar col·lapse ràpid; **és l'element més crític en una estructura porticada** (la fallada d'un pilar compromet diversos nivells); les unions pilar-forjat són essencials.
 
@@ -181,6 +187,8 @@ Elements verticals **puntuals** que concentren i transmeten les càrregues dels 
 
 #### 4.2.4. Pilastres
 Petits elements verticals, sovint **encastats en murs o integrats en façanes**, que actuen com a reforç puntual. Habituals en edificació antiga i reformes; no sempre formen part del sistema estructural original. *Riscos:* poden estar degradades o desenganxades del mur; falsejar la seva funció pot donar una falsa sensació de seguretat.
+
+> ⚠️ **Errada al temari oficial:** el manual diu «falsejar la seva funció»; probablement vol dir **confiar en la seva funció** (pot donar una falsa sensació de seguretat).
 
 ### 4.3. Elements horitzontals
 Recullen les càrregues d'ús (persones, mobiliari, màquines, cobertes, instal·lacions) i les transmeten als elements verticals (pilars, murs de càrrega o pantalles). Formen la base de cada planta. En una emergència són sovint els primers a patir deformacions visibles, col·lapses parcials o propagació de foc.
@@ -233,6 +241,8 @@ Són el conjunt d'elements que, col·locats segons una lògica concreta, treball
 
 #### 5.4.1. Sistemes de llums petites (4-8 m)
 **a) Sistema tradicional de murs de càrrega.** Habitual en edificis antics, cases de cos i arquitectura popular. Les **parets exteriors** i, de vegades, les parets interiors gruixudes actuen com a elements **portants**, suportant el pes dels forjats i la coberta. Murs de **maó massís, pedra o tàpia**, amb gruix de **30 a 60 cm**; forjats de bigues de fusta amb revoltó ceràmic o, en edificis més recents, de biguetes metàl·liques. Pot presentar vulnerabilitats en incendis (especialment amb fusta) i comportaments imprevistos en reformes mal resoltes (qualsevol obertura o tall en un mur de càrrega afecta directament l'estabilitat global).
+
+> ⚠️ **Discrepància al temari oficial:** gruix de mur **30–60 cm** (§5.4.1) · **20–60 cm** als murs de càrrega (§4.2.1). A l'examen, desconfia d'una pregunta que depengui del mínim exacte.
 
 **b) Sistema de pilars i forjats (porticat).** Molt habitual a partir dels **anys 70**, usa **pilars de formigó armat o acer** per suportar els forjats (també de formigó). Les parets **ja no tenen funció estructural** (fan de tancaments o divisions), cosa que permet espais més oberts, plantes flexibles i edificis més alts. Sistema més resistent i estable en general, però en incendi l'acer i el formigó perden capacitat portant amb la temperatura (especialment els pilars); qualsevol afectació a un pilar pot comprometre diversos nivells (punt crític).
 
@@ -361,7 +371,7 @@ Molt robust, però en incendis o impactes cal vigilar la **pèrdua de capacitat 
 | **Formigó** | Conglomerant + aigua **+ àrids** | §3.1 |
 | **Carreu** | Pedra **tallada en peces regulars** | §3.2 |
 | **Gero** | Maó **calat** | §3.3 |
-| **Totxana** | Maó **foradat** (tancament, no estructural) | §3.3 |
+| **Totxana** | Maó **foradat** (tancament, no estructural) | §3.3 · Annex |
 | **Revoltó / cassetó** | Complements de **forjat** | §3.3 |
 | **Formigó armat** | Formigó **+ acer** com a complement | §3.5 |
 | **Perfils laminats** | **I, H, L, U, T** | §3.5 |
@@ -616,5 +626,5 @@ Molt robust, però en incendis o impactes cal vigilar la **pèrdua de capacitat 
 
 <!-- REGISTRE DE CANVIS
 2026-07-17 · Redacció inicial des del manual MAN.GRAL.006 (V.1, 01/02/2026). Reproducció completa del text (esforços, materials, elements estructurals, sistemes constructius); netejats artefactes d'extracció pypdf (inclòs el placeholder de plantilla de la pàg. 12). Taules-imatge (esforços/ruptura, conglomerants) marcades amb 📄. Fronteres afegides a _Fronteres.md (reacció/resistència al foc de materials i euroclasses → T23; comportament del foc → T8).
-2026-07-18 · Afegides les tres seccions complementàries (convenció 8 del PLAN): `## Fórmules i xifres clau` (10 fórmules, gairebé totes de l'Annex perquè el manual nou no té càlcul, + 2 taules de xifres), `## Vocabulari` (~110 termes en 4 taules, aprofitant que la vella T25 ja tenia secció Vocabulari feta) i `## Annex` (delta des de _Arxiu_Antic/T24 i T25: 70+ entrades C + 7 D + 7 discrepàncies). 🔴 Annex de màxim risc, junt amb T28: el manual 2026 ha eliminat tot el càlcul estructural, la normativa CTE, els arcs i voltes, les cobertes, les façanes i la tecnologia de materials. Conservades les ~25 referències a preguntes reals d'examen (81/xx#nn) que la nota vella T25 tenia ancorades.
+2026-07-18 · Afegides les tres seccions complementàries (convenció 8 del PLAN): `## Fórmules i xifres clau` (10 fórmules, gairebé totes de l'Annex perquè el manual nou no té càlcul, + 2 taules de xifres), `## Vocabulari` (~110 termes en 4 taules, aprofitant que la vella T25 ja tenia secció Vocabulari feta) i `## Annex` (delta des de _Arxiu_Antic/T24 i T25: 70+ entrades C + 7 D + 7 discrepàncies). 🔴 Annex de màxim risc, junt amb T28: el manual 2026 ha eliminat tot el càlcul estructural, la normativa CTE, els arcs i voltes, les cobertes, les façanes i la tecnologia de materials. Conservades les ~25 referències a preguntes reals d'examen (81/xx#nn) que la nota vella T25 tenia ancorades.2026-12-09 · Errates (feedback Pau): ressaltades la discrepància del gruix dels murs de càrrega (§4.2.1 i §5.4.1), les accions accidentals manual vs DB-SE-AE (§2.2) i les errades «sabatilles» (§4.1.1) i «falsejar» (§4.2.4); Vocabulari Totxana → «§3.3 · Annex».
 -->

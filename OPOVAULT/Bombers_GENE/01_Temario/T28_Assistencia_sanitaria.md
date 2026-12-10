@@ -122,6 +122,8 @@ El seu bloqueig provoca hipòxia ràpida. *Valoració:* si la víctima **parla i
 #### 3.1.4. Circulació (Circulation)
 Assegurar que l'oxigen arriba als òrgans. *Valoració:*
 - **Pols:** el **radial** (canell) indica pressió sistòlica mínima de **~80-90 mmHg**; el **carotidi** (coll) es manté fins a **~60 mmHg** (s'usa quan el radial no és palpable). **Palpar sempre un sol costat del coll.** FC normal **60-100 bpm** (taquicàrdia > 100, bradicàrdia < 60). PA normal **120/80 mmHg** (hipertensió > 140/90, hipotensió < 90/60; la PA la valora el personal sanitari).
+
+> ⚠️ **Discrepància al temari oficial:** la regla «radial ≥ ~80-90 / carotidi ≥ ~60 mmHg» és la del manual, però la medicina actual la considera poc fiable: els estudis mostren que sobreestima la pressió, i l'ATLS (el protocol de referència en trauma) ja no la recomana. A l'examen, la dada del manual és la que val.
 - **Ompliment capil·lar:** normal **< 2 segons** (perfusió reduïda > 2 s).
 - **Coloració i temperatura de la pell:** pàl·lida o freda (vasoconstricció, xoc, hemorràgia); sudoració freda (dolor intens, hipovolèmia).
 - **Hemorràgies internes:** palpació d'abdomen (rígid "en taula" = hemorràgia abdominal), pelvis (inestabilitat = fractura + hemorràgia), fèmurs (deformats/escurçats). Davant sospita d'inestabilitat pelviana, **cinturó pelvià** tan aviat com sigui possible.
@@ -218,6 +220,8 @@ Netejar amb aigua i sabó, **no tallar, xuclar ni aplicar torniquets**:
 
 ### 4.11. Accions davant la hipotèrmia
 Temperatura corporal **< 35 °C**. Retirar del fred, treure la roba humida, **aïllament tèrmic** (mantes seques), **escalfament progressiu** (evitar fonts de calor directes), minimitzar els moviments (arítmies), mantenir horitzontal, **no donar begudes calentes** amb alteració de consciència. Valorar el pols **central** (el perifèric pot no ser detectable; el pulsioxímetre no és fiable).
+
+> ⚠️ **Discrepància al temari oficial:** el §3.1.6 diu hipotèrmia **≤ 35 °C** · el §4.11 diu **< 35 °C**. A l'examen: per sota de 35 °C és hipotèrmia segons tots dos.
 
 ### 4.12. Accions davant un cop de calor
 Emergència vital per temperatura **> 40 °C** (pell calenta i seca, confusió, convulsions). Retirar de l'ambient calorós (zona ombrívola i ventilada), **refredament actiu** (aigua fresca, ventilació, draps freds a aixelles, engonals i coll), oferir petites quantitats d'aigua **només si està conscient**, monitorar SpO₂, valorar Trendelemburg si hi ha hipotensió i PLS si no és traumàtica. Requereix **activació immediata dels serveis sanitaris**.
@@ -552,4 +556,6 @@ Cap actuació sanitària sense un **entorn segur**. Riscos físics (foc, trànsi
 2026-07-17 · Redacció inicial des del manual MAN.SANI.000 (V.2, 01/06/2026). Reproducció completa del text i les taules (cadena assistencial, GEM/GROS, terminologia, valoració primària XABCDE amb constants normals, secundària SPUMA + Glasgow, TCE, maniobres: control d'hemorràgies/torniquet, OVACE, RCP 30:2 i pediàtrica, DEA, PLS, ferides/cremades, hipotèrmia/cop de calor, mobilització/immobilització); netejats artefactes d'extracció pypdf. Fronteres afegides a _Fronteres.md (triatge de múltiples víctimes → T29; EPI i risc biològic → T20; intoxicació per CO/fums → T8/T24; rescat tècnic → bloc I). Manual V.2: actualitzat el protocol d'hemorràgies i la classificació de víctimes.
 2026-07-18 · Afegides les tres seccions noves (pilot del nou template, decidit amb Pau): `## Fórmules i xifres clau` (constants vitals, xifres de maniobra, Glasgow i edats — el tema no té fórmules però sí molts valors preguntables), `## Vocabulari` (~110 termes en 5 taules temàtiques, format `Terme · Definició · Apartat`) i `## Annex` (delta complet vell→nou des de _Arxiu_Antic/T15 i T23). ⚠️ Annex especialment gran: el manual 2026 ha ELIMINAT tota l'anatomia i fisiologia (l'antic T15 sencer) i omet la relació de RCP pediàtrica (15:2). Registrades 10 discrepàncies manual↔nota vella (SPUMA vs SAMPLE, torniquet 5 vs 5–7 cm, XABCDE vs ABCDE, edats, Fowler, FR, cop de calor).
 2026-11-21 · Aplicades les correccions oficials de la Guia Orientativa (`00_Raw/New/CORRECCIONS_GUIA_ORIENTATIVA_CONTINGUTS.pdf`).
+2026-12-09 · Errates (feedback Pau): §4.11 bloc ⚠️ Discrepància hipotèrmia ≤ 35 °C (§3.1.6) vs < 35 °C (§4.11).
+2026-12-10 · Decisió de Pau: ⚠️ a la regla dels polsos (radial ~80-90 / carotidi ~60 mmHg, §3.1.4), poc fiable segons la medicina actual (l'ATLS ja no la recomana). Al banc, CONST-10 diu «segons el manual».
 -->

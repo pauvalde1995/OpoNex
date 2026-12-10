@@ -265,6 +265,8 @@ Difícilment es troba a l'aire ambient, però sí en entorns industrials, labora
 **8.1.2. Concentració d'oxigen < 21 %**
 Situació molt més habitual en incendis, especialment en espais tancats o mal ventilats. A mesura que l'oxigen es consumeix (sense aire fresc), la intensitat disminueix, les flames es fan més petites, es redueix la calor i es frena la propagació. Per a la majoria de combustibles, per **sota d'un 14 %** d'oxigen la flama s'extingeix. No obstant, una baixa concentració **no garanteix l'extinció**: els materials poden continuar cremant sense flama (**foc latent**, brases) fins i tot amb concentracions del **5–8 %**. Això és extremadament perillós en espais confinats: els combustibles segueixen pirolitzant i generant gasos combustibles; una entrada sobtada d'aire pot desencadenar una **reignició violenta (backdraft)**.
 
+> ⚠️ **Discrepància al temari oficial:** el mínim d'oxigen per mantenir la flama és el **16 %** (§4.1, §6, §13.1) · per **sota del 14 %** la flama s'extingeix (§8.1.2). A l'examen, si et pregunten el mínim per mantenir una flama, el manual ho repeteix tres vegades amb el 16 %.
+
 ### 8.2. Superfície de contacte de combustible-comburent
 Per una mateixa substància, com més gran és la superfície de contacte, o com més fines les partícules, més facilitat per generar vapors i més oxigen pot interactuar. *Exemples:* encenalls o branquillons prims per encendre la barbacoa (envers troncs gruixuts); la gasolina polvoritzada (boira fina) pot cremar gairebé instantàniament i explosivament, a diferència d'un bassal.
 
@@ -374,6 +376,8 @@ Recordant el tetraedre del foc (combustible, comburent, calor, reacció en caden
 - **Eliminació de la calor (refredament):** la tècnica **més comuna i eficaç**. Reduir la temperatura del combustible per sota del seu punt d'ignició. *Exemple:* aplicar aigua directament sobre el combustible per absorbir la calor (refreda materials propers, disminueix o elimina l'emanació de gasos combustibles, evita la propagació).
 - **Ruptura de la reacció en cadena (inhibició o interrupció química):** alguns agents (substituts dels halons, algunes pols químiques) alliberen productes que es combinen amb els **radicals lliures** de la flama, trencant el cicle de la reacció.
 
+> ⚠️ **Discrepància al temari oficial:** el mínim d'oxigen per mantenir la flama és el **16 %** (§4.1, §6, §13.1) · per **sota del 14 %** la flama s'extingeix (§8.1.2). A l'examen, si et pregunten el mínim per mantenir una flama, el manual ho repeteix tres vegades amb el 16 %.
+
 ### 13.2. Agents extintors
 La tria de l'agent adequat és crucial: no tots són eficaços per a tots els tipus de foc, i alguns poden ser perillosos si s'usen incorrectament.
 
@@ -418,6 +422,8 @@ La tria de l'agent adequat és crucial: no tots són eficaços per a tots els ti
 - **Tipus:** **ABC (polivalent)** (la més comuna, classes A/B/C; **fosfat monoamònic**); **BC (convencional)** (classes B i C; bicarbonat de sodi o potassi); **especials per classe D** (per a metalls concrets).
 - **Formes d'aplicació:** extintors portàtils o sistemes fixos (inundació total o local).
 - **Limitacions:** danya equips electrònics delicats; risc de reignició (no crea atmosfera inerta duradora); neteja difícil (l'ABC deixa capa enganxosa i pot ser corrosiva); en espais tancats redueix la visibilitat i augmenta el risc d'asfíxia/irritació respiratòria.
+
+> ⚠️ **Discrepància al temari oficial:** la pols química «evita reignició» per la seva adherència (propietats, §13.2.3) · té «risc de reignició» perquè no crea atmosfera inerta duradora (limitacions, §13.2.3). A l'examen, desconfia d'una pregunta que només depengui de si la pols evita o no la reignició.
 
 **13.2.4. Agents extintors gasosos** — actuen principalment per **sufocació** (reducció d'oxigen) o **inhibició química**.
 - **Propietats i limitacions comunes:** **sense residus** (protegeixen equips delicats); **no conductors** (segurs prop d'instal·lacions elèctriques sota tensió); ideals per a entorns sensibles (equips electrònics, sales de control, centres de dades, arxius, museus, laboratoris); s'usen en sistemes fixos (inundació total o aplicació local; els d'inundació requereixen **alarmes de predescàrrega** per garantir l'evacuació) i extintors portàtils (especialment el CO₂); molt eficaços en **classe B i C**; **ineficaços en classe A profunda** (no penetren) i en **exteriors/ventilació** (el gas es dilueix); risc de reignició (no mantenen atmosfera inerta duradora).
@@ -473,6 +479,8 @@ La tria de l'agent adequat és crucial: no tots són eficaços per a tots els ti
 | **Gasos inerts — nivell de disseny** | Extingeixen a **10–12,5 %** d'O₂ (permet evacuació) | §13.2.4 |
 | ⚠️ **Composició de l'aire** | **N₂ 78 % · O₂ 21 % · inerts ~1 %** | Annex |
 | ⚠️ **CO₂ asfixiant** | **> 9 %** | Annex |
+
+> ⚠️ **Discrepància al temari oficial:** el mínim d'oxigen per mantenir la flama és el **16 %** (§4.1, §6, §13.1) · per **sota del 14 %** la flama s'extingeix (§8.1.2). A l'examen, si et pregunten el mínim per mantenir una flama, el manual ho repeteix tres vegades amb el 16 %.
 
 ### Altres xifres del tema
 
@@ -749,6 +757,6 @@ gasoil 43 · polietilè 43 · **fusta de pi seca 18,5**.
 <!-- REGISTRE DE CANVIS
 2026-07-17 · Redacció inicial des del manual MAN.GRAL.008 (V.1, 01/02/2026), near-verbatim; text netejat d'artefactes d'extracció. Revisada per Pau.
 2026-07-18 · Afegides les tres seccions complementàries (convenció 8 del PLAN): `## Fórmules i xifres clau` (fórmules, 4 reaccions químiques, xifres d'O₂ i taules de referència), `## Vocabulari` (~95 termes en 5 taules) i `## Annex` (delta complet des de _Arxiu_Antic/T09 i T10: 36 entrades C + 7 D + 7 discrepàncies). Substitueix l'entrada de PLAN.md §Complement pendent, que ja incloïa C i D. BLEVE marcat com a contingut de T27 i focs forestals com a T25.
-2026-11-21 · Aplicades les correccions oficials de la Guia Orientativa (`00_Raw/New/CORRECCIONS_GUIA_ORIENTATIVA_CONTINGUTS.pdf`).
+2026-11-21 · Aplicades les correccions oficials de la Guia Orientativa (`00_Raw/New/CORRECCIONS_GUIA_ORIENTATIVA_CONTINGUTS.pdf`).2026-12-09 · Errates (feedback Pau): ressaltades la discrepància de l'O₂ mínim (16 % a §4.1/§6/§13.1 vs < 14 % a §8.1.2), a §8.1.2, §13.1 i a la taula de xifres, i la de la pols química i la reignició (§13.2.3).
 -->
 

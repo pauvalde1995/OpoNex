@@ -100,6 +100,8 @@ Els més utilitzats (escala municipal, comarcal o regional): vehicles amb rodes 
 | **UPC** | Unitat personal i càrrega | — | Comandament |
 | **AMB** | Ambulància | — | Sanitari |
 
+> ⚠️ **Discrepància al temari oficial:** la taula del §2.1 dona a la UPC la funció «Comandament» · el §5.3.1 la classifica com a vehicle de **suport logístic** (transport de personal i càrrega). A l'examen, quedar-se amb el §5.3.1: els vehicles de comandament són la UCL, la UCM i la UCP (§5.2).
+
 ### 2.2. Mitjans aeris
 Recurs altament especialitzat i d'alt cost, essencial en zones de difícil accés, incendis forestals d'alta intensitat o rescats complexos. Tipus: **helicòpters de transport i intervenció** (personal, material, descàrregues d'aigua), **helicòpters de salvament** (grua de rescat i cabina adaptada) i **avions d'extinció** (gran capacitat d'aigua o retardant). Cal seguir protocols estrictes d'embarcament i desembarcament; la comunicació amb el pilot es fa per freqüències específiques, sovint amb un operador aeronàutic.
 
@@ -362,4 +364,5 @@ BRP 3.000 · BNP 10.000) i el text del §3 dona els **rangs**. Són la mateixa f
 <!-- REGISTRE DE CANVIS
 2026-07-17 · Redacció inicial des del manual MAN.EQIP.000 (V.1, 01/02/2026). Reproducció completa del text i les taules (tipus de vehicles, autobombes, sanitaris); netejats artefactes d'extracció pypdf. Fronteres afegides a _Fronteres.md (conducció i mecànica del vehicle → T19; NRBQ operativa → T27; comandament/CCA → T22; hidràulica de bombes → T13).
 2026-07-18 · Afegides les tres seccions complementàries (convenció 8 del PLAN): `## Fórmules i xifres clau` (taula comparativa de les 4 autobombes —el nucli del tema—, codificació X.YY.ZZ, AEA, mitjans aeris, vehicles sanitaris i unitats de comandament), `## Vocabulari` (~18 termes) i `## Annex` BREU. 🔴 CORRECCIÓ respecte del PLAN: aquest tema figurava com a «(part T20)» però en comparar-ho s'ha comprovat que NO hi ha correspondència real — la vella T20 era mecànica del vehicle, no flota d'intervenció. S'hi documenta amb taula on ha anat a parar cada part de la vella T20 (T32, T26 i sobretot T19).
+2026-12-09 · Errates (feedback Pau): ressaltada la discrepància de la UPC («Comandament» a la taula §2.1 vs suport logístic al §5.3.1).
 -->

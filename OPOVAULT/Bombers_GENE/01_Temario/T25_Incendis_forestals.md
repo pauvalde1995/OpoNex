@@ -115,7 +115,7 @@ Petits incendis separats del front principal, causats per **projecció de brases
 Quan un incendi pren dimensió, es divideix en sectors geogràfics.
 
 #### 2.2.1. Criteri de numeració: sistema de parells i senars
-En el model de Bombers de la Generalitat: els sectors del **flanc esquerre** s'identifiquen amb números **imparells (1, 3, 5...)** i els del **flanc dret** amb **parells (2, 4, 6...)**. Facilita la ràdio-comunicació i redueix errors. *(Altres sistemes: França divideix en "Zonage" segons la topografia; els EUA en "Divisions" amb lletres A, B, C en sentit horari.)*
+En el model de Bombers de la Generalitat: els sectors del **flanc esquerre** s'identifiquen amb números **imparells (1, 3, 5...)** i els del **flanc dret** amb **parells (2, 4, 6...)**. La figura del manual numera els sectors **des de la cua (punt 0) cap al cap** de l'incendi: els sectors **1 i 2** són els més propers a la **cua**, i els números creixen a mesura que s'avança cap al **cap**. Facilita la ràdio-comunicació i redueix errors. *(Altres sistemes: França divideix en "Zonage" segons la topografia; els EUA en "Divisions" amb lletres A, B, C en sentit horari.)*
 
 ### 2.3. Classificació segons l'entorn
 
@@ -141,6 +141,8 @@ Afecten la vegetació **sobre el sòl** (herbes, matolls, fullaraca). Els més h
 - **Baixa:** flames **menors d'un metre**, aturables per petits obstacles.
 - **Mitjana:** fins a **tres metres**, poden saltar pistes i afectar puntualment capçades.
 - **Alta:** superen els **cinc metres**, generen focus secundaris a llarga distància, poden saltar carreteres i estar **fora de la capacitat d'extinció**.
+
+> ⚠️ **Discrepància al temari oficial:** el text del manual situa l'alta intensitat **per sobre dels 5 m**, però la figura del mateix manual l'etiqueta **«3–5 m»** (i la mitjana, «1–3 m»). Amb el text, una flama de 4 m no entra a cap categoria; amb la figura, és alta. A l'examen, la xifra segura és la del text: baixa < 1 m · mitjana fins a 3 m · alta > 5 m. Si una pregunta dona la franja 3–5 m, no hi ha resposta segura.
 
 #### 2.4.3. Focs de capçades
 Avancen consumint la part superior dels arbres, amb **molta més rapidesa** que els de superfície (dels quals deriven). Combinen gran intensitat, emissions de brases a llarga distància i alt potencial de focus secundaris. Categories:
@@ -272,6 +274,12 @@ Assegurar que el foc no es reactivi i extingir les brases latents. Pot durar hor
 ### 4.5. Fases d'un incendi forestal
 Paral·lelament a les etapes d'extinció (què fan els equips), les **fases de l'estat** (Pla **INFOCAT**) descriuen com es troba el foc en aquell moment (quatre fases que reflecteixen el grau de perillositat i la situació operativa).
 
+*Fases de l'estat de l'incendi forestal (Pla INFOCAT), segons la figura del manual:*
+- **Actiu:** el foc es propaga activament i pot créixer lliurement. Progressa, però els mitjans ja hi treballen per estabilitzar-lo.
+- **Estabilitzat:** el foc encara es propaga, però la seva dinàmica no supera la capacitat d'extinció. Si es descontrola, no es considera un reinici, sinó que torna a considerar-se actiu.
+- **Controlat:** el foc ja no es propaga lliurement. Té algun punt calent, però ja no avança. Falta rematar el perímetre. L'incendi és en fase d'extinció.
+- **Extingit:** el foc ja no es propaga ni es pot reiniciar. Si a la zona torna a haver-hi foc, es considera un nou incendi.
+
 ## 5. Seguretat en incendis forestals
 
 ### 5.1. Una responsabilitat compartida
@@ -363,7 +371,7 @@ l'**alineació actual** · 3) localitzar els **punts de canvi** (a millor / a pi
 | **Zones de seguretat (LACES)** | 🔴 Radi igual a **4 vegades l'alçada de flama esperada** | §5.4 |
 | **Orientació de l'autobomba atrapada** | **45° a 60°** respecte al front, **cabina a l'ombra del foc** | §5.5 |
 | **Línia en autoprotecció** | **25 mm pressuritzada** | §5.5 |
-| **Fases de l'INFOCAT** | **Quatre** | §4.5 |
+| **Fases de l'INFOCAT** | **Quatre:** **actiu → estabilitzat → controlat → extingit** | §4.5 |
 
 ### Numeració de sectors *(§2.2.1)*
 
@@ -371,6 +379,7 @@ l'**alineació actual** · 3) localitzar els **punts de canvi** (a millor / a pi
 |---|---|
 | **Flanc esquerre** | 🔴 **Imparells** (1, 3, 5…) |
 | **Flanc dret** | 🔴 **Parells** (2, 4, 6…) |
+| **Sentit** | Des de la **cua** (0) cap al **cap**: 1 i 2 són els més propers a la cua |
 
 *(Altres sistemes: **França** "Zonage" per topografia · **EUA** "Divisions" amb lletres A, B, C **en sentit horari**.)*
 
@@ -448,7 +457,11 @@ l'**alineació actual** · 3) localitzar els **punts de canvi** (a millor / a pi
 | **Etapa d'atac** | **Estabilitzar** i aconseguir punts d'ancoratge. La més **crítica i decisiva** | §4.4.1 |
 | **Etapa de remat** | Eliminar focus calents dins el perímetre. 🔴 **Una rematada deficient és la causa més habitual de represes** | §4.4.2 |
 | **Etapa de rereguarda** | Vigilància amb **patrulles mòbils**; acaba quan l'incendi es dona per extingit | §4.4.3 |
-| **INFOCAT** | El pla que defineix les **4 fases de l'estat** de l'incendi | §4.5 |
+| **INFOCAT** | El pla que defineix les **4 fases de l'estat** de l'incendi: **actiu · estabilitzat · controlat · extingit** | §4.5 |
+| **Incendi actiu** | Es propaga activament i pot créixer lliurement; els mitjans hi treballen per estabilitzar-lo | §4.5 |
+| **Incendi estabilitzat** | Encara es propaga, però la seva dinàmica **no supera la capacitat d'extinció**; si es descontrola **torna a ser actiu** (no és un reinici) | §4.5 |
+| **Incendi controlat** | Ja **no avança**; queda algun punt calent i **falta rematar el perímetre**. En fase d'extinció | §4.5 |
+| **Incendi extingit** | Ja no es propaga ni es pot reiniciar; si torna a haver-hi foc a la zona, és **un nou incendi** | §4.5 |
 | **RAF** | **Recomanació d'Actuacions Forestals**, publicada **diàriament** durant la campanya | §5.3 |
 | **LACES** | 🔴 **L**ookout · **A**nchor point + **A**wareness · **C**ommunications · **E**scape routes · **S**afety zones. En castellà, **OACEL** | §5.4 |
 | **Evolució de la "A"** | ⚠️ Després de diversos accidents, va passar d'**"Ancoratge"** a **"Ancoratge i Awareness"** (consciència de situació) | §5.3 |
@@ -505,5 +518,6 @@ l'**alineació actual** · 3) localitzar els **punts de canvi** (a millor / a pi
 <!-- REGISTRE DE CANVIS
 2026-07-17 · Redacció inicial des del manual MAN.INVE.000 (V.1, 01/02/2026). Reproducció completa del text (paradoxa de l'extinció, generacions, GRAF, parts de l'incendi, sectors parells/senars, classificacions, patrons de propagació, columna de fum, CPS d'alineació de forces amb 5 passos, atac directe/indirecte, foc tècnic, etapes, LACES, autoprotecció d'autobomba); netejats artefactes d'extracció pypdf. Fronteres afegides a _Fronteres.md (teoria del foc/tetraedre → T8; interfície urbana i estructures → T24; cartografia i sectors → T14; EPI forestal → T20; INFOCAT/protecció civil → T21).
 2026-07-18 · Afegides les tres seccions complementàries (convenció 8 del PLAN): `## Fórmules i xifres clau` (CPS com a càlcul, dates/fites, xifres, numeració de sectors, generacions), `## Vocabulari` (~55 termes en 3 taules) i `## Annex`. Cas particular: tema 🆕 però amb solapament parcial amb la vella T09 §9 — s'ha comparat punt per punt i el manual nou HO COBREIX TOT I MILLOR, per tant no hi ha delta a recuperar (documentat amb taula de correspondència). S'hi registra que el vell T16 Vegetació (tema ELIMINAT del temari 2026) era el complement natural d'aquest tema i quedaria per recuperar si el temari resultés obert.
-2026-11-21 · Aplicades les correccions oficials de la Guia Orientativa (`00_Raw/New/CORRECCIONS_GUIA_ORIENTATIVA_CONTINGUTS.pdf`).
+2026-11-21 · Aplicades les correccions oficials de la Guia Orientativa (`00_Raw/New/CORRECCIONS_GUIA_ORIENTATIVA_CONTINGUTS.pdf`).2026-12-09 · Errates (feedback Pau): §4.5 afegides les 4 fases de l'INFOCAT (actiu, estabilitzat, controlat, extingit) amb l'explicació de la figura del manual (pàg. 34), també a Xifres clau i Vocabulari; §2.2.1 afegit el sentit de numeració dels sectors (de la cua al cap), també de la figura (pàg. 11). PEV: el manual no la desplega; no s'afegeix res.
+2026-12-10 · Decisió de Pau: ⚠️ a §2.4.2. Per a l'alta intensitat, el text diu > 5 m i la figura del manual diu 3–5 m. El banc segueix el text i cap pregunta depèn de la franja 3–5 m.
 -->

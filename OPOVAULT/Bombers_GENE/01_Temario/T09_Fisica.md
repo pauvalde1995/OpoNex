@@ -338,6 +338,8 @@ Una altra manera d'entendre la física és a través dels conceptes d'**energia*
 #### 4.4.1. Treball
 El treball és una magnitud física que descriu la **transferència d'energia** que es produeix quan actua una força sobre un cos i el desplaça. Es defineix i calcula com el **producte escalar** de la força aplicada pel desplaçament del cos en la direcció de la força: **W = F·d** (W en joules J, F en newtons N, d en metres m). Si les direccions de la força i el desplaçament no coincideixen, només la **component de la força projectada** en la direcció del moviment realitza treball. Si no hi ha força però hi ha desplaçament, o hi ha força però no hi ha desplaçament, no hi ha treball. Si el sentit de la força és contrari al del moviment, el treball és **negatiu** (li estem traient energia al sistema, per exemple quan frenem). *Exemple:* remolquem un cotxe amb una eslinga que tiba de costat a 60°. Si la tracció a l'eslinga és de 1.000 N, la component en la direcció del desplaçament és Fx = 1.000·cos(60°) = 1.000·0,5 = 500 N. Si el desplacem 10 m, el treball és W = 500·10 = 5.000 J = 5 kJ. La component transversal existeix i és contrarestada pel fregament de les rodes (evita que el cotxe es desviï), però no realitza treball útil.
 
+> ➕ **Complement (fora del manual):** el **producte escalar** de dos vectors es calcula com **a·b = |a|·|b|·cos θ = aₓbₓ + a_yb_y (+ a_zb_z)**, on θ és l'angle que formen. El resultat és un **escalar** (un nombre, no un vector) i val **0 si els vectors són perpendiculars** (cos 90° = 0). Aplicat al treball: **W = F·d·cos θ** (a l'exemple, 1.000·10·cos 60° = 5.000 J).
+
 #### 4.4.2. Energia
 És la capacitat que té un objecte o sistema de realitzar treball. És una magnitud **escalar** (només té valor, no direcció ni sentit). Pot existir en diverses formes (química, elèctrica, calor...), però en mecànica clàssica ens centrem en dues: cinètica i potencial. Unitat SI: **joule (J)**.
 ##### 4.4.2.1. Energia cinètica (Ec)
@@ -732,6 +734,7 @@ afegia **Tera 10¹²** i **pico 10⁻¹²**.
 <!-- REGISTRE DE CANVIS
 2026-07-17 · Redacció inicial des del manual MAN.GRAL.003 (V.1, 01/02/2026). Text complet, fórmules reconstruïdes. Inclou màquines simples (velles T08+T17). Després del feedback de Pau: afegides subsubseccions (####) i taules d'àrees/volums.
 2026-07-18 · Afegides les tres seccions complementàries (convenció 8 del PLAN): `## Fórmules i xifres clau` — la més extensa del temari, ~70 expressions en 7 taules (geometria, trigonometria, cinemàtica, dinàmica, energia, màquines simples, unitats) —, `## Vocabulari` (~85 termes en 4 taules) i `## Annex` (delta complet des de _Arxiu_Antic/T08 i T17: 33 entrades C + 4 D + 6 discrepàncies). Substitueix l'entrada de PLAN.md §Complement pendent, ara ampliada amb la categoria D (màquines eines). Destacat: el factor per angle de les politges, absent del manual i clau en rescat.
+2026-12-09 · Errates (feedback Pau): §4.4.1 afegit bloc ➕ sobre com es calcula el producte escalar (W = F·d·cos θ).
 -->
 
 

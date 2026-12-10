@@ -148,7 +148,15 @@ d'actuació**, en **quatre posicions**:
 >   diu **sergent, caporal o bomber de primera**; **el bomber de l'escala bàsica NO hi és**.
 >
 > ⚠️ Fixa't que el **cap de sortida** és **l'única posició sense «procés d'habilitació»** i l'única
-> amb **modalitat de disponibilitat immediata al parc** (art. 11.3).
+> que fa la guàrdia amb **disponibilitat immediata als parcs** (art. 11.3).
+>
+> ⚠️ **Disponibilitat immediata NO és exclusiva del cap de sortida.** Modalitat de guàrdia de
+> cada posició:
+> - **Cap de sortida** (11.3) → **immediata als parcs** (o altres dependències de la DGPEIS).
+> - **Sotscap territorial** (10.3) → **immediata al lloc que es determini** per ordre interna del
+>   subdirector general operatiu.
+> - **Cap operatiu i cap territorial** (8.3, 9.3) → **localització i mobilització immediata** *o*
+>   **immediata al lloc que es determini**.
 
 **Les funcions del cap de sortida (art. 11.4)** — 🔴 la posició que et toca de prop i la més
 preguntada. **Set** funcions:
@@ -163,24 +171,33 @@ preguntada. **Set** funcions:
 | f | **Participar en activitats planificades**: avaluació, simulacres, formació i pràctiques, prevenció, manteniment i divulgació |
 | g | Qualsevol altra que se li encomani en el seu àmbit competencial |
 
-**Funcions de les altres tres posicions operatives (arts. 8–10).** El Decret les defineix pel
-**rol de comandament**, no amb una llista tancada com la del cap de sortida:
+**Funcions de les altres tres posicions operatives (arts. 8.4, 9.4 i 10.4).** Cada una té la
+seva **llista de funcions**, igual que el cap de sortida:
 
-- 🔗 **Comú a totes** (arts. 8.1, 9.1, 10.1): són **comandaments operatius** assignats **per ordre
-  interna del subdirector general operatiu** i **assumeixen el comandament dels serveis** que, per
-  la seva importància, característiques o singularitat, ho requereixin, **d'acord amb el sistema de
-  comandament** (§1.4). La guàrdia de cadascuna s'organitza en **torn rotatori** entre les
-  categories habilitades.
-- **Cap operatiu** (art. 8) → el **màxim** comandament operatiu de l'àmbit; assumeix els serveis
-  de més **importància o singularitat** → **cap d'intervenció de nivell 4**.
-- **Cap territorial** (art. 9) → **alt** comandament operatiu de l'àmbit → **cap d'intervenció de
-  nivell 3**.
-- **Sotscap territorial** (art. 10) → comandament operatiu **intermedi** → **cap d'intervenció de
-  nivell 2**.
+- 🔗 **Comú a totes** (arts. 8.1, 9.1, 10.1): són **comandaments operatius** en l'àmbit territorial
+  assignat **per ordre interna del subdirector general operatiu** i **assumeixen el comandament dels
+  serveis** que, per la seva importància, característiques o singularitat, ho requereixin, **d'acord
+  amb el sistema de comandament** (§1.4). La guàrdia de cadascuna s'organitza en **torn rotatori**
+  entre les categories habilitades.
 
-> 🔑 Cada posició operativa és, essencialment, el **cap d'intervenció del seu nivell** (§1.4). La
-> **única posició amb funcions detallades** a la norma és el **cap de sortida** (art. 11.4, taula
-> de dalt); les altres es defineixen per **abast del comandament**.
+| Funció | Cap operatiu (8.4, a–i) | Cap territorial (9.4, a–k) | Sotscap territorial (10.4, a–i) |
+|---|:--:|:--:|:--:|
+| **Assumir el comandament** dels serveis al territori (segons el capítol 5) | ✅ + **avaluació de la resposta operativa** | ✅ + **avaluació de la resposta operativa** | ✅ |
+| **Disposar de la informació** del dispositiu i de les incidències rellevants | ✅ | ✅ | ✅ |
+| **Reportar** la informació rellevant **en temps real** a l'àmbit de coordinació | ✅ | ✅ | ✅ |
+| Intervencions que **no requereixin el seu nivell** | **Fer-ne el seguiment** | 🔴 **Supervisar-les** | **Fer-ne el seguiment** |
+| 🔴 **Garantir l'aplicació del PAGI** i supervisar-ne el compliment | ✅ | ✅ | ❌ |
+| 🔴 **Brífings diaris de la Sala Central de Bombers** (participar-hi) | ✅ | ✅ | ❌ |
+| 🔴 Dades per al **comunicat d'actuació** | — | **Supervisar-ne** la recollida | **Garantir-ne** la recollida |
+| **Elaborar els informes** de les actuacions en què hagi intervingut | ✅ | ✅ | ✅ |
+| **Col·laborar en la investigació** dels sinistres | ✅ | ✅ | ✅ |
+| **Participar** en avaluació, simulacres, formació, prevenció, manteniment, divulgació (encàrrec del cap de coordinació territorial) | — | ✅ | ✅ |
+| Qualsevol altra que se li encomani | ✅ | ✅ | ✅ |
+
+> 🔑 **El comunicat d'actuació, graó a graó:** el **cap de sortida** les **recull** (11.4.c), el
+> **sotscap territorial** en **garanteix** la recollida (10.4.e) i el **cap territorial** la
+> **supervisa** (9.4.g). ⚠️ El **PAGI** el **garanteixen el cap operatiu i el cap territorial**
+> (8.4.e, 9.4.e); **no** el sotscap ni el cap de sortida.
 
 > [!tip] Clau d'examen — dues preguntes sobre les mateixes funcions
 > - `81/21#54`: qui recull les dades per al **comunicat d'actuació**? → **el cap de sortida**
@@ -315,7 +332,7 @@ Catalunya**.
 | # | Òrgan |
 |:--:|---|
 | a | **Subdirecció General Operativa** *(el comandament operatiu del Cos → §2.4)* |
-| b | **Subdirecció General Tècnica** ⚖️ *(l'art. 37.1 l'anomena «SG de Suport Tècnic, Avaluació i Prevenció» → §2.4)* |
+| b | **Subdirecció General Tècnica** ⚠️ *(nom vigent per la DA 2a del Decret 16/2026; l'art. 37.1 conserva l'antic «SG de Suport Tècnic, Avaluació i Prevenció» → §2.4)* |
 | c | **Subdirecció General de Contractació i Pressupost** |
 | d | **Subdirecció General de Persones i Organització** |
 | e | **Subdirecció General d'Assumptes Jurídics i Institucionals** |
@@ -421,11 +438,12 @@ de la guàrdia** (la sala). En depenen:
 | **Unitats territorials** | Nivell operatiu intermedi al territori | 58 |
 | **Parcs de bombers** | **Realitzen les sortides** dels sinistres del seu àmbit i les assignades per la regió | 60 |
 
-> [!warning] ⚖️ Discrepància al consolidat — el nom de les subdireccions
-> L'**art. 36.4** (§2.2) llista la **«SG Tècnica»**, però l'**art. 37.1** (redacció del Decret
-> 16/2026) es refereix a la **«SG de Suport Tècnic, Avaluació i Prevenció»**: sembla el **nou nom**
-> de la SG Tècnica, i és la que —amb la SG Operativa— **concreta l'estructura del Cos**. Per la
-> regla de discrepància, es recullen **tots dos noms**. ⚠️ La **«SG d'Administració i Recursos»**
+> [!warning] ⚠️ Errada al text consolidat — el nom de la SG Tècnica
+> L'**art. 37.1** (i el 38.4.k) conserven el nom antic **«SG de Suport Tècnic, Avaluació i
+> Prevenció»**, però la **DA 2a del Decret 16/2026** diu que aquesta subdirecció **passa a
+> denominar-se Subdirecció General Tècnica**, que és el nom de l'**art. 36.4** (§2.2). **Un sol
+> òrgan, un sol nom vigent: SG Tècnica.** És la que —amb la SG Operativa— **concreta l'estructura
+> del Cos**. ⚠️ La **«SG d'Administració i Recursos»**
 > existeix al Decret (art. 96), però **dins la DG de Protecció Civil**, no la DGPEIS.
 
 > [!tip] Clau d'examen — l'organigrama operatiu
@@ -449,6 +467,7 @@ de la guàrdia** (la sala). En depenen:
 | **3** | **Àmbits de la guàrdia** (operatiu, coordinació, suport) | art. 3 i 19 |
 | **2** | **Modalitats** d'exercici de la guàrdia | art. 4.1 |
 | **7** | **Funcions del cap de sortida** (a–g) | art. 11.4 |
+| **9 · 11 · 9** | Funcions del **cap operatiu** (a–i) · **cap territorial** (a–k) · **sotscap territorial** (a–i) | arts. 8.4, 9.4, 10.4 |
 | 🔴 **7** | **Regions d'emergències** | D. 12/2023, art. 37.8 |
 | **7** | **Òrgans del Departament** | art. 1.1 |
 | **3** | **Organismes adscrits** al Departament | art. 1.2 |
@@ -491,7 +510,7 @@ de la guàrdia** (la sala). En depenen:
 | **Cap d'intervenció** | La **funció** que assumeix la posició que correspongui **segons el nivell** de comandament | §1.4 |
 | **Cap de coordinació territorial** | Qui 🔴 **determina el nivell de comandament** d'un servei | §1.4 |
 | **Comunicat d'actuació** | Document que es confecciona amb les **dades que recull el cap de sortida** | §1.3.1 |
-| **PAGI** | **Pla d'actuació del grup d'intervenció** ⚠️ **NO és funció del cap de sortida** | §1.3.1 |
+| **PAGI** | **Pla d'actuació del grup d'intervenció**; en **garanteixen l'aplicació** el **cap operatiu** i el **cap territorial** (8.4.e, 9.4.e) ⚠️ **NO és funció del cap de sortida** | §1.3.1 |
 | **DGPEIS** | **Direcció General de Prevenció, Extinció d'Incendis i Salvaments**; el seu titular té el **comandament del Cos** | §2.2 |
 | **Inspector/a en cap** | La persona titular de la **Subdirecció General Operativa** | §2.4 |
 | **SG Operativa** | Subdirecció que té el **comandament operatiu** del Cos; en depenen **4 divisions** | §2.4 |
@@ -531,7 +550,7 @@ de la guàrdia** (la sala). En depenen:
 | **Nom del Departament** | El consolidat parla ja de **«Interior i Seguretat Pública»** (coherent amb la Resolució **ISP**/2428/2026) |
 | **Brigada/zona vs regió/àrea** | La **Llei 5/1994** (art. 24) diu *brigades i zones*; el **Decret 12/2023** en diu *regions d'emergències i àrees regionals*. **Són el mateix** (arts. 37.3 i 37.9) |
 | **Cap de sortida** | ⚠️ **NO** inclou el **bomber de l'escala bàsica** (art. 11.2): sergent, caporal o **bomber de primera** de l'escala tècnica |
-| **Subdirecció operativa: nom** | L'art. 37.1 l'anomena també «SG de Suport Tècnic, Avaluació i Prevenció»; l'art. 36.4 (llista vigent) diu **SG Tècnica** |
+| **SG Tècnica: nom** | L'art. 37.1 (i el 38.4.k) conserven l'antic «SG de Suport Tècnic, Avaluació i Prevenció»; la **DA 2a del Decret 16/2026** el canvia per **SG Tècnica** (art. 36.4). ✅ Resolt: nom vigent = SG Tècnica |
 
 ---
 
@@ -543,4 +562,5 @@ de la guàrdia** (la sala). En depenen:
 2026-07-19 · Redacció inicial. Quarta nota del bloc legal. Fonts: Decret 276/2016 (guàrdia i sistema de comandament) i Decret 12/2023 (reestructuració). Estructura en 3 blocs. Creuades les 14 preguntes oficials (12 consolidat + 2 hold-out); les 10 vàlides queden respostes. 🔴 Les 4 restants citen el Decret 243/2007, DEROGAT (`norma_derogada`), registrat a l'Annex com a obsolet. Verificacions: 5 nivells de comandament (art. 21.2, 81/19.2#45→nivell 3=cap territorial); 7 funcions del cap de sortida (art. 11.4, 81/21#54 i 81/19.2#33); categories de cada posició (81/19.2#76); regió=brigada (37.9) i àrea regional=zona (37.3), connexió amb T6 (81/23#83); 7 regions d'emergències.
 2026-07-26 (2a ronda · comentaris > PAU al cos) · (§1.3.1) columna de NIVELL DE COMANDAMENT a la taula de posicions (operatiu 4 · territorial 3 · sotscap 2 · sortida 1) i funcions de totes les posicions agrupades per rol comú (arts. 8-11); (§1.3.2) definits tots els òrgans/posicions de coordinació amb funcions (SCB art.13, cap coord. SCB art.14, SCT art.15, cap coord. territorial art.16, parc art.17, cap de torn art.18); (§1.3.3) àmbit de suport ampliat (art.19); (§2.4) ORGANIGRAMA COMPLET de la SG Operativa amb les 4 divisions i les seves àrees/unitats reals (extret dels «en depenen» del consolidat): Planificació i Gestió→Planificació Recursos/Bombers Voluntaris/Logística · Emergències Climàtiques i GOE→Gestió GOE/Meteo/GRAF/GRAE[→Muntanya+Aquàtica]/GEM · Operacions→Innovació/Àrea Tècnica Emergències[→Riscos Tecnològics/Col·lapses/Incendis Estructurals]/Prevenció Operativa · Coordinació d'Emergències→Mitjans Aeris/Sala Central/Suport Operatiu. ⚖️ DISCREPÀNCIA registrada: art.36.4 «SG Tècnica» vs art.37.1 «SG de Suport Tècnic, Avaluació i Prevenció» (Decret 16/2026); la «SG d'Administració i Recursos» (art.96) és de la DG de Protecció Civil, no la DGPEIS. Vocabulari +GRAF.
 2026-07-26 · REESTRUCTURAT segons l'esquema de Pau + EXHAUSTIU (comentari > PAU a l'índex): de 3 blocs A/B/C a 2 seccions per decret amb subseccions per articles — (1) Decret 276/2016 amb 1.1 marc/objecte · 1.2 modalitats i relleu · 1.3 àmbits (1.3.1 operatiu/posicions, 1.3.2 coordinació, 1.3.3 suport) · 1.4 sistema de comandament · 1.5 DT · 1.6 DF; (2) Decret 12/2023 amb 2.1 estructura DI · 2.2 DGPEIS · 2.3 estructura del Cos (nivells i 7 regions) · 2.4 SG Operativa i divisions. 🔴 TROBALLA: el consolidat vigent (06/02/2026) incorpora el DECRET 16/2026, que reestructura la SG Operativa en 4 DIVISIONS (Planificació i Gestió 39, Emergències Climàtiques i Grups Operatius Especials 42, Operacions 46, Coordinació d'Emergències 52) amb les seves àrees/unitats (GRAE 44, GEM 45, Riscos Tecnològics 48, Col·lapses 49, Incendis Estructurals 50, Prevenció Operativa 51, Mitjans Aeris 53, Sala Central 54, Suport Operatiu 55) i òrgans territorials (Regions 56, Àrea d'Operacions 57, Unitats territorials 58, Parcs 60). Aquesta estructura NO hi era abans; incorporada a §2.4 per petició de Pau («sigues exhaustiu»). Confirmat que les cites clau del consolidat es mantenen: 37.8 (7 regions), 37.9 (=brigada), 37.3 (àrea regional=zona), 36.4 (6 òrgans DGPEIS), 38.3 (inspector en cap). Afegides DT/DF del 276/2016. Índex, §-refs, fórmules (+fila 4 divisions) i vocabulari (GRAE, GEM, SG Operativa) actualitzats. Afegida clau d'examen 81/24#101 (organigrama DI).
+2026-12-10 (revisió de fonts · Temari_T07.md) · (§2.2, §2.4, Annex) ⚖️ «SG Tècnica» RESOLT → ⚠️: la DA 2a del Decret 16/2026 rebateja la «SG de Suport Tècnic, Avaluació i Prevenció» com a «Subdirecció General Tècnica»; l'art. 37.1 (i 38.4.k) conserven el nom antic per resta de redacció. (§1.3.1) Eliminada l'afirmació falsa que els arts. 8–10 no tenen llista de funcions: afegida la taula de funcions 8.4 (a–i), 9.4 (a–k) i 10.4 (a–i) (PAGI i brífings SCB del cap operatiu i territorial; comunicat d'actuació: recull 11.4.c / garanteix 10.4.e / supervisa 9.4.g); recompte 9·11·9 a Fórmules; PAGI al Vocabulari. (§1.3.1) La disponibilitat immediata no és exclusiva del cap de sortida: el sotscap també la té «al lloc que es determini» (10.3); 8.3/9.3 immediata o localització. Preguntes: DGPEIS-02, OPER-06, OPER-07, OPER-08, OPER-11.
 -->

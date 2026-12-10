@@ -223,7 +223,7 @@ Elements permanents per protegir automàticament. Segons l'agent:
 Elements bàsics: emmagatzematge de l'agent (dipòsit o ampolles a pressió), dispositiu d'activació (fusible del ruixador, o detecció automàtica de dues zones), línies de distribució, difusors i equips de control. Sistemes més habituals:
 - **Ruixadors automàtics d'aigua:** actuen per l'augment de temperatura sobre el fusible (combinen detecció i extinció). Tipus: **canonada mullada** (sempre plena d'aigua, sense risc de glaçada), **canonada seca** (plena d'aire a pressió; en obrir-se un ruixador, la pressió baixa i s'omple), i **d'acció prèvia** (canonada seca amb detecció que omple abans que es disparin els ruixadors). N'hi ha de diferents tipus segons el fusible (ampolla o termofusible), muntatge i cabal; els **ESFR** (Early Suppression Fast Response).
 - **Extinció per agents gasosos:** actuen a través de detecció de **dues zones** (cal senyal d'ambdues), amb un **retard** per advertir el personal; rètol indicatiu a l'entrada. Per **inundació total** (arxius, centres de dades) o **actuació local** (cuines, transformadors amb oli). Apropiat quan els equips no toleren l'aigua.
-- **Campanes de cuina:** solució aquosa d'**acetat potàssic** que produeix una escuma que ofega el foc **saponificant els greixos**.
+- **Campanes de cuina:** solució aquosa de **sals potàssiques** (el manual cita l'**acetat potàssic**; també s'usen citrat i carbonat potàssic) que produeix una escuma que ofega el foc **saponificant els greixos**.
 
 ## 5. La prevenció operativa
 Es recull informació de les instal·lacions, edificis i infraestructures considerades de risc (hospitals, edificis de gran alçada, túnels).

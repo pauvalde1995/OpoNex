@@ -150,6 +150,8 @@ Declara emergències i activa els plans a escala autonòmica (nivells d'activaci
 #### 3.4.3. Àmbit estatal: el Ministeri de l'Interior
 La direcció global recau en el **Ministeri de l'Interior** (unitat encarregada: la DG de Protecció Civil i Emergències). Pot **declarar emergències d'interès nacional (art. 28 Llei 17/2015)** —les que requereixen estat d'alarma/excepció, afecten diverses autonomies o per la seva magnitud requereixen coordinació superior—, activar la **UME** o recursos estatals, i representar Espanya a Europa. En una **emergència d'interès nacional, la UME n'assumeix la direcció operativa** sota la direcció del Ministre de l'Interior.
 
+> ⚠️ **Discrepància al temari oficial:** el manual (§3.4) dona **tres** autoritats de protecció civil (alcalde · conseller/a d'Interior · Ministeri de l'Interior) · la **Llei 4/1997, art. 40** (annex) en dona **dues** a Catalunya: l'alcalde/essa i el conseller/a competent (amb el president/a de la Generalitat per delegació en emergències d'interès nacional). El Ministeri ve de la llei estatal (Llei 17/2015). Totes dues són certes en marcs diferents: a l'examen, fixar-se en quina llei o quin àmbit pregunta l'enunciat.
+
 ### 3.5. La protecció civil a escala europea: el Mecanisme Europeu
 El **Mecanisme Europeu de Protecció Civil (UCPM)**, creat el **2001**, és un sistema de cooperació entre estats europeus per millorar la prevenció, preparació i resposta conjunta davant desastres, dins i fora de la UE. Permet posar en comú recursos i actuar quan un país no pot afrontar una emergència sol.
 
@@ -347,6 +349,8 @@ Com que sovint **no es pot eliminar el perill**, s'actua sobre l'**exposició** 
 | **Autonòmic** | **Conseller/a d'Interior** | **CECAT** | **Comissió de PC de Catalunya** |
 | **Estatal** | **Ministeri de l'Interior** | — | — |
 
+> ⚠️ Tres autoritats segons el manual (§3.4); **dues** a Catalunya segons la Llei 4/1997, art. 40 (el Ministeri ve de la Llei 17/2015). Vegeu §3.4.
+
 🔴 En **emergència d'interès nacional**, la **UME assumeix la direcció operativa** sota la
 direcció del Ministre de l'Interior.
 
@@ -487,4 +491,5 @@ direcció del Ministre de l'Interior.
 2026-07-17 · Redacció inicial des del manual MAN.GRAL.001 (V.1, 01/02/2026). Reproducció completa del text (cicle 4R, risc=perill×vulnerabilitat×exposició, sistema de protecció civil local/autonòmic/estatal/europeu, tipologia de plans, estructura operativa i grups actuants, mesures a la població, divulgació); netejats artefactes d'extracció pypdf. Fronteres afegides a _Fronteres.md (estructura de comandament tàctica SISCOM/CCA → T22; legislació SPEIS/PC → T6; comunicacions RESCAT → T17).
 2026-07-18 · Afegides les tres seccions complementàries (convenció 8 del PLAN): `## Fórmules i xifres clau` (fórmula del risc, les 4R, dates, grups actuants amb qui els coordina, coordinació del CCA i autoritats), `## Vocabulari` (~40 termes en 2 taules) i `## Annex` (delta des de _Arxiu_Antic/T06: 14 entrades C + 2 D + 6 discrepàncies). 🔴 Mateixa decisió de frontera que T20: la vella T06 era legislació pura i el temari 2026 la separa (T6 legal, pendent / T21 operatiu). L'Annex recull NOMÉS les precisions legals rellevants per a T21 (autoritats art. 40, definició del Cecat art. 45, plans arts. 15-18, funcions no delegables art. 48.3, i l'avís que els acrònims INFOCAT/INUNCAT NO surten a la llei); l'articulat complet s'ha llistat en una secció «→ T6».
 2026-11-21 · Aplicades les correccions oficials de la Guia Orientativa (`00_Raw/New/CORRECCIONS_GUIA_ORIENTATIVA_CONTINGUTS.pdf`).
+2026-12-09 · Errates (feedback Pau): ressaltada al §3.4 i a la taula d'autoritats la discrepància manual (tres autoritats: alcalde, conseller/a, Ministeri de l'Interior) vs Llei 4/1997 art. 40 (dues: alcalde i conseller/a; el Ministeri ve de la Llei 17/2015).
 -->

@@ -218,6 +218,8 @@ La **seguretat activa** engloba els elements que ajuden a **prevenir** l'acciden
 
 **Seguretat activa** (frens, pneumàtics, suspensió, direcció assistida i sistemes electrònics). El factor més important continua sent la conducció del conductor. Sistemes destacats:
 - **ABS (Antilock Brake System):** evita que les rodes es bloquegin en una frenada forta, mantenint la direcció i reduint la distància de frenada (allibera i aplica pressió moltes vegades per segon). **Obligatori als vehicles nous de la UE des del 2004.**
+
+> ⚠️ **Discrepància al temari oficial:** el manual diu que l'ABS és «obligatori a la UE des del 2004». El 2004 és l'any del **compromís voluntari dels fabricants europeus (ACEA)** d'equipar amb ABS tots els turismes nous, no d'una norma. L'obligació legal arriba després, amb el **Reglament (CE) 661/2009** de seguretat general, que imposa el **control d'estabilitat** (que funciona sobre l'ABS) a tots els turismes nous des del **novembre del 2014**. A l'examen, la dada del manual és **2004**.
 - **Control d'estabilitat (ESP, ESC, VDC, VSC):** evita derrapatges i pèrdua de control actuant sobre els frens de rodes concretes i reduint la potència del motor; corregeix la trajectòria si no coincideix amb el volant. **Obligatori a la UE des del 2014.**
 - **Control de tracció (ASR, TCS, TC):** evita que les rodes patinin en acceleracions fortes sobre superfícies lliscants (redueix el parell, talla la injecció o aplica fre selectiu).
 
@@ -227,6 +229,8 @@ Ajudes addicionals: avisador de canvi involuntari de carril, detecció de sentit
 - **Vidres laminats:** dues capes de vidre amb una làmina adhesiva; en cas d'impacte no es trenquen en trossos tallants (eviten ferides i projeccions). Tots els vehicles al parabrisa.
 - **Cinturons de seguretat:** sistema de retenció fonamental, ancoratge en **tres punts**; molts models amb **pretensors** (es tensen en detectar una frenada brusca).
 - **Coixins de seguretat (airbags):** s'inflen en mil·lisegons quan la centraleta detecta una desacceleració sobtada (frontal, lateral, de cortina, de cames, de cap). **Obligatoris als vehicles fabricats a la UE des del 2006.**
+
+> ⚠️ **Dada dubtosa al temari oficial:** el manual diu que els airbags són «obligatoris als vehicles fabricats a la UE des del 2006». Cap norma UE fa obligatori l'airbag com a tal: la Directiva 96/79/CE (protecció en xoc frontal; exigible a tots els turismes nous des del 2003) el fa necessari a la pràctica. A l'examen, no fiar-se de l'any.
 - **Reposacaps:** protegeixen de la fuetada cervical; el centre ha de quedar a l'alçada de les orelles i en posició vertical.
 - **Carrosseria deformable:** zones d'absorció programada d'energia que es deformen progressivament, mentre la **cabina de seguretat** es manté rígida (concepte de **"cel·la de supervivència"**).
 - **Sistema eCall:** **obligatori a Europa des del 2018**; avís automàtic d'emergència que, mitjançant GPS i SIM integrada, envia una trucada al **112** amb la posició exacta i les dades del vehicle (també manual).
@@ -280,9 +284,11 @@ engranatges de la caixa de transferència encaixin sense danys.
 | Sistema | Obligatori des de |
 |---|---|
 | **ABS** | **2004** |
-| **Airbags** | **2006** |
+| **Airbags** | **2006** ⚠️ (dada dubtosa) |
 | **ESP / control d'estabilitat** | **2014** |
 | **eCall** | **2018** |
+
+> ⚠️ L'any dels **airbags (2006)** és dubtós: cap norma UE els fa obligatoris com a tals (vegeu §6.1).
 
 ### Xifres de conducció
 
@@ -489,4 +495,6 @@ engranatges de la caixa de transferència encaixin sense danys.
 <!-- REGISTRE DE CANVIS
 2026-07-17 · Redacció inicial des del manual MAN.EQIP.002 (V.1, 01/02/2026). Reproducció completa del text (conducció d'emergència, situacions adverses, mecànica: cadena cinemàtica, tracció, frenada/suspensió, reductora, diferencials, angles d'atac, presa de força, seguretat activa/passiva); netejats artefactes d'extracció pypdf. Fronteres afegides a _Fronteres.md (tipus de vehicles i AEA → T18; EPI genèric → T20; risc elèctric fonamental → T11).
 2026-07-18 · Afegides les tres seccions complementàries (convenció 8 del PLAN): `## Fórmules i xifres clau` (velocitats de bloqueig dels diferencials, precaucions de la reductora, dates d'obligatorietat UE, fórmules de potència/parell i pressions dels gasos), `## Vocabulari` (~45 termes en 3 taules) i `## Annex` (delta des de _Arxiu_Antic/T18 i T20: 33 entrades C + 4 D + 6 discrepàncies). 🔴 És l'Annex més gran del bloc E: el manual 2026 és «mecànica bàsica PER A CONDUCTORS» i ha eliminat tota la mecànica del motor (cicles, MEC/MEP, parts, 2 temps, potència i parell) i tots els sistemes (alimentació, distribució, lubricació, refrigeració). Si el temari fos obert, aquest Annex és pràcticament un tema sencer.
+2026-12-09 · Errates (feedback Pau): ressaltada com a dada dubtosa l'obligatorietat dels airbags a la UE «des del 2006» (§6.1 i taula de dates): cap norma UE l'imposa com a tal; la Directiva 96/79/CE (xoc frontal, tots els turismes nous des del 2003) el fa necessari a la pràctica.
+2026-12-10 · Feedback Pau: ⚠️ a l'ABS «obligatori des del 2004» (§6.1): és el compromís voluntari ACEA, l'obligació legal arriba amb el Reg. (CE) 661/2009 (ESC, nov. 2014). Al banc, SEG-03 diu «segons el manual».
 -->

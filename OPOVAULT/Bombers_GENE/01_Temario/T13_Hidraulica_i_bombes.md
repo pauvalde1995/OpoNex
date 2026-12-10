@@ -111,6 +111,8 @@ Tot i que la unitat del SI és el **pascal (Pa)**, aquest és molt petit per a l
 | 1 mmHg (mil·límetres de mercuri) | 133,3 Pa |
 | 1 psi (pounds per square inch) | 6.895 Pa |
 
+> ⚠️ **Errada al temari oficial:** el manual diu «1 kg/cm² = 100.000 Pa = 0,98 bar»; el correcte és **1 kg/cm² = 98.066,5 Pa ≈ 0,98 bar** (atmosfera tècnica: 1 kgf = 9,80665 N). Els **100.000 Pa** són **1 bar**.
+
 Per simplicitat en entorns operatius de bombers, sovint es considera: **1 bar = 1 kg/cm² = 1 atm**. En operacions habituals, una pressió de treball estàndard ronda els **7–15 bar** (en pascals serien 700.000–1.500.000 Pa, poc pràctic). **Cas pràctic:** per saber fins a quina alçada es pot impulsar l'aigua amb una pressió determinada s'aplica directament **1 bar = 10 metres de columna d'aigua**; així, si l'aigua surt a 8 bar des de la bomba, pot pujar fins a uns 80 metres (de forma ideal i sense pèrdues).
 
 #### 3.1.2. Pressió atmosfèrica
@@ -663,4 +665,5 @@ Per obtenir una escuma de qualitat és imprescindible treballar amb la **pressi�
 <!-- REGISTRE DE CANVIS
 2026-07-17 · Redacció inicial des del manual MAN.GRAL.009 (V.2, 26/06/2026). Reproducció completa del text (hidrostàtica, hidrodinàmica, bombes, instal·lacions de mànegues/llances); netejats artefactes d'extracció pypdf i reconstruïdes totes les fórmules (P=F/S, Stevin, Pascal, Arquimedes, continuïtat, Bernoulli en pressió i en càrrega, Darcy-Weisbach, pèrdues singulars). Figures i gràfiques (Bernoulli, corbes característiques) marcades amb 📄. Fronteres afegides a _Fronteres.md (unitats de pressió → també T9; instal·lacions elèctriques/aigua d'edifici → T12).
 2026-07-18 · Afegides les tres seccions noves (pilot del nou template, decidit amb Pau): `## Fórmules i xifres clau` (30 expressions + constants + dades de mànegues, per a l'eina de tests de fórmules de l'app), `## Vocabulari` (75 termes, format `Terme · Definició · Apartat`) i `## Annex` (delta complet vell→nou des de _Arxiu_Antic/T12: 26 entrades C + 6 D + taula de discrepàncies). Es conserven les referències a les preguntes d'examen que justificaven cada punt de la nota vella.
+2026-12-09 · Errates (feedback Pau): §3.1.1 bloc ⚠️ Errada a la taula d'unitats (1 kg/cm² = 98.066,5 Pa ≈ 0,98 bar, no 100.000 Pa).
 -->

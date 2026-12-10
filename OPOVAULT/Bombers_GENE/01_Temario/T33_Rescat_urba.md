@@ -231,7 +231,7 @@ procediment s'aplica amb flexibilitat i sentit comú, **prioritzant sempre la mi
 | | **Electromecànic d'adherència** | **Hidràulic** | **Sense cambra de màquines** |
 |---|---|---|---|
 | **Principi** | Motor + politja + **cables d'acer** (per **adherència**, no tracció directa) | **Pistó impulsat per oli a pressió** | Motor **gearless** dins del forat |
-| **Contrapès** | **Sí** | 🔴 **NO en requereix** | Sí |
+| **Contrapès** | **Sí** | 🔴 **NO en requereix** (pot tenir-ne en l'accionament indirecte, §3.1.2) | Sí |
 | **Cambra de màquines** | **Sí** (habitualment a dalt) | **Armari tècnic**, sovint a les **plantes inferiors** | 🔴 **No en té** (armari de control) |
 | **Ús típic** | Edificis antics i de diverses plantes | **Poca alçada** o limitacions d'espai | Edificis **nous** |
 | **Maniobra de rescat** | Tallar corrent, **desbloquejar el fre motor**, girar el volant | Tallar tensió, **activar la vàlvula de descàrrega manual** (baixa lentament) | Tallar corrent i usar el **desbloqueig automàtic** |
@@ -332,4 +332,5 @@ procediment s'aplica amb flexibilitat i sentit comú, **prioritzant sempre la mi
 2026-07-17 · Redacció inicial des del manual MAN.SVXX.000 (V.1, 01/02/2026). Reproducció completa del text (tipologies de rescat urbà, intervencions en alçada amb marc normatiu RD 2177/2004 / Llei 31/1995 / RD 486/1997 / RD 1215/1997, cordes/nusos/politges/ancoratges/SAS, 10 maniobres de rescat en alçada incloent AEA i ràpel del bomber, sistemes anticaigudes, i intervencions en ascensors: 3 tipus amb parts i maniobres + pautes de seguretat i sèries de tall elèctric); netejats artefactes d'extracció pypdf i taules reconstruïdes. Fronteres afegides a _Fronteres.md (maniobres amb cordes → T31; estabilització/apuntalament i col·lapse → T30; PRL i marc normatiu → temes legals; AEA i vehicles → T18; assistència a la víctima → T28). Nota: aquest tema recull el rescat urbà específic (alçada + ascensors).
 2026-07-18 · Afegides les tres seccions complementàries (convenció 8 del PLAN): `## Fórmules i xifres clau` (marc normatiu, mínims de seguretat, les 3 sèries de tall elèctric, **comparativa dels 3 tipus d'ascensor** i els 3 sistemes anticaigudes), `## Vocabulari` (~35 termes en 2 taules) i `## Annex` BREU: tema 🆕 sense predecessor. S'hi documenten dues remissions: el marc de PRL correspon al futur T3 (bloc legal pendent) i la teoria dels polispastos a l'Annex de T9.
 2026-11-21 · Aplicades les correccions oficials de la Guia Orientativa (`00_Raw/New/CORRECCIONS_GUIA_ORIENTATIVA_CONTINGUTS.pdf`).
+2026-12-10 · Taula comparativa d'ascensors: «NO en requereix» contrapès matisat amb l'accionament indirecte (§3.1.2), dubte de la passada impugnador (P33-ASC-16).
 -->

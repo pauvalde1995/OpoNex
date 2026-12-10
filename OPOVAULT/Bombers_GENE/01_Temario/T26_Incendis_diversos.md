@@ -72,6 +72,8 @@ Qualsevol foc no controlat que afecta un mitjà de transport terrestre autopropu
 - **Combustibles convencionals** (benzina, dièsel): incendis ràpids i intensos, vessaments, fums tòxics.
 - **Combustibles alternatius** (GLP, GNC, GNL, hidrogen): **GLP** risc d'explosions tipus **BLEVE**; **GNC i hidrogen** flames invisibles; **GNL** risc de fred criogènic i evaporació sobtada.
 
+> ⚠️ **Discrepància al temari oficial:** el manual diu «GLP i GNC: risc d'explosions tipus BLEVE» (§2.2.2) i «GNC: ruptura sobtada i BLEVE» (taula §2.4.2) · la correcció oficial del 21/11/2026 limita el BLEVE al **GLP**. A l'examen, el BLEVE és el risc propi del GLP; no et juguis res al BLEVE del GNC.
+
 #### 2.2.3. Segons l'ús i la càrrega
 - **Transport de persones** (turismes, autobusos, transport escolar i sanitari): nombre elevat de passatgers, dificultat d'evacuació de mobilitat reduïda.
 - **Transport de mercaderies** (càrrega general, **mercaderies perilloses ADR**, granel): càrregues desconegudes o mal etiquetades, risc de reaccions amb agents extintors, dificultat d'identificació.
@@ -102,6 +104,8 @@ El primer pas és identificar la propulsió (distintius, adhesius, configuració
 | **GNL** | Risc **criogènic**; evaporació sobtada amb núvol inflamable; perill en espais poc ventilats |
 | **Hidrogen** | Inflamabilitat molt elevada (rang ampli); alta pressió amb risc de projecció i explosió; flama invisible; risc alt en confinats |
 | **Elèctrics i híbrids** | Alt voltatge (electrocució); bateries d'ions de liti amb **thermal runaway**; flama persistent; **reignició hores o dies després** |
+
+> ⚠️ **Discrepància al temari oficial:** el manual diu «GLP i GNC: risc d'explosions tipus BLEVE» (§2.2.2) i «GNC: ruptura sobtada i BLEVE» (taula §2.4.2) · la correcció oficial del 21/11/2026 limita el BLEVE al **GLP**. A l'examen, el BLEVE és el risc propi del GLP; no et juguis res al BLEVE del GNC.
 
 ### 2.5. Valoració
 
@@ -260,7 +264,7 @@ El foc penetra en profunditat, fums molt tòxics, durada llarga i **risc d'enfon
 | Terme | Definició | Apartat |
 |---|---|---|
 | **Incendi de vehicle** | Foc no controlat en un mitjà de transport terrestre **autopropulsat de via rodada**. ⚠️ Si l'afectació creix, passa a ser **estructural o forestal** (fora del manual) | §2.1 |
-| **BLEVE** | Risc principal del **GLP** en escalfar-se el dipòsit (la correcció del 21/11/2026 treu el GNC del §2.2.2; la taula del §2.4.2 encara l'hi atribueix) | §2.2.2 · §2.4.2 |
+| **BLEVE** | Risc del **GLP** en escalfar-se el dipòsit. ⚠️ El manual també l'atribueix al **GNC** (§2.2.2 i §2.4.2); la correcció oficial del 21/11/2026 el limita al GLP | §2.2.2 · §2.4.2 |
 | **Efecte torxa** | Flama sostinguda de gas a pressió (**GLP**). 🔴 **No s'ha d'apagar** | §2.4.2 · §2.7.2 |
 | **Flama invisible** | Característica del **GNC i l'hidrogen** | §2.2.2 · §2.4.2 |
 | **Risc criogènic** | Propi del **GNL**: fred extrem i evaporació sobtada | §2.2.2 · §2.4.2 |
@@ -308,7 +312,7 @@ El foc penetra en profunditat, fums molt tòxics, durada llarga i **risc d'enfon
 > [[_Arxiu_Antic/T09_Naturalesa_del_foc|T09 §10.3]] i, en el temari nou, la seva definició
 > s'ha reubicat a l'Annex de [[T08_Teoria_del_foc|T8]] amb destí
 > **[[T27_Riscos_NRBQ|T27]]**. Aquí només se'n treballa el **risc operatiu** en vehicles de
-> GLP i GNC. Les preguntes històriques sobre què és un BLEVE **no corresponen a aquest tema**.
+> **GLP** (el manual hi afegeix el GNC, però la correcció oficial del 21/11/2026 el limita al GLP; vegeu §2.2.2). Les preguntes històriques sobre què és un BLEVE **no corresponen a aquest tema**.
 >
 > **Implicació per a l'estudi:** contingut **nou i només del manual**, sense preguntes
 > històriques que hi corresponguin directament. Reflecteix el gir cap a l'**operatiu**
@@ -329,5 +333,5 @@ El foc penetra en profunditat, fums molt tòxics, durada llarga i **risc d'enfon
 <!-- REGISTRE DE CANVIS
 2026-07-17 · Redacció inicial des del manual MAN.INXX.000 (V.1, 01/02/2026). Reproducció completa del text (incendis de vehicles per propulsió: benzina/dièsel/GLP/GNC/GNL/hidrogen/elèctric, BLEVE i thermal runaway, zonatge i maniobres; contenidors de superfície/soterrats; pneumàtics, plàstics, abocadors); netejats artefactes d'extracció pypdf. Fronteres afegides a _Fronteres.md (BLEVE i matèries perilloses ADR → T27; incendis estructurals/forestals com a evolució → T24/T25; teoria del foc i escumes → T8; rescat en accident de trànsit → assistències/T16-FSV).
 2026-07-18 · Afegides les tres seccions complementàries (convenció 8 del PLAN): `## Fórmules i xifres clau` (taula de CONTRAINDICACIONS per propulsió —el nucli preguntable del tema—, identificació del combustible per etiquetes, xifres i escumes), `## Vocabulari` (~40 termes en 2 taules) i `## Annex` BREU: tema 🆕 sense predecessor. S'hi remarca que el BLEVE es DEFINEIX a T8/T27 i que aquí només se'n treballa el risc operatiu.
-2026-11-21 · Aplicades les correccions oficials de la Guia Orientativa (`00_Raw/New/CORRECCIONS_GUIA_ORIENTATIVA_CONTINGUTS.pdf`).
+2026-11-21 · Aplicades les correccions oficials de la Guia Orientativa (`00_Raw/New/CORRECCIONS_GUIA_ORIENTATIVA_CONTINGUTS.pdf`).2026-12-09 · Errates (feedback Pau): ressaltada la discrepància del BLEVE del GNC (manual «GLP i GNC» vs correcció oficial del 21/11/2026, només GLP) al §2.2.2 i després de la taula del §2.4.2; Vocabulari (BLEVE) i Annex fets coherents.
 -->

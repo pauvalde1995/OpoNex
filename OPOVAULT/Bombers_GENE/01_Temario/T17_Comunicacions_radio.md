@@ -116,6 +116,8 @@ L'ús del micròfon (**PTT**) pot originar problemes de recepció. Cal:
 
 Cal respectar el **temps de connexió i desconnexió** (entrada i sortida en xarxa) per evitar missatges escapçats (p. ex. "tiu" en lloc d'"afirmatiu"): primer prémer el botó de connexió i, després d'un parell de segons, parlar.
 
+> ⚠️ **Discrepància al temari oficial:** el §2.5 diu esperar «un parell de segons» després de prémer el PTT · el §5.5 diu «1 segon». A l'examen, quedar-se amb la idea (esperar l'entrada en xarxa abans de parlar), no amb la xifra.
+
 ### 2.6. Els principis bàsics de les comunicacions en les intervencions
 
 #### 2.6.1. Respecte la jerarquia i cadena de comandament
@@ -294,6 +296,8 @@ Amplia l'abast de les comunicacions **en mode directe**, entre dos transceptors 
 - **Revisar l'estat de bateria** abans i durant la intervenció; portar bateria de recanvi.
 - **Mantenir el micròfon a 2–3 cm**, parlar pausadament i esperar 1 segon després de prémer el PTT.
 
+> ⚠️ **Discrepància al temari oficial:** el §2.5 diu esperar «un parell de segons» després de prémer el PTT · el §5.5 diu «1 segon». A l'examen, quedar-se amb la idea (esperar l'entrada en xarxa abans de parlar), no amb la xifra.
+
 ## Annexos del manual
 
 > Contingut **oficial** del MAN.COMU.000 (no confondre amb la secció `## Annex` del final,
@@ -365,7 +369,7 @@ Els codis permeten missatges breus i precisos, estalviar paraules o transmetre *
 | Concepte | Valor | Apartat |
 |---|---|---|
 | **Distància del micròfon** | **2–3 cm** de la boca | §2.5 · §5.5 |
-| **Espera després del PTT** | **1 segon** (o "un parell de segons") abans de parlar | §2.5 · §5.5 |
+| **Espera després del PTT** | ⚠️ «un parell de segons» (§2.5) · «**1 segon**» (§5.5): el manual es contradiu | §2.5 · §5.5 |
 | **Comunicacions en espera** | Esperar **30 segons** abans de repetir el missatge | §3.5.3 |
 | **Abast del mode directe** | **500 m – 1 km** | §5.2.2 |
 | **Missatges curts (SDS)** | Fins a **120 caràcters** | §5.3.6 |
@@ -433,7 +437,7 @@ Els codis permeten missatges breus i precisos, estalviar paraules o transmetre *
 | **Pla de comunicacions** | Responsabilitat del **cap d'intervenció**; forma part del **PAI** | §4.1 |
 | **PAI** | **Pla d'Acció de la Intervenció** | §4.1 |
 | **SCT** | **Sala de Control Territorial** | §4.1 |
-| **CCA / CCB** | **Centre de Comandament Avançat / desplegat** | §4.1 · §4.3.2 |
+| **CCB / CCA** | **Centre de comandament desplegat al lloc**; **CCA** = **Centre de Comandament Avançat**. La sigla **CCB** no es desplega al manual (també parla de la «Sala CCB») | §4.1 · §4.3.2 · §5.3.6 |
 | **Canal de treball d'agrupació** | Canal **principal** en intervenció **ordinària**, assignat a l'agrupació de parcs | §4.2.1 |
 | **Canal en mode directe** | Comunicació **sense repetidors ni sales de control**; agilitza i **evita saturar** el canal de xarxa | §4.2.2 |
 | **Canal de trànsit** | Els vehicles i dotacions **que es desplacen**. Funció: **descongestionar** el canal de servei | §4.3.1 |
@@ -514,4 +518,5 @@ Els codis permeten missatges breus i precisos, estalviar paraules o transmetre *
 2026-07-17 · Redacció inicial des del manual MAN.COMU.000 (V.1, 01/02/2026). Reproducció completa del text i dels dos annexos (marcadors estàndard i codis ZULU) com a taules; netejats artefactes d'extracció pypdf. Fronteres afegides a _Fronteres.md (SIG/cartografia operativa → T14; estructura de comandament/SISCOM → T22; xarxa Rescat com a element de la COE → T14).
 2026-07-18 · Afegides les tres seccions complementàries (convenció 8 del PLAN): `## Fórmules i xifres clau` (xifres de protocol, escala de senyal 1-5, prioritat dels missatges, canals per tipus d'intervenció), `## Vocabulari` (~55 termes en 4 taules, sense duplicar les taules de marcadors del manual) i `## Annex` BREU: tema 🆕 sense predecessor.
 2026-07-18 · ⚠️ Desambiguació de noms: la secció d'annexos DEL MANUAL passa de `## Annexos` a `## Annexos del manual`, per no confondre-la amb el `## Annex` de la convenció 8. S'ha afegit un avís a l'Índex i a les dues seccions.
+2026-12-09 · Errates (feedback Pau): ressaltada la discrepància de l'espera després del PTT («un parell de segons» §2.5 vs «1 segon» §5.5) als dos apartats i a la taula de xifres; corregit el vocabulari CCA/CCB (el «desplegat» com a significat de CCB era afegit nostre: el manual no desplega la sigla).
 -->

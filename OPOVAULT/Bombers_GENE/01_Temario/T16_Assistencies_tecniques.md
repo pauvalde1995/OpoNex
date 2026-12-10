@@ -191,7 +191,7 @@ Les condicions meteorològiques adverses (pluja intensa, vent fort) incrementen 
 - **Casc amb pantalla facial** i protecció ocular davant projeccions.
 - **Protecció auditiva** (integrada al casc o taps).
 
-Altres riscos i mesures: en **trànsit rodat**, posicionar el vehicle protegint l'àrea i roba reflectant; **caiguda de branques** → perímetre segons el radi de caiguda i casc amb visera; **línies elèctriques** → no iniciar fins a confirmar el tall del subministrament i respectar distàncies segons el voltatge; **treball en alçada** → prioritzar l'autoescala i, a partir de **2 metres**, tècniques i equips contra caigudes (l'escala colissa només com a accés, mai per treballar-hi); **kickback i projecció** → tècnica correcta; **pols de fusta** → màscara **FFP3**; **soroll i vibracions** → protecció auditiva i guants antivibració; **parts calentes** → deixar refredar; **proveïment de carburant** → zones ventilades, amb la motoserra aturada i freda. Considerar la presència d'**animals o insectes** dins de l'arbre (pantalla facial baixada, guants).
+Altres riscos i mesures: en **trànsit rodat**, posicionar el vehicle protegint l'àrea i roba reflectant; **caiguda de branques** → perímetre segons el radi de caiguda i casc amb visera; **línies elèctriques** → no iniciar fins a confirmar el tall del subministrament i respectar distàncies segons el voltatge; **treball en alçada** → prioritzar l'autoescala i, a partir de **2 metres**, tècniques i equips contra caigudes (l'escala colissa només com a accés, mai per treballar-hi, **tret que es pugui garantir la seva estabilitat absoluta**); **kickback i projecció** → tècnica correcta; **pols de fusta** → màscara **FFP3**; **soroll i vibracions** → protecció auditiva i guants antivibració; **parts calentes** → deixar refredar; **proveïment de carburant** → zones ventilades, amb la motoserra aturada i freda. Considerar la presència d'**animals o insectes** dins de l'arbre (pantalla facial baixada, guants).
 
 ## 4. Intervencions amb accés a habitatges en entorn urbà
 L'obertura de portes busca un accés **ràpid, segur i amb la mínima afectació** possible. Les circumstàncies són diverses: accedir a una persona inconscient o incapaç d'obrir, o entrar en un habitatge afectat per incendi, fuita de gas, inundació, o per verificar alarmes. *(Per motius de seguretat, les tècniques específiques d'obertura s'imparteixen exclusivament en activitats presencials.)*
@@ -356,7 +356,7 @@ L'ús d'**absorbents** és la tècnica més habitual per al control inicial; ret
 | **Frontissa** | Els **centímetres sense tallar** que es deixen al tall oposat (3) | §3.4.1 |
 | **Branques en tensió** | Risc a valorar abans de tallar | §3.3 |
 | **Pantalons antitall** | Barrera davant contactes amb la cadena | §3.5 |
-| **Escala colissa** | ⚠️ **Només com a accés, MAI per treballar-hi** | §3.5 |
+| **Escala colissa** | ⚠️ **Només com a accés, MAI per treballar-hi**, tret que es pugui garantir la seva **estabilitat absoluta** | §3.5 |
 
 ### Accés, alarmes i altres
 
@@ -405,4 +405,5 @@ L'ús d'**absorbents** és la tècnica més habitual per al control inicial; ret
 2026-07-17 · Redacció inicial des del manual MAN.ATXX.000 (V.1, 01/02/2026). Reproducció completa del text (animals, motoserra, accés a habitatges, alarmes, façanes, neteja de calçada); netejats artefactes d'extracció pypdf. Figures de maniobres de tall marcades amb 📄. Fronteres afegides a _Fronteres.md (grans vessaments → T27 NRBQ; EPI genèric → T20; treball en alçada/rescat → bloc I).
 2026-07-18 · Afegides les tres seccions complementàries (convenció 8 del PLAN): `## Fórmules i xifres clau` (sense fórmules; distàncies de seguretat, criteris legals i taula d'eines per porta), `## Vocabulari` (~60 termes en 3 taules) i `## Annex` BREU: tema 🆕 sense predecessor al temari vell, per tant sense delta a recuperar. S'hi documenten les fronteres amb T27, T20 i el bloc I.
 2026-11-21 · Aplicades les correccions oficials de la Guia Orientativa (`00_Raw/New/CORRECCIONS_GUIA_ORIENTATIVA_CONTINGUTS.pdf`).
+2026-12-09 · §3.5 i fitxa: afegida l'excepció literal del manual a l'escala colissa («tret que es pugui garantir la seva estabilitat absoluta»), que la nota havia retallat.
 -->

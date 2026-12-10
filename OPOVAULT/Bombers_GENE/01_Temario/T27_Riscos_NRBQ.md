@@ -120,6 +120,8 @@ Sistema doble:
     - **Número ONU** (part inferior): 4 xifres que identifiquen la substància (p. ex. **1203 = gasolina**).
 - **Etiquetes de perill** al vehicle, en forma de **rombe**, amb un número de **classe**.
 
+> ⚠️ **Compte amb la regla de la repetició:** a l'ADR (5.3.2.3), duplicar una xifra indica en general intensificació del perill, però alguns codis tenen **significat propi**: **22** = gas liquat refrigerat, asfixiant · **44** = sòlid inflamable que a temperatura elevada es troba en estat fos · **99** = matèria perillosa diversa transportada en calent. A l'examen, aplica la regla general només si la pregunta no és sobre aquests codis.
+
 Combinacions de perill destacades:
 
 | Número | Significat |
@@ -133,6 +135,8 @@ Combinacions de perill destacades:
 | **606** | Matèria **infecciosa** |
 | **90** | Matèria perillosa diversa |
 | **99** | Matèria perillosa diversa transportada en calent |
+
+> ⚠️ **Errada al temari oficial:** el manual diu «X423 = sòlid inflamable que reacciona violentament amb l'aigua»; a l'ADR (5.3.2.3.2), **X423** = matèria **sòlida que reacciona perillosament amb l'aigua desprenent gasos inflamables** (pot ser inflamable o no per si mateixa), i la **X** vol dir **no utilitzar aigua**. 🔴 **Perill:** mai aigua per extingir ni refredar.
 
 *Exemple:* un camió amb placa ADR **"33/1203"** i etiqueta de classe 3 transportava **gasolina** (altament inflamable).
 
@@ -321,6 +325,8 @@ Màxima protecció en contaminació greu. Per als equips d'emergència s'usen el
 | **539** | Peròxid orgànic inflamable |
 | **606** | Matèria **infecciosa** |
 | **90 / 99** | Perillosa diversa / diversa **transportada en calent** |
+
+> ⚠️ **X423:** a l'ADR és **sòlid que reacciona perillosament amb l'aigua** desprenent gasos inflamables (no «sòlid inflamable»): **no utilitzar aigua**. I **22 · 44 · 99** tenen significat propi, no són només «més perill» (vegeu §2.2.2).
 
 ### ⚠️ Les 13 classes ADR *(de l'Annex — el manual no les llista)*
 
@@ -560,4 +566,5 @@ que la refredi** → el recipient **s'esquinça**.
 <!-- REGISTRE DE CANVIS
 2026-07-17 · Redacció inicial des del manual MAN.RRTT.000 (V.1, 01/02/2026). Reproducció completa del text (tipus de riscos NRBQ, GRIT, Seveso/PLASEQCAT/TRANSCAT/RADCAT, identificació ADR placa taronja + números de perill + ONU + NFPA 704, detecció, metodologia Font-Flux-Diana i inversa, maniobres de protecció/contenció/mitigació, zonatge calenta/tèbia/freda, descontaminació i ABD, vestits tipus 3/4 i tipus 1 ET); netejats artefactes d'extracció pypdf. Fronteres afegides a _Fronteres.md (BLEVE i classificació de gasos → també T10/T26; teoria del foc i escumes → T8; instal·lació de gas → T12; EPI genèric → T20; protecció civil/PLASEQCAT → T21). Nota: aquest tema és el destí de la BLEVE i de la classificació ADR/matèries perilloses.
 2026-11-21 · Aplicades les correccions oficials de la Guia Orientativa (`00_Raw/New/CORRECCIONS_GUIA_ORIENTATIVA_CONTINGUTS.pdf`).
+2026-12-09 · Errates (feedback Pau): §2.2.2 ressaltades l'errada X423 (ADR: sòlid que reacciona perillosament amb l'aigua, no utilitzar aigua) i la regla de la repetició (22/44/99 amb significat propi); avís repetit a Fórmules i xifres clau.
 -->

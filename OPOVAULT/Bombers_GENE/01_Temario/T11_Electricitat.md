@@ -499,6 +499,8 @@ Per a l'electricitat, el cos humà és una càrrega més dins d'un circuit elèc
 
 En la normativa internacional es consideren tensions segures per sota de **50 V AC i 120 V DC** en condicions normals (ambient sec). Si l'ambient és humit o la pell pot estar mullada (baixa la resistència), les tensions segures es redueixen a la meitat, **25 V AC i 60 V DC**. Amb aquests valors de tensió es considera que, en cas de contacte directe, el risc per les persones és acceptablement baix i no calen mesures addicionals de protecció.
 
+> ➕ **Complement (fora del manual):** el REBT (RD 842/2002) fixa valors propis, recollits a l'[[#Annex]]: **tensió de contacte límit 24 V en locals humits o conductors i 50 V en la resta** (ITC-BT-24) i **molt baixa tensió (MBTS/MBTP) ≤ 50 V AC i ≤ 75 V DC** (ITC-BT-36). No coincideixen amb els 25 V AC / 60 V DC del manual: a l'examen, si la pregunta no cita el REBT, val la xifra del manual.
+
 #### 9.1.2. El cos humà en el circuit elèctric
 Perquè el corrent elèctric ens faci mal, el nostre cos ha de formar part d'un **circuit tancat**, permetent que el corrent hi circuli. Segons com el nostre cos interactuï amb el circuit, distingirem tres situacions principals:
 
@@ -787,4 +789,5 @@ L'electricitat no només amenaça la vida, sinó que també pot causar danys mat
 2026-07-17 · Redacció inicial des del manual MAN.GRAL.005 (V.1, 01/02/2026). Reproducció completa del text, exemples inclosos; netejats artefactes d'extracció pypdf i reconstruïdes les fórmules (Ohm, Joule, potència, sèrie/paral·lel, trifàsic). Figures visuals (circuits, ones trifàsiques, tensió de pas) marcades amb 📄. Fronteres afegides a _Fronteres.md.
 2026-07-17 · Revisió de Pau aplicada: afegit el box comparatiu «Potència vs energia» a §3.6 (símil del cotxe, relació E=P·t, Wh≠Ah). estat → revisat.
 2026-07-18 · Afegides les tres seccions complementàries (convenció 8 del PLAN): `## Fórmules i xifres clau` (18 fórmules + xifres + taula d'efectes de la intensitat), `## Vocabulari` (~75 termes en 4 taules) i `## Annex` (delta des de _Arxiu_Antic/T13: 25 entrades C + 4 D + 5 discrepàncies). Substitueix l'entrada de PLAN.md §Complement pendent. Destacats: aparells de mesura amb la seva connexió (amperímetre en sèrie / voltímetre en paral·lel), llei de Coulomb, impedància i electricitat estàtica. El bloc d'instal·lació i proteccions de la nota vella (ID 30 mA, ITC-BT-24/36, 5 regles d'or) s'ha conservat en una taula pròpia marcada «→ T12», ja que la frontera nova el situa a T12.
+2026-12-09 · Errates (feedback Pau): §9.1.1 afegit bloc ➕ Complement amb els valors del REBT de l'Annex (24 V / 50 V, ITC-BT-24; MBTS/MBTP ≤ 50 V AC i ≤ 75 V DC, ITC-BT-36) al costat dels 25 V AC / 60 V DC del manual.
 -->

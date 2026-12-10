@@ -2,8 +2,8 @@
 tema: 6
 titol: SPEIS i protecció civil
 bloc: "B · Legislació específica"
-font: "[[llei_5_1994.pdf]] · [[llei_4_1997.pdf]]"
-font_codi: Llei 5/1994 (vigència 17/07/2025) · Llei 4/1997 (vigència 19/05/2022)
+font: "[[llei_5_1994.pdf]] · [[llei_4_1997.pdf]] · [[llei_11_2026.pdf]]"
+font_codi: Llei 5/1994 (vigència 17/07/2025) · Llei 4/1997 (vigència 19/05/2022) · Llei 11/2026 (DOGC 9706, 13/07/2026; arts. 47 i 51, vigents des del 14/07/2026)
 estat: revisat
 preguntes: "[[P06_SPEIS_i_proteccio_civil]]"
 generat: 2026-07-19 (des de l'articulat consolidat)
@@ -25,6 +25,12 @@ fidelitat: alta (articulat literal d'escales, faltes, plans i autoritats)
 > Tema **legal** de dues lleis: la **5/1994** (el teu Cos: què és, com s'estructura, com s'hi
 > accedeix, drets, deures i règim disciplinari) i la **4/1997** (protecció civil: plans,
 > autoritats i organització). Redactat des de l'articulat consolidat.
+>
+> ⚠️ **Llei 11/2026** (de mesures, DOGC 9706, 13/07/2026; **vigent des del 14/07/2026**) modifica
+> les dues lleis: **5/1994** arts. 19 (caporal) i 52 (voluntaris) · **4/1997** arts. 15, 17.2,
+> 20.1.h, 20.3, 41.2.b i 46.3. Els consolidats de les fonts encara no ho recullen: cada apartat
+> afectat ja diu el text vigent i porta a sota un bloc ⚠️ amb el que deia abans *(regla
+> R-DISCREPÀNCIA)*.
 >
 > 🔴 **És el tema legal MÉS PREGUNTAT** del temari antic: **15 preguntes oficials**.
 >
@@ -186,10 +192,16 @@ determinada i superi les proves, en els termes que fixi la convocatòria.)*
 | Categoria | Sistema | Requisits |
 |---|---|---|
 | 🔴 **Bomber/a de primera** | **Oposició o concurs-oposició**, **lliure** + **curs selectiu** a l'Escola de Bombers i Protecció Civil (ISPC) | Els generals | `[art. 18]` |
-| **Caporal/a** | **Promoció interna**, concurs-oposició + curs selectiu | **2 anys** d'antiguitat en la categoria inferior | `[art. 19]` |
+| **Caporal/a** | **Promoció interna**, concurs-oposició + curs selectiu a l'ISPC | Ser **bomber/a de primera de l'escala tècnica** amb **4 anys** de servei actiu en aquesta categoria (**2 anys** si s'hi ha accedit des de l'escala bàsica) | `[art. 19]` |
 | **Sergent/a** | **Promoció interna**, concurs-oposició + curs selectiu | **2 anys** d'antiguitat | `[art. 20]` |
 | **Oficial/a** | **Promoció interna**, concurs-oposició + curs selectiu | **2 anys** d'antiguitat | `[art. 20 bis]` |
 | 🔴 **Sotsinspector/a i inspector/a** | **Concurs-oposició lliure** + curs selectiu de capacitació (amb pràctiques per al personal aliè al Cos) | Es pot **reservar fins al 65%** de les places per a **promoció interna** (mín. **3 anys** en la categoria inferior) | `[art. 21]` |
+
+> ⚠️ **Modificat per la Llei 11/2026 (vigent des del 14/07/2026):** abans deia **2 anys** de
+> servei actiu en la categoria immediatament inferior (com sergent/a i oficial/a) · ara diu
+> **4 anys** com a bomber/a de primera de l'escala tècnica, o **2** si s'hi ha accedit des de
+> l'escala bàsica (art. 47.1 → art. 19). *(L'escala bàsica és la categoria a extingir de la DT
+> dotzena, des d'on s'accedeix a bomber/a de primera per l'art. 18 bis.)*
 
 - **Art. 22 i 23** — els **membres dels SPEIS de les entitats locals** poden participar en les
   convocatòries del Cos de la Generalitat: pel **torn de promoció interna** si compleixen els
@@ -351,7 +363,18 @@ legislació general de la funció pública»**.
   - b) **Defensa jurídica** en les causes derivades de l'exercici de les seves funcions.
   - c) **Compensacions** que indemnitzin la seva dedicació (forma i quantia per reglament).
   - d) Si pateixen **seqüeles permanents** per l'actuació en servei, dret a una **aportació
-    dinerària de la Generalitat**, de caràcter **exclusivament indemnitzador**.
+    dinerària de la Generalitat** `[art. 52.2]`, de caràcter **exclusivament indemnitzador** i
+    d'import **equivalent** al d'un funcionari del Cos amb **incapacitat permanent total o
+    absoluta o gran invalidesa** `[art. 52.2 bis]`.
+  - 🆕 **Pla d'estalvi dels bombers voluntaris de la Generalitat** `[art. 52.1 bis]`: hi fa
+    **aportacions l'Administració**, de naturalesa **estrictament indemnitzadora**; requisits,
+    consolidació, quantia i límits per **resolució del conseller/a** competent.
+  - Han de ser **distingits o recompensats** en els supòsits que fixi el reglament `[art. 52.3]`.
+
+> ⚠️ **Modificat per la Llei 11/2026 (vigent des del 14/07/2026):** abans deia l'art. 52 amb
+> els apartats 1, 2 i 3 (l'equivalència de l'aportació per seqüeles era dins el 52.2) · ara diu
+> el mateix i **afegeix el 52.1 bis (pla d'estalvi)** i passa l'equivalència al **52.2 bis**
+> (art. 47.2 → art. 52).
 
 **Bombers d'empresa (Títol cinquè, arts. 53–54):**
 - **Art. 53 · Formació i habilitació.** Correspon al **Departament** determinar les condicions de
@@ -392,7 +415,9 @@ legislació general de la funció pública»**.
 
 # 2. Llei 4/1997, de 20 de maig, de protecció civil de Catalunya
 
-> Text consolidat, **vigència 19/05/2022**, **77 articles**.
+> Text consolidat, **vigència 19/05/2022**, **77 articles**. ⚠️ **Modificada per la Llei
+> 11/2026** (art. 51, vigent des del 14/07/2026): arts. 15, 17.2, 20.1.h, 20.3, 41.2.b i 46.3 —
+> aquí ja hi ha el text vigent.
 >
 > 🔴 **Competència.** Igual que el Cos de Bombers (§1), la **protecció civil és competència
 > EXCLUSIVA de la Generalitat** `[Estatut, art. 132]`: regulació, planificació i execució, i
@@ -419,9 +444,17 @@ legislació general de la funció pública»**.
 
 ## 2.2. Els plans de protecció civil (arts. 15–36)
 
-🔴 **Art. 15 — les tres classes de plans:** **territorials**, **especials** i
+🔴 **Art. 15 — classes de plans i homologació:** **territorials**, **especials** i
 **d'autoprotecció**. Tots han de ser **aprovats i homologats** d'acord amb la legislació vigent i
-han d'estar **coordinats i integrats** de manera eficaç.
+han d'estar **coordinats i integrats** de manera eficaç. 🆕 **Per homologar un pla** cal que
+incorpori l'**estructura dels continguts mínims**, els **riscos segons el Mapa de PC**, les
+**emergències** que es poden produir, els **avisos a les autoritats** de PC, els **procediments
+de resposta** i les **dades de contacte**, i que l'hagi **elaborat la persona o l'ens
+competent** `[art. 15.3]`.
+
+> ⚠️ **Modificat per la Llei 11/2026 (vigent des del 14/07/2026):** abans deia «Classes de
+> plans» (apartats 1 i 2) · ara diu «Classes de plans i homologació» i afegeix el **15.3**
+> (requisits d'homologació) (art. 51.1 → art. 15).
 
 **El Pla de protecció civil de Catalunya (art. 16)** — 🔴 és el pla **marc** que **integra** els
 diversos plans **territorials i especials**. Conté la **previsió d'emergències** per catàstrofe o
@@ -434,9 +467,15 @@ a proposta del conseller/a, amb **informe previ de la Comissió de Protecció Ci
 
 | Classe | Què és | Plans concrets (denominació operativa) |
 |---|---|---|
-| **Territorials** `[art. 17]` | Preveuen **amb caràcter general** les emergències d'un àmbit. Nivells bàsics: **el conjunt de Catalunya** i **els municipis** (pot haver-hi plans **supramunicipals**) | 🔴 **PROCICAT** = *Pla territorial de protecció civil de Catalunya* (Acord GOV/114/2022) · 🔴 **PBEM** = *Pla bàsic d'emergència municipal* (l'aprova el ple; obligatori a municipis > 20.000 hab., turístics o de risc especial, art. 17.2) |
+| **Territorials** `[art. 17]` | Preveuen **amb caràcter general** les emergències d'un àmbit. Nivells bàsics: **el conjunt de Catalunya** i **els municipis** (pot haver-hi plans **supramunicipals**) | 🔴 **PROCICAT** = *Pla territorial de protecció civil de Catalunya* (Acord GOV/114/2022) · 🔴 **PBEM** = *Pla bàsic d'emergència municipal* (l'aprova el ple; obligatori a municipis > 20.000 hab. i als que han de fer un **pla d'actuació municipal per riscos especials** (art. 18), art. 17.2) |
 | **Especials** `[art. 18]` | Per a **riscos concrets** que exigeixen mètodes tècnics i científics propis | **INUNCAT** (inundacions) · **INFOCAT** (forestals) · **NEUCAT** (nevades) · **SISMICAT** (sísmic) · **PLASEQCAT** (químic) · **TRANSCAT** (transport de mercaderies perilloses) · **RADCAT, AEROCAT**… |
 | **D'autoprotecció** `[art. 19]` | Dels **centres, empreses i instal·lacions** que poden generar risc o resultar-ne afectats (obligació de l'**art. 7**) | El **pla d'autoprotecció** de cada centre/activitat |
+
+> ⚠️ **Modificat per la Llei 11/2026 (vigent des del 14/07/2026):** abans deia que el PBEM
+> l'havien de fer els municipis de més de 20.000 hab., els **turístics** i els de **risc
+> especial segons la Comissió de PC** · ara diu els de **més de 20.000 hab.** i els que, sense
+> arribar-hi, han d'elaborar un **pla d'actuació municipal per riscos especials (art. 18)**; els
+> turístics ja no s'esmenten (art. 51.2 → art. 17.2).
 
 > [!warning] ⚠️ Els noms dels plans especials NO són a la llei
 > **INUNCAT, INFOCAT, NEUCAT…** s'aproven per **acord de Govern**, no surten a l'articulat de la
@@ -451,7 +490,15 @@ a proposta del conseller/a, amb **informe previ de la Comissió de Protecció Ci
 
 **Art. 20 · Contingut dels plans** — tots segueixen una **estructura de contingut homogènia**
 (per poder-se integrar): característiques del territori i la població, anàlisi del risc,
-estructura de resposta, operativitat, catàleg de mitjans, etc.
+estructura de resposta, operativitat, catàleg de mitjans, etc. 🔴 Els **nivells d'aplicació**
+del pla es corresponen amb situacions d'**alerta** i d'**emergència**, amb les mesures de cada
+nivell `[art. 20.1.h]`. 🆕 Per als municipis de **menys de 20.000 hab.**, un reglament ha de fixar
+un **model de planificació simplificat** (pla territorial i plans d'actuació per riscos
+especials) `[art. 20.3]`.
+
+> ⚠️ **Modificat per la Llei 11/2026 (vigent des del 14/07/2026):** abans deia nivells
+> d'**alarma** i d'emergència, i no hi havia model simplificat · ara diu **alerta** i emergència
+> (20.1.h) i afegeix el **20.3** (model simplificat < 20.000 hab.) (art. 51.3–4 → art. 20).
 
 **Altres actuacions del capítol:** Mapa de protecció civil (12) · reducció del risc (13) ·
 assignació de recursos (21) · **xarxa d'alarmes i comunicacions** (22) · adaptació i **revisió**
@@ -467,7 +514,7 @@ preparació de la població (35) · **formació escolar** (36).
 | **Plans territorials supramunicipals** (art. 17) | El **Govern** | — |
 | 🔴 **PBEM** — pla bàsic d'emergència municipal (art. 17.2) | El **ple de la corporació municipal** (amb informació pública i informe previ de la comissió municipal de PC, si n'hi ha) | 🔴 **Homologat per la Comissió de PC de Catalunya** |
 | **Plans especials** (art. 18.3) | El **Govern** | **Informe previ** de la Comissió de PC de Catalunya · es **declaren d'interès de Catalunya** |
-| **Plans d'autoprotecció** (art. 19 · 7) | L'**autoritat competent** | **Homologats per la Comissió de PC de Catalunya** |
+| **Plans d'autoprotecció** (art. 19 · 7) | L'**autoritat competent** | **Homologats per la Comissió de PC de Catalunya** `[art. 46.3.c]` |
 
 > [!tip] Regla ràpida
 > Els plans de la **Generalitat** (PC de Catalunya, territorials supramunicipals, especials) els
@@ -492,6 +539,13 @@ integrada per **tres pilars**:
 1. Les **administracions públiques**.
 2. Els **serveis d'autoprotecció**.
 3. El **voluntariat de protecció civil**.
+
+> ⚠️ **Modificat per la Llei 11/2026 (vigent des del 14/07/2026):** abans deia (art. 41.2.b)
+> que els departaments formen part del **consell assessor** · ara diu dels **òrgans de
+> coordinació i assessorament**. Abans (art. 46.3) la Comissió homologava només els plans
+> municipals/supramunicipals i informava els especials «homologats per la **Comissió Nacional**»
+> · ara homologa també els **d'autoprotecció** i informa els especials **que aprova el Govern**
+> (art. 51.5–6 → arts. 41.2.b i 46.3).
 
 ### A) Les administracions públiques
 
@@ -518,7 +572,7 @@ integrada per **tres pilars**:
 |---|---|:--:|
 | 🔴 **El Govern** | **Òrgan col·legiat superior de direcció i coordinació** de la PC de Catalunya. **Aprova** el Pla de PC de Catalunya, els **plans territorials supramunicipals** i els **especials**, i el **Reglament d'organització** | 42 |
 | 🔴 **El conseller/a d'Interior** | **Autoritat superior de PC de Catalunya** (sens perjudici de la direcció del Govern i de la legislació estatal en risc col·lectiu greu) | 43 |
-| **Tots els departaments** | La PC **incumbeix a tots**; cadascun n'ha de tenir en compte les necessitats en el seu àmbit sectorial (previsió, avaluació, prevenció) | 41 |
+| **Tots els departaments** | La PC **incumbeix a tots**; cadascun n'ha de tenir en compte les necessitats en el seu àmbit sectorial (previsió, avaluació, prevenció). Participen en l'**elaboració dels plans**, hi integren recursos propis i formen part dels **òrgans de coordinació i assessorament** que els plans estableixin `[art. 41.2.b]` | 41 |
 | **El Departament** (d'Interior) | Òrgan responsable de la **programació**: direcció, vigilància, supervisió i coordinació dels òrgans que en depenen | 44 |
 | 🔴 **Els municipis** | **Entitats bàsiques de la PC**, amb **capacitat general d'actuació i de planificació**. La seva autoritat superior és l'**alcalde** (competències a §2.4) | 47 |
 | **Les comarques** | Els **consells comarcals** participen en les tasques de PC i **presten suport i assistència als municipis** | 50 |
@@ -540,7 +594,7 @@ superior de PC de Catalunya** (art. 43.1).
 | Òrgan | Què és | Art. |
 |---|---|:--:|
 | 🔴 **Cecat** — Centre de Coordinació Operativa de Catalunya | El **centre superior de coordinació i informació** de l'estructura de PC. **Òrgan administratiu SENSE personalitat jurídica pròpia**, adscrit al Departament | 45 |
-| **Comissió de Protecció Civil de Catalunya** | Òrgan **col·legiat consultiu, deliberant, coordinador i homologador superior**. Amb representants de la Generalitat, de l'Estat a Catalunya i de l'Administració local | 46 |
+| **Comissió de Protecció Civil de Catalunya** | Òrgan **col·legiat consultiu, deliberant, coordinador i homologador superior**. Amb representants de la Generalitat, de l'Estat a Catalunya i de l'Administració local. Funcions `[art. 46.3]`: a) informar normes de PC · b) coordinar · c) 🔴 **homologar els plans d'autoprotecció** i els municipals i supramunicipals que li corresponguin · d) informar el Pla de PC de Catalunya i els **plans especials que aprovi el Govern** · e) ser informada i avaluar · f) **verificar** els plans després d'incidències rellevants · g) les altres legals | 46 |
 | **Cecopal** — centres municipals de coordinació operativa | Els **creen i mantenen** els ajuntaments obligats a adoptar plans; **actuen en coordinació amb el Cecat** | 49 |
 | **Comissió Municipal de Protecció Civil (CMPC)** | Òrgan **municipal**, **presidit per l'alcalde/essa** *(competència delegable, art. 48.2.f)* | 48.2.f |
 | **Comissions locals de PC** | Als municipis de **> 50.000 hab.**, als que tenen empreses obligades a pla d'autoprotecció (art. 7) i als de caràcter especial | 51 |
@@ -681,6 +735,8 @@ actualitzats)*:
 | **7** | **Faltes greus** (a–g) | art. 43 |
 | **3** | **Faltes lleus** (a–c) | art. 44 |
 | **8** | **Deures específics** (a–h) | art. 38.1 |
+| 🔴 **4 / 2 anys** | Antiguitat per a **caporal/a**: 4 anys com a bomber/a de primera (2 si ve de l'escala bàsica). ⚠️ Abans de la Llei 11/2026: 2 anys | art. 19 |
+| **2 anys** | Antiguitat per a **sergent/a** i **oficial/a** | arts. 20 · 20 bis |
 | **6** | **Funcions del Cos** (a–f) | art. 13 |
 | **3** | **Figures territorials**: parc, zona, brigada | art. 24 |
 
@@ -690,6 +746,8 @@ actualitzats)*:
 |:--:|---|---|
 | 🔴 **2** | **Autoritats de protecció civil** (alcalde · conseller) | art. 40 |
 | **3** | **Classes de plans** (territorials, especials, d'autoprotecció) | art. 15 |
+| 🔴 **20.000 hab.** | **PBEM obligatori** per sobre (i als obligats a pla d'actuació per riscos especials); per sota, **model de planificació simplificat**. ⚠️ Abans de la Llei 11/2026: també els turístics | arts. 17.2 · 20.3 |
+| **2** | **Nivells d'aplicació** dels plans: **alerta** i **emergència** (abans «alarma») | art. 20.1.h |
 | **11** | **Competències de l'alcalde** (a–k) | art. 48.2 |
 | 🔴 **5** | Competències **INDELEGABLES** de l'alcalde: **a, c, e, j, k** | art. 48.3 |
 | **3** | **Pilars** de l'estructura de PC (administracions · autoprotecció · voluntariat) | art. 39 |
@@ -734,7 +792,9 @@ actualitzats)*:
 | **Autoritat de protecció civil** | 🔴 Només **dues**: l'**alcalde** (municipal) i el **conseller/a** (Catalunya) | §2.3 |
 | **Cecat** | **Centre de Coordinació Operativa de Catalunya**: el **centre superior de coordinació i informació**; òrgan **sense personalitat jurídica pròpia** | §2.3 |
 | **Cecopal** | Centre **municipal** de coordinació operativa; actua **en coordinació amb el Cecat** | §2.3 |
-| **Comissió de Protecció Civil de Catalunya** | Òrgan **col·legiat consultiu, deliberant, coordinador i homologador superior** | §2.3 |
+| **Comissió de Protecció Civil de Catalunya** | Òrgan **col·legiat consultiu, deliberant, coordinador i homologador superior**; homologa els plans **d'autoprotecció** i els municipals (art. 46.3, Llei 11/2026) | §2.3 |
+| **PBEM** | **Pla bàsic d'emergència municipal**: obligatori als municipis de **> 20.000 hab.** i als obligats a pla d'actuació per riscos especials (art. 17.2, Llei 11/2026); l'aprova el **ple** i l'homologa la **Comissió de PC** | §2.2 |
+| **Pla d'estalvi dels bombers voluntaris** 🆕 | Aportacions de l'Administració, **estrictament indemnitzadores**, als voluntaris de la Generalitat (art. 52.1 bis, Llei 11/2026) | §1.8 |
 | **Pla de protecció civil de Catalunya** | El que **integra** els plans territorials i especials; l'aprova el **Govern** | §2.2 |
 | **Pla territorial** | Preveu **amb caràcter general** les emergències d'un àmbit | §2.2 |
 | **Pla especial** | Per a **riscos concrets** | §2.2 |
@@ -760,6 +820,7 @@ actualitzats)*:
 | **Capítol de finançament de la Llei 4/1997** (arts. 58–64: gravamen) | Molt litigat (recursos d'inconstitucionalitat, suspensió i aixecament) | D | — |
 | **Institut de Seguretat Pública de Catalunya** (Llei 10/2007) | La 5/1994 s'hi remet (art. 57); els **arts. 55 i 56 van quedar derogats** per aquella llei | C | — |
 | **Llei 2/2021** i **Decret llei 14/2025** | Normes modificadores; no són fonts autònomes però expliquen la redacció vigent dels arts. 15, 16, 17, 28, 38 i la DA desena | C | — |
+| **Llei 11/2026** (arts. 47 i 51) | Norma modificadora **posterior als consolidats** de les dues lleis: ja integrada al cos amb blocs ⚠️ (arts. 19 i 52 de la 5/1994; 15, 17.2, 20, 41.2.b i 46.3 de la 4/1997) | C | — |
 
 ### ⚠️ Discrepàncies i punts a vigilar
 
@@ -770,6 +831,7 @@ actualitzats)*:
 | **INUNCAT i companyia** | **No són a la llei.** Una pregunta que els citi s'ha de respondre des del **pla**, no des de l'articulat |
 | **Cecat «actiu 24 h»** | La llei **no ho diu**. Només que és el **centre superior de coordinació i informació** i que **no té personalitat jurídica pròpia** |
 | **Vigència de la 5/1994** | Consolidat **17/07/2025**, ja amb el Decret llei 14/2025 incorporat |
+| ⚖️ **Llei 11/2026** | Els consolidats (5/1994: 17/07/2025 · 4/1997: 19/05/2022) **no la recullen**. La nota diu el text **vigent** i deixa el **text anterior** en blocs ⚠️ (caporal 2→4 anys; PBEM sense «turístics»; alarma→**alerta**). Una pregunta feta amb el text vell pot donar l'altra resposta: **mira la data de referència de la convocatòria** |
 | **`81/19.2#40`** | **Anul·lada**: l'enunciat citava «Llei **4/1994**» en lloc de la **4/1997** |
 | **Departament de Governació** | El text de les dues lleis encara diu «Governació»; avui és **Interior i Seguretat Pública**. Els enunciats oficials ho aclareixen («ara Departament d'Interior») |
 
@@ -780,6 +842,7 @@ actualitzats)*:
 > Les preguntes tipus test d'aquest tema viuen a **`04_Preguntas_IA/P06_SPEIS_i_proteccio_civil.md`** (banc IA, en revisió). Aquí no se'n manté cap còpia per evitar desincronització.
 
 <!-- REGISTRE DE CANVIS
+2026-12-10 · Llei 11/2026 (DOGC 9706, 13/07/2026; vigent 14/07/2026) incorporada: §1.4 caporal (art. 19: 4 anys com a bomber/a de primera, 2 des de l'escala bàsica); §1.8 voluntaris (art. 52.1 bis pla d'estalvi, 52.2 bis, 52.3); §2.2 art. 15.3 (homologació), art. 17.2 (PBEM: fora «turístics», entra «obligats a pla d'actuació per riscos especials»), art. 20.1.h (alerta i emergència), art. 20.3 (model simplificat < 20.000 hab.); §2.3 art. 41.2.b i art. 46.3 (funcions de la Comissió). Blocs ⚠️ «abans deia · ara diu» a cada apartat; Fórmules, Vocabulari, Annex i frontmatter actualitzats. Informe: 04_Preguntas_IA/_revisio_2026-12/T06_Llei11_2026.md.
 2026-07-26 (3a ronda · comentaris > PAU) · (§1.7) faltes GREUS (art. 43, a–g) i LLEUS (art. 44, a–c) posades en taula completa com les molt greus, amb avís que les sancions van per la legislació general de funció pública (art. 41 → T2 §7.6); (§1.8) ampliats bombers voluntaris (arts. 51–52: organització, comandament del conseller, drets: assegurança/defensa jurídica/compensacions/indemnització per seqüeles), bombers d'empresa (arts. 53–54: formació i habilitació ISPC) i ISPC (art. 57, funcions a–i); (§2.2) afegit qui aprova/homologa cada pla (Govern amb informe previ / ple + homologació Comissió PC per als municipals) i apartat d'ACTIVACIÓ (arts. 27–28); (§2.3) competències completes del Govern (art. 42.2) i del conseller d'Interior (art. 43.2); (§2.5) infraccions molt greus/greus/lleus (72–74), sancions (75) i competències sancionadores (76) en taules per gravetat. LLEGENDA: moguda de sobre el títol a SOTA el títol als 34 temes (comentari «els tags no es veuen bé» — no renderitzava bé abans de l'H1).
 2026-07-26 (2a ronda · comentaris > PAU al cos) · Aplicats tots els comentaris de Pau, ampliant des de l'articulat (menys resum): (§1) afegida la COMPETÈNCIA exclusiva de la Generalitat en PC/PEIS (Estatut art. 132) a l'inici de les dues lleis; (§1.1) DOTACIÓ del SPEIS refeta segons arts. 5–9 + DA tercera (Cos Generalitat funcionari art.7.1; personal local funcionari escala admin. especial/serveis especials, cas Ajuntament de Barcelona art.7.2; voluntaris nomenament art.8, ni func. ni laboral art.51; empresa habilitació ISPC art.9; tècnic laboral de suport DA 3a) i ART. 10 completat (10.2: lliures de servei que intervenen acreditant-se; també SPEIS locals); (§1.4) accés DETALLAT article per article (17 titulacions per escala + 18 bis; 18 bomber 1a; 19 caporal; 20 sergent; 20 bis oficial; 21 sotsinspector/inspector amb reserva 65%; 22–23 entitats locals); (§1.8) cada article ampliat (46–57) i afegit (§1.9) FINANÇAMENT (Títol setè: art. 59 recursos + art. 58 carrera professional); (§2) competència a la 4/1997; (§2.2) PLANS ampliats amb PROCICAT, PBEM, plans especials (INUNCAT/INFOCAT/…) i autoprotecció, amb l'avís que els noms d'especials no són a l'articulat; (§2.3) ESTRUCTURA ORGANITZATIVA reescrita seguint l'art. 39 (3 pilars) amb tots els actors i les seves competències: Govern (42), conseller d'Interior (43), tots els departaments (41), Departament (44), municipis (47), comarques (50), òrgans Cecat/Comissió PC/Cecopal/CMPC/comissions locals (45,46,49,48.2.f,51), serveis d'autoprotecció (52–53) i voluntariat (55). Índex: afegit §1.9 i rang de §2.3 → 39–53. Contingut i banc anteriors, intactes.
 2026-07-26 · REESTRUCTURAT segons l'esquema de Pau (comentari > PAU a l'índex): de blocs A/B alfabètics a enumeració per lleis — «1. Llei 5/1994…» (subseccions 1.1–1.8) i «2. Llei 4/1997…» (subseccions 2.1–2.5). A cada subsecció, l'article o articles entre parèntesis al títol (p. ex. «Funcions del Cos (art. 13)», «Les competències de l'alcalde (art. 48)»). Actualitzades les referències internes §N (protegint l'enllaç creuat «T7 §8», que no s'ha tocat) i els enllaços de l'índex. Contingut i creuament del banc (15 preguntes) intactes.

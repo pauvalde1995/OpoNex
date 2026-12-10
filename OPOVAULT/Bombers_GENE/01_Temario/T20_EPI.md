@@ -61,6 +61,8 @@ Es classifiquen en tres categories segons el nivell de risc:
 - **Categoria II:** riscos de **gravetat mitjana** (ni mínims ni mortals): protecció auditiva, calçat de seguretat, jaquetes d'alta visibilitat.
 - **Categoria III:** riscos **greus o mortals** (danys irreversibles): atmosferes tòxiques (ERA, mascaretes autofiltrants), agressions químiques o radiacions ionitzants (vestits de protecció química), **temperatures extremes (superiors a 100 °C o inferiors a −50 °C)** (jaquetó i sobrepantalons d'intervenció, guants criogènics), caigudes en alçada (arnesos anticaigudes, dissipadors), contacte amb tensió elèctrica (guants dielèctrics).
 
+> ⚠️ **Discrepància manual vs Reglament:** el manual posa la **protecció auditiva** a la categoria II · el Reglament (UE) 2016/425, annex I, posa a la **categoria III** el «soroll perjudicial» (i també els «ambients de temperatura elevada amb efectes comparables a una temperatura de l'aire ≥ 100 °C»). La norma vigent és el Reglament.
+
 #### 2.1.2. Pictogrames
 Els **pictogrames** són símbols normalitzats que indiquen de manera visual el tipus de protecció i el risc davant del qual actua l'equip. Complementen la categoria: mentre la **categoria** defineix el nivell de gravetat del risc, el **pictograma** especifica la funció concreta (protecció tèrmica, química, contra impactes, elèctrica...). En l'àmbit dels bombers, on la majoria d'EPI són de **categoria III**, interpretar-los correctament és essencial.
 
@@ -91,9 +93,13 @@ Vestimenta integral que protegeix de la calor radiada, convecció, flama i calor
 - **Vestit pesant:** per a incendis estructurals amb exposició directa a flames i calor intensa. **Jaquetó + sobrepantaló de 3 capes** (barreres tèrmica i impermeable). **EPI categoria III**. Coll alt, punys i solapes ignífugues, bandes reflectants i reforços. Més pesant i menys transpirable, però màxima seguretat.
 - **Vestit lleuger:** per a incendis forestals, assistències tècniques i rescat en exteriors (prioritat al confort i la mobilitat). **Jaqueta + pantaló de teixit ignífug lleuger** (PBI, Nomex...). **EPI categoria II**. Protegeix davant contacte amb flames directes breus, brases i calor radiant moderada. No ofereix la mateixa protecció tèrmica que el pesant.
 
+> ⚠️ **Discrepància manual vs Reglament:** el manual classifica el **vestit lleuger** com a categoria II · el Reglament (UE) 2016/425, annex I, posa a la **categoria III** els «ambients de temperatura elevada amb efectes comparables a una temperatura de l'aire ≥ 100 °C». La norma vigent és el Reglament.
+
 #### 2.3.3. Guants d'intervenció
 - **Guant pesant:** de cuir **categoria III**, amb fibra d'**aramida i Kevlar**, per a treballs continuats en entorns perillosos (perforació o calor). *Manteniment:* neteja amb drap humit, assecat complet, **no rentar a màquina**.
 - **Guant per a incendis de vegetació:** de teixit ignífug, ergonòmic i lleuger, **categoria II**. *Manteniment:* drap humit i revisió de fissures i costures.
+
+> ⚠️ **Discrepància manual vs Reglament:** el manual classifica el **guant per a incendis de vegetació** com a categoria II · el Reglament (UE) 2016/425, annex I, posa a la **categoria III** la protecció davant temperatures de l'aire ≥ 100 °C. La norma vigent és el Reglament.
 
 #### 2.3.4. Botes d'intervenció
 Protegeixen davant múltiples riscos (tèrmics, mecànics, químics i elèctrics) amb comoditat per a jornades llargues.
@@ -142,6 +148,8 @@ Garanteixen la seguretat en atmosferes contaminades o amb manca d'oxigen, submin
 - **60 bars:** so continu fins als 0 bars → **alarma de reserva** (s'activa aproximadament al **25 % de la capacitat**: 60 bars en ampolles de 300 bars), avisant que cal abandonar la zona de risc.
 - **Alarma d'immobilitat ("home mort"):** detecta la manca de moviment i activa una alarma sonora per localitzar el bomber. S'activa quan el dispositiu de control electrònic **no detecta moviment durant 30 segons**; si en els **10 segons** següents tampoc en detecta, l'alarma **queda fixada** i només es desactiva manualment.
 - **Connexions i mànegues:** conductes d'alta i baixa pressió, lliures de fuites i protegits.
+
+> ⚠️ **Discrepància al temari oficial:** el manual diu que l'alarma de reserva salta a **60 bars** i, alhora, «aproximadament al 25 % de la capacitat (60 bars en ampolles de 300 bars)» · però 60/300 = **20 %**. A l'examen, quedar-se amb la xifra en bars (60) i no relacionar-la amb el percentatge.
 
 ### 3.3. Aspectes clau de coneixement operatiu de l'ERA
 Cada bomber ha de saber **muntar, revisar i col·locar-se l'ERA de manera autònoma i ràpida**, fins i tot en estrès, i identificar cada component **visual i tàctilment** (per reconèixer-lo amb visibilitat reduïda). Abans de cada ús cal **inspeccionar** parts mòbils, juntes i connexions.
@@ -216,7 +224,7 @@ Per als equips que necessiten maquinària o coneixements específics que no hi h
 | **300 bars** | — | Pressió habitual de càrrega de l'ampolla |
 | **170 bars** | "Bip-bip" | **Meitat** del temps de treball |
 | **110 bars** | "Bip-bip" + "Bip-bip" | 🔴 **Iniciar sortida** de la zona calenta |
-| **60 bars** | So **continu** fins a 0 | 🔴 **Alarma de reserva** (~**25 %** de la capacitat) |
+| **60 bars** | So **continu** fins a 0 | 🔴 **Alarma de reserva** (el manual ho situa al ~**25 %**, però 60/300 = 20 % ⚠️) |
 
 ### Alarma d'immobilitat ("home mort") *(§3.2)*
 
@@ -246,6 +254,7 @@ Per als equips que necessiten maquinària o coneixements específics que no hi h
 | **III** | **Greus o mortals** (danys irreversibles) | **ERA**, vestits químics, **jaquetó i sobrepantalons**, arnesos, guants dielèctrics |
 
 🔴 **Llindars tèrmics de la categoria III:** temperatures **> 100 °C** o **< −50 °C**.
+⚠️ El manual posa a la II la protecció auditiva, el vestit lleuger i el guant de vegetació; el Reglament (UE) 2016/425 (annex I) posa a la III el soroll perjudicial i la calor ≥ 100 °C (vegeu §2.1.1 i §2.3).
 ⚠️ La majoria d'EPI de bombers són de **categoria III**.
 
 ### Normes EN *(§2.2)*
@@ -316,7 +325,7 @@ Per als equips que necessiten maquinària o coneixements específics que no hi h
 | **Casc pesant (estructural)** | **Tancat i envoltant** (cap, cara, coll, orelles), **pantalla facial ampla i clatellera ignífuga**, compatible amb ERA | §2.3.1 |
 | **Casc lleuger** | **Termoplàstics de poliamida reforçada amb fibra de vidre**, ventilat. ⚠️ **NO suporta flames intenses** | §2.3.1 |
 | **Vestit pesant** | **Jaquetó + sobrepantaló de 3 capes**. **Categoria III** | §2.3.2 |
-| **Vestit lleuger** | Jaqueta + pantaló de teixit ignífug (**PBI, Nomex**). **Categoria II** | §2.3.2 |
+| **Vestit lleuger** | Jaqueta + pantaló de teixit ignífug (**PBI, Nomex**). **Categoria II** segons el manual (⚠️ el Reglament (UE) 2016/425 la posaria a la III) | §2.3.2 |
 | **Guant pesant** | Cuir **categoria III** amb **aramida i Kevlar**. ⚠️ **NO rentar a màquina** | §2.3.3 |
 | **Botes d'intervenció** | Pell vacuna hidròfuga amb membrana **GORE-TEX**, sola resistent a hidrocarburs | §2.3.4 |
 | **EPI aquàtic** | Protegeix davant **ofegament, hipotèrmia** i cops | §2.4.3 |
@@ -443,4 +452,5 @@ Per als equips que necessiten maquinària o coneixements específics que no hi h
 2026-07-17 · Redacció inicial des del manual MAN.SEGU.000 (V.1, 01/02/2026). Reproducció completa del text (categories i normes EN, peces de l'EPI, nivells i complements per risc, ERA i alarmes, càlcul de consums, gestió de contaminants); netejats artefactes d'extracció pypdf. Pictogrames i imatges de l'ERA marcats implícitament. Fronteres afegides a _Fronteres.md (marc legal PRL Llei 31/1995 + RD 773/97 → també T3; risc elèctric fonamental → T11; NRBQ operativa → T27).
 2026-07-18 · Afegides les tres seccions complementàries (convenció 8 del PLAN): `## Fórmules i xifres clau` (alarmes de l'ERA 170/110/60 bars, alarma d'immobilitat 30+10 s, càlcul de consums, categories, normes EN, pictogrames de botes, nivells DGPEIS i valors toxicològics), `## Vocabulari` (~40 termes en 3 taules) i `## Annex` (delta des de _Arxiu_Antic/T03: 18 entrades C + 3 D + 6 discrepàncies). 🔴 Decisió de frontera: la nota vella T03 barrejava la LLEI DE PRL i els EPI; el temari 2026 els separa (T3 legal, pendent / T20 EPI). L'Annex recull NOMÉS la part d'EPI i toxicologia; el bloc legal s'ha llistat en una secció «→ T3» per traçabilitat, per recuperar-lo quan es redacti aquell tema.
 2026-11-21 · Aplicades les correccions oficials de la Guia Orientativa (`00_Raw/New/CORRECCIONS_GUIA_ORIENTATIVA_CONTINGUTS.pdf`).
+2026-12-09 · Errates (feedback Pau): ressaltades les discrepàncies manual vs Reglament (UE) 2016/425, annex I (protecció auditiva, vestit lleuger i guant de vegetació a la cat. II vs soroll perjudicial i calor ≥ 100 °C a la III) i la de l'alarma de reserva (60 bars vs «25 %»; 60/300 = 20 %). El parèntesi «60 bars en ampolles de 300 bars» és literal del manual (PDF), no afegit nostre: es manté.
 -->

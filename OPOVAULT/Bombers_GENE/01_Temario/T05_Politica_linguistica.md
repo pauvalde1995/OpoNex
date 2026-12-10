@@ -251,6 +251,9 @@ Els **arts. 12 i 13** tenen la **mateixa estructura**: validesa sense traducció
 - Els **fedataris** lliuren còpies i testimoniances en la llengua sol·licitada i **tradueixen
   quan calgui sota la seva responsabilitat**; el fet de la traducció consta a la matriu i al peu
   de la còpia, però **no cal protocol·litzar-la**.
+- Els **despatxos dels fedataris** han d'estar en condicions d'**atendre en qualsevol de les dues
+  llengües** i han de **comptar amb personal** que en tingui un **coneixement adequat i suficient**
+  per exercir les funcions del seu lloc (art. 14.5).
 
 **Art. 15 · Documents civils i mercantils** (privats):
 - 🔴 **La llengua NO és requisit de forma dels documents privats**: són vàlids els redactats en
@@ -277,8 +280,11 @@ exemplars separats**.
   els assentaments es fan en la **llengua del document** o de la manifestació; si el document és
   **bilingüe**, en la llengua que **indiqui qui el presenta**.
 - Els **registradors** lliuren les certificacions **en la llengua emprada en la petició**.
-- Les oficines han de poder **atendre en les dues llengües** i garantir **amb immediatesa i
-  fiabilitat** la interpretació i traducció de qualsevol assentament.
+- Les **oficines dels registres** han d'estar en condicions d'**atendre en qualsevol de les dues
+  llengües** i han de **comptar amb personal** que en tingui un **coneixement adequat i suficient**
+  per exercir les funcions del seu lloc (art. 17.4).
+- S'ha de garantir **amb immediatesa i fiabilitat**, oralment o per escrit, la interpretació i
+  traducció de qualsevol assentament a la llengua sol·licitada (art. 17.5).
 - 🔴 Els **formularis i impresos** a disposició del públic han d'ésser redactats **almenys en
   català**.
 
@@ -377,6 +383,7 @@ regla per defecte** de cada supòsit.
 > Les preguntes tipus test d'aquest tema viuen a **`04_Preguntas_IA/P05_Politica_linguistica.md`** (banc IA, en revisió). Aquí no se'n manté cap còpia per evitar desincronització.
 
 <!-- REGISTRE DE CANVIS
+2026-12-10 (revisió de fonts · Temari_T05.md) · (§1.2.6) afegit art. 14.5: els despatxos dels fedataris han d'atendre en les dues llengües i comptar amb personal amb coneixement adequat i suficient. (§1.2.7) afegit art. 17.4 (el mateix per a les oficines dels registres) i separat el 17.5 (interpretació i traducció amb immediatesa i fiabilitat). Verificat contra el consolidat local (vig. 31/03/2017). Pregunta: P05-REG-08 (distractor A reescrit).
 2026-07-26 · REESTRUCTURAT segons l'esquema de Pau (comentari > PAU a l'índex): d'una estructura de 2 blocs A/B amb §1–§12 a una sola secció «1. Llei 1/1998» amb dues subseccions per capítol — 1.1 Capítol preliminar (arts. 1–7) i 1.2 Capítol I (arts. 8–17) — i les subseccions actuals passades a 1.1.1…/1.2.1… amb el NÚMERO D'ARTICLE al títol (p. ex. «Objecte i objectius de la Llei (Article 1)»), tal com demanava Pau. Actualitzades totes les referències internes §N i els enllaços de l'índex. Confirmat (sweep del banc) que NO hi ha cap pregunta oficial de llengua/1/1998: tema nou sense històric, cap creuament possible.
 2026-07-19 · Redacció inicial. Tercera nota del bloc legal, amb el criteri de profunditat acordat. Font: Llei 1/1998 en text consolidat CATALÀ del Portal Jurídic (descarregada el 19/07 per la ruta ELI; el BOE en serveix la versió castellana, que queda com a contrast). RESPECTAT L'ACOTAMENT DE LES BASES: només capítol preliminar (arts. 1-7) i capítol I (arts. 8-17); els capítols II-VI queden fora i s'han registrat a l'Annex. Estructura en 2 blocs (principis / ús institucional). ⚠️ TEMA SENSE CAP PREGUNTA OFICIAL: és nou del temari 2026, així que no s'ha pogut aplicar el pas de creuament contra el banc; en compensació s'ha prioritzat pel que té llistes tancades, regles per defecte i excepcions, i s'ha destacat l'art. 11 (capacitació lingüística) per ser el que afecta l'accés al Cos. 🔴 TROBALLA: l'art. 7 (aranès) consta «No vigent» al consolidat — la matèria és avui de la Llei 35/2010 —, però l'aranès SEGUEIX a l'objecte de l'art. 1.1, que sí és vigent: no es pot dir que la llei ja no en parli. Altres punts destacats: la distinció pròpia/oficial/preferent (art. 2 vs 3), les regles per defecte quan no hi ha acord de llengua (document públic sense elecció → català; sense acord entre atorgants → totes dues), i que els nivells concrets de català NO surten d'aquesta llei sinó de la legislació de funció pública (art. 11.3 → T2).
 -->
