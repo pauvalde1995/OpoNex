@@ -106,6 +106,34 @@ seu. El **PAM** és el municipal per a un risc concret i el **PBEM**, el bàsic 
 - 🔴 **Compte amb el reprocessament**: si s'afegeix la justificació en dues passades, l'explicació
   queda **duplicada**. Comprovació: buscar un prefix repetit al cos de cada `*Solució:*`.
 
+### 2.0.3. 🔴 Registre tècnic i preguntes no impugnables *(feedback de Ferran al S4, 08/12/2026)*
+
+> En Ferran, que domina el temari, va trobar el S4 **fàcil** i les explicacions **poc tècniques**.
+> Les 7 regles següents surten de les preguntes que va marcar.
+
+1. **Vocabulari tècnic del manual, mai col·loquial.** ❌ «arriba més lluny», «fa més volum», «tira
+   més aigua». ✅ **abast de projecció**, **coeficient d'expansió**, **cabal**, **pressió en punta**,
+   **reacció de la llança**, **càrrega de foc**. L'explicació ha de sonar com un **instructor de
+   l'Escola**, no com un resum per a profans. *(P13-INS-09)*
+2. **L'enunciat s'ha d'entendre sol.** Les preguntes surten **barrejades** (simulacres i app):
+   ❌ «en aquest àmbit», «en aquest tema», «el mateix vehicle». ✅ Cal dir l'àmbit
+   («en el **rescat en medi natural terrestre**») i repetir les dades. Revisió de 08/12: n'hi havia
+   8. *(P31-SEG-06)*
+3. **La resposta correcta ha de ser completa.** Si el manual descriu una tècnica amb **dos
+   components** (remoure el material **i** aplicar aigua), l'opció no en pot donar només un: es
+   pot impugnar per incompleta. *(P26-URB-05)*
+4. **Seqüències i cadenes, completes segons la norma.** Si el REBT, l'ADR o un protocol hi posa
+   un element que el manual omet (l'**IGM** a la centralització de comptadors), s'inclou i
+   l'explicació diu **d'on surt** (R-DISCREPÀNCIA). *(P12-ENL-02)*
+5. **Xifra amb dues versions = no es pregunta la xifra.** Si el manual dona dos valors per a la
+   mateixa dada (murs de càrrega **30–60 cm** al §5.4.1 i **20–60 cm** al §4.2.1), es pregunta una
+   altra cosa, i l'explicació avisa de la discrepància. *(P15-SIS-13)*
+6. **Categoria abans que exemple.** Si el manual cita **un** cas d'una família, l'opció parla de
+   la família amb l'exemple entre parèntesis: «**sals potàssiques** (p. ex. acetat potàssic)». Així
+   no es pot impugnar per qui ha estudiat amb un altre manual. *(P23-AUTO-07)*
+7. **Prova de l'impugnador.** Abans de donar una pregunta per bona: *si jo fos l'opositor que l'ha
+   fallat, amb quin manual o norma la podria impugnar?* Si hi ha resposta, es reescriu.
+
 ---
 
 ### 2.1. Contingut de la pregunta
@@ -1037,8 +1065,9 @@ comprovació. Va passar amb P14-SIG-05 i P26-ABA-05.
   en edificis convencionals i **el doble de l'alçada de façana** en naus · salvament per façana
   limitat **a partir de la planta 8** · pulsacions **< 1 s** en espais petits i **1–5 s** en amplis.
 - 🔴 **La taula de supervivència és el bloc més rendible** i el seu **ordre de recerca és
-  contraintuïtiu**, que és exactament per què cau: alta (2 portes o porta EI) **> 10 min** · mitja
-  (1 porta) **6–10** · baixa (porta **oberta**) **< 6** · mínima (dins el recinte) **< 5 %**; i
+  contraintuïtiu**, que és exactament per què cau: alta (2 portes o porta EI) **quasi il·limitada** ·
+  mitja (1 porta) **> 10 min** · baixa (porta **oberta**) **6–10** · mínima (dins el recinte) **< 6**
+  *(correcció oficial 21/11/2026)*; i
   es busca **baixa → mitja → mínima → alta**, perquè els d'alta aguanten més.
 - **Els "no" del tema donen distractors immediats:** l'atac transicional **no substitueix**
   l'interior, el **prepara** · **mai VPP sense punt de sortida** identificat · **no** obrir a
@@ -1133,7 +1162,7 @@ comprovació. Va passar amb P14-SIG-05 i P26-ABA-05.
   dominar-los tots: **FR 12-20** (alerta **>30**) · **SpO₂ 95-100 %**, lleu 90-94, greu **<90** ·
   **FC 60-100** · **PA 120/80** · **ompliment capil·lar <2 s** · **T 36-37,5 °C**, hipotèrmia
   **≤35**, hipertèrmia **≥38**, cop de calor **>40** · pols **radial ~80-90 mmHg** i **carotidi
-  ~60** · compressions **5-6 cm a 100-120/min**, **30:2** · DEA cada **2 min** · torniquet a **5 cm**.
+  ~60** · compressions **5-6 cm a 100-120/min**, **30:2** · DEA cada **2 min** · torniquet a **5–7 cm per sobre de la lesió** (correcció 21/11/2026).
 - **Glasgow: de 3 a 15**, no de 0. Ocular **4** · verbal **5** · motora **6**. TCE **lleu ≥13 ·
   moderat 9-12 · greu ≤8**. El mínim de 3 és el distractor immediat.
 - 🔴 **La X del XABCDE va PRIMERA i és el canvi respecte de l'ABCDE clàssic**: l'hemorràgia massiva

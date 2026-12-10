@@ -3,9 +3,9 @@ tema: 4
 nom: Igualtat
 temari: "[[T04_Igualtat]]"
 estat: esborrany
-voltes: 4
-preguntes: 117
-ultima_volta: "01/12/2026"
+voltes: 5
+preguntes: 131
+ultima_volta: "09/12/2026"
 ---
 
 # P04 · Tests d'Igualtat
@@ -35,18 +35,22 @@ ultima_volta: "01/12/2026"
 > | **1a** | 01–02/08/2026 | 81 | 81 |
 > | **2a** | 19/09/2026 | +21 | 102 |
 > | **3a · ⚫** | 21/11/2026 | +5 | 107 |
-> | **4a · 🔴⚫** | 01/12/2026 | +10 | **117** |
+> | **4a · 🔴⚫** | 01/12/2026 | +10 | 117 |
+| **5a · ⚫ (revisió legal lleugera)** | 09/12/2026 | +15 | **132** |
 >
 > *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
 >
 > **Revisió (Pau).** A cada pregunta hi ha `> **PAU** — ⬜ pendent · Feedback:`. Canvia `⬜ pendent` per **✅ aprovada** (va al banc oficial) o **❌ descartada**, i escriu-hi el que vulguis. No toco cap pregunta fins que m'avisis.
+> 🧾 **Norma a l'enunciat (09/12/2026):** 3 enunciats completats amb la norma de l'article citat.
+> ⚖️ **Passada impugnador (10/12/2026):** 17 corregides · 0 tretes.
+> 📜 **Lleis 11/2026 i 15/2026 (10/12/2026):** contrastat amb els consolidats del 10/11/2026 de la 19/2020 i la 17/2015 (Organisme → Oficina d'Igualtat de Tracte i No-discriminació; motiu i i capacitisme amb «discapacitat»): cap pregunta afectada, recomptes iguals. De passada, la STC 159/2016: **POL-02** (distractor A era l'art. 44, també [No vigent] → ara l'art. 34) i solució de **POL-06**; **POL-04** retirada (preguntava què estableix l'art. 44, que és nul). Lletres correctes intactes. Detall: `_revisio_2026-12/T04_Lleis_2026.md`.
 
 ## 1. Llei 19/2020: objecte, motius i àmbit *(§1.1.1 · §1.1.2)*
 
-**P04-OBJ-01 · 🔴 Avançat**
+**P04-OBJ-01 · 🟡 Mitjà**
 Quin és l'**objecte** de la Llei 19/2020 (art. 1.1)?
 - A) Establir quotes obligatòries de gènere i d'origen en l'accés a l'ocupació pública i en la composició dels òrgans de selecció.
-- B) Garantir la igualtat de tracte i la no-discriminació i **erradicar** els comportaments que atemptin contra la dignitat.
+- B) Garantir la igualtat de tracte i la no-discriminació i erradicar els comportaments que atemptin contra la dignitat.
 - C) Establir proves físiques idèntiques per a dones i homes als processos selectius de tots els cossos d'emergència i seguretat.
 - D) Fixar l'experiència professional com a criteri de desempat en igualtat de condicions.
 
@@ -54,20 +58,20 @@ Quin és l'**objecte** de la Llei 19/2020 (art. 1.1)?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-OBJ-02 · 🔴 Avançat**
+**P04-OBJ-02 · 🟡 Mitjà**
 Quants **motius de discriminació** enumera l'article 1.3 de la Llei 19/2020?
 - A) Deu.
 - B) Setze, en una llista oberta que inclou qualsevol altra característica.
 - C) Dotze, en una llista tancada que no es pot ampliar per via interpretativa.
-- D) Dotze, en una llista **oberta** (també característiques **atribuïdes**).
+- D) Dotze, en una llista oberta.
 
 *Solució:* **D)** — la **lletra l** deixa la llista **oberta**, i el fet que els motius valguin també si són **atribuïts** enllaça amb la **discriminació per error** de l'art. 4.p. *(§1.1.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-OBJ-03 · 🔴 Avançat**
+**P04-OBJ-03 · 🟡 Mitjà**
 Quina d'aquestes formes d'odi cita expressament la Llei 19/2020 dins de la **condició social o econòmica**?
-- A) L'**aporofòbia** i l'odi a les persones sense llar.
+- A) L'aporofòbia i l'odi a les persones sense llar.
 - B) L'antisemitisme i l'antigitanisme.
 - C) La islamofòbia, la cristianofòbia i la judeofòbia.
 - D) La misogínia i la LGBTI-fòbia.
@@ -76,21 +80,21 @@ Quina d'aquestes formes d'odi cita expressament la Llei 19/2020 dins de la **con
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-OBJ-04 · 🔴 Avançat**
+**P04-OBJ-04 · 🟡 Mitjà**
 Quin **àmbit territorial i material** té la Llei 19/2020 (art. 2)?
 - A) Únicament el sector públic de Catalunya.
 - B) Les relacions laborals i de funció pública desenvolupades a Catalunya, però no les relacions entre particulars ni les xarxes socials.
-- C) Totes les persones físiques i jurídiques, públiques i privades, a Catalunya, també a les **xarxes socials** i mitjans telemàtics.
+- C) Totes les persones físiques i jurídiques, públiques i privades, a Catalunya, també a les xarxes socials i mitjans telemàtics.
 - D) Les administracions públiques catalanes i les entitats que gestionen serveis públics, en les seves actuacions presencials.
 
 *Solució:* **C)** — 🔑 la inclusió expressa de les **xarxes socials i els mitjans telemàtics** és el matís modern de la llei i el que la distingeix de normes anteriors. *(§1.1.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-OBJ-05 · 🔴 Avançat**
-Qui té el **deure de comunicar** les situacions de risc o sospita fonamentada de discriminació (art. 3.2)?
+**P04-OBJ-05 · 🟡 Mitjà**
+Qui té el **deure de comunicar** les situacions de risc o sospita fonamentada de discriminació (art. 3.2 de la Llei 19/2020)?
 - A) Els professionals dels serveis socials i dels serveis de salut, però no els cossos de seguretat ni la resta de personal públic.
-- B) Els professionals de les administracions i dels serveis amb fons públics que hi intervenen, **inclosos els cossos de seguretat**.
+- B) Els professionals de les administracions i dels serveis amb fons públics que hi intervenen, inclosos els cossos de seguretat.
 - C) Qualsevol ciutadà que en tingui coneixement.
 - D) Els càrrecs electius i el personal directiu de les administracions, però no el personal que fa tasques d'atenció directa.
 
@@ -98,17 +102,17 @@ Qui té el **deure de comunicar** les situacions de risc o sospita fonamentada d
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-OBJ-06 · 🟡 Mitjà**
+**P04-OBJ-06 · 🟢 Bàsic**
 Què regula el **contingut** de la Llei 19/2020 (art. 1.2)?
 - A) Els drets de les víctimes de discriminació i els seus mecanismes de reparació.
 - B) Exclusivament les obligacions dels poders públics.
 - C) Les infraccions i sancions en matèria de discriminació.
-- D) Els **drets i obligacions** de persones físiques i jurídiques, **públiques i privades**, i els **principis d'actuació dels poders públics** per prevenir, eliminar i corregir tota forma de discriminació **directa o indirecta**.
+- D) Els drets i obligacions de les persones físiques i jurídiques, públiques i privades.
 
-*Solució:* **D)** — abasta **el sector públic i l'àmbit privat**, i tant la discriminació **directa com la indirecta**. *(§1.1.1)*
+*Solució:* **D)** — regula els **drets i obligacions** de persones físiques i jurídiques, públiques i privades, i els **principis d'actuació** dels poders públics per prevenir, eliminar i corregir tota forma de discriminació. Abasta **el sector públic i l'àmbit privat**, i tant la discriminació **directa com la indirecta**. *(§1.1.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
-**P04-OBJ-07 · 🔴 Avançat**
+**P04-OBJ-07 · 🟡 Mitjà**
 Indica la resposta **INCORRECTA** sobre la Llei 19/2020:
 - A) És la llei general: protegeix davant de qualsevol motiu de discriminació.
 - B) La llista de motius de l'article 1.3 és oberta i inclou les característiques atribuïdes, no només les reals.
@@ -122,20 +126,20 @@ Indica la resposta **INCORRECTA** sobre la Llei 19/2020:
 
 ## 2. Les definicions de l'article 4 *(§1.1.3)*
 
-**P04-DEF-01 · 🔴 Avançat**
+**P04-DEF-01 · 🟡 Mitjà**
 Què són les **accions positives** segons l'article 4.a de la Llei 19/2020?
 - A) L'acció educativa que potencia la igualtat real d'oportunitats i l'eliminació de qualsevol discriminació per raó d'orientació sexual, identitat de gènere o expressió de gènere.
 - B) Les modificacions i adaptacions necessàries que, sense imposar cap càrrega desproporcionada, garanteixen a les persones amb discapacitat el gaudi dels drets en igualtat de condicions.
-- C) Les **diferències de tracte** per prevenir, eliminar i compensar la discriminació **en la seva dimensió col·lectiva**.
+- C) Les diferències de tracte per prevenir, eliminar i compensar la discriminació en la seva dimensió col·lectiva.
 - D) El rebuig, el menyspreu o l'odi envers les persones pobres, sense sostre o sense llar.
 
 *Solució:* **C)** — 🔴 **totes les opcions són definicions reals del mateix article**: «L'acció educativa que potencia la igualtat real d'oportunitats i l'eliminació de qualsevol discriminació per raó d'orientació sexual, identitat de gènere o expressió de gènere» és la **coeducació** (lletra h), «Les modificacions i adaptacions necessàries que, sense imposar cap càrrega desproporcionada, garanteixen a les persones amb discapacitat el gaudi dels drets en igualtat de condicions» els **ajustos raonables** (lletra b) i «El rebuig, el menyspreu o l'odi envers les persones pobres, sense sostre o sense llar» l'**aporofòbia** (lletra d). Són exactament els distractors de `81/23#14` i `81/25#26`. 🔑 **Ancoratge:** **prevenir, eliminar i compensar** · **dimensió col·lectiva o social** · **temporals** («mentre subsisteixin»). *(§1.1.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-DEF-02 · 🔴 Avançat**
-Què és la **discriminació per error** (art. 4.p)?
-- A) La que pateix una persona **pel fet d'haver-li atribuït erròniament** una característica.
+**P04-DEF-02 · 🟡 Mitjà**
+Què és la **discriminació per error** (art. 4.p de la Llei 19/2020)?
+- A) La que pateix una persona pel fet d'haver-li atribuït erròniament una característica.
 - B) La que deriva d'una aplicació incorrecta d'una norma per part de l'Administració, sense intenció de discriminar.
 - C) La que es produeix per la relació amb una persona o grup discriminat.
 - D) El maltractament contra qui defensa persones o grups discriminats.
@@ -144,31 +148,31 @@ Què és la **discriminació per error** (art. 4.p)?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-DEF-03 · 🔴 Avançat**
-Quina diferència hi ha entre discriminació **directa** i **indirecta** (art. 4.l i 4.m)?
+**P04-DEF-03 · 🟡 Mitjà**
+Quina diferència hi ha entre discriminació **directa** i **indirecta** (art. 4.l i 4.m de la Llei 19/2020)?
 - A) La directa és la intencionada i la indirecta, la que es produeix sense voluntat de discriminar de qui la causa.
 - B) La directa la comet un particular contra una persona i la indirecta, una administració mitjançant una norma.
 - C) La directa afecta una persona i la indirecta, un col·lectiu.
-- D) La **directa** és un tracte **menys favorable**; la **indirecta**, un criteri **pretesament neutre** que perjudica més.
+- D) La directa és un tracte menys favorable; la indirecta, un criteri pretesament neutre que perjudica més.
 
 *Solució:* **D)** — 🔑 la paraula clau de la indirecta és **«pretesament neutres»**: la norma no diu res discriminatori, però el resultat sí que ho és. *(§1.1.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-DEF-04 · 🔴 Avançat**
-Quan **NO** constitueix discriminació una distinció, exclusió, restricció o preferència (art. 4.j)?
+**P04-DEF-04 · 🟡 Mitjà**
+Quan **NO** constitueix discriminació una distinció, exclusió, restricció o preferència (art. 4.j de la Llei 19/2020)?
 - A) Quan la persona afectada hi consenti expressament.
 - B) Quan estigui prevista en un conveni col·lectiu.
-- C) Quan està **objectivament justificada per una finalitat legítima** amb mitjans adequats.
+- C) Quan està objectivament justificada per una finalitat legítima amb mitjans apropiats i necessaris.
 - D) Quan afecta un sol motiu de discriminació dels enumerats a l'article 1 de la Llei 19/2020.
 
 *Solució:* **C)** — **no** hi ha discriminació quan la distinció està **objectivament justificada per una finalitat legítima** i els mitjans són **apropiats i necessaris**. Per contrast, la **discriminació** és qualsevol distinció, exclusió, restricció o preferència basada en un motiu de l'art. 1 que **anul·li o menyscabi** el reconeixement o l'exercici en igualtat dels drets, **amb aquesta única excepció**. *(§1.1.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-DEF-05 · 🔴 Avançat**
-Què és l'**assetjament discriminatori** (art. 4.e)?
-- A) El comportament basat en un motiu de l'art. 1 per **atemptar contra la dignitat** i crear un entorn hostil.
+**P04-DEF-05 · 🟡 Mitjà**
+Què és l'**assetjament discriminatori** (art. 4.e de la Llei 19/2020)?
+- A) El comportament basat en un motiu de l'art. 1 per atemptar contra la dignitat i crear un entorn hostil.
 - B) La conducta que promogui, propagui, inciti o justifiqui la intolerància, la discriminació i la violència.
 - C) El tracte advers de l'Administració per haver presentat una queixa o denúncia.
 - D) El maltractament addicional derivat dels dèficits de les intervencions dels organismes responsables.
@@ -177,21 +181,21 @@ Què és l'**assetjament discriminatori** (art. 4.e)?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-DEF-06 · 🔴 Avançat**
+**P04-DEF-06 · 🟡 Mitjà**
 Què és la **discriminació múltiple** segons la Llei 19/2020?
 - A) La que afecta simultàniament diverses persones d'un mateix col·lectiu.
 - B) La que es produeix en més d'un àmbit material dels regulats al títol II.
 - C) La que combina discriminació directa i indirecta.
-- D) La forma **agreujada i específica** per **concurrència o interacció** de diversos motius.
+- D) La forma agreujada i específica per concurrència o interacció de diversos motius.
 
 *Solució:* **D)** `[art. 4.n]` — la **discriminació múltiple** és la forma **agreujada i específica** que es produeix per **concurrència o interacció** de diversos motius: s'hi ha de parar **atenció especial des de la perspectiva de la interseccionalitat** `[art. 22]`, i en cas de discriminació múltiple la justificació de l'art. 5.2 s'ha d'acomplir **respecte de cadascun** dels motius. *(§1.1.3 · §1.1.4 · §1.3.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-DEF-07 · 🔴 Avançat**
-Què són els **ajustos raonables** (art. 4.b)?
+**P04-DEF-07 · 🟡 Mitjà**
+Què són els **ajustos raonables** (art. 4.b de la Llei 19/2020)?
 - A) Les adaptacions del lloc de treball derivades de l'avaluació de riscos laborals, per a qualsevol persona treballadora que les necessiti.
-- B) Les **modificacions i adaptacions** que, **sense càrrega desproporcionada**, garanteixen els drets de les persones amb **discapacitat**.
+- B) Les modificacions i adaptacions que, sense càrrega desproporcionada, garanteixen els drets de les persones amb discapacitat.
 - C) Les diferències de tracte orientades a compensar situacions de discriminació estructural mentre aquestes situacions subsisteixin.
 - D) Les mesures de reparació que restableixen els àmbits danyats per una discriminació.
 
@@ -199,9 +203,9 @@ Què són els **ajustos raonables** (art. 4.b)?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-DEF-08 · 🔴 Avançat**
-Què és la **victimització secundària** (art. 4.c')?
-- A) El maltractament **addicional** pels **dèficits, duplicitats o fragmentacions** de les intervencions.
+**P04-DEF-08 · 🟡 Mitjà**
+Què és la **victimització secundària** (art. 4.c' de la Llei 19/2020)?
+- A) El maltractament addicional pels dèficits, duplicitats o fragmentacions de les intervencions.
 - B) La violència exercida contra qui dona suport a la víctima o testifica a favor seu en el procediment.
 - C) La discriminació que pateix una persona per la seva relació amb una persona discriminada.
 - D) El tracte advers rebut després d'haver presentat una denúncia.
@@ -210,31 +214,31 @@ Què és la **victimització secundària** (art. 4.c')?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-DEF-09 · 🔴 Avançat**
-Què és la **discriminació per estigmatització** (art. 4.q)?
+**P04-DEF-09 · 🟡 Mitjà**
+Què és la **discriminació per estigmatització** (art. 4.q de la Llei 19/2020)?
 - A) L'atribució errònia d'una característica a una persona.
-- B) El procés pel qual un **grup amb poder** defineix què és normal i **deixa fora** el que no ho és.
+- B) El procés pel qual un grup amb poder defineix què és normal i deixa fora el que no ho és.
 - C) La difusió pública d'informació que menysté un col·lectiu i n'afavoreix el rebuig social.
 - D) La imatge simplificada que atribueix rols fixats segons el sexe.
 
 *Solució:* **B)** — la **discriminació per estigmatització** (art. 4.q) és el procés pel qual un **grup amb poder** defineix què és normal i **deixa fora** altres conductes: és un mecanisme **col·lectiu**, no un fet aïllat. L'atribució **errònia** d'una característica és la **discriminació per error** (lletra p), i la **imatge simplificada** que atribueix rols fixats segons el sexe són els **estereotips de gènere**, però de la **Llei 17/2015** `[art. 2.j]`: un bon exemple de com el tribunal pot creuar les dues lleis. *(§1.1.3 · §3.1.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
-**P04-DEF-10 · 🔴 Avançat**
+**P04-DEF-10 · 🟡 Mitjà**
 Assenyala la resposta **CORRECTA** sobre les definicions de l'article 4 de la Llei 19/2020:
 - A) La discriminació de segon ordre és la que pateix qui té atribuïda erròniament una característica.
 - B) El discurs d'odi exigeix que la conducta hagi produït un dany efectiu.
-- C) La represàlia discriminatòria només l'apreciada un òrgan judicial.
-- D) La **discriminació de segon ordre** és el **maltractament contra qui DEFENSA** persones o grups discriminats.
+- C) La represàlia discriminatòria només l'aprecia un òrgan judicial.
+- D) La discriminació de segon ordre és el maltractament contra qui defensa persones o grups discriminats.
 
 *Solució:* **D)** `[art. 4.k]` — la **discriminació de segon ordre** és el **maltractament contra qui DEFENSA** persones o grups discriminats —no contra la persona discriminada mateixa. Les altres definicions del mateix article: l'atribució errònia és la **discriminació per error** (lletra p); el **discurs d'odi** (lletra i) és la conducta que **promogui, propagui, inciti o justifiqui** la intolerància, la discriminació i la violència —**no cal dany efectiu**—; i la **represàlia discriminatòria** (lletra y) és el **tracte advers de l'Administració** per haver presentat queixa, reclamació, denúncia o recurs, o contra qui hi col·labora. *(§1.1.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-DEF-11 · ⚫ Molt difícil**
+**P04-DEF-11 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre la discriminació múltiple:
 - A) Segons la Llei 17/2015, la pateix qualsevol persona que pertanyi a més d'un grup discriminat, sigui quin sigui el seu sexe.
-- B) Segons la Llei 19/2020, és una forma agreujada i específica per concurrència o interacció de diversos motius, i la justificació d'una diferència de tracte s'ha d'acomplir respecte de cadascun dels motius.
+- B) Segons la Llei 19/2020, per justificar una diferència de tracte cal acreditar-la respecte de cadascun dels motius concurrents.
 - C) Segons la Llei 19/2020, per justificar una diferència de tracte n'hi ha prou d'acreditar-la respecte del motiu principal de discriminació.
 - D) El Protocol d'assetjament la defineix com el maltractament addicional derivat dels dèficits de les intervencions dels organismes responsables.
 
@@ -242,7 +246,7 @@ Assenyala la resposta **CORRECTA** sobre la discriminació múltiple:
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-DEF-12 · ⚫ Molt difícil**
+**P04-DEF-12 · 🔴 Avançat**
 Uns companys fan comentaris vexatoris a un bomber perquè creuen, equivocadament, que és d'origen magrebí. Quin tipus de discriminació és (Llei 19/2020)?
 - A) Discriminació per error.
 - B) Discriminació per associació.
@@ -253,7 +257,7 @@ Uns companys fan comentaris vexatoris a un bomber perquè creuen, equivocadament
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-DEF-13 · ⚫ Molt difícil**
+**P04-DEF-13 · 🔴 Avançat**
 A una bombera li deneguen sistemàticament els canvis de torn perquè té un fill amb discapacitat. Quin tipus de discriminació és (Llei 19/2020)?
 - A) Per error.
 - B) Múltiple.
@@ -264,66 +268,77 @@ A una bombera li deneguen sistemàticament els canvis de torn perquè té un fil
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-DEF-14 · ⚫ Molt difícil**
-Un criteri de promoció pretesament neutre, sense cap justificació objectiva, perjudica molt més les persones d'un origen ètnic concret. Quin tipus de discriminació és?
+**P04-DEF-14 · 🔴 Avançat**
+Un criteri de promoció pretesament neutre, sense cap justificació objectiva, perjudica molt més les persones d'un origen ètnic concret. Quin tipus de discriminació és (Llei 19/2020)?
 - A) Directa, perquè hi ha tracte menys favorable.
 - B) Acció positiva, perquè és temporal.
 - C) Per estigmatització d'un grup amb poder.
-- D) Indirecta.
+- D) Indirecta, perquè el criteri és pretesament neutre.
 
 *Solució:* **D)** — la discriminació **indirecta** és una disposició, criteri o pràctica **pretesament neutres** que causa un **perjudici major** a un grup. La **directa** és un tracte menys favorable que una altra persona en situació anàloga. *(§1.1.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-DEF-15 · ⚫ Molt difícil**
+**P04-DEF-15 · 🔴 Avançat**
 Uns companys fan el buit a un bomber perquè va defensar una companya víctima de comentaris racistes. Quin concepte de la Llei 19/2020 hi encaixa?
 - A) Discriminació de segon ordre.
 - B) Represàlia discriminatòria de l'Administració.
 - C) Victimització secundària de la víctima.
-- D) Discriminació per associació amb la víctima.
+- D) Discurs d'odi dirigit contra la companya.
 
 *Solució:* **A)** — la **discriminació de segon ordre** és el maltractament contra qui **defensa** persones o grups discriminats. La **represàlia discriminatòria** és un tracte advers **de l'Administració** per haver presentat queixa; la **victimització secundària** ve dels dèficits de les intervencions. *(§1.1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P04-DEF-16 · ⚫ Molt difícil**
+Assenyala la resposta **CORRECTA** sobre les definicions de l'article 4 de la Llei 19/2020:
+- A) La discriminació per error és la que es produeix per la relació amb una persona o grup discriminat, i la discriminació per associació, la derivada d'haver-li atribuït erròniament una característica.
+- B) La discriminació directa és la disposició, criteri o pràctica pretesament neutres que causa un perjudici major, i la indirecta, el tracte menys favorable que una altra persona en situació anàloga.
+- C) La victimització secundària és el maltractament addicional derivat dels dèficits, duplicitats o fragmentacions de les intervencions dels organismes responsables, i l'assetjament discriminatori té per objectiu atemptar contra la dignitat.
+- D) La represàlia discriminatòria és el tracte advers de l'Administració per haver presentat una queixa o denúncia, i el discurs d'odi és la conducta que justifica la intolerància, però no la que incita la violència.
+
+*Solució:* **C)** — la **victimització secundària** (art. 4.c') és el maltractament **addicional** derivat dels **dèficits, duplicitats o fragmentacions** de les intervencions dels organismes responsables, i l'**assetjament discriminatori** (art. 4.e) té per objectiu **atemptar contra la dignitat** i crear un entorn **intimidatori, hostil, degradant, vexatori, humiliant o ofensiu**. Els paranys són d'una sola dada: la **discriminació per error** és per atribució errònia i la **per associació**, per la relació; la **directa** és el tracte menys favorable i la **indirecta**, el criteri pretesament neutre; i el **discurs d'odi** (lletra i) inclou **promoure, propagar, incitar o justificar** la intolerància, la discriminació i la violència. *(§1.1.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
 
 ## 3. Abast del dret i accions positives *(§1.1.4)*
 
-**P04-ABAST-01 · 🔴 Avançat**
-Quan **NO es considera discriminació** una diferència de tracte (art. 5.2)?
+**P04-ABAST-01 · 🟡 Mitjà**
+Quan **NO es considera discriminació** una diferència de tracte (art. 5.2 de la Llei 19/2020)?
 - A) Quan afecta menys del 10 % de les persones d'un col·lectiu, perquè llavors no té dimensió col·lectiva.
 - B) Quan la persona afectada no formula cap queixa.
-- C) Quan vol **revertir, corregir, reparar o pal·liar** una discriminació **de caràcter estructural**.
+- C) Quan vol revertir, corregir, reparar o pal·liar una discriminació de caràcter estructural.
 - D) Quan deriva d'una norma amb rang de llei, sigui quin sigui el seu objecte i el col·lectiu afectat.
 
 *Solució:* **C)** — 🔑 les quatre paraules són **revertir, corregir, reparar o pal·liar**, i la marca és **«de caràcter estructural»**. En cas de **discriminació múltiple**, la justificació s'ha d'acomplir **respecte de cadascun** dels motius. *(§1.1.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-ABAST-02 · 🔴 Avançat**
-Quan són **admeses i promogudes** les accions positives (art. 5.3)?
+**P04-ABAST-02 · 🟡 Mitjà**
+Quan són **admeses i promogudes** les accions positives (art. 5.3 de la Llei 19/2020)?
 - A) Quan les acordi l'òrgan competent en matèria d'igualtat de cada departament, amb l'informe favorable del Síndic.
-- B) Si les autoritza una **norma amb rang de llei** o resulten de **decisions generals de les administracions públiques**.
+- B) Si les autoritza una norma amb rang de llei o resulten de decisions generals de les administracions públiques.
 - C) Únicament si les preveu un conveni col·lectiu o un acord de condicions de treball.
 - D) Quan així ho determini el Síndic de Greuges en el seu informe anual, per a un termini màxim de quatre anys.
 
-*Solució:* **B)** — les accions positives són admeses i promogudes si les autoritza una **norma amb rang de llei** o si resulten de **decisions generals de les administracions públiques** destinades a protegir grups vulnerables: són **dues vies alternatives**, i la segona no requereix llei. 🔥 Enllaça amb la **reserva de places per a dones** de la DA desena de la Llei 5/1994 (→ T6), que és **acció positiva** en el sentit d'aquest article. *(§1.1.4)*
+*Solució:* **B)** — les accions positives són admeses i promogudes si les autoritza una **norma amb rang de llei** o si resulten de **decisions generals de les administracions públiques** destinades a protegir grups vulnerables: són **dues vies alternatives**, i la segona no requereix llei. *(§1.1.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-ABAST-03 · 🟡 Mitjà**
-Què implica el **dret a la igualtat de tracte** (art. 5.1)?
+**P04-ABAST-03 · 🟢 Bàsic**
+Què implica el **dret a la igualtat de tracte** (art. 5.1 de la Llei 19/2020)?
 - A) El dret a la reparació dels danys derivats d'una discriminació.
 - B) El dret a rebre un tracte idèntic en qualsevol circumstància.
 - C) El dret a l'aplicació de mesures d'acció positiva.
-- D) L'**absència de tota discriminació directa o indirecta** fonamentada en algun dels motius de la llei.
+- D) L'absència de tota discriminació directa o indirecta fonamentada en algun dels motius de la llei.
 
 *Solució:* **D)** — el dret a la igualtat de tracte implica l'**absència de tota discriminació, directa o indirecta**, fonamentada en algun dels motius de la llei. ⚠️ la igualtat **de tracte** no vol dir tracte **idèntic**: per això la mateixa llei admet les **diferències de tracte** de l'art. 5.2 i 5.3. *(§1.1.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-ABAST-04 · ⚫ Molt difícil**
-En un cas de discriminació múltiple, com s'ha de justificar una diferència de tracte perquè no es consideri discriminació (art. 5.2)?
+**P04-ABAST-04 · 🔴 Avançat**
+En un cas de discriminació múltiple, com s'ha de justificar una diferència de tracte perquè no es consideri discriminació (art. 5.2 de la Llei 19/2020)?
 - A) Respecte del motiu principal del cas, i els altres s'hi entenen inclosos.
 - B) N'hi ha prou que un dels motius estigui justificat.
 - C) Respecte de cadascun dels motius.
@@ -333,9 +348,20 @@ En un cas de discriminació múltiple, com s'ha de justificar una diferència de
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P04-ABAST-05 · ⚫ Molt difícil**
+Una administració adopta una diferència de tracte que afecta persones que pateixen discriminació múltiple per dos motius. Segons l'article 5.2 de la Llei 19/2020, perquè no es consideri discriminació cal que:
+- A) Tingui per objecte revertir, corregir, reparar o pal·liar situacions de discriminació de caràcter estructural, i que la justificació s'acompleixi respecte del motiu principal.
+- B) Tingui per objecte revertir, corregir, reparar o pal·liar situacions de discriminació de caràcter puntual, i que la justificació s'acompleixi respecte de cadascun dels motius.
+- C) Tingui per objecte revertir, corregir, reparar o pal·liar situacions de discriminació de caràcter estructural, i que l'hagi avalat prèviament el Síndic de Greuges.
+- D) Tingui per objecte revertir, corregir, reparar o pal·liar situacions de discriminació de caràcter estructural, i que la justificació s'acompleixi respecte de cadascun dels dos motius.
+
+*Solució:* **D)** — l'**art. 5.2** no considera discriminació la diferència de tracte que té per objecte **revertir, corregir, reparar o pal·liar** situacions de discriminació, desigualtat o minorització **de caràcter estructural**, i en cas de **discriminació múltiple** la justificació s'ha d'acomplir **respecte de cadascun** dels motius. Cada distractor en falla una condició: parlar de caràcter **puntual**, justificar només el **motiu principal** o exigir un aval del **Síndic de Greuges**, que la llei no demana. *(§1.1.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 4. Àmbits d'aplicació material *(§1.2)*
 
-**P04-AMB-01 · 🔴 Avançat**
+**P04-AMB-01 · 🟡 Mitjà**
 Quin article de la Llei 19/2020 regula els **cossos i forces de seguretat**?
 - A) L'article 6.
 - B) L'article 20.
@@ -346,20 +372,20 @@ Quin article de la Llei 19/2020 regula els **cossos i forces de seguretat**?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-AMB-02 · 🔴 Avançat**
-Què **prohibeix expressament** l'article 21 en l'activitat policial?
+**P04-AMB-02 · 🟡 Mitjà**
+Què **prohibeix expressament** l'article 21 de la Llei 19/2020 en l'activitat policial?
 - A) L'ús de la força en detencions de persones que pertanyen a col·lectius vulnerables, llevat de situacions d'urgència.
-- B) L'ús de **criteris racials** en **detencions, interrogatoris, escorcolls i controls d'identitat**.
+- B) L'ús de criteris racials en detencions, interrogatoris, escorcolls i controls d'identitat.
 - C) La identificació de persones sense indici racional de delicte, fins i tot en controls preventius autoritzats.
 - D) La comunicació de dades personals a tercers sense consentiment.
 
-*Solució:* **B)** — l'art. 21 prohibeix expressament l'ús de **criteris racials** —color de pell, faccions, pertinença a un grup racial o ètnic o característiques similars— en **detencions, interrogatoris, escorcolls i identificacions**. 🔴 és la prohibició de la **identificació per perfil ètnic**, i és el contingut més preguntable de l'article. *(§1.2)*
+*Solució:* **B)** — l'art. 21 prohibeix expressament l'ús de **criteris racials** —color de pell, faccions, pertinença a un grup racial o ètnic o característiques similars— en **detencions, interrogatoris, escorcolls i controls d'identitat**. 🔴 És el contingut més preguntable de l'article. *(§1.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-AMB-03 · 🔴 Avançat**
+**P04-AMB-03 · 🟡 Mitjà**
 A qui s'aplica l'article 21 de la Llei 19/2020?
-- A) Als **Mossos d'Esquadra**, la **policia local** i la **seguretat privada**.
+- A) Als Mossos d'Esquadra, la policia local i la seguretat privada.
 - B) Al Cos de Mossos d'Esquadra i a la policia local, però no a la seguretat privada.
 - C) Als Mossos d'Esquadra, la policia local i el Cos de Bombers de la Generalitat.
 - D) A tots els cossos d'emergència de la Generalitat.
@@ -368,10 +394,10 @@ A qui s'aplica l'article 21 de la Llei 19/2020?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-AMB-04 · 🔴 Avançat**
-Què han de fer les administracions en l'àmbit d'**ocupació i funció pública** (art. 6)?
+**P04-AMB-04 · 🟡 Mitjà**
+Què han de fer les administracions en l'àmbit d'**ocupació i funció pública** (art. 6 de la Llei 19/2020)?
 - A) Reservar un percentatge fix de places a tots els col·lectius infrarepresentats en cada convocatòria d'ocupació pública.
-- B) **Garantir la igualtat d'oportunitats** en el treball i aplicar **mesures d'acció positiva** **proporcionades**.
+- B) Garantir la igualtat d'oportunitats en el treball i aplicar mesures d'acció positiva proporcionades.
 - C) Fixar quotes de contractació obligatòries per a les empreses privades que contracten amb l'Administració.
 - D) Establir un règim sancionador propi per a les conductes discriminatòries en el treball, diferent del de la Inspecció.
 
@@ -379,45 +405,56 @@ Què han de fer les administracions en l'àmbit d'**ocupació i funció pública
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-AMB-05 · 🟡 Mitjà**
+**P04-AMB-05 · 🟢 Bàsic**
 Quants **àmbits d'aplicació material** regula el títol II de la Llei 19/2020?
 - A) Dotze.
 - B) Catorze.
 - C) Vint-i-un.
-- D) **Setze**, un per article (arts. 6–21).
+- D) Setze.
 
 *Solució:* **D)** — són **setze** àmbits, un per article (**arts. 6–21**), i no confondre'ls amb els **dotze motius de discriminació** de l'art. 1.3: són dues llistes diferents. *(§1.1.1 · §1.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-AMB-06 · 🟡 Mitjà**
+**P04-AMB-06 · 🟢 Bàsic**
 Quin d'aquests **NO** és un àmbit d'aplicació material del títol II?
 - A) L'habitatge.
 - B) La llibertat religiosa.
 - C) Els mitjans de comunicació i la societat de la informació.
-- D) La **protecció civil i les emergències**.
+- D) La protecció civil i les emergències.
 
 *Solució:* **D)** — la **protecció civil i les emergències** **no** són un àmbit d'aplicació material del títol II: la llista completa és: ocupació i funció pública · negociació col·lectiva · organitzacions polítiques, sindicals, empresarials i professionals · espais de participació política, cívica i social · educació · salut · serveis socials · atenció a infants, adolescents, joves, gent gran i persones amb discapacitat · habitatge · establiments i espais oberts al públic · mitjans de comunicació · cultura · esport · llibertat religiosa · administració de justícia · cossos i forces de seguretat. *(§1.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
-**P04-AMB-07 · 🔴 Avançat**
+**P04-AMB-07 · 🟡 Mitjà**
 Indica la resposta **INCORRECTA** sobre els àmbits d'aplicació material:
 - A) L'article 6 obliga a aplicar mesures d'acció positiva proporcionades a les necessitats dels col·lectius infrarepresentats.
 - B) L'article 21 prohibeix l'ús de criteris racials en controls d'identitat i en l'activitat de vigilància.
-- C) **L'article 21 s'aplica al Cos de Bombers de la Generalitat.**
+- C) L'article 21 s'aplica al Cos de Bombers de la Generalitat.
 - D) El títol II regula setze àmbits, un per article.
 
 *Solució:* **C)** — l'article 21 anomena el **Cos de Mossos d'Esquadra, la policia local** i els treballadors d'**empreses de seguretat privada**: **el Cos de Bombers no hi consta**. És un article específic de **seguretat**. *(§1.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P04-AMB-08 · ⚫ Molt difícil**
+Indica la resposta **INCORRECTA** sobre l'article 21 de la Llei 19/2020, dels cossos i forces de seguretat:
+- A) Resta prohibit l'ús de criteris racials en detencions, interrogatoris, escorcolls i controls d'identitat, però no en la resta de l'activitat de vigilància.
+- B) El Cos de Mossos d'Esquadra, la policia local i els treballadors d'empreses de seguretat privada han de respectar el dret a la igualtat de tracte i evitar tota forma d'abús o discriminació.
+- C) Els funcionaris encarregats d'aplicar la llei han de garantir a les víctimes la investigació de les denúncies, la informació dels seus drets i l'accés a la justícia.
+- D) Resta prohibit l'ús de criteris racials com el color de pell, les faccions o la pertinença a un grup racial o ètnic.
+
+*Solució:* **A)** — és falsa perquè la prohibició de l'ús de **criteris racials** s'aplica a les **detencions, interrogatoris, escorcolls i controls d'identitat** **i, en general, a l'activitat de vigilància**: no es limita a aquests quatre actes. Les altres són literals de l'art. 21: l'obligació del **Cos de Mossos d'Esquadra**, la **policia local** i la **seguretat privada** d'evitar l'**abús o la discriminació**; els deures dels funcionaris amb les víctimes (**investigació de les denúncies, informació dels drets i accés a la justícia**); i els criteris racials (**color de pell, faccions, pertinença a un grup racial o ètnic** o característiques similars). *(§1.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 
 ## 5. Defensa i promoció del dret *(§1.3)*
 
-**P04-GAR-01 · 🔴 Avançat**
-Com funciona la **càrrega de la prova** en matèria de discriminació (art. 22)?
+**P04-GAR-01 · 🟡 Mitjà**
+Com funciona la **càrrega de la prova** en matèria de discriminació (art. 22 de la Llei 19/2020)?
 - A) Correspon íntegrament a qui al·lega haver patit la discriminació, com en qualsevol altre procediment.
-- B) S'**inverteix**: amb **indicis racionals i fonamentats**, l'altra part ha de provar que no n'hi va haver.
+- B) S'inverteix: amb indicis racionals i fonamentats, l'altra part ha de provar que no n'hi va haver.
 - C) Correspon a l'Administració en tot cas.
 - D) Es reparteix per meitats entre les dues parts, i el jutge valora conjuntament les proves aportades.
 
@@ -425,73 +462,73 @@ Com funciona la **càrrega de la prova** en matèria de discriminació (art. 22)
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-GAR-02 · 🔴 Avançat**
-Quins efectes tenen els actes i clàusules **discriminatoris** (art. 25)?
-- A) Són **nuls**.
+**P04-GAR-02 · 🟡 Mitjà**
+Quins efectes tenen els actes i clàusules **discriminatoris** (art. 25 de la Llei 19/2020)?
+- A) Són nuls.
 - B) Són anul·lables a instància de la persona afectada.
 - C) Són vàlids però donen dret a indemnització.
 - D) Queden suspesos fins a la resolució administrativa.
 
-*Solució:* **A)** — els actes i les clàusules discriminatoris són **nuls** `[art. 25]`: la **nul·litat** és automàtica i no requereix impugnació. L'incompliment de les mesures de protecció dona lloc a **responsabilitats administratives** `[art. 22]`. *(§1.3.1)*
+*Solució:* **A)** — els actes i les clàusules discriminatoris són **nuls** `[art. 25]`. L'incompliment de les mesures de protecció dona lloc a **responsabilitats administratives** `[art. 22]`. *(§1.3.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-GAR-03 · 🔴 Avançat**
-Amb quina perspectiva s'ha de tractar la **discriminació múltiple** (art. 22)?
+**P04-GAR-03 · 🟡 Mitjà**
+Amb quina perspectiva s'ha de tractar la **discriminació múltiple** (art. 22 de la Llei 19/2020)?
 - A) Des de la perspectiva de la diligència deguda.
 - B) Des de la perspectiva de gènere.
 - C) Des de la perspectiva de la proporcionalitat.
-- D) Des de la perspectiva de la **interseccionalitat**.
+- D) Des de la perspectiva de la interseccionalitat.
 
 *Solució:* **D)** — la discriminació múltiple s'ha de tractar des de la perspectiva de la **interseccionalitat** `[art. 22]`, i en aquest marc les administracions han de **detectar** situacions discriminatòries, **protegir les víctimes** i adoptar mesures preventives i de **cessament**, amb atenció especial a la discriminació múltiple. *(§1.3.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-GAR-04 · 🟡 Mitjà**
+**P04-GAR-04 · 🟢 Bàsic**
 Què regulen els articles 27 a 32 de la Llei 19/2020?
 - A) Les garanties i la tutela administrativa i judicial.
 - B) Els àmbits d'aplicació material.
 - C) El règim d'infraccions i sancions.
-- D) La **promoció** del dret, la **planificació estratègica**, la **col·laboració entre institucions**, les **estadístiques i estudis**, les **subvencions públiques i contractació** i la **formació**.
+- D) La promoció del dret i les diverses mesures d'acció positiva.
 
-*Solució:* **D)** — és el **capítol II del títol III**, de **promoció i mesures d'acció positiva**. El **capítol I** (arts. 22–26) són les **garanties**. *(§1.3.2)*
+*Solució:* **D)** — són la **promoció del dret** (27), la **planificació estratègica** (28), la **col·laboració entre institucions** (29), les **estadístiques i estudis** (30), les **subvencions públiques i contractació** (31) i la **formació** (32). És el **capítol II del títol III**, de **promoció i mesures d'acció positiva**. El **capítol I** (arts. 22–26) són les **garanties**. *(§1.3.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-GAR-05 · 🟡 Mitjà**
-Qui té **legitimació** per a la defensa del dret a la igualtat de tracte (art. 26)?
-- A) La persona directament afectada i els seus familiars fins al segon grau.
-- B) La persona afectada i el ministeri fiscal.
-- C) També les **entitats i associacions**, que hi poden actuar.
+**P04-GAR-05 · 🟢 Bàsic**
+Qui té **legitimació** per a la defensa del dret a la igualtat de tracte (art. 26 de la Llei 19/2020)?
+- A) Únicament la persona directament afectada i els seus familiars fins al segon grau.
+- B) Únicament la persona afectada i els seus representants legals.
+- C) També les entitats i associacions, no només la persona afectada.
 - D) Exclusivament el Síndic de Greuges.
 
 *Solució:* **C)** — tenen legitimació també les **entitats i associacions**, que hi poden actuar en defensa del dret a la igualtat de tracte. A més, l'article 24 preveu la **tutela administrativa i judicial** i les mesures de **reparació**, i el 23, les mesures específiques de **suport a les víctimes**. *(§1.3.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
-**P04-GAR-06 · 🔴 Avançat**
+**P04-GAR-06 · 🟡 Mitjà**
 Assenyala la resposta **CORRECTA** sobre les garanties del títol III:
 - A) La càrrega de la prova s'inverteix amb la simple al·legació de discriminació, sense necessitat d'indicis.
 - B) Els actes discriminatoris són anul·lables a instància de part.
 - C) Només la persona directament afectada està legitimada per defensar el dret.
-- D) Les administracions han de **detectar** situacions discriminatòries, **protegir les víctimes** i adoptar mesures preventives i de **cessament**, i el seu incompliment genera **responsabilitats administratives**.
+- D) Les administracions han de detectar situacions discriminatòries, protegir les víctimes i adoptar mesures de cessament.
 
-*Solució:* **D)** `[art. 22]` — les administracions han de **detectar** situacions discriminatòries, **protegir les víctimes** i adoptar mesures **preventives i de cessament**. Les altres tres afirmacions tenen el dato desplaçat: la inversió de la càrrega de la prova exigeix aportar **indicis racionals i fonamentats** (no n'hi ha prou amb al·legar); els actes discriminatoris són **NULS**, no anul·lables `[art. 25]`; i les **entitats i associacions** també estan legitimades `[art. 26]`. *(§1.3.1)*
+*Solució:* **D)** `[art. 22]` — les administracions han de **detectar** situacions discriminatòries, **protegir les víctimes** i adoptar mesures **preventives i de cessament**. Les altres tres afirmacions tenen una dada alterada: la inversió de la càrrega de la prova exigeix aportar **indicis racionals i fonamentats** (no n'hi ha prou amb al·legar); els actes discriminatoris són **NULS**, no anul·lables `[art. 25]`; i les **entitats i associacions** també estan legitimades `[art. 26]`. *(§1.3.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
 
-**P04-GAR-07 · 🟡 Mitjà**
+**P04-GAR-07 · 🟢 Bàsic**
 Què comporta per a les administracions **incomplir** el deure de protecció de l'article 22 de la Llei 19/2020?
 - A) Només una recomandació del Síndic de Greuges.
 - B) La nul·litat de ple dret dels actes dictats mentre duri l'incompliment.
-- C) Responsabilitats **administratives**.
+- C) Responsabilitats administratives.
 - D) Responsabilitat penal directa de l'autoritat.
 
 *Solució:* **C)** — L'art. 22 obliga a **detectar** situacions discriminatòries, **protegir** les víctimes i adoptar mesures de prevenció i **cessament**; incomplir-ho dona lloc a **responsabilitats administratives**. La **nul·litat** és l'efecte dels actes discriminatoris (art. 25), que és cosa diferent. *(§1.3.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-GAR-08 · 🟡 Mitjà**
+**P04-GAR-08 · 🟢 Bàsic**
 Quin article de la Llei 19/2020 regula la **tutela administrativa i judicial** i les mesures de **reparació**?
 - A) L'article 24.
 - B) L'article 22.
@@ -502,7 +539,7 @@ Quin article de la Llei 19/2020 regula la **tutela administrativa i judicial** i
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-GAR-09 · 🔴 Avançat**
+**P04-GAR-09 · 🟡 Mitjà**
 Quin article de la Llei 19/2020 vincula el dret a la igualtat amb les **subvencions públiques i la contractació**?
 - A) L'article 28.
 - B) L'article 30.
@@ -513,10 +550,10 @@ Quin article de la Llei 19/2020 vincula el dret a la igualtat amb les **subvenci
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-GAR-10 · 🟡 Mitjà**
+**P04-GAR-10 · 🟢 Bàsic**
 A què es dedica l'**article 28** de la Llei 19/2020, dins del capítol de promoció del dret?
 - A) A la formació del personal al servei de les administracions.
-- B) A la **planificació estratègica** de les polítiques d'igualtat.
+- B) A la planificació estratègica de les polítiques d'igualtat.
 - C) A les estadístiques i els estudis sobre discriminació.
 - D) A la col·laboració entre institucions.
 
@@ -524,45 +561,67 @@ A què es dedica l'**article 28** de la Llei 19/2020, dins del capítol de promo
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P04-GAR-11 · ⚫ Molt difícil**
+Una treballadora impugna una clàusula discriminatòria d'un conveni i aporta indicis racionals i fonamentats de discriminació. Segons la Llei 19/2020 (arts. 22 i 25), què passa?
+- A) Ha de provar ella la discriminació, perquè els indicis no inverteixen la càrrega de la prova, i la clàusula és nul·la.
+- B) Correspon a l'altra part provar que no n'hi va haver, i la clàusula, si és discriminatòria, és anul·lable a instància de la persona afectada.
+- C) Correspon a l'altra part provar que no n'hi va haver, i la clàusula, si és discriminatòria, és nul·la.
+- D) Correspon a l'altra part provar que no n'hi va haver, però la clàusula només és nul·la si ho declara el Síndic de Greuges.
+
+*Solució:* **C)** — amb **indicis racionals i fonamentats** s'**inverteix la càrrega de la prova** i correspon a l'altra part provar que no hi va haver discriminació (art. 22), i els **actes i clàusules discriminatoris són nuls** (art. 25). Els distractors canvien una sola dada: exigir la prova a qui al·lega malgrat els indicis; qualificar la clàusula d'**anul·lable**, quan és **nul·la**; o condicionar la nul·litat a una declaració del **Síndic de Greuges**, que la llei no preveu. *(§1.3.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P04-GAR-12 · ⚫ Molt difícil**
+Quina correspondència entre article i contingut és correcta al capítol I del títol III de la Llei 19/2020 (arts. 22–26)?
+- A) Art. 23: tutela administrativa i judicial i reparació · art. 24: mesures específiques de suport a les víctimes i d'atenció.
+- B) Art. 24: tutela administrativa i judicial i reparació · art. 25: nul·litat dels actes i clàusules discriminatoris.
+- C) Art. 25: legitimació per a la defensa del dret de les entitats i associacions · art. 26: efectes de la contravenció.
+- D) Art. 22: mesures específiques de suport a les víctimes · art. 23: mesures de protecció i inversió de la càrrega de la prova.
+
+*Solució:* **B)** — l'**art. 24** regula la **tutela administrativa i judicial** i les mesures de **reparació**, i l'**art. 25**, els **efectes de la contravenció**: els actes i clàusules discriminatoris són **nuls**. Les altres correspondències barregen veïns: el **23** és el **suport a les víctimes**; el **22**, les **mesures de protecció** (amb la inversió de la càrrega de la prova); i el **26**, la **legitimació**. *(§1.3.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 6. Protocol d'assetjament: conceptes i principis *(§2.1–§2.4)*
 
-**P04-PROT-01 · 🔴 Avançat**
+**P04-PROT-01 · 🟡 Mitjà**
 Quan es va aprovar el **Protocol d'assetjament sexual** de la Generalitat?
-- A) Per **Acord de Govern del 28 de març de 2023**, que ratifica un acord de la Mesa General.
+- A) Per Acord de Govern del 28 de març de 2023, que ratifica un acord de la Mesa General.
 - B) Per acord de la Mesa General de Negociació del 28 de març de 2023, sense ratificació del Govern.
 - C) Per Decret del Govern de 2022.
 - D) Per Resolució del Departament d'Igualtat i Feminismes de 2023, publicada al DOGC.
 
-*Solució:* **A)** — es va aprovar per **Acord de Govern del 28 de març de 2023**, que ratifica els acords de la Mesa General de Negociació del 9 de març. el mateix acord aprova un **segon protocol**, el d'**assetjament psicològic laboral**, que **no és a les bases**. ⚠️ El Protocol **no cita ni la 19/2020 ni la 17/2015**: es recolza en el **TREBEP**, la **Llei 17/2020** (que modifica la 5/2008 de violència masclista) i la **Llei 31/1995** de PRL. *(§2)*
+*Solució:* **A)** — es va aprovar per **Acord de Govern del 28 de març de 2023**, que ratifica els acords de la Mesa General de Negociació del 9 de març. El mateix acord aprova un **segon protocol**, el d'**assetjament psicològic laboral**, que **no és a les bases**. ⚠️ El Protocol **no cita ni la 19/2020 ni la 17/2015**: es recolza en el **TREBEP**, la **Llei 17/2020** (que modifica la 5/2008 de violència masclista) i la **Llei 31/1995** de PRL. *(§2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-PROT-02 · 🔴 Avançat**
+**P04-PROT-02 · 🟡 Mitjà**
 Sobre quins **dos eixos** s'articula el Protocol?
 - A) Sobre els eixos de formació i acompanyament.
 - B) Sobre els eixos de detecció i sanció.
 - C) Sobre els eixos d'intervenció i seguiment.
-- D) Sobre els eixos de **prevenció i de reparació**.
+- D) Sobre els eixos de prevenció i de reparació.
 
 *Solució:* **D)** — el Protocol s'articula sobre dos eixos: **prevenció** i **reparació**. L'objectiu general és definir el **marc d'actuació** de l'Administració davant els casos d'assetjament sexual o per raó del sexe, l'orientació sexual i la identitat o expressió de gènere. Aplicar el protocol **no impedeix** en cap cas les accions legals que calguin. *(§2.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-PROT-03 · 🔴 Avançat**
+**P04-PROT-03 · 🟡 Mitjà**
 Quina regla decideix els **casos mixtos**, quan la part assetjadora no és personal de la Generalitat?
 - A) S'aplica només el protocol de la institució a què pertany la part assetjadora, i aquest queda en suspens.
 - B) Es deriva el cas a la via judicial sense actuacions internes.
-- C) S'aplica aquest protocol **sempre que la presumpta víctima hi estigui inclosa**, encara que l'altra part no.
+- C) S'aplica aquest protocol sempre que la presumpta víctima hi estigui inclosa, encara que l'altra part no.
 - D) S'aplica aquest protocol només si totes dues parts hi estan incloses; si no, es deriva a la Inspecció.
 
 *Solució:* **C)** — en els **casos mixtos** s'apliquen aquest protocol i les seves actuacions **sempre que la presumpta víctima hi estigui inclosa, encara que la part assetjadora no hi pertanyi**. En paral·lel, la institució a què pertany el **presumpte agressor** és la responsable d'activar el **seu** protocol i investigar, i hi ha **comunicació recíproca** entre les dues. *(§2.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-PROT-04 · 🔴 Avançat**
-Cal **reiteració** perquè una conducta sigui assetjament?
+**P04-PROT-04 · 🟡 Mitjà**
+Segons el Protocol d'assetjament, cal **reiteració** perquè una conducta sigui assetjament?
 - A) Sí: la reiteració és un element definitori en tot cas, i un fet aïllat només pot ser una falta disciplinària.
-- B) **No**: un **sol fet aïllat** pot ser assetjament si és prou greu o presumptament delictiu.
+- B) No: un sol fet aïllat pot ser assetjament si és prou greu o presumptament delictiu.
 - C) Sí, llevat que hi hagi superioritat jeràrquica, cas en què n'hi ha prou amb un sol fet si és greu.
 - D) Sí, i a més s'ha de produir dins del centre de treball.
 
@@ -570,9 +629,9 @@ Cal **reiteració** perquè una conducta sigui assetjament?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-PROT-05 · 🔴 Avançat**
+**P04-PROT-05 · 🟡 Mitjà**
 Què caracteritza l'**assetjament sexual** segons el Protocol?
-- A) Un comportament **verbal, no verbal o físic d'índole sexual, no desitjat**, amb superioritat jeràrquica **o no**.
+- A) Un comportament verbal, no verbal o físic d'índole sexual, no desitjat, amb superioritat jeràrquica o no.
 - B) Un comportament relacionat amb el sexe com a conseqüència de l'accés al treball, la promoció, l'ocupació o la formació.
 - C) Qualsevol conducta discriminatòria per raó d'orientació sexual o identitat de gènere.
 - D) Un comportament de caràcter sexual reiterat i amb superioritat jeràrquica, que atempta contra la dignitat de la víctima.
@@ -581,10 +640,10 @@ Què caracteritza l'**assetjament sexual** segons el Protocol?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-PROT-06 · 🔴 Avançat**
+**P04-PROT-06 · 🟡 Mitjà**
 Com es classifica l'assetjament segons la **direcció** entre les parts?
 - A) Directe, indirecte i múltiple, segons el nombre de persones que hi intervenen.
-- B) **Vertical descendent**, **vertical ascendent** i **horitzontal**.
+- B) Vertical descendent, vertical ascendent i horitzontal.
 - C) Intern, extern i mixt, segons si les parts pertanyen o no a l'organització.
 - D) Puntual, reiterat i continuat.
 
@@ -592,10 +651,10 @@ Com es classifica l'assetjament segons la **direcció** entre les parts?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-PROT-07 · 🔴 Avançat**
+**P04-PROT-07 · 🟡 Mitjà**
 Què és la **diligència deguda** en el Protocol?
 - A) L'obligació de la persona afectada d'aportar les proves de què disposi.
-- B) Actuar amb **agilitat i eficiència** per **prevenir, investigar, perseguir, castigar i reparar**.
+- B) Actuar amb agilitat i eficiència per prevenir, investigar, perseguir, castigar i reparar.
 - C) El deure de confidencialitat que obliga totes les parts.
 - D) L'obligació de comunicar als superiors jeràrquics les conductes de què es tingui coneixement.
 
@@ -603,18 +662,18 @@ Què és la **diligència deguda** en el Protocol?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-PROT-08 · 🔴 Avançat**
-Què garanteix el principi d'**indemnitat**?
+**P04-PROT-08 · 🟡 Mitjà**
+Què garanteix el principi d'**indemnitat** del Protocol d'assetjament?
 - A) La reparació econòmica de tots els danys soferts per la víctima a càrrec de l'Administració.
 - B) La confidencialitat de tota la documentació del procediment.
-- C) Que ningú que denunciï o testifiqui pateixi **represàlies ni violència de segon ordre**.
+- C) Que ningú que denunciï o testifiqui pateixi represàlies ni violència de segon ordre.
 - D) La presumpció d'innocència de la persona denunciada.
 
 *Solució:* **C)** — el principi d'**indemnitat** garanteix que **ningú que denunciï, testifiqui o doni suport pugui patir represàlies ni violència de segon ordre**. Al seu costat, la **confidencialitat** obliga **totes** les parts; tota la documentació porta la paraula **confidencial**, i qui instrueix un expedient disciplinari **només pot accedir a l'informe resultant**, no a la resta, **llevat de consentiment escrit**. *(§2.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-PROT-09 · 🔴 Avançat**
+**P04-PROT-09 · 🟡 Mitjà**
 Indica la resposta **INCORRECTA** sobre les obligacions personals del Protocol:
 - A) Qualsevol empleat públic ha de comunicar als superiors jeràrquics les conductes de què tingui coneixement.
 - B) L'Administració ha de deixar constància per escrit de la sol·licitud, fins i tot si es denuncia verbalment.
@@ -624,21 +683,21 @@ Indica la resposta **INCORRECTA** sobre les obligacions personals del Protocol:
 *Solució:* **D)** — el Protocol diu exactament el contrari: cal deixar-ne **constància per escrit fins i tot si es denuncia verbalment**, i la persona afectada pot **instar les actuacions i té dret a obtenir resposta**. *(§2.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
-**P04-PROT-10 · 🔴 Avançat**
+**P04-PROT-10 · 🟡 Mitjà**
 Assenyala la resposta **CORRECTA** sobre les **actuacions preventives** del Protocol:
 - A) La formació és voluntària i es dirigeix només al personal que intervé en el procediment.
 - B) La sensibilització es limita a la difusió del protocol a la intranet corporativa, sense cap altra acció formativa.
 - C) Les persones trans han de tramitar el canvi de nom pels procediments ordinaris de funció pública.
-- D) Inclou una clàusula als **plecs de contractació** i **formació obligatòria** per a tots els nivells jeràrquics.
+- D) Inclou una clàusula als plecs de contractació i formació obligatòria per a tots els nivells jeràrquics.
 
 *Solució:* **D)** — la **sensibilització i informació** abasta difusió a **intranet i web**, **Manual d'acollida**, **càpsules informatives** i **bústia anònima de consultes**; la **detecció** compta amb instruments d'identificació precoç i estudis de **clima laboral**; i per a les **persones trans** es preveu l'aplicació **àgil** del **canvi de nom**, garantint el **nom sentit** en tota la documentació. *(§2.6)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
 
-**P04-PROT-11 · 🔴 Avançat**
+**P04-PROT-11 · 🟡 Mitjà**
 Una conducta d'assetjament **fora del centre de treball i fora de l'horari laboral**, entra dins del Protocol?
-- A) Sí, **si té relació amb la feina**.
+- A) Sí, si té relació amb la feina.
 - B) No: el Protocol cobreix el centre i l'horari de treball, i la resta va per la via penal.
 - C) Sí, però cal que les dues parts siguin personal de la Generalitat.
 - D) Només si hi ha denúncia prèvia davant la Inspecció de Treball.
@@ -647,8 +706,8 @@ Una conducta d'assetjament **fora del centre de treball i fora de l'horari labor
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-PROT-12 · 🟡 Mitjà**
-Com s'anomena l'assetjament que exerceix una persona o un grup **sobre algú amb superioritat jeràrquica**?
+**P04-PROT-12 · 🟢 Bàsic**
+Segons el Protocol d'assetjament, com s'anomena l'assetjament que exerceix una persona o un grup **sobre algú amb superioritat jeràrquica**?
 - A) Vertical descendent.
 - B) Horitzontal.
 - C) Vertical ascendent.
@@ -658,10 +717,10 @@ Com s'anomena l'assetjament que exerceix una persona o un grup **sobre algú amb
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-PROT-13 · 🔴 Avançat**
+**P04-PROT-13 · 🟡 Mitjà**
 Qui instrueix un expedient disciplinari derivat del Protocol, a quina documentació pot accedir?
 - A) A tot l'expedient d'intervenció, per garantir-ne la defensa.
-- B) Només a l'**informe resultant**, llevat de consentiment escrit.
+- B) Només a l'informe resultant, llevat de consentiment escrit.
 - C) A les entrevistes dels testimonis, però no a les de les parts.
 - D) A tota la documentació, un cop finalitzat el procediment.
 
@@ -669,18 +728,18 @@ Qui instrueix un expedient disciplinari derivat del Protocol, a quina documentac
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-PROT-14 · 🟡 Mitjà**
+**P04-PROT-14 · 🟢 Bàsic**
 Si una persona denuncia una conducta d'assetjament **verbalment**, què ha de fer l'Administració?
 - A) Demanar-li que ho presenti per escrit perquè es pugui tramitar.
 - B) Iniciar les actuacions només si hi ha testimonis.
 - C) Derivar-la al comitè de seguretat i salut.
-- D) Deixar-ne **constància per escrit** igualment, i respondre-li.
+- D) Deixar-ne constància per escrit igualment, i respondre-li.
 
 *Solució:* **D)** — El Protocol obliga a deixar **constància escrita de la sol·licitud fins i tot si es denuncia verbalment**, i reconeix a la persona afectada el **dret a obtenir resposta**. Exigir-li l'escrit seria posar-li una barrera que la norma no vol. *(§2.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-PROT-15 · ⚫ Molt difícil**
+**P04-PROT-15 · 🔴 Avançat**
 Indica la resposta **INCORRECTA** sobre el Protocol d'assetjament sexual i per raó de sexe de la Generalitat:
 - A) El protocol s'aplica sempre que la presumpta víctima hi estigui inclosa, encara que la part assetjadora no hi estigui.
 - B) Un sol fet aïllat pot constituir assetjament si és prou greu, excepte en el cas de les invitacions extralaborals, que han de ser reiterades i no desitjades.
@@ -691,7 +750,7 @@ Indica la resposta **INCORRECTA** sobre el Protocol d'assetjament sexual i per r
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-PROT-16 · ⚫ Molt difícil**
+**P04-PROT-16 · 🔴 Avançat**
 Un cap fa un únic comentari sexual greu a una bombera, que el viu com a no desitjat. Pot constituir assetjament segons el Protocol?
 - A) Sí: un sol fet greu pot ser-ho.
 - B) No, perquè sempre cal que la conducta es repeteixi.
@@ -702,7 +761,7 @@ Un cap fa un únic comentari sexual greu a una bombera, que el viu com a no desi
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-PROT-17 · ⚫ Molt difícil**
+**P04-PROT-17 · 🔴 Avançat**
 Una bombera de la Generalitat pateix assetjament sexual d'un treballador d'una empresa externa. S'aplica el Protocol de la Generalitat?
 - A) No, perquè l'agressor no és personal de la Generalitat.
 - B) Sí: la víctima hi és inclosa.
@@ -713,11 +772,33 @@ Una bombera de la Generalitat pateix assetjament sexual d'un treballador d'una e
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P04-PROT-18 · ⚫ Molt difícil**
+Assenyala la resposta **CORRECTA** sobre l'àmbit d'aplicació del Protocol d'assetjament sexual i per raó de sexe de la Generalitat:
+- A) S'aplica al personal de la Generalitat de qualsevol vincle o nivell jeràrquic, però no als alts càrrecs, que es regeixen per un règim propi.
+- B) S'aplica al personal d'empreses externes proveïdores, col·laboradores o contractistes només si la seva relació amb la Generalitat supera l'any.
+- C) S'aplica al personal d'altres administracions que presti serveis als centres de la Generalitat només si la seva administració té un protocol equivalent.
+- D) S'aplica als alts càrrecs, personal directiu i eventuals, inclosos els membres del Govern, i a les persones en pràctiques o becàries.
+
+*Solució:* **D)** — el Protocol s'aplica al personal de la Generalitat de qualsevol vincle o nivell jeràrquic, als **alts càrrecs**, personal directiu i eventuals, **inclosos els membres del Govern**, a les persones **en pràctiques o becàries**, al personal d'**altres administracions** que presti serveis als seus centres i al d'**empreses externes**. Les altres tres afegeixen una condició que el text no fa: exclouen els alts càrrecs, exigeixen més d'un any de relació a les empreses externes o condicionen el personal d'altres administracions a tenir un protocol equivalent. *(§2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P04-PROT-19 · ⚫ Molt difícil**
+Un grup de bombers subordinats fa, una sola vegada, un comentari sexual greu sobre el seu sergent, que el viu com a no desitjat. Segons el Protocol d'assetjament, com es qualifica?
+- A) No és assetjament, perquè la superioritat jeràrquica només pot exercir-la qui té un rang superior.
+- B) Assetjament sexual horitzontal, perquè l'exerceix un grup de persones del mateix parc.
+- C) Assetjament sexual vertical ascendent, perquè el grup actua sobre una persona que té superioritat jeràrquica.
+- D) Assetjament sexual vertical descendent, perquè el comentari es fa en el marc de la relació de comandament.
+
+*Solució:* **C)** — és **assetjament sexual vertical ascendent**: el fa un **grup** sobre una persona amb **superioritat jeràrquica**, i **un sol fet aïllat** pot constituir assetjament si és prou greu —**no cal reiteració**—, perquè qui decideix que una conducta és **no desitjada** és sempre la **persona afectada**. L'**horitzontal** és entre persones de la **mateixa categoria**; la **descendent**, la del superior sobre el personal; i l'assetjament també pot anar **de baix cap amunt**, perquè el tipus depèn de la **direcció** entre les parts. *(§2.2 · §2.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 7. Protocol: competències i circuit *(§2.5–§2.8)*
 
-**P04-CIRC-01 · 🔴 Avançat**
-En quin termini ha d'**emetre l'informe** la unitat competent, des que rep la sol·licitud?
-- A) En **15 dies hàbils**.
+**P04-CIRC-01 · 🟡 Mitjà**
+En quin termini ha d'**emetre l'informe** la unitat competent del Protocol d'assetjament, des que rep la sol·licitud?
+- A) En 15 dies hàbils.
 - B) En 10 dies hàbils.
 - C) En 5 dies hàbils.
 - D) En un mes.
@@ -726,20 +807,20 @@ En quin termini ha d'**emetre l'informe** la unitat competent, des que rep la so
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-CIRC-02 · 🔴 Avançat**
-En quin termini contacta la unitat amb la **persona afectada**?
+**P04-CIRC-02 · 🟡 Mitjà**
+En quin termini contacta la unitat del Protocol d'assetjament amb la **persona afectada**?
 - A) En 10 dies hàbils.
 - B) En 15 dies hàbils.
-- C) En **5 dies hàbils** des de la sol·licitud.
+- C) En 5 dies hàbils.
 - D) En 48 hores.
 
 *Solució:* **C)** — la unitat contacta amb la persona afectada en **5 dies hàbils** des de la sol·licitud, i en el mateix acte s'inicia la **constatació d'indicis**. *(§2.7)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-CIRC-03 · 🔴 Avançat**
-Quin òrgan **rep les sol·licituds** d'intervenció i quin **resol**?
-- A) Les rep la **Secretaria d'Administració i Funció Pública**; resolen les **secretaries generals**.
+**P04-CIRC-03 · 🟡 Mitjà**
+Quin òrgan **rep les sol·licituds** d'intervenció del Protocol d'assetjament i quin **resol**?
+- A) Les rep la Secretaria d'Administració i Funció Pública; resolen les secretaries generals.
 - B) Les rep i les resol la Secretaria d'Administració i Funció Pública.
 - C) Les rep el comitè de seguretat i salut i resol l'OPPI.
 - D) Les rep la unitat de recursos humans de cada departament i les resol el Departament d'Igualtat i Feminismes.
@@ -748,19 +829,19 @@ Quin òrgan **rep les sol·licituds** d'intervenció i quin **resol**?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-CIRC-04 · 🔴 Avançat**
+**P04-CIRC-04 · 🟡 Mitjà**
 Qui pot **demanar la intervenció** del Protocol?
 - A) Únicament la persona afectada.
 - B) La persona afectada i els seus representants sindicals, que són els únics legitimats per activar el procediment.
-- C) La persona afectada, **qualsevol persona que en tingui coneixement** i diverses unitats i òrgans de representació.
+- C) La persona afectada, qualsevol persona que en tingui coneixement i diverses unitats i òrgans de representació.
 - D) Qualsevol responsable públic amb rang de subdirector general o superior, a proposta del servei de prevenció.
 
 *Solució:* **C)** — la poden demanar la **persona afectada**, **qualsevol persona que en tingui coneixement**, el **servei de prevenció**, la **unitat de recursos humans** i la **unitat directiva**. ⚠️ si **no** la presenta la persona afectada, cal el seu **consentiment exprés i informat**; si **no el dona**, la unitat **igualment fa les diligències oportunes** com a òrgan competent en funció pública. *(§2.7)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-CIRC-05 · 🔴 Avançat**
-En quins **tres sentits** pot concloure l'informe?
+**P04-CIRC-05 · 🟡 Mitjà**
+En quins **tres sentits** pot concloure l'informe del Protocol d'assetjament?
 - A) Indicis d'assetjament · cap assetjament però sí una altra falta · cap de les dues coses.
 - B) Estimar, desestimar o arxivar per manca de proves.
 - C) Proposar sanció, proposar mediació o arxivar.
@@ -770,10 +851,10 @@ En quins **tres sentits** pot concloure l'informe?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-CIRC-06 · 🔴 Avançat**
-Com es fan les **entrevistes** durant la investigació?
+**P04-CIRC-06 · 🟡 Mitjà**
+Com es fan les **entrevistes** durant la investigació del Protocol d'assetjament?
 - A) Conjuntament amb totes dues parts i els testimonis, per poder contrastar les versions al moment.
-- B) Amb les parts i els testimonis **en dies o franges diferents**, per la **confidencialitat**.
+- B) Amb les parts i els testimonis en dies o franges diferents, per la confidencialitat.
 - C) Únicament amb la persona denunciant, per protegir-la.
 - D) Per escrit, mitjançant qüestionari tramès a les parts.
 
@@ -781,21 +862,21 @@ Com es fan les **entrevistes** durant la investigació?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-CIRC-07 · 🔴 Avançat**
-Com es considera l'assetjament que causa **danys a la salut**, físics o psíquics?
+**P04-CIRC-07 · 🟡 Mitjà**
+Segons el Protocol d'assetjament, com es considera l'assetjament que causa **danys a la salut**, físics o psíquics?
 - A) Com a contingència sense qualificació fins a la resolució de l'expedient.
 - B) Com a malaltia comuna, amb la corresponent incapacitat temporal.
 - C) Com a malaltia professional, si consta al quadre corresponent.
-- D) Com a **accident laboral**, i es tramita a la mútua.
+- D) Com a accident laboral, i es tramita a la mútua.
 
 *Solució:* **D)** — l'assetjament que causa danys a la salut, físics o psíquics, es considera **accident laboral** i es tramita a la **mútua**. 🔴 és una de les conseqüències més concretes i preguntables del Protocol. Les **absències** justificades per la situació física o psicològica són **justificades i remunerades** quan ho determinin els serveis socials o de salut. *(§2.8)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-CIRC-08 · 🔴 Avançat**
+**P04-CIRC-08 · 🟡 Mitjà**
 Quins **drets laborals** té la víctima segons el Protocol?
 - A) Excedència forçosa amb reserva de plaça durant dos anys i amb el sou íntegre.
-- B) Reordenar el **temps de treball**, **mobilitat geogràfica** i **excedència**.
+- B) Reordenar el temps de treball, mobilitat geogràfica i excedència.
 - C) Trasllat obligatori a un altre departament.
 - D) Suspensió del contracte amb reserva del lloc de treball i prestació d'atur.
 
@@ -803,17 +884,17 @@ Quins **drets laborals** té la víctima segons el Protocol?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-CIRC-09 · 🔴 Avançat**
+**P04-CIRC-09 · 🟡 Mitjà**
 Com és la comissió de **seguiment** del Protocol?
 - A) Una comissió de la Secretaria d'Administració i Funció Pública, de reunió mensual, que eleva un informe semestral al Govern.
 - B) Una comissió del comitè de seguretat i salut de cada departament, de reunió trimestral, amb majoria de l'Administració.
-- C) Una comissió **paritària** de l'**OPPI**, amb una persona d'Igualtat i Feminismes, que es reuneix dos cops l'any com a mínim.
+- C) Una comissió paritària de l'OPPI, amb una persona d'Igualtat i Feminismes, que es reuneix dos cops l'any com a mínim.
 - D) Una comissió mixta amb el Síndic de Greuges, de reunió anual.
 
 *Solució:* **C)** — és una comissió de l'**OPPI**, **paritària** —sindicats i Administració— i amb una persona del **Departament d'Igualtat i Feminismes**. Pel que fa a les actuacions, les **mesures cautelars** es poden adoptar **en qualsevol fase** (canvis de torn, prohibicions d'acostament i de comunicació, restriccions d'accés a dades, expedients o espais) i **no pressuposen** la resolució final. ⚠️ **Dades o testimonis falsos** poden comportar expedient disciplinari, però el protocol avisa que **fets no provats no equivalen a denúncia falsa**. *(§2.7 · §2.8)*
 
 > **PAU** — ⬜ pendent · Feedback:
-**P04-CIRC-10 · 🔴 Avançat**
+**P04-CIRC-10 · 🟡 Mitjà**
 Indica la resposta **INCORRECTA** sobre el circuit d'intervenció:
 - A) La investigació continua encara que la part denunciada no comparegui a les entrevistes sense causa justificada.
 - B) Les mesures cautelars es poden adoptar en qualsevol fase del circuit i no pressuposen la resolució final.
@@ -825,10 +906,10 @@ Indica la resposta **INCORRECTA** sobre el circuit d'intervenció:
 > **PAU** — ⬜ pendent · Feedback:
 
 
-**P04-CIRC-11 · 🟡 Mitjà**
+**P04-CIRC-11 · 🟢 Bàsic**
 Quins són els **òrgans de consulta i participació** del Protocol?
 - A) Els sindicats més representatius i la Inspecció de Treball.
-- B) Els delegats i delegades de **prevenció**, els **comitès de seguretat i salut** i l'**OPPI**.
+- B) Els delegats i delegades de prevenció, els comitès de seguretat i salut i l'OPPI.
 - C) Les secretaries generals dels departaments.
 - D) La Secretaria d'Administració i Funció Pública.
 
@@ -836,8 +917,8 @@ Quins són els **òrgans de consulta i participació** del Protocol?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-CIRC-12 · 🔴 Avançat**
-En quin termini ha de **comunicar la resolució** el departament, des de l'endemà del trasllat de l'informe?
+**P04-CIRC-12 · 🟡 Mitjà**
+En quin termini ha de **comunicar la resolució** el departament, segons el Protocol d'assetjament, des de l'endemà del trasllat de l'informe?
 - A) En 10 dies hàbils.
 - B) En 5 dies hàbils.
 - C) En 15 dies hàbils.
@@ -847,31 +928,31 @@ En quin termini ha de **comunicar la resolució** el departament, des de l'endem
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-CIRC-13 · 🔴 Avançat**
-Si el departament decideix **no incoar** expedient disciplinari o no adoptar les mesures proposades, què ha de fer?
-- A) Res: la decisió és discrecional.
-- B) Obrir una informació reservada pels mateixos fets.
-- C) **Motivar-ho**, d'acord amb l'article 61.2 de la Llei 39/2015.
-- D) Traslladar l'expedient a la Inspecció de Treball.
+**P04-CIRC-13 · 🟡 Mitjà**
+Si el departament decideix **no incoar** expedient disciplinari o no adoptar les mesures proposades, segons el Protocol d'assetjament, què ha de fer?
+- A) Res, perquè la Llei 39/2015 la considera una decisió discrecional.
+- B) Obrir una informació reservada pels mateixos fets, d'acord amb el Protocol.
+- C) Motivar-ho de manera expressa, tal com exigeix l'article 61.2 de la Llei 39/2015.
+- D) Traslladar l'expedient a la Inspecció de Treball, d'acord amb la Llei 31/1995.
 
 *Solució:* **C)** — Ha de **motivar-ho** (art. 61.2 de la Llei 39/2015). ⚠️ I **no pot obrir una altra informació reservada** pels mateixos fets: les actuacions del Protocol ja tenen caràcter d'**actuacions prèvies**. *(§2.7)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-CIRC-14 · 🟡 Mitjà**
-Què passa si els fets denunciats **no queden provats**?
+**P04-CIRC-14 · 🟢 Bàsic**
+Segons el Protocol d'assetjament, què passa si els fets denunciats **no queden provats**?
 - A) S'obre expedient disciplinari a la persona denunciant per denúncia falsa.
 - B) Es considera automàticament un conflicte laboral ordinari.
 - C) S'arxiva i la persona denunciada pot reclamar una compensació a l'Administració.
-- D) **Res: el Protocol avisa que fets no provats no equivalen a denúncia falsa.**
+- D) Res: el Protocol avisa que fets no provats no equivalen a denúncia falsa.
 
-*Solució:* **D)** — **no passa res**: el Protocol avisa que **fets no provats no equivalen a denúncia falsa**. **No passa res**: El Protocol ho diu expressament. Aportar **dades o testimonis falsos** sí que pot comportar expedient, però és una cosa ben diferent de **no poder provar** el que s'ha denunciat — i confondre-ho dissuadiria de denunciar. *(§2.7)*
+*Solució:* **D)** — **no passa res**: el Protocol avisa expressament que **fets no provats no equivalen a denúncia falsa**. Aportar **dades o testimonis falsos** sí que pot comportar expedient, però és una cosa ben diferent de **no poder provar** el que s'ha denunciat — i confondre-ho dissuadiria de denunciar. *(§2.7)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-CIRC-15 · 🔴 Avançat**
-Si la intervenció la demana **una altra persona** i la persona afectada **no dona el consentiment**, què fa la unitat?
-- A) Fa **igualment** les diligències oportunes com a òrgan competent en funció pública.
+**P04-CIRC-15 · 🟡 Mitjà**
+Si la intervenció del Protocol d'assetjament la demana **una altra persona** i la persona afectada **no dona el consentiment**, què fa la unitat?
+- A) Fa igualment les diligències oportunes com a òrgan competent en funció pública.
 - B) Arxiva la sol·licitud sense més tràmit.
 - C) Trasllada el cas directament al departament perquè resolgui.
 - D) Espera sis mesos i torna a demanar el consentiment.
@@ -880,10 +961,10 @@ Si la intervenció la demana **una altra persona** i la persona afectada **no do
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-CIRC-16 · 🟡 Mitjà**
+**P04-CIRC-16 · 🟢 Bàsic**
 Indica la resposta **INCORRECTA** sobre les **mesures cautelars** del Protocol:
 - A) Es poden adoptar en qualsevol fase del procediment.
-- B) **Pressuposen que la resolució final constatarà l'assetjament.**
+- B) Pressuposen que la resolució final constatarà l'assetjament.
 - C) Poden consistir en canvis de torn, prohibicions d'acostament i de comunicació o restriccions d'accés.
 - D) Poden restringir l'accés a dades, expedients o espais.
 
@@ -891,29 +972,29 @@ Indica la resposta **INCORRECTA** sobre les **mesures cautelars** del Protocol:
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-CIRC-17 · 🟡 Mitjà**
+**P04-CIRC-17 · 🟢 Bàsic**
 Què preveu el Protocol per a la persona que **ha comès** les conductes d'assetjament?
 - A) Només la sanció disciplinària que correspongui.
 - B) El trasllat forçós de centre en tot cas.
 - C) La suspensió automàtica de funcions.
-- D) L'oferiment d'accés a **recursos terapèutics o reeducatius**.
+- D) L'oferiment d'accés a recursos terapèutics o reeducatius.
 
 *Solució:* **D)** — A més del que resulti del procediment disciplinari, se li **ofereix** accés a recursos **terapèutics o reeducatius**. El Protocol no es limita a sancionar: també mira d'evitar la reincidència. *(§2.8)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-CIRC-18 · 🔴 Avançat**
-Quin tractament tenen les **absències** de la víctima motivades per la seva situació física o psicològica?
+**P04-CIRC-18 · 🟡 Mitjà**
+Segons el Protocol d'assetjament, quin tractament tenen les **absències** de la víctima motivades per la seva situació física o psicològica?
 - A) Són injustificades si superen els tres dies i no hi ha una baixa mèdica que les cobreixi.
 - B) Es descompten de les vacances anuals.
-- C) Són **justificades i remunerades** si ho determinen els serveis socials o de salut.
+- C) Són justificades i remunerades si ho determinen els serveis socials o de salut.
 - D) Són justificades però no remunerades.
 
 *Solució:* **C)** — Justificades **i remunerades**, amb la determinació dels **serveis socials o de salut**. Va en el mateix paquet que la reducció o reordenació del temps de treball, la mobilitat geogràfica i l'excedència. *(§2.8)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-CIRC-19 · ⚫ Molt difícil**
+**P04-CIRC-19 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre els terminis del circuit d'intervenció del Protocol d'assetjament de la Generalitat:
 - A) La unitat contacta amb la persona afectada en 10 dies hàbils, emet l'informe en 15 dies hàbils i el departament comunica la resolució en 5 dies hàbils.
 - B) La unitat emet l'informe en 15 dies hàbils comptats des que contacta amb la persona afectada, i no des de la recepció de la sol·licitud.
@@ -924,7 +1005,7 @@ Assenyala la resposta **CORRECTA** sobre els terminis del circuit d'intervenció
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-CIRC-20 · ⚫ Molt difícil**
+**P04-CIRC-20 · 🔴 Avançat**
 Indica la resposta INCORRECTA sobre la investigació del circuit d'intervenció del Protocol:
 - A) Les parts i els testimonis es convoquen en dies o franges diferents.
 - B) S'atura si la part denunciada no compareix.
@@ -935,12 +1016,45 @@ Indica la resposta INCORRECTA sobre la investigació del circuit d'intervenció 
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P04-CIRC-21 · ⚫ Molt difícil**
+Segons el Protocol d'assetjament, quants dies hàbils com a màxim passen des de la sol·licitud fins que el departament ha de comunicar la resolució, si l'informe s'emet l'últim dia del termini i es trasllada al departament el mateix dia?
+- A) Vint-i-cinc dies hàbils (15 + 10).
+- B) Trenta dies hàbils (5 + 15 + 10).
+- C) Vint dies hàbils (5 + 15).
+- D) Quinze dies hàbils.
+
+*Solució:* **A)** — l'informe s'emet en **15 dies hàbils des que es rep la sol·licitud**, i el departament comunica la resolució en **10 dies hàbils des de l'endemà del trasllat de l'informe**: 15 + 10 = **25 dies hàbils**. El **5** és el termini per **contactar amb la persona afectada** i queda **dins** dels 15, no s'hi suma: per això 5 + 15 + 10 = 30 és el parany. *(§2.7)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P04-CIRC-22 · ⚫ Molt difícil**
+Assenyala la resposta **CORRECTA** sobre les conclusions de l'informe del Protocol d'assetjament:
+- A) Si no constata assetjament però sí una altra falta disciplinària, proposa mesures de resolució del conflicte laboral.
+- B) Si constata indicis d'assetjament, proposa la incoació d'expedient disciplinari i manté les mesures cautelars.
+- C) Si no en constata cap, proposa mesures cautelars i la incoació d'un expedient per falta lleu.
+- D) Si constata indicis d'assetjament, el departament ha d'obrir una informació reservada abans d'incoar l'expedient.
+
+*Solució:* **B)** — quan l'informe **constata indicis d'assetjament** proposa la **incoació d'expedient disciplinari** i manté les **mesures cautelars**. Si no constata assetjament però sí **una altra falta disciplinària**, proposa **mesures cautelars**; i si no en constata **cap**, mesures de **resolució del conflicte laboral**. El departament **no pot obrir una altra informació reservada** pels mateixos fets, perquè les actuacions ja tenen caràcter d'**actuacions prèvies**. *(§2.7)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P04-CIRC-23 · ⚫ Molt difícil**
+Segons el Protocol d'assetjament, quin òrgan comunica la resolució a les parts i en quin termini?
+- A) La Secretaria d'Administració i Funció Pública, en 10 dies hàbils des de l'endemà del trasllat de l'informe.
+- B) La secretaria general del departament, en 15 dies hàbils des que es rep la sol·licitud.
+- C) L'OPPI, en 10 dies hàbils des de l'endemà del trasllat de l'informe.
+- D) La secretaria general del departament, en 10 dies hàbils des de l'endemà del trasllat de l'informe.
+
+*Solució:* **D)** — les **secretaries generals dels departaments** són les que **resolen**, incoen o no l'expedient disciplinari, adopten les mesures i **notifiquen** la resolució, en **10 dies hàbils des de l'endemà del trasllat de l'informe**. La **Secretaria d'Administració i Funció Pública** rep les sol·licituds i comunica l'informe, però no resol; els **15 dies** són el termini per emetre l'informe; i l'**OPPI** és un òrgan de consulta i participació. *(§2.5 · §2.7)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 8. Llei 17/2015: objecte i finalitats *(§3.1.1)*
 
-**P04-LIG-01 · 🔴 Avançat**
+**P04-LIG-01 · 🟡 Mitjà**
 Quin és l'**objecte** de la Llei 17/2015 (art. 1.1)?
 - A) Fer efectiu el dret a la discriminació positiva de les dones en l'ocupació pública.
-- B) Regular els **mecanismes i els recursos** per fer efectiu el dret a la igualtat **per raó de sexe** en tots els àmbits.
+- B) Regular els mecanismes i els recursos per fer efectiu el dret a la igualtat per raó de sexe en tots els àmbits.
 - C) Regular la igualtat efectiva entre dones i homes exclusivament en l'àmbit de la salut i dels serveis sanitaris públics.
 - D) Prevenir i erradicar la violència masclista en l'adolescència i en els entorns educatius i digitals de Catalunya.
 
@@ -948,29 +1062,29 @@ Quin és l'**objecte** de la Llei 17/2015 (art. 1.1)?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-LIG-02 · 🔴 Avançat**
+**P04-LIG-02 · 🟡 Mitjà**
 Quina llei regula la **igualtat de gènere** a Catalunya?
 - A) El Decret legislatiu 1/1997.
 - B) La Llei 5/1994.
-- C) La **Llei 17/2015**.
+- C) La Llei 17/2015.
 - D) La Llei 10/1994.
 
 *Solució:* **C)** — és la pregunta oficial `81/21#94`, i **cap dels tres distractors és d'igualtat**. 🔑 **Ancoratge:** la **17/2015** és **«mecanismes i recursos»** i **«per raó de sexe»**; la **19/2020** és **«garantir i erradicar»** i val per a **qualsevol motiu**. *(§3.1.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-LIG-03 · 🔴 Avançat**
+**P04-LIG-03 · 🟡 Mitjà**
 Quina d'aquestes és una **finalitat** de la Llei 17/2015 (art. 1.2)?
 - A) Sancionar les conductes discriminatòries per raó de sexe a l'empresa privada.
-- B) **Reconèixer** el **treball domèstic i de cura** i afavorir-ne la **distribució coresponsable**.
+- B) Reconèixer el treball domèstic i de cura i afavorir-ne la distribució coresponsable.
 - C) Establir el règim jurídic dels plans d'igualtat de les empreses de més de 50 treballadors.
-- D) Regular les mesures de protecció de les víctimes de violència masclista.
+- D) Determinar les competències de l'Institut Català de les Dones en matèria de violència masclista.
 
 *Solució:* **B)** — les finalitats són **onze lletres (a–k)**: eliminar les **discriminacions, desigualtats i invisibilitat** generades pel caràcter **patriarcal** de la societat · reconèixer el treball domèstic i de cura · garantir que les polítiques públiques **integrin la perspectiva de gènere en tots els àmbits** · **abordar, prevenir i erradicar la violència masclista** · reconèixer els **drets sexuals i reproductius** · combatre la **feminització de la pobresa** · regular un sistema de **permisos parentals** equitatiu. *(§3.1.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-LIG-04 · 🟡 Mitjà**
+**P04-LIG-04 · 🟢 Bàsic**
 Quins capítols de la Llei 17/2015 entren a les bases del temari?
 - A) Els capítols I, III i IV.
 - B) Tots els capítols de la llei.
@@ -981,22 +1095,33 @@ Quins capítols de la Llei 17/2015 entren a les bases del temari?
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P04-LIG-05 · ⚫ Molt difícil**
+Quants elements enumeren, respectivament, les finalitats de l'article 1.2 de la Llei 17/2015, les definicions de l'article 2 de la Llei 17/2015 i les definicions de l'article 4 de la Llei 19/2020?
+- A) Dotze, setze i trenta.
+- B) Onze, trenta i setze.
+- C) Onze, setze i trenta.
+- D) Onze, vint i trenta.
+
+*Solució:* **C)** — la **Llei 17/2015** té **onze finalitats** (art. 1.2, lletres a–k) i **setze definicions** (art. 2, a–p), i la **Llei 19/2020** en té **trenta** (art. 4, de la a a la d'). El **dotze** és el nombre de **motius de discriminació** de l'art. 1.3 de la 19/2020, i el parany és barrejar les dues llistes de definicions. *(§1.1.1 · §1.1.3 · §3.1.1 · §3.1.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 9. Les definicions de la Llei 17/2015 *(§3.1.2)*
 
-**P04-DEFB-01 · 🔴 Avançat**
-Què és l'**equitat de gènere** (art. 2.f)?
+**P04-DEFB-01 · 🟡 Mitjà**
+Què és l'**equitat de gènere** (art. 2.f de la Llei 17/2015)?
 - A) La situació que garanteix la presència de les dones en una proporció adequada en cada circumstància.
 - B) L'acció educadora que potencia la igualtat real d'oportunitats i valora indistintament l'experiència, les aptituds i l'aportació social i cultural de dones i homes.
 - C) La situació que garanteix una presència segons la qual cap sexe no supera el 60 % ni és inferior al 40 %.
-- D) La **distribució justa dels drets, els beneficis, les obligacions, les oportunitats i els recursos** sobre la base del **reconeixement i el respecte de la diferència** entre dones i homes.
+- D) La distribució justa dels drets, els beneficis, les obligacions, les oportunitats i els recursos sobre la base del reconeixement i el respecte de la diferència entre dones i homes.
 
 *Solució:* **D)** — l'**equitat de gènere** és la **distribució justa dels drets, els beneficis, les obligacions, les oportunitats i els recursos** sobre la base del **reconeixement i el respecte de la diferència** entre dones i homes. És la pregunta oficial `81/24#38`, i els **tres distractors són altres definicions del mateix article 2**: «La situació que garanteix la presència de les dones en una proporció adequada en cada circumstància» **representació equilibrada** (h), «L'acció educadora que potencia la igualtat real d'oportunitats i valora indistintament l'experiència, les aptituds i l'aportació social i cultural de dones i homes» **coeducació** (d) i «La situació que garanteix una presència segons la qual cap sexe no supera el 60 % ni és inferior al 40 %» **representació paritària** (i). ⚠️ **Aquesta pregunta cita malament la llei** («Llei 15/2017» en lloc de 17/2015), però **el tribunal no la va anul·lar**: al banc consta `valida`. *(§3.1.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-DEFB-02 · 🔴 Avançat**
-Quina diferència hi ha entre **representació equilibrada** i **representació paritària**?
-- A) L'**equilibrada** és qualitativa; la **paritària**, numèrica: cap sexe per sobre del 60 % ni per sota del 40 %.
+**P04-DEFB-02 · 🟡 Mitjà**
+Quina diferència hi ha entre **representació equilibrada** i **representació paritària** a la Llei 17/2015?
+- A) L'equilibrada és qualitativa; la paritària, numèrica: cap sexe per sobre del 60 % ni per sota del 40 %.
 - B) L'equilibrada exigeix exactament el 50 % de cada sexe i la paritària, un mínim del 40 % del sexe menys representat.
 - C) L'equilibrada s'aplica als òrgans col·legiats i la paritària, als tribunals de selecció.
 - D) Són sinònims que la llei fa servir indistintament per referir-se a la presència d'un 50 % de cada sexe.
@@ -1005,10 +1130,10 @@ Quina diferència hi ha entre **representació equilibrada** i **representació 
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-DEFB-03 · 🔴 Avançat**
-Què és la **perspectiva de gènere** (art. 2.e)?
+**P04-DEFB-03 · 🟡 Mitjà**
+Què és la **perspectiva de gènere** (art. 2.e de la Llei 17/2015)?
 - A) La condició de ser iguals homes i dones en les possibilitats de desenvolupament personal i de presa de decisions.
-- B) La **presa en consideració de les diferències** entre dones i homes en el disseny i l'execució de polítiques.
+- B) La presa en consideració de les diferències entre dones i homes en el disseny i l'execució de polítiques.
 - C) La distribució justa dels drets, beneficis, obligacions i recursos entre dones i homes.
 - D) L'acció educadora que potencia la igualtat real d'oportunitats.
 
@@ -1016,9 +1141,9 @@ Què és la **perspectiva de gènere** (art. 2.e)?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-DEFB-04 · 🔴 Avançat**
-Què són els **estereotips de gènere** (art. 2.j)?
-- A) **Imatges simplificades** que atribueixen rols fixats segons el sexe.
+**P04-DEFB-04 · 🟡 Mitjà**
+Què són els **estereotips de gènere** (art. 2.j de la Llei 17/2015)?
+- A) Imatges simplificades que atribueixen rols fixats segons el sexe.
 - B) El procés pel qual un grup amb poder defineix què és normal i deixa fora la resta.
 - C) Les diferències de tracte basades en la condició biològica.
 - D) Les pràctiques pretesament neutres amb perjudici més gran per a un dels sexes.
@@ -1027,32 +1152,32 @@ Què són els **estereotips de gènere** (art. 2.j)?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-DEFB-05 · 🔴 Avançat**
+**P04-DEFB-05 · 🟡 Mitjà**
 Com defineix la Llei 17/2015 la **discriminació múltiple** (art. 2.m)?
 - A) La que combina motius de sexe i d'altres motius, sigui quin sigui el sexe de la persona.
 - B) La que es produeix en més d'un àmbit material.
-- C) Quan **una dona** pateix formes **agreujades i específiques** de discriminació.
+- C) Quan una dona, per pertànyer a altres grups discriminats, pateix formes agreujades i específiques.
 - D) La concurrència de discriminació directa i indirecta sobre la mateixa persona.
 
-*Solució:* **C)** — ⚠️ **fixa't en el subjecte**: la 17/2015 la defineix **només respecte de la dona**, mentre que la **19/2020** la defineix com a **concurrència o interacció de diversos motius** sense subjecte determinat `[art. 4.n]`. *(§1.1.3 · §3.1.2)*
+*Solució:* **C)** — la 17/2015 (art. 2.m) la defineix com la situació en què **una dona**, per pertànyer a altres grups discriminats, pateix formes **agreujades i específiques** de discriminació. ⚠️ **Fixa't en el subjecte**: la defineix **només respecte de la dona**, mentre que la **19/2020** la defineix com a **concurrència o interacció de diversos motius** sense subjecte determinat `[art. 4.n]`. *(§1.1.3 · §3.1.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-DEFB-06 · 🔴 Avançat**
-Quina diferència hi ha entre **treball de mercat** i **treball domèstic i de cura** (art. 2.b i 2.c)?
-- A) El de mercat és **remunerat**; el domèstic i de cura és el **no remunerat** de cura de la família.
+**P04-DEFB-06 · 🟡 Mitjà**
+Quina diferència hi ha entre **treball de mercat** i **treball domèstic i de cura** (art. 2.b i 2.c de la Llei 17/2015)?
+- A) El de mercat és remunerat; el domèstic i de cura és el no remunerat de cura de la família.
 - B) El de mercat és el del sector privat i el domèstic, el de la llar familiar contractat.
 - C) El de mercat és el productiu i el domèstic, el reproductiu, tots dos remunerats.
 - D) El de mercat és el que genera cotització i el domèstic, el que no la genera, encara que sigui remunerat.
 
-*Solució:* **A)** — el **treball de mercat** és el **remunerat** que produeix béns i serveis; el **domèstic i de cura** és el **no remunerat** d'atenció i cura dels membres de la llar. La **distinció retribuït / no retribuït** és el que separa els dos conceptes, i és la base del **segon principi d'actuació** (equilibri i coresponsabilitat). *(§3.1.2 · §3.1.3)*
+*Solució:* **A)** — el **treball de mercat** és el **remunerat** que produeix béns i serveis; el **domèstic i de cura** és el **no remunerat** d'atenció i cura dels membres de la família. La **distinció retribuït / no retribuït** és el que separa els dos conceptes, i és la base del **segon principi d'actuació** (equilibri i coresponsabilitat). *(§3.1.2 · §3.1.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-DEFB-07 · 🔴 Avançat**
+**P04-DEFB-07 · 🟡 Mitjà**
 Què és l'**assetjament per raó de sexe** segons la Llei 17/2015 (art. 2.o)?
 - A) El comportament verbal, no verbal o físic de naturalesa sexual que atempta contra la dignitat.
-- B) El comportament que, **pel sexe** d'una persona, atempta contra la seva **dignitat** o li crea un entorn hostil.
+- B) El comportament que, pel sexe d'una persona, atempta contra la seva dignitat o li crea un entorn hostil.
 - C) La discriminació indirecta que, a través d'una norma pretesament neutra, perjudica més les dones que els homes.
 - D) La conducta discriminatòria en l'accés a l'ocupació per raó d'embaràs o maternitat.
 
@@ -1060,9 +1185,9 @@ Què és l'**assetjament per raó de sexe** segons la Llei 17/2015 (art. 2.o)?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-DEFB-08 · 🔴 Avançat**
+**P04-DEFB-08 · 🟡 Mitjà**
 Què és la **coeducació** a la Llei 17/2015 (art. 2.d)?
-- A) L'acció educadora que **valora indistintament l'experiència, les aptituds i l'aportació** de dones i homes.
+- A) L'acció educadora que valora indistintament l'experiència, les aptituds i l'aportació de dones i homes.
 - B) L'acció educativa que elimina la discriminació per raó d'orientació sexual, identitat de gènere o expressió de gènere.
 - C) El model educatiu que agrupa nens i nenes en les mateixes aules.
 - D) La formació obligatòria en igualtat per al personal de les administracions públiques.
@@ -1070,18 +1195,18 @@ Què és la **coeducació** a la Llei 17/2015 (art. 2.d)?
 *Solució:* **A)** — a la **Llei 17/2015** la **coeducació** és l'acció educadora que potencia la **igualtat real d'oportunitats** i **valora indistintament l'experiència, les aptituds i l'aportació** social i cultural de dones i homes. ⚠️ **les dues lleis defineixen la coeducació de manera diferent**: la **19/2020** `[art. 4.h]` la vincula a l'**orientació sexual, la identitat i l'expressió de gènere** i la **17/2015**, a la **valoració indistinta de dones i homes**. És un creuament molt aprofitable per al tribunal. *(§1.1.3 · §3.1.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
-**P04-DEFB-09 · 🔴 Avançat**
+**P04-DEFB-09 · 🟡 Mitjà**
 Assenyala la resposta **CORRECTA** sobre les definicions de la Llei 17/2015:
 - A) La discriminació directa és la que deriva d'una disposició pretesament neutra.
 - B) La representació equilibrada exigeix que cap sexe no superi el 60 %.
-- C) La **discriminació directa** és el tracte **menys favorable per raó de sexe o de circumstàncies de la condició biològica**.
+- C) La discriminació directa és el tracte menys favorable per raó de sexe o de circumstàncies de la condició biològica.
 - D) La igualtat de gènere i l'equitat de gènere són sinònims a la llei.
 
 *Solució:* **C)** `[art. 2.k]` — la **indirecta** (lletra l) és la disposició, criteri, interpretació o pràctica **pretesament neutres** amb **perjudici més gran** per a un dels sexes; el **60 %/40 %** és de la **representació PARITÀRIA** (lletra i), no de l'**equilibrada** (h); i la **igualtat de gènere** (g) i l'**equitat de gènere** (f) són **definicions diferents**. *(§3.1.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-DEFB-10 · ⚫ Molt difícil**
+**P04-DEFB-10 · 🔴 Avançat**
 Un òrgan col·legiat de l'Administració té **15 membres**. Segons la definició de **representació paritària** de la Llei 17/2015, quin és el **nombre mínim de dones** que hi ha d'haver?
 - A) 6.
 - B) 5.
@@ -1092,7 +1217,7 @@ Un òrgan col·legiat de l'Administració té **15 membres**. Segons la definici
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-DEFB-11 · ⚫ Molt difícil**
+**P04-DEFB-11 · 🔴 Avançat**
 Quina parella de concepte i definició és correcta segons la Llei 17/2015?
 - A) Representació equilibrada: cap sexe per sobre del 60 %.
 - B) Coeducació: presència de dones en una proporció adequada.
@@ -1103,13 +1228,24 @@ Quina parella de concepte i definició és correcta segons la Llei 17/2015?
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P04-DEFB-12 · ⚫ Molt difícil**
+Un òrgan col·legiat de 20 membres s'ha de constituir amb representació paritària (art. 2.i de la Llei 17/2015). Quina composició compleix la definició?
+- A) 12 dones i 8 homes.
+- B) 7 dones i 13 homes.
+- C) 13 dones i 7 homes.
+- D) 6 dones i 14 homes.
+
+*Solució:* **A)** — la **representació paritària** exigeix que **cap sexe no superi el 60 %** ni **sigui inferior al 40 %**, i ha de tendir al 50 %. Sobre 20 membres, els límits són **8 i 12**: 12 dones (60 %) i 8 homes (40 %) **hi encaixen**, perquè el 60 % no se supera i el 40 % no es baixa. Amb 7 o 13 persones d'un sexe s'arriba al 35 % o al 65 %, i amb 6, al 30 %. *(§3.1.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 
 ## 10. Els vuit principis d'actuació *(§3.1.3)*
 
-**P04-PRIN-01 · 🔴 Avançat**
+**P04-PRIN-01 · 🟡 Mitjà**
 Quin és el **primer** principi d'actuació de la Llei 17/2015?
 - A) L'apoderament de les dones.
-- B) La **transversalitat** de la perspectiva de gènere.
+- B) La transversalitat de la perspectiva de gènere.
 - C) L'erradicació de la violència masclista en tots els àmbits.
 - D) La democràcia paritària.
 
@@ -1117,21 +1253,21 @@ Quin és el **primer** principi d'actuació de la Llei 17/2015?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-PRIN-02 · 🔴 Avançat**
+**P04-PRIN-02 · 🟡 Mitjà**
 Com s'anomena literalment el **vuitè** principi d'actuació?
-- A) Ús no sexista ni **androcèntric** del llenguatge.
+- A) Ús no sexista ni androcèntric del llenguatge.
 - B) Ús inclusiu i no discriminatori del llenguatge.
-- C) Ús no sexista ni **estereotipat** del llenguatge.
+- C) Ús no sexista ni estereotipat del llenguatge.
 - D) Ús del llenguatge amb perspectiva de gènere.
 
 *Solució:* **C)** — 🔴 **parany molt fi documentat a `81/25#31`**: el distractor deia «ni **androcèntric**» i **el principi existeix**, però la llei diu **«ni estereotipat»**. La paraula «androcèntric» **sí que surt al text del principi**, però descrivint els **usos que cal evitar**, no al **nom**. 🔑 **Lliçó: en aquesta llei, els noms dels principis s'han de saber literals.** *(§3.1.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-PRIN-03 · 🔴 Avançat**
-En compliment de quin precepte es dicten els principis d'actuació (art. 3)?
+**P04-PRIN-03 · 🟡 Mitjà**
+En compliment de quin precepte es dicten els principis d'actuació de la Llei 17/2015 (art. 3)?
 - A) De l'article 14 de la Constitució espanyola.
-- B) De l'article 41 de l'**Estatut d'autonomia**.
+- B) De l'article 41 de l'Estatut d'autonomia.
 - C) De l'article 136 de l'Estatut d'autonomia.
 - D) De l'article 1.3 de la mateixa Llei 17/2015.
 
@@ -1139,22 +1275,33 @@ En compliment de quin precepte es dicten els principis d'actuació (art. 3)?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-PRIN-04 · 🟡 Mitjà**
+**P04-PRIN-04 · 🟢 Bàsic**
 Quin principi correspon a l'**equilibri entre treball de mercat i treball domèstic i de cura**?
 - A) El primer.
 - B) El tercer.
-- C) El **segon**, que hi afegeix la **coresponsabilitat**.
+- C) El segon.
 - D) El setè.
 
 *Solució:* **C)** — és el **segon** principi, que hi afegeix la **coresponsabilitat**: el **tercer** és l'**erradicació de la violència masclista** i el **setè**, la **justícia social i redistribució de la riquesa**. *(§3.1.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P04-PRIN-05 · ⚫ Molt difícil**
+Quina de les relacions següents entre l'ordre i el principi d'actuació de l'article 3 de la Llei 17/2015 és correcta?
+- A) Tercer: apoderament de les dones · quart: erradicació de la violència masclista.
+- B) Cinquè: democràcia paritària · sisè: perspectiva de les dones.
+- C) Setè: ús no sexista ni estereotipat del llenguatge · vuitè: justícia social i redistribució de la riquesa.
+- D) Segon: transversalitat de la perspectiva de gènere · primer: equilibri entre treball de mercat i treball domèstic i de cura.
+
+*Solució:* **B)** — el **cinquè** principi és la **democràcia paritària** i participació paritària en els afers públics, i el **sisè**, la **perspectiva de les dones**. Els altres parells intercanvien veïns: el **tercer** és l'**erradicació de la violència masclista** i el **quart**, l'**apoderament**; el **setè** és la **justícia social i redistribució de la riquesa** i el **vuitè**, l'**ús no sexista ni estereotipat del llenguatge**; i el **primer** és la **transversalitat** i el **segon**, l'**equilibri** i la coresponsabilitat. *(§3.1.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 11. Mecanismes per garantir la igualtat efectiva *(§3.2)*
 
-**P04-MEC-01 · 🔴 Avançat**
+**P04-MEC-01 · 🟡 Mitjà**
 Què estableix l'article 16.3 de la Llei 17/2015?
-- A) Que els **temaris** d'accés a l'ocupació pública incloguin la normativa sobre **igualtat** i **violència masclista**.
+- A) Que els temaris d'accés a l'ocupació pública incloguin la normativa sobre igualtat i violència masclista.
 - B) Que els tribunals de selecció han de tenir composició paritària.
 - C) Que les bases de totes les convocatòries d'ocupació pública prevegin mesures d'acció positiva per al sexe infrarepresentat.
 - D) Que tot el personal de les administracions rebi formació bàsica, progressiva i permanent en igualtat de gènere.
@@ -1163,10 +1310,10 @@ Què estableix l'article 16.3 de la Llei 17/2015?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-MEC-02 · 🔴 Avançat**
-En quin termini havien d'aprovar el **pla d'igualtat** les entitats de l'article 15?
-- A) En el termini d'**un any** des de l'entrada en vigor de la llei.
-- B) En el termini de **dos anys** des de l'entrada en vigor de la llei.
+**P04-MEC-02 · 🟡 Mitjà**
+En quin termini havien d'aprovar el **pla d'igualtat** les entitats de l'article 15 de la Llei 17/2015?
+- A) En el termini d'un any des de l'entrada en vigor de la llei.
+- B) En el termini de dos anys des de l'entrada en vigor de la llei.
 - C) Cada dos anys, amb renovació periòdica.
 - D) En el termini que fixi el conveni col·lectiu aplicable.
 
@@ -1174,9 +1321,9 @@ En quin termini havien d'aprovar el **pla d'igualtat** les entitats de l'article
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-MEC-03 · 🔴 Avançat**
-A qui obliga l'article 15 a aprovar un **pla d'igualtat**?
-- A) A la Generalitat, els seus organismes i **les entitats públiques i privades que gestionen serveis públics**.
+**P04-MEC-03 · 🟡 Mitjà**
+A qui obliga l'article 15 de la Llei 17/2015 a aprovar un **pla d'igualtat**?
+- A) A la Generalitat, els seus organismes i les entitats públiques i privades que gestionen serveis públics.
 - B) Únicament a l'Administració de la Generalitat i als seus organismes autònoms, però no a les entitats privades.
 - C) A les empreses de més de 50 persones treballadores amb seu a Catalunya.
 - D) A les entitats privades que rebin subvencions públiques superiors a un determinat import fixat per reglament.
@@ -1185,64 +1332,64 @@ A qui obliga l'article 15 a aprovar un **pla d'igualtat**?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-MEC-04 · 🔴 Avançat**
-A quins òrgans **NO** s'aplica el principi de **representació paritària** (art. 12)?
+**P04-MEC-04 · 🟡 Mitjà**
+A quins òrgans **NO** s'aplica el principi de **representació paritària** (art. 12 de la Llei 17/2015)?
 - A) Als tribunals i òrgans tècnics de selecció.
 - B) Als òrgans col·legiats de govern de la Generalitat i a les comissions de valoració de mèrits.
 - C) Als òrgans consultius de la Generalitat.
-- D) Als de **promoció dels drets i interessos d'un dels dos sexes**.
+- D) Als de promoció dels drets i interessos d'un dels dos sexes.
 
 *Solució:* **D)** — queden fora els òrgans constituïts per a la **promoció dels drets i interessos d'un dels dos sexes**. La regla general és que les administracions s'han d'atenir al principi de representació paritària en **nomenaments i designacions de tot tipus d'òrgans col·legiats**; aquesta és **l'única excepció**. *(§3.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-MEC-05 · 🟡 Mitjà**
-Quin dels mecanismes del capítol III correspon a l'**article 14**?
+**P04-MEC-05 · 🟢 Bàsic**
+Quin dels mecanismes del capítol III de la Llei 17/2015 correspon a l'**article 14**?
 - A) Les polítiques d'igualtat en la funció pública.
 - B) Els plans d'igualtat del sector públic.
-- C) El **pla estratègic** de polítiques d'igualtat de gènere del Govern.
+- C) El pla estratègic de polítiques d'igualtat de gènere del Govern.
 - D) Les lleis de pressupostos.
 
 *Solució:* **C)** — el capítol III (arts. 10–17) recull: **contractació del sector públic** (10) · **ajuts públics** (11) · **representació paritària als òrgans col·legiats** (12) · **plans d'igualtat i actuació transversal** (13) · **pla estratègic** (14) · **plans d'igualtat del sector públic** (15) · **polítiques d'igualtat en la funció pública** (16) · **lleis de pressupostos** (17). *(§3.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-MEC-06 · 🟡 Mitjà**
-Amb quin organisme fixa els criteris de les bases de convocatòria el departament competent en funció pública?
+**P04-MEC-06 · 🟢 Bàsic**
+Segons l'art. 16.1 de la Llei 17/2015, amb quin organisme fixa els criteris de les bases de convocatòria el departament competent en funció pública?
 - A) Amb el Consell de Treball, Econòmic i Social.
 - B) Amb el Departament d'Igualtat i Feminismes.
-- C) Amb l'**Institut Català de les Dones**.
+- C) Amb l'Institut Català de les Dones.
 - D) Amb la Comissió Tècnica de la Funció Pública.
 
 *Solució:* **C)** `[art. 16.1]` — els fixa amb l'**Institut Català de les Dones**, és l'organisme especialitzat que la llei designa expressament. *(§3.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
-**P04-MEC-07 · 🔴 Avançat**
-Indica la resposta **INCORRECTA** sobre els mecanismes del capítol III:
+**P04-MEC-07 · 🟡 Mitjà**
+Indica la resposta **INCORRECTA** sobre els mecanismes del capítol III de la Llei 17/2015:
 - A) Cal impulsar la representació paritària en els tribunals i òrgans tècnics de selecció.
 - B) Els temaris d'accés a l'ocupació pública han d'incloure la normativa sobre igualtat efectiva i violència masclista.
 - C) La formació en igualtat ha de ser bàsica, progressiva i permanent, per a tot el personal i impartida per personal expert.
-- D) **El pla d'igualtat del sector públic s'ha de renovar cada dos anys.**
+- D) El pla d'igualtat del sector públic s'ha de renovar cada dos anys.
 
 *Solució:* **D)** — és fals que el pla d'igualtat del sector públic s'hagi de **renovar cada dos anys**: ⚠️ els **2 anys** de l'art. 15 són el **termini per APROVAR-LO** des de l'entrada en vigor de la llei, **no una periodicitat de renovació**. Aquesta confusió és probablement el que va fer que el tribunal **anul·lés** la pregunta oficial `81/23#15`. *(§3.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
 
-**P04-MEC-08 · 🔴 Avançat**
+**P04-MEC-08 · 🟡 Mitjà**
 Els **dos anys** que cita l'article 15 de la Llei 17/2015 sobre els plans d'igualtat, a què corresponen?
 - A) A la periodicitat amb què s'ha de renovar el pla.
 - B) A la vigència màxima del pla d'igualtat.
-- C) Al **termini per aprovar-lo** des de l'entrada en vigor de la llei.
+- C) Al termini per aprovar-lo des de l'entrada en vigor de la llei.
 - D) Al termini per avaluar-ne els resultats.
 
 *Solució:* **C)** — 🔴 És el **termini per APROVAR-lo**, no una periodicitat de renovació. ⚠️ La pregunta oficial `81/23#15` anava d'això i **el tribunal la va anul·lar**; el banc la té com a `anulada`. Aquesta confusió és probablement el que la va tombar. *(§3.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-MEC-09 · 🟡 Mitjà**
+**P04-MEC-09 · 🟢 Bàsic**
 Segons l'article 16.4 de la Llei 17/2015, com ha de ser la formació en igualtat del personal públic?
-- A) Bàsica, progressiva i permanent per a **tot el personal**, impartida per **personal expert**.
+- A) Bàsica, progressiva i permanent, per a tot el personal i impartida per personal expert.
 - B) Voluntària i per als càrrecs de comandament.
 - C) Obligatòria només en el moment de l'accés.
 - D) Bàsica i puntual, a càrrec de l'Institut Català de les Dones.
@@ -1251,18 +1398,18 @@ Segons l'article 16.4 de la Llei 17/2015, com ha de ser la formació en igualtat
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-MEC-10 · 🔴 Avançat**
-Què obliga a fer l'article 16.3 respecte dels **temaris** d'accés a l'ocupació pública?
+**P04-MEC-10 · 🟡 Mitjà**
+Què obliga a fer l'article 16.3 de la Llei 17/2015 respecte dels **temaris** d'accés a l'ocupació pública?
 - A) Que els revisi l'Institut Català de les Dones abans de publicar-los a les bases de la convocatòria.
 - B) Que reservin un percentatge de places per al sexe infrarepresentat.
 - C) Que s'aprovin amb representació paritària del tribunal.
-- D) Que **incloguin els continguts sobre igualtat efectiva i violència masclista**.
+- D) Que incloguin els continguts sobre igualtat efectiva i violència masclista.
 
 *Solució:* **D)** — l'art. 16.3 obliga que els temaris **incloguin els continguts sobre igualtat efectiva i violència masclista**. És **l'article pel qual aquest tema és al temari de Bombers**. La representació paritària dels **tribunals i òrgans de selecció** també hi és, però a l'apartat **16.2**, no al 16.3. *(§3.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-MEC-11 · ⚫ Molt difícil**
+**P04-MEC-11 · 🔴 Avançat**
 Indica la resposta **INCORRECTA** sobre els mecanismes de la Llei 17/2015 per garantir la igualtat efectiva:
 - A) Els temaris per a l'accés a l'ocupació pública han d'incloure els continguts relatius a la normativa sobre igualtat efectiva i sobre violència masclista.
 - B) El pla d'igualtat de l'Administració de la Generalitat s'ha de renovar cada dos anys, d'acord amb l'art. 15.
@@ -1273,33 +1420,44 @@ Indica la resposta **INCORRECTA** sobre els mecanismes de la Llei 17/2015 per ga
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P04-MEC-12 · ⚫ Molt difícil**
+Una administració constitueix un tribunal de selecció d'accés a l'ocupació pública i un consell creat per a la promoció dels drets i interessos de les dones. Segons els articles 12 i 16.2 de la Llei 17/2015, a quins s'ha d'aplicar la representació paritària?
+- A) A tots dos, perquè l'art. 12 s'aplica a tots els òrgans col·legiats sense excepcions.
+- B) Només al consell, perquè el tribunal de selecció es regeix pel seu reglament propi.
+- C) Només al tribunal de selecció, perquè l'art. 12 n'exceptua el consell de promoció dels drets de les dones.
+- D) A cap dels dos, perquè la representació paritària només és una recomanació.
+
+*Solució:* **C)** — l'**art. 12** obliga a la **representació paritària** en nomenaments i designacions de **tot tipus d'òrgans col·legiats**, i l'**art. 16.2** demana impulsar-la en els **tribunals i òrgans tècnics de selecció**; però **no s'aplica** als òrgans constituïts per a la **promoció dels drets i interessos d'un dels dos sexes**, com el consell. *(§3.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## 12. Polítiques públiques *(§3.3)*
 
-**P04-POL-01 · 🔴 Avançat**
-Què ha de fer el departament competent en **seguretat** segons l'article 55?
+**P04-POL-01 · 🟡 Mitjà**
+Què ha de fer el departament competent en **seguretat** segons l'article 55 de la Llei 17/2015?
 - A) Impartir formació especialitzada en igualtat a tot el personal de seguretat, amb un mínim d'hores anuals fixat per reglament.
 - B) Garantir la representació paritària en els cossos policials.
 - C) Elaborar un protocol específic d'atenció a les víctimes de violència masclista per a totes les comissaries de Catalunya.
-- D) Tenir en compte la **diferent percepció de la seguretat** de dones i homes, també a les **enquestes de victimització**.
+- D) Tenir en compte la diferent percepció de la seguretat de dones i homes, també a les enquestes de victimització.
 
 *Solució:* **D)** — el departament competent en **seguretat** ha de tenir en compte la **diferent percepció de la seguretat** de dones i homes i incloure la perspectiva de gènere en les **enquestes de victimització**, i es fa per fer efectius els principis **primer (transversalitat)** i **sisè (perspectiva de les dones)**. *(§3.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-POL-02 · 🔴 Avançat**
+**P04-POL-02 · 🟡 Mitjà**
 Quin article de la Llei 17/2015 consta **[No vigent]** al text consolidat?
-- A) L'article 44, sobre la prevenció de riscos laborals amb perspectiva de gènere a l'empresa.
+- A) L'article 34, sobre el pla de suport a les empreses.
 - B) L'article 55, sobre seguretat.
 - C) L'article 15, sobre plans d'igualtat del sector públic.
-- D) L'**article 33**, sobre l'assetjament sexual i per raó de sexe a les empreses.
+- D) L'article 33, sobre l'assetjament sexual i per raó de sexe a les empreses.
 
-*Solució:* **D)** — l'article que consta **[No vigent]** és el **33**, sobre prevenció de l'assetjament sexual i per raó de sexe a les empreses. ⚠️ **no s'ha de citar com a vigent**: la matèria es regeix avui per la **normativa estatal de plans d'igualtat** i pels **protocols**. *(§3.3)*
+*Solució:* **D)** — l'article que consta **[No vigent]** és el **33**, sobre prevenció de l'assetjament sexual i per raó de sexe a les empreses: la **STC 159/2016** el va declarar **inconstitucional i nul** (com el 40 i el 44, i parts del 36, 39 i 41). ⚠️ **No s'ha de citar com a vigent**. L'**art. 34** (pla d'acció **quadriennal** de suport a les empreses), el **55** (seguretat) i el **15** (plans d'igualtat del sector públic) són vigents. *(§3.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-POL-03 · 🟡 Mitjà**
-Quina secció del capítol IV correspon a **justícia i seguretat**?
-- A) La **sisena** (arts. 54–55).
+**P04-POL-03 · 🟢 Bàsic**
+Quina secció del capítol IV de la Llei 17/2015 correspon a **justícia i seguretat**?
+- A) La sisena.
 - B) La quarta.
 - C) La setena.
 - D) La cinquena.
@@ -1308,20 +1466,10 @@ Quina secció del capítol IV correspon a **justícia i seguretat**?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-POL-04 · 🟡 Mitjà**
-Què estableix l'article 44 de la Llei 17/2015?
-- A) Que la **perspectiva de gènere** s'ha d'incorporar a l'**avaluació de riscos** i a la **vigilància de la salut**.
-- B) Que les empreses han d'aprovar un pla d'igualtat.
-- C) Que s'ha de crear la figura del responsable sindical d'igualtat.
-- D) Que la Inspecció de Treball ha de vetllar pel compliment de la llei.
-
-*Solució:* **A)** — l'**art. 44** de la Llei 17/2015 mana incorporar la **perspectiva de gènere** a l'**avaluació de riscos** i a la **vigilància de la salut**, i és per això l'article que **enllaça amb T3 (PRL)**. Les altres tres afirmacions també són de la **secció tercera** (treball, ocupació i empresa, arts. 32–45), que inclou a més la promoció de la igualtat, el **distintiu català d'excel·lència** i els **convenis col·lectius**. *(§3.3)*
-
-> **PAU** — ⬜ pendent · Feedback:
-**P04-POL-05 · 🟡 Mitjà**
+**P04-POL-05 · 🟢 Bàsic**
 Quants articles i quantes seccions té el **capítol IV** de la Llei 17/2015, de polítiques públiques?
 - A) Vint-i-nou articles (18–46) en cinc seccions.
-- B) Trenta-nou articles (18–56) en **set** seccions.
+- B) Trenta-nou articles (18–56) en set seccions.
 - C) Trenta-nou articles (18–56) en cinc seccions.
 - D) Quaranta-quatre articles (12–56) en set seccions.
 
@@ -1329,18 +1477,18 @@ Quants articles i quantes seccions té el **capítol IV** de la Llei 17/2015, de
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-POL-06 · 🔴 Avançat**
+**P04-POL-06 · 🟡 Mitjà**
 En quina secció del capítol IV de la Llei 17/2015 hi ha el **distintiu català d'excel·lència** i la figura del **responsable sindical d'igualtat**?
-- A) A la **tercera**, de treball, ocupació i empresa.
+- A) A la tercera, de treball, ocupació i empresa.
 - B) A la segona, d'educació, cultura i coneixement.
 - C) A la quarta, de polítiques socials.
 - D) A la sisena, de justícia i seguretat.
 
-*Solució:* **A)** — Secció **tercera** (arts. 32–45): promoció de la igualtat a l'empresa, **distintiu català d'excel·lència**, plans d'igualtat a les empreses, convenis col·lectius, **responsable sindical d'igualtat**, Inspecció de Treball i PRL. *(§3.3)*
+*Solució:* **A)** — Secció **tercera** (arts. 32–45): promoció de la igualtat a l'empresa, **distintiu català d'excel·lència**, plans d'igualtat a les empreses, convenis col·lectius, **responsable sindical d'igualtat** (art. 39), Inspecció de Treball i PRL. ⚠️ La **STC 159/2016** en va anul·lar una part: del 39 només en queda vigent el 39.4 (formació sindical), i el 44 (PRL) és [No vigent]. *(§3.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P04-POL-07 · ⚫ Molt difícil**
+**P04-POL-07 · 🔴 Avançat**
 Per fer efectius quins principis de la Llei 17/2015 actua el departament de seguretat segons l'art. 55?
 - A) Tercer i quart: violència masclista i apoderament de les dones.
 - B) Primer i sisè: transversalitat i perspectiva de les dones.
@@ -1348,6 +1496,17 @@ Per fer efectius quins principis de la Llei 17/2015 actua el departament de segu
 - D) Cinquè i setè: democràcia paritària i justícia social.
 
 *Solució:* **B)** — l'art. 55 desplega el principi **primer (transversalitat)** i el **sisè (perspectiva de les dones)**: diferent percepció de la seguretat, enquestes de victimització i diagnosis dels espais públics. *(§3.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P04-POL-08 · ⚫ Molt difícil**
+Quina correspondència entre secció del capítol IV de la Llei 17/2015 i articles és correcta?
+- A) Segona (educació, cultura i coneixement): arts. 21–31 · tercera (treball, ocupació i empresa): arts. 33–45.
+- B) Tercera (treball, ocupació i empresa): arts. 32–45 · quarta (polítiques socials): arts. 45–52.
+- C) Quarta (polítiques socials): arts. 46–52 · cinquena (justícia i seguretat): art. 53.
+- D) Cinquena (medi ambient, urbanisme, habitatge i mobilitat): art. 53 · sisena (justícia i seguretat): arts. 54–55.
+
+*Solució:* **D)** — la **cinquena** secció (**medi ambient, urbanisme, habitatge i mobilitat**) és l'**art. 53** i la **sisena** (**justícia i seguretat**), els **arts. 54–55**. Per ordre: 1a **18–20** · 2a **21–31** · 3a **32–45** · 4a **46–52** · 5a **53** · 6a **54–55** · 7a **56**. *(§3.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

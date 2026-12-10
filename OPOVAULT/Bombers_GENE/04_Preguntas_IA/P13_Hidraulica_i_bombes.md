@@ -3,9 +3,9 @@ tema: 13
 nom: Hidràulica i bombes
 temari: "[[T13_Hidraulica_i_bombes]]"
 estat: esborrany
-voltes: 4
-preguntes: 85
-ultima_volta: "01/12/2026"
+voltes: 5
+preguntes: 100
+ultima_volta: "08/12/2026"
 ---
 
 # P13 · Tests d'Hidràulica i bombes
@@ -26,6 +26,8 @@ ultima_volta: "01/12/2026"
 >
 > 🆕 **4a volta — Ampliació de difícils (01/12/2026): +20 🔴 · +10 ⚫.** **Propòsit:** endurir els simulacres (nou repartiment de Pau: 0 % 🟢 · 10 % 🟡 · 50 % 🔴 · 40 % ⚫) sense que es repeteixin: les ⚫ passen de 5 a 15 per tema i les 🔴 arriben a un mínim de 30. A les noves, la correcta **no** és l'opció més llarga (la llargada delatava la resposta, Simulacre 3). IDs: PRES-07 · PRES-08 · PRES-09 · HST-06 · HST-07 · CAB-06 · CAB-07 · BER-03 · BER-04 · PDC-05 · PDC-06 · PROP-05 · PROP-06 · FEN-09 · FEN-10 · BOM-10 · BOM-11 · BOM-12 · INS-13 · INS-14 · PRES-10 · HST-08 · HST-09 · CAB-08 · BER-05 · PDC-07 · PDC-08 · FEN-11 · BOM-13 · INS-15.
 >
+> 🔎 **5a volta — Revisió completa (08/12/2026, feedback d'en Ferran).** Escala baixada un nivell (antic ⚫→🔴, 🔴→🟡, 🟡→🟢); les 13 antigues 🟢 trivials reescrites com a 🟢 de dues dades; auditoria de les 85 amb `REGLES.md` §2.0.3 (registre tècnic, enunciat autosuficient, xifres amb dues versions al manual, prova de l'impugnador); **+15 ⚫ Molt difícil**: PRES-11 · HST-10 · HST-11 · CAB-09 · BER-06 · BER-07 · PDC-09 · PDC-10 · PROP-07 · FEN-12 · FEN-13 · BOM-14 · BOM-15 · INS-16 · INS-17.
+>
 > ### 🔁 Historial de voltes
 >
 > | Volta | Data | Noves | Acumulat |
@@ -33,11 +35,16 @@ ultima_volta: "01/12/2026"
 > | **1a** | 02/08/2026 | 48 | 48 |
 > | **2a** | 10/10/2026 | +2 | 50 |
 > | **3a · ⚫** | 21/11/2026 | +5 | 55 |
-> | **4a · 🔴⚫** | 01/12/2026 | +30 | **85** |
+> | 4a · 🔴⚫ | 01/12/2026 | +30 | 85 |
+> | **5a · revisió ⚫** | 08/12/2026 | +15 | **100** |
 >
 > *Terra de `REGLES.md` §6: **50 per tema**.* ✅ **Assolit.**
 >
 > **Revisió (Pau).** A cada pregunta hi ha `> **PAU** — ⬜ pendent · Feedback:`. Canvia `⬜ pendent` per **✅ aprovada** (va al banc oficial) o **❌ descartada**, i escriu-hi el que vulguis. No toco cap pregunta fins que m'avisis.
+>
+> 🧹 **Errates del temari (09/12/2026):** cap pregunta treta (cap no usa 1 kg/cm² = 100.000 Pa; PRES-04 ja dona 1 kg/cm² ≈ 0,98 bar); HST-10: afegit «preneu g = 9,8 m/s²» a l'enunciat (l'opció A en depèn).
+>
+> ⚖️ **Passada impugnador (10/12/2026):** 5 corregides · 0 tretes.
 
 ## Càlcul
 
@@ -46,50 +53,50 @@ ultima_volta: "01/12/2026"
 > Bloc de conversió pura. La **regla d'or** (1 bar = 10 m.c.a. = 1 kg/cm² ≈ 1 atm) resol la meitat de les preguntes de tot el tema; els distractors són sempre errors de factor 10 o multiplicar en comptes de dividir.
 
 **P13-PRES-01 · 🟢 Bàsic**
-Un cos exerceix una força de 300 N sobre una superfície de 0,5 m². Quina pressió hi fa?
-- A) 150 Pa.
-- B) 600 Pa.
-- C) 60 Pa.
-- D) 300 Pa.
+Sobre un èmbol de 20 cm² s'aplica una força de 400 N. Quina pressió s'hi exerceix, expressada en bar?
+- A) 0,2 bar.
+- B) 20 bar.
+- C) 2 bar.
+- D) 0,02 bar.
 
-*Solució:* **B)** — P = F / S = 300 / 0,5 = 600 Pa. El distractor «150 Pa» és l'error típic de **multiplicar** en comptes de dividir (300 · 0,5 = 150). *(§3.1)*
+*Solució:* **C)** — `P = F / S`, amb la superfície en m²: 20 cm² = 0,002 m² → 400 / 0,002 = **200.000 Pa**; i com que **1 bar = 100.000 Pa**, són **2 bar**. El parany és la conversió d'unitats: 20 bar surt de no passar els pascals a bar dividint per 100.000 sinó per 10.000, i 0,2 i 0,02 bar, d'equivocar-se en un factor 10 o 100 en passar els cm² a m². *(§3.1 · §3.1.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
 **P13-PRES-02 · 🟢 Bàsic**
-Un manòmetre marca 6 bar. A quants pascals equival?
-- A) 6.000 Pa.
-- B) 60.000 Pa.
-- C) 600.000 Pa.
-- D) 6.000.000 Pa.
+Un manòmetre d'impulsió marca 6 bar. A quants pascals equival i quina columna d'aigua podria sostenir, aplicant l'equivalència operativa del manual?
+- A) 600.000 Pa i 6 m.c.a.
+- B) 60.000 Pa i 60 m.c.a.
+- C) 600.000 Pa i 60 m.c.a.
+- D) 6·10⁶ Pa i 600 m.c.a.
 
-*Solució:* **C)** — 1 bar = 100.000 Pa → 6 · 100.000 = 600.000 Pa. Per això a l'operativa no fem servir el pascal: una pressió de treball normal (7–15 bar) serien 700.000–1.500.000 Pa. *(§3.1.1)*
+*Solució:* **C)** — **1 bar = 100.000 Pa**, de manera que 6 bar = **600.000 Pa**; i amb la regla operativa **1 bar = 10 m.c.a.**, 6 bar equivalen a **60 m.c.a.** Per això a l'operativa no es treballa en pascals: una pressió de treball habitual (7–15 bar) serien 700.000–1.500.000 Pa. Els distractors combinen un error de factor 10 en una de les dues conversions. *(§3.1.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
 **P13-PRES-03 · 🟢 Bàsic**
-Una bomba impulsa aigua a 8 bar. Fins a quina alçada la pot fer pujar, de forma ideal i sense pèrdues?
-- A) 80 m.
-- B) 8 m.
-- C) 800 m.
-- D) 0,8 m.
+Una autobomba impulsa a 8 bar cap a una llança situada 30 m per damunt de la bomba. Sense pèrdues de càrrega, quina pressió arriba a la llança i quina és l'alçada màxima ideal a què la bomba podria elevar l'aigua?
+- A) 5 bar a la llança i 80 m d'alçada màxima.
+- B) 7,7 bar a la llança i 80 m d'alçada màxima.
+- C) 5 bar a la llança i 8 m d'alçada màxima.
+- D) 11 bar a la llança i 80 m d'alçada màxima.
 
-*Solució:* **A)** — regla d'or: **1 bar = 10 m.c.a.** → 8 bar · 10 = 80 metres de columna d'aigua. *(§3.1.1)*
+*Solució:* **A)** — amb la regla **1 bar = 10 m.c.a.**, el desnivell de 30 m consumeix **3 bar** de pressió estàtica: a la llança arriben 8 − 3 = **5 bar**; i els 8 bar de la bomba poden sostenir una columna ideal de **80 m**. 7,7 bar és convertir 30 m en 0,3 bar (error de factor 10); 11 bar, sumar el desnivell en lloc de restar-lo; i 8 m, oblidar el factor 10 de la regla d'or. *(§3.1.1 · §4.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-PRES-04 · 🟡 Mitjà**
-A quant equival 1 atmosfera?
+**P13-PRES-04 · 🟢 Bàsic**
+Segons el manual, a quant equival 1 atmosfera expressada en mil·límetres de mercuri i en kg/cm²?
 - A) 750 mmHg i 1 kg/cm².
 - B) 760 mmHg i 0,98 kg/cm².
-- C) 1.013 mmHg i 1,033 kg/cm².
+- C) 1.013 mmHg i 1 kg/cm².
 - D) 760 mmHg i 1,033 kg/cm².
 
-*Solució:* **D)** — 1 atm = **101.325 Pa** = **1,013 bar** = **760 mmHg** = **1,033 kg/cm²**. Els dos paranys són numèrics i molt propers: **0,98 bar** és el que val **1 kg/cm²**, no l'atmosfera; i el **1,013** són **bars**, no mmHg. *(§3.1.1 · §3.1.2)*
+*Solució:* **D)** — 1 atm = **101.325 Pa** = **1,013 bar** = **760 mmHg** = **1,033 kg/cm²**. Els dos paranys són numèrics i molt propers: el **0,98** és el valor en bar d'**1 kg/cm²**, no de l'atmosfera; i el **1,013** són **bars**, no mmHg. *(§3.1.1 · §3.1.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-PRES-05 · 🟡 Mitjà**
+**P13-PRES-05 · 🟢 Bàsic**
 Una bomba treballa en un llac situat a 2.000 m d'altitud. Quanta pressió atmosfèrica s'ha perdut respecte al nivell del mar, expressada en m.c.a.?
 - A) 0,258 m.c.a.
 - B) 2,58 m.c.a.
@@ -100,20 +107,20 @@ Una bomba treballa en un llac situat a 2.000 m d'altitud. Quanta pressió atmosf
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-PRES-06 · 🟡 Mitjà**
-Quina és la diferència entre pressió **absoluta** i pressió **relativa**?
-- A) Són la mateixa magnitud expressada en unitats diferents.
-- B) L'absoluta es mesura des de l'atmosfèrica i pot ser negativa.
-- C) La relativa inclou la pressió atmosfèrica i sempre és positiva.
-- D) L'absoluta es mesura des del buit absolut i inclou l'atmosfèrica; la relativa és la diferència respecte de l'atmosfèrica i pot ser negativa.
+**P13-PRES-06 · 🟢 Bàsic**
+Quina és la diferència entre la pressió **absoluta** i la pressió **relativa** (manomètrica)?
+- A) L'absoluta es mesura des de l'atmosfèrica i pot ser negativa; la relativa, des del buit i sempre positiva.
+- B) L'absoluta es mesura des del buit i pot ser negativa; la relativa, des de l'atmosfèrica i sempre positiva.
+- C) Les dues es mesuren des del buit; només la relativa, que llegeix el vacuòmetre, pot ser negativa.
+- D) L'absoluta es mesura des del buit i és sempre positiva; la relativa, des de l'atmosfèrica i pot ser negativa.
 
-*Solució:* **D)** — `P_absoluta = P_relativa + P_atmosfèrica`. L'**absoluta** parteix del **buit absolut** i per això **sempre és positiva**; la **relativa** (o manomètrica) és la que llegim als manòmetres convencionals i **pot ser negativa** si fem el buit — que és exactament el que passa a l'aspiració d'una bomba. Dir que l'absoluta es mesura **des de l'atmosfèrica** i pot ser negativa, o que la relativa **inclou** l'atmosfèrica i sempre és positiva, és intercanviar les dues definicions. *(§3.1.3)*
+*Solució:* **D)** — `P_absoluta = P_relativa + P_atmosfèrica`. L'**absoluta** parteix del **buit absolut** i inclou l'atmosfèrica, per això **sempre és positiva**; la **relativa** (o manomètrica) és la diferència respecte de l'atmosfèrica, la que llegim als manòmetres convencionals, i **pot ser negativa** si fem el buit, com a l'aspiració d'una bomba. Els distractors intercanvien les referències o el signe de les dues definicions. *(§3.1.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-PRES-07 · 🔴 Avançat**
+**P13-PRES-07 · 🟡 Mitjà**
 Un manòmetre convencional marca 5 bar a nivell del mar. Quina és, aproximadament, la pressió absoluta?
-- A) 6 bar.
+- A) 6 bar, perquè cal sumar-hi la pressió atmosfèrica.
 - B) 5 bar, perquè el manòmetre ja mesura la pressió absoluta.
 - C) 4 bar, perquè cal restar la pressió atmosfèrica.
 - D) 50 bar, aplicant la regla d'1 bar per cada 10 metres.
@@ -122,18 +129,18 @@ Un manòmetre convencional marca 5 bar a nivell del mar. Quina és, aproximadame
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-PRES-08 · 🔴 Avançat**
-Quin instrument porta la bomba a l'aspiració i per què?
-- A) Un manòmetre Bourdon, que mesura pressions positives.
-- B) Un transductor de pressió absoluta, per calcular l'altitud.
+**P13-PRES-08 · 🟡 Mitjà**
+Quin instrument de mesura porta una bomba de bombers a l'entrada d'aspiració, i per què?
+- A) Un manòmetre Bourdon, que només mesura pressions relatives positives.
+- B) Un transductor de pressió absoluta, per calcular l'altitud de l'aspiració.
 - C) Un manovacuòmetre, que mesura tant pressió com depressió.
-- D) Un vacuòmetre, que mesura només la pressió d'impulsió de la bomba.
+- D) Un vacuòmetre, que mesura només la pressió per sobre de l'atmosfèrica.
 
-*Solució:* **C)** — a l'**aspiració** de la bomba hi ha un **manovacuòmetre**, que mesura **tant pressió com depressió**: en aspirar cal crear una depressió dins dels manegots perquè la pressió atmosfèrica faci entrar l'aigua. El **vacuòmetre** només mesura el buit. *(§3.1.4)*
+*Solució:* **C)** — a l'**aspiració** de la bomba hi ha un **manovacuòmetre**, que mesura **tant pressió com depressió**: en aspirar cal crear una depressió dins dels manegots perquè la pressió atmosfèrica faci entrar l'aigua, i quan s'alimenta des d'hidrant o cisterna hi ha pressió positiva. El **vacuòmetre** mesura només el **buit o depressió** (per sota de l'atmosfèrica), i el **Bourdon** és el manòmetre de pressió relativa de la impulsió. *(§3.1.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-PRES-09 · 🔴 Avançat**
+**P13-PRES-09 · 🟡 Mitjà**
 Segons el manual, quina és una pressió de treball estàndard en operacions habituals de bombers?
 - A) Entre 1 i 3 bar.
 - B) Entre 40 i 60 bar.
@@ -144,7 +151,7 @@ Segons el manual, quina és una pressió de treball estàndard en operacions hab
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-PRES-10 · ⚫ Molt difícil**
+**P13-PRES-10 · 🔴 Avançat**
 Una motobomba aspira en un embassament a 1.500 m d'altitud. Aproximadament, quanta alçada d'aspiració perd respecte al nivell del mar per la pressió atmosfèrica més baixa?
 - A) Uns 0,19 m.
 - B) Uns 15 m.
@@ -155,20 +162,31 @@ Una motobomba aspira en un embassament a 1.500 m d'altitud. Aproximadament, quan
 
 > **PAU** — ⬜ pendent · Feedback:
 
-### 2. Hidrostàtica *(§3.2–§3.4)*
+**P13-PRES-11 · ⚫ Molt difícil**
+Una motobomba aspira d'un embassament situat a 2.000 m d'altitud i el manovacuòmetre de l'aspiració marca −0,5 bar. Prenent 1 bar de pressió atmosfèrica a nivell del mar, la regla 1 bar = 10 m.c.a. i la pèrdua de 0,129 m.c.a. per cada 100 m d'altitud, quina pressió absoluta hi ha a l'entrada de la bomba?
+- A) Uns 0,47 bar.
+- B) Uns 0,24 bar.
+- C) Uns 0,50 bar.
+- D) Uns 1,24 bar.
 
-**P13-HST-01 · 🟢 Bàsic**
-Quina pressió hidrostàtica hi ha al fons d'un dipòsit d'aigua dolça de 5 m de fondària? (ρ = 1.000 kg/m³, g = 9,8 m/s²)
-- A) 49.000 Pa.
-- B) 4.900 Pa.
-- C) 490.000 Pa.
-- D) 5.000 Pa.
-
-*Solució:* **A)** — llei de Stevin: P = ρ · g · h = 1.000 · 9,8 · 5 = **49.000 Pa** (0,49 bar, coherent amb la regla d'or: 5 m ≈ 0,5 bar). *(§3.2)*
+*Solució:* **B)** — primer, la pressió atmosfèrica a 2.000 m: 20 trams de 100 m × 0,129 = 2,58 m.c.a. perduts → 10 − 2,58 = 7,42 m.c.a. ≈ **0,74 bar**. Després, `P_absoluta = P_relativa + P_atmosfèrica` = −0,5 + 0,74 ≈ **0,24 bar**. 0,50 bar és ignorar l'altitud; 0,47 bar, passar els 2,58 m.c.a. a 0,026 bar (error de factor 10); i 1,24 bar, sumar la lectura com si fos positiva. *(§3.1.2 · §3.1.3 · §3.1.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-HST-02 · 🟡 Mitjà**
+### 2. Hidrostàtica *(§3.2–§3.4)*
+
+**P13-HST-01 · 🟢 Bàsic**
+Un dipòsit tancat d'aigua dolça està pressuritzat a 2 bar de pressió relativa a la superfície del líquid. Quina pressió relativa hi ha al fons, a 5 m de profunditat? (ρ = 1.000 kg/m³, g = 9,8 m/s²)
+- A) 2,49 bar.
+- B) 0,49 bar.
+- C) 2 bar.
+- D) 7 bar.
+
+*Solució:* **A)** — per la **llei de Stevin**, la pressió hidrostàtica deguda a la columna és `P = ρ · g · h` = 1.000 · 9,8 · 5 = 49.000 Pa = **0,49 bar**; i com que el recipient és **tancat i a pressió**, cal sumar-hi la pressió del recipient: 2 + 0,49 = **2,49 bar**. 0,49 bar és oblidar la pressurització; 2 bar, creure que la profunditat no hi afegeix res; i 7 bar, comptar els 5 m com si fossin 5 bar. *(§3.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P13-HST-02 · 🟢 Bàsic**
 Un submarinista és a 20 m de fondària en **aigua de mar**. Quina pressió relativa suporta? (g = 9,8 m/s²)
 - A) 0,2 bar.
 - B) 1,96 bar.
@@ -179,7 +197,7 @@ Un submarinista és a 20 m de fondària en **aigua de mar**. Quina pressió rela
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-HST-03 · 🟡 Mitjà**
+**P13-HST-03 · 🟢 Bàsic**
 En un gat hidràulic, l'èmbol petit té 2 cm² i s'hi apliquen 400 N. Si l'èmbol gran té 80 cm², quina força s'hi obté?
 - A) 10 N.
 - B) 800 N.
@@ -190,32 +208,32 @@ En un gat hidràulic, l'èmbol petit té 2 cm² i s'hi apliquen 400 N. Si l'èmb
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-HST-04 · 🔴 Avançat**
-Un objecte de 0,2 m³ queda totalment submergit en aigua dolça. Quina empenta rep? (g = 9,8 m/s²)
+**P13-HST-04 · 🟡 Mitjà**
+Un objecte de 0,2 m³ queda totalment submergit en aigua dolça. Quina empenta hidrostàtica rep? (g = 9,8 m/s²)
 - A) 196 N.
 - B) 1.960 N.
 - C) 19.600 N.
 - D) 200 N.
 
-*Solució:* **B)** — principi d'Arquimedes: E = ρ · g · V = 1.000 · 9,8 · 0,2 = **1.960 N**. El distractor «200 N» és quedar-se a la **massa** d'aigua desplaçada (200 kg) sense multiplicar per g. Fixa't que **no** intervé la densitat de l'objecte: l'empenta només depèn del fluid i del volum desplaçat. *(§3.4)*
+*Solució:* **B)** — principi d'Arquimedes: `E = ρ · g · V` = 1.000 · 9,8 · 0,2 = **1.960 N**. «200 N» és quedar-se a la **massa** d'aigua desplaçada (200 kg) sense multiplicar per g. L'empenta **no** depèn de la densitat de l'objecte, només de la del fluid i del volum desplaçat. *(§3.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-HST-05 · ⚫ Molt difícil**
+**P13-HST-05 · 🔴 Avançat**
 Un bomber bussejador treballa a **20 m de profunditat** en un embassament d'aigua dolça. Quina pressió **relativa** suporta i quina pressió **absoluta**? (ρ = 1.000 kg/m³, g = 9,8 m/s², pressió atmosfèrica = 1,013 bar.)
 - A) Uns 1,96 bar de pressió relativa i uns 2,97 bar de pressió absoluta.
-- B) Uns 2,97 bar de pressió relativa i uns 1,96 bar de pressió absoluta.
-- C) Uns 1,96 bar de pressió relativa i uns 0,95 bar de pressió absoluta.
-- D) Uns 0,196 bar de pressió relativa i uns 1,21 bar de pressió absoluta.
+- B) Uns 2,97 bar de pressió relativa i uns 1,96 bar d'absoluta.
+- C) Uns 1,96 bar de pressió relativa i uns 0,95 bar d'absoluta.
+- D) Uns 0,196 bar de pressió relativa i uns 1,21 bar d'absoluta.
 
 *Solució:* **A)** — per la **llei de Stevin**, la pressió relativa és `P = ρ · g · h` = 1.000 · 9,8 · 20 = 196.000 Pa ≈ **1,96 bar**. L'**absoluta** és la relativa **més** l'atmosfèrica: 1,96 + 1,013 ≈ **2,97 bar**. Els paranys: intercanviar-les (l'absoluta sempre és la més gran, perquè es mesura des del buit); **restar** l'atmosfèrica en lloc de sumar-la (0,95 bar); o equivocar-se en un factor 10 en passar de pascals a bar (1 bar = 100.000 Pa). *(§3.1.1 · §3.1.3 · §3.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-HST-06 · 🔴 Avançat**
+**P13-HST-06 · 🟡 Mitjà**
 Per què la pressió al fons d'un dipòsit no depèn de la forma ni del volum d'aigua que conté?
 - A) Perquè, segons Stevin, només hi influeixen l'altura i la densitat.
-- B) Perquè el principi d'Arquímedes compensa el pes de l'aigua lateral.
+- B) Perquè l'empenta d'Arquímedes compensa el pes de l'aigua lateral.
 - C) Perquè l'aigua és incompressible i, per tant, no té pes.
 - D) Perquè la pressió atmosfèrica anul·la la del volum sobrant.
 
@@ -223,9 +241,9 @@ Per què la pressió al fons d'un dipòsit no depèn de la forma ni del volum d'
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-HST-07 · 🔴 Avançat**
+**P13-HST-07 · 🟡 Mitjà**
 Per què un vaixell d'acer sura i un tros d'acer massís s'enfonsa?
-- A) Perquè l'acer dels vaixells és d'una aleació especial, menys densa que l'aigua de mar.
+- A) Perquè l'acer dels vaixells és un aliatge menys dens que l'aigua de mar.
 - B) Per la forma buida, el vaixell desallotja un volum d'aigua que pesa igual que ell.
 - C) Perquè la tensió superficial de l'aigua aguanta el casc del vaixell.
 - D) Perquè la pressió hidrostàtica sobre el casc és més gran que l'atmosfèrica.
@@ -234,7 +252,7 @@ Per què un vaixell d'acer sura i un tros d'acer massís s'enfonsa?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-HST-08 · ⚫ Molt difícil**
+**P13-HST-08 · 🔴 Avançat**
 En un gat hidràulic, l'èmbol petit té 2 cm² i el gran, 50 cm². Quina força cal fer al petit per aixecar 10.000 N amb el gran, i quina pressió hi ha al circuit?
 - A) 400 N i 200 N/cm².
 - B) 200 N i 400 N/cm².
@@ -245,7 +263,7 @@ En un gat hidràulic, l'èmbol petit té 2 cm² i el gran, 50 cm². Quina força
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-HST-09 · ⚫ Molt difícil**
+**P13-HST-09 · 🔴 Avançat**
 Es vol aixecar del fons d'un llac d'aigua dolça un bloc de 0,5 m³ que pesa 12.000 N a l'aire. Quin és el seu pes aparent sota l'aigua? (g = 9,8 m/s²)
 - A) 4.900 N.
 - B) 16.900 N.
@@ -256,42 +274,64 @@ Es vol aixecar del fons d'un llac d'aigua dolça un bloc de 0,5 m³ que pesa 12.
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P13-HST-10 · ⚫ Molt difícil**
+Indica la resposta **INCORRECTA** sobre la pressió hidrostàtica en un dipòsit d'aigua dolça, segons la llei de Stevin (preneu g = 9,8 m/s²):
+- A) A 10 m de fondària la pressió relativa és d'uns 0,98 bar, i a 20 m, el doble.
+- B) Dos punts a la mateixa fondària tenen la mateixa pressió, sigui quina sigui la forma del dipòsit.
+- C) La pressió al fons depèn de l'altura de la columna i de la densitat, i també del volum d'aigua.
+- D) Si el dipòsit és tancat i a pressió, s'hi suma la del recipient, i segueix creixent amb la fondària.
+
+*Solució:* **C)** — és falsa perquè la pressió hidrostàtica (`P = ρ · g · h`) **no depèn del volum** ni de la forma del recipient, **només de l'altura de la columna i de la densitat**. La resta és certa: a 10 m, 1.000 · 9,8 · 10 = 98.000 Pa ≈ **0,98 bar**, i és **directament proporcional a la profunditat** (a 20 m, el doble); a igual profunditat la pressió és la mateixa en qualsevol punt horitzontal; i en un recipient **tancat i a pressió** cal sumar-hi la pressió del recipient. *(§3.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P13-HST-11 · ⚫ Molt difícil**
+Un equip de rescat ha d'aixecar del fons d'un port (aigua de mar, 1.025 kg/m³) un bloc de formigó de 2 m³ que pesa 50.000 N a l'aire. Quina força cal fer per sostenir-lo mentre és totalment submergit, i com evoluciona aquesta força a mesura que emergeix? (g = 9,8 m/s²)
+- A) Uns 30.400 N, i augmenta a mesura que emergeix.
+- B) Uns 29.910 N, i augmenta a mesura que emergeix.
+- C) Uns 29.910 N, i disminueix a mesura que emergeix.
+- D) Uns 20.090 N, i augmenta a mesura que emergeix.
+
+*Solució:* **B)** — l'empenta d'Arquimedes amb la densitat de l'**aigua de mar** és `E = ρ · g · V` = 1.025 · 9,8 · 2 = **20.090 N**; el **pes aparent** és el pes real menys l'empenta: 50.000 − 20.090 = **29.910 N**. A mesura que el bloc emergeix desplaça menys aigua, l'empenta baixa i **cada vegada «pesa» més**. 30.400 N surt d'usar l'aigua dolça (1.000 kg/m³, E = 19.600 N); 20.090 N és l'empenta, no la força que cal fer. *(§3.4 · §2.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ### 3. Cabal i continuïtat *(§4.2)*
 
 **P13-CAB-01 · 🟢 Bàsic**
-Una mànega omple un dipòsit de 600 litres en 2 minuts. Quin cabal dona?
-- A) 1.200 l/min.
-- B) 30 l/min.
-- C) 300 l/min.
-- D) 5 l/min.
+Una motobomba omple un dipòsit de 3 m³ en 5 minuts. Quin cabal dona, expressat en l/min i en m³/h?
+- A) 60 l/min i 3,6 m³/h.
+- B) 600 l/min i 10 m³/h.
+- C) 600 l/min i 36 m³/h.
+- D) 15.000 l/min i 900 m³/h.
 
-*Solució:* **C)** — `Q = V / t = 600 / 2 = **300 l/min**`. Els **1.200 l/min** són el resultat de **multiplicar** en comptes de dividir, que és l'error típic. *(§4.2.1)*
+*Solució:* **C)** — `Q = V / t`: 3 m³ = 3.000 L → 3.000 / 5 = **600 l/min**; en una hora, 600 · 60 = 36.000 L = **36 m³/h**. 10 m³/h és dividir per 60 en lloc de multiplicar; 60 l/min, un error de factor 10 en passar m³ a litres; i 15.000 l/min, multiplicar el volum pel temps. *(§4.2.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
 **P13-CAB-02 · 🟢 Bàsic**
-En una conducció, la secció de pas es redueix a la meitat. Què li passa a la velocitat del fluid?
-- A) Es redueix a la meitat.
-- B) No canvia.
-- C) Es multiplica per 4.
-- D) Es duplica.
+En una conducció per on circula aigua amb un cabal constant, la secció de pas es redueix a la tercera part. Què passa amb la velocitat i amb el cabal en aquest tram?
+- A) La velocitat es divideix per 3 i el cabal es manté.
+- B) La velocitat es multiplica per 9; el cabal es manté.
+- C) La velocitat es multiplica per 3 i el cabal també.
+- D) La velocitat es multiplica per 3 i el cabal es manté.
 
-*Solució:* **D)** — la velocitat **es duplica**: equació de continuïtat: Q = S₁·v₁ = S₂·v₂. Si el cabal es manté i la secció es divideix per 2, la velocitat s'ha de **multiplicar per 2**. Si l'àrea disminueix, la velocitat augmenta. *(§4.2.2)*
+*Solució:* **D)** — per l'**equació de continuïtat** (conservació de la massa), `Q = S₁ · v₁ = S₂ · v₂`: el cabal és el mateix a tota la conducció, i si la secció es divideix per 3 la velocitat s'ha de **multiplicar per 3**. Multiplicar per 9 és aplicar el quadrat, que només entra quan el que canvia és el **diàmetre**; i el cabal no pot créixer, perquè el que entra per un extrem és el que surt per l'altre. *(§4.2.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-CAB-03 · 🟡 Mitjà**
-Segons el temari, quin cabal circula per una mànega de **Ø70 mm** a una velocitat de 2,5 m/s?
+**P13-CAB-03 · 🟢 Bàsic**
+Segons el manual, quin cabal circula per una mànega de **Ø70 mm** a una velocitat de 2,5 m/s?
 - A) 73,6 l/min.
 - B) 238,6 l/min.
 - C) 577,3 l/min.
 - D) 1.154,6 l/min.
 
-*Solució:* **C)** — a 2,5 m/s: Ø25 → 73,6 l/min · Ø45 → 238,6 l/min · **Ø70 → 577,3 l/min**. Com més gran el diàmetre, més secció i més cabal a la mateixa velocitat (i el creixement és amb el **quadrat** del diàmetre, no proporcional). *(§4.2.1)*
+*Solució:* **C)** — a 2,5 m/s: Ø25 → 73,6 l/min · Ø45 → 238,6 l/min · **Ø70 → 577,3 l/min**. Com més gran el diàmetre, més secció de pas i més cabal a la mateixa velocitat; com que la secció depèn del quadrat del diàmetre, el cabal no creix proporcionalment al diàmetre. *(§4.2.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-CAB-04 · 🟡 Mitjà**
+**P13-CAB-04 · 🟢 Bàsic**
 Quants litres d'aigua conté una instal·lació de **4 mànegues de 70 mm** de 20 m cadascuna, un cop plena?
 - A) 308 L.
 - B) 120 L.
@@ -302,40 +342,40 @@ Quants litres d'aigua conté una instal·lació de **4 mànegues de 70 mm** de 2
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-CAB-05 · ⚫ Molt difícil**
+**P13-CAB-05 · 🔴 Avançat**
 Per una conducció circula aigua a **2 m/s**. En un tram, la conducció s'estreny fins a la **meitat del diàmetre**. Què passa a l'estretor?
 - A) La velocitat puja a 4 m/s, la pressió dinàmica és d'uns 0,08 bar i la pressió estàtica augmenta.
 - B) La velocitat puja a 8 m/s, la pressió dinàmica és d'uns 0,32 bar i la pressió estàtica disminueix.
 - C) La velocitat puja a 8 m/s, la pressió dinàmica és d'uns 0,32 bar i la pressió estàtica augmenta.
-- D) La velocitat puja a 4 m/s, la pressió dinàmica és d'uns 0,08 bar i la pressió estàtica disminueix.
+- D) La velocitat puja a 4 m/s, la pressió dinàmica és d'uns 0,08 bar i l'estàtica disminueix.
 
 *Solució:* **B)** — la secció depèn del **quadrat del diàmetre**: a la meitat de diàmetre, la secció és **una quarta part**, i per **continuïtat** (`S₁·v₁ = S₂·v₂`) la velocitat es multiplica per 4: **8 m/s**. La pressió dinàmica és `½·ρ·v²` = 500 · 64 = 32.000 Pa = **0,32 bar**. I per **Bernoulli** (efecte **Venturi**), el que guanya la pressió dinàmica ho perd l'**estàtica**, que **disminueix**. Els paranys: fer la velocitat proporcional al diàmetre i no a la secció (4 m/s → 0,08 bar), i creure que en estrènyer-se la conducció la pressió estàtica puja. *(§4.2.2 · §4.3 · §4.5.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-CAB-06 · 🔴 Avançat**
-Segons el manual, com circula a la pràctica l'aigua per les mànegues de 25 i de 70 mm?
-- A) Igual de ràpid a totes dues, perquè el cabal que hi circula és el mateix.
+**P13-CAB-06 · 🟡 Mitjà**
+Segons el manual, a quina velocitat circula habitualment l'aigua a la pràctica per les mànegues de 25 mm i de 70 mm?
+- A) Igual a totes dues, perquè el cabal és el mateix.
 - B) Més lenta a la de 25 mm, per les grans pèrdues de càrrega.
-- C) A uns 2,5 m/s a totes dues, la velocitat de referència.
-- D) Més ràpida a la de 25 mm (6 m/s o més) que a la de 70 (uns 4 m/s).
+- C) A uns 2,5 m/s a totes dues, que és la velocitat de referència.
+- D) Més ràpida a la de 25 mm, a 6 m/s o més, que a la de 70 mm.
 
 *Solució:* **D)** — a la pràctica, a les mànegues de **Ø25** l'aigua acostuma a circular **més ràpid (fins a 6 m/s o més)** per compensar la menor secció; a les de **Ø70** la velocitat és més moderada (**sovint ~4 m/s**). Els 2,5 m/s són només la velocitat de l'exercici de la taula de cabals. *(§4.2.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-CAB-07 · 🔴 Avançat**
+**P13-CAB-07 · 🟡 Mitjà**
 Una conducció de 600 l/min es bifurca en dues branques. Què es pot afirmar del cabal de cada branca?
-- A) Cada branca porta exactament 300 l/min, perquè el cabal sempre es conserva.
+- A) Cada branca porta exactament 300 l/min, perquè el cabal es conserva.
 - B) La suma de les dues és 600 l/min, però el repartiment pot ser desigual.
 - C) Cada branca porta 600 l/min, perquè la pressió es transmet igual.
-- D) La suma és inferior a 600 l/min per les pèrdues singulars de la bifurcació.
+- D) La suma és inferior a 600 l/min per les pèrdues de la bifurcació.
 
 *Solució:* **B)** — per l'**equació de continuïtat**, si la conducció es bifurca **la suma de cabals de sortida és igual al cabal d'entrada**, però **el repartiment a cada branca pot no ser igual**: depèn de com siguin les conduccions després de la bifurcació. *(§4.2.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-CAB-08 · ⚫ Molt difícil**
+**P13-CAB-08 · 🔴 Avançat**
 Quants litres d'aigua hi ha en una instal·lació plena de 3 mànegues de 70 mm, 2 de 45 mm i 4 de 25 mm, totes de 20 m?
 - A) 271 litres.
 - B) 331 litres.
@@ -346,9 +386,20 @@ Quants litres d'aigua hi ha en una instal·lació plena de 3 mànegues de 70 mm,
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P13-CAB-09 · ⚫ Molt difícil**
+Tot el cabal d'una mànega de Ø70 mm que circula a 2,5 m/s passa per una reducció a una mànega de Ø45 mm. Segons la taula del manual, a 2,5 m/s una Ø70 porta 577,3 l/min i una Ø45, 238,6 l/min. A quina velocitat aproximada circula l'aigua per la de 45 mm i quina pressió dinàmica hi té? (ρ = 1.000 kg/m³)
+- A) Uns 3,9 m/s i uns 0,08 bar.
+- B) Uns 1 m/s i uns 0,005 bar.
+- C) Uns 6 m/s i uns 1,8 bar.
+- D) Uns 6 m/s i uns 0,18 bar.
+
+*Solució:* **D)** — per **continuïtat** el cabal es manté (577,3 l/min); com que a la mateixa velocitat la Ø45 en porta 238,6, la velocitat ha de créixer en la relació 577,3 / 238,6 ≈ 2,4: 2,5 · 2,4 ≈ **6 m/s**. La **pressió dinàmica** és `½ · ρ · v²` = 500 · 6² = 18.000 Pa = **0,18 bar**. 3,9 m/s és fer la velocitat proporcional al diàmetre (70/45) en lloc de la secció; 1 m/s, invertir la relació; i 1,8 bar, un error de factor 10 en passar de pascals a bar. *(§4.2.1 · §4.2.2 · §4.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ### 4. Bernoulli i energia del fluid *(§4.3)*
 
-**P13-BER-01 · 🟡 Mitjà**
+**P13-BER-01 · 🟢 Bàsic**
 Quina és la pressió dinàmica de l'aigua que circula a 10 m/s? (ρ = 1.000 kg/m³)
 - A) 0,18 bar.
 - B) 0,5 bar.
@@ -359,18 +410,18 @@ Quina és la pressió dinàmica de l'aigua que circula a 10 m/s? (ρ = 1.000 kg/
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-BER-02 · 🔴 Avançat**
-Una llança situada **40 m per damunt** de la bomba necessita 6 bar a la punta. Quina pressió mínima ha de donar la bomba, menyspreant les pèrdues de càrrega?
+**P13-BER-02 · 🟡 Mitjà**
+Una llança situada **40 m per damunt** de la bomba necessita 6 bar a la punta. Quina pressió mínima ha de donar la bomba, negligint les pèrdues de càrrega?
 - A) 6 bar.
 - B) 4 bar.
 - C) 10 bar.
 - D) 46 bar.
 
-*Solució:* **C)** — el desnivell es paga a raó d'**1 bar per cada 10 m**: 40 m = 4 bar de pressió potencial a vèncer. Sumats als 6 bar que demana la llança → **10 bar**. El distractor «46 bar» és sumar els metres als bars sense convertir. *(§4.3)*
+*Solució:* **C)** — el desnivell es paga a raó d'**1 bar per cada 10 m**: 40 m = 4 bar de pressió potencial a vèncer, que sumats als 6 bar de pressió en punta donen **10 bar**. «46 bar» és sumar els metres als bars sense convertir, i 6 bar, oblidar el desnivell. *(§4.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-BER-03 · 🔴 Avançat**
+**P13-BER-03 · 🟡 Mitjà**
 Per què, amb cabals normals a 6 m/s, la davallada de pressió per posar l'aigua en moviment es considera insignificant?
 - A) Perquè la pressió dinàmica a 6 m/s és només d'uns 0,18 bar.
 - B) Perquè a 6 m/s el flux és laminar i no té pèrdues de càrrega.
@@ -381,18 +432,18 @@ Per què, amb cabals normals a 6 m/s, la davallada de pressió per posar l'aigua
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-BER-04 · 🔴 Avançat**
-En una canonada horitzontal que s'eixampla, què passa amb la pressió estàtica?
+**P13-BER-04 · 🟡 Mitjà**
+En una canonada horitzontal per on circula aigua, la secció s'eixampla. Què passa amb la pressió estàtica en el tram ample, negligint les pèrdues?
 - A) Baixa, perquè l'aigua s'accelera en una secció més gran.
 - B) No canvia, perquè la canonada és horitzontal.
-- C) Baixa, perquè en eixamplar-se augmenten les pèrdues de càrrega lineals.
-- D) Puja, perquè l'aigua es frena i guanya pressió.
+- C) Baixa, perquè en eixamplar-se augmenten les pèrdues lineals.
+- D) Puja, perquè l'aigua es frena i la dinàmica passa a estàtica.
 
-*Solució:* **D)** — on la secció és **més gran** el líquid **es frena**: l'energia cinètica es transforma en pressió (**baixa la dinàmica, puja l'estàtica**), i la pressió total es manté constant. A la secció estreta passa a l'inrevés. *(§4.3)*
+*Solució:* **D)** — on la secció és **més gran** el líquid **es frena** (continuïtat) i, per **Bernoulli**, l'energia cinètica es transforma en pressió: **baixa la pressió dinàmica i puja l'estàtica**, mentre la pressió total es manté constant. A la secció estreta passa a l'inrevés. *(§4.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-BER-05 · ⚫ Molt difícil**
+**P13-BER-05 · 🔴 Avançat**
 Una bomba a peu d'un edifici dona 12 bar. La llança és 50 m més amunt i la instal·lació té 4 mànegues amb 0,5 bar de pèrdua cadascuna. Quina pressió arriba a la llança?
 - A) 7 bar.
 - B) 5 bar.
@@ -403,86 +454,108 @@ Una bomba a peu d'un edifici dona 12 bar. La llança és 50 m més amunt i la in
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P13-BER-06 · ⚫ Molt difícil**
+Una conducció de secció constant porta aigua des d'una bomba fins a un punt situat 20 m més amunt i després torna a baixar fins a la cota de la bomba. Suposant un fluid sense frecs, què passa amb les pressions al llarg del recorregut?
+- A) La dinàmica es manté; l'estàtica baixa uns 2 bar al punt alt i es recupera en tornar a la cota inicial.
+- B) La dinàmica es manté; l'estàtica baixa uns 0,2 bar al punt alt i es recupera en tornar a la cota inicial.
+- C) La dinàmica puja al punt alt; l'estàtica baixa uns 2 bar i es recupera en tornar a la cota inicial.
+- D) La dinàmica es manté; l'estàtica baixa uns 2 bar al punt alt i ja no es recupera en tornar a baixar.
+
+*Solució:* **A)** — si la **secció no varia**, per continuïtat la velocitat i la **pressió dinàmica** es mantenen constants. En pujar, la **pressió estàtica disminueix** perquè es bescanvia per energia potencial, a raó d'**1 bar per cada 10 m** (20 m → **2 bar**), i **es recupera en tornar a baixar a la mateixa cota**, ja que no hi ha pèrdues. 0,2 bar és un error de factor 10; la dinàmica no pot pujar amb secció constant; i sense frecs no es perd energia. *(§4.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P13-BER-07 · ⚫ Molt difícil**
+En l'equació de Bernoulli expressada en càrrega (metres de columna d'aigua), quina càrrega total té l'aigua que circula a 10 m/s, a 5 m per sobre de la cota de referència i amb una pressió estàtica de 3 bar? (1 bar = 10 m.c.a., g = 9,8 m/s²)
+- A) Uns 40 m.
+- B) Uns 45 m.
+- C) Uns 35 m.
+- D) Uns 135 m.
+
+*Solució:* **A)** — `H = P/(ρ·g) + v²/(2·g) + h`: la càrrega de pressió és 3 bar = **30 m**; la de velocitat, 10² / (2 · 9,8) = 100 / 19,6 ≈ **5 m**; i la d'alçada, **5 m**. Total: 30 + 5 + 5 = **40 m**. 45 m és dividir v² només per g (≈ 10 m); 135 m, sumar v² sense dividir; i 35 m, oblidar el terme de velocitat. *(§4.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ### 5. Pèrdues de càrrega *(§4.4)*
 
-**P13-PDC-01 · 🟡 Mitjà**
-Si en una instal·lació es duplica el cabal, què li passa a les pèrdues de càrrega?
+**P13-PDC-01 · 🟢 Bàsic**
+En una instal·lació de mànegues, si es duplica el cabal i es manté tota la resta igual, què passa amb les pèrdues de càrrega?
 - A) Es dupliquen.
 - B) Es mantenen igual.
 - C) Es redueixen a la meitat.
 - D) Es multipliquen per 4.
 
-*Solució:* **D)** — les pèrdues són directament proporcionals al **quadrat de la velocitat** i, per tant, al quadrat del cabal: doblar Q les multiplica per 2² = **4**. *(§4.4)*
+*Solució:* **D)** — les pèrdues de càrrega són directament proporcionals al **quadrat de la velocitat** i, per tant, al **quadrat del cabal**: doblar Q les multiplica per 2² = **4**. Dir que es dupliquen és tractar-les com a lineals amb el cabal. *(§4.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-PDC-02 · 🟡 Mitjà**
-Les pèrdues de càrrega lineals són **inversament** proporcionals a…
+**P13-PDC-02 · 🟢 Bàsic**
+Segons l'expressió de Darcy-Weisbach en funció del cabal, a cabal constant les pèrdues de càrrega lineals d'una conducció són **inversament** proporcionals a…
 - A) la cinquena potència del diàmetre.
-- B) el diàmetre.
+- B) el cub del diàmetre.
 - C) el quadrat del diàmetre.
-- D) la longitud de la instal·lació.
+- D) la longitud total de la instal·lació de mànegues.
 
-*Solució:* **A)** — ΔH_L ∝ 1/D⁵. Per això augmentar una mica el diàmetre redueix moltíssim les pèrdues (és la raó de passar de 45 a 70 mm en trams llargs). El parany és la **longitud**: d'aquesta, les pèrdues són **directament** proporcionals, no inversament. *(§4.4)*
+*Solució:* **A)** — a cabal constant, `ΔH_L = f · 8·L·Q² / (π²·g·D⁵)`: les pèrdues lineals són **inversament proporcionals a la 5a potència del diàmetre**, i per això augmentar una mica el diàmetre redueix molt les pèrdues. De la **longitud** en són **directament** proporcionals. ⚠️ El manual també diu «inversament proporcionals al diàmetre»: és l'expressió en funció de la **velocitat** (`f · L/D · v²/2g`), on la v ja amaga el diàmetre; per això l'enunciat fixa el cabal. *(§4.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-PDC-03 · 🔴 Avançat**
-Una bomba dona **14 bar**. La instal·lació té **5 mànegues** amb 0,6 bar de pèrdua cadascuna i puja un desnivell de **30 m**. Quina pressió arriba a la llança?
+**P13-PDC-03 · 🟡 Mitjà**
+Una bomba dona **14 bar**. La instal·lació té **5 mànegues** en sèrie amb 0,6 bar de pèrdua de càrrega cadascuna i supera un desnivell ascendent de **30 m**. Quina pressió arriba a la llança?
 - A) 11 bar.
 - B) 8 bar.
 - C) 5 bar.
-- D) 9,5 bar.
+- D) 14 bar.
 
-*Solució:* **B)** — les mànegues estan **en sèrie**, o sigui que les pèrdues se sumen: 5 · 0,6 = 3 bar. El desnivell ascendent són 30 m = 3 bar més. Total a restar: 6 bar → 14 − 6 = **8 bar**. El distractor «11 bar» oblida el desnivell i el «5 bar» compta el desnivell com si fossin 30 m.c.a. de pèrdua addicional. *(§4.4 · §4.3)*
+*Solució:* **B)** — les mànegues estan **en sèrie** i les pèrdues se sumen: 5 · 0,6 = 3 bar. El desnivell ascendent de 30 m consumeix **3 bar** més (1 bar per cada 10 m). Total a restar, 6 bar: 14 − 6 = **8 bar**. 11 bar és oblidar el desnivell; 5 bar, comptar-lo dues vegades; i 14 bar, sumar el desnivell en lloc de restar-lo. *(§4.4 · §4.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-PDC-04 · ⚫ Molt difícil**
+**P13-PDC-04 · 🔴 Avançat**
 En una instal·lació de mànegues **es duplica el cabal** i, alhora, es canvien les mànegues per unes del **doble de diàmetre**, amb la mateixa longitud. Com varien les pèrdues de càrrega lineals?
 - A) Es mantenen iguals.
 - B) Es dupliquen.
 - C) Es redueixen a una vuitena part.
-- D) Es redueixen a una setzena part.
+- D) Es divideixen per setze.
 
-*Solució:* **C)** — les pèrdues lineals són proporcionals al **quadrat del cabal** i **inversament proporcionals a la 5a potència del diàmetre**. Doblar el cabal les multiplica per **2² = 4**; doblar el diàmetre les divideix per **2⁵ = 32**: 4 / 32 = **1/8**. Els paranys: dividir pel quadrat del diàmetre (4 / 4 = iguals); dividir pel diàmetre (4 / 2 = el doble); o tractar el cabal com a lineal (2 / 32 = 1/16). Per això augmentar una mica el diàmetre redueix molt les pèrdues. *(§4.4)*
+*Solució:* **C)** — en funció del cabal, les pèrdues lineals són proporcionals al **quadrat del cabal** i **inversament proporcionals a la 5a potència del diàmetre**. Doblar el cabal les multiplica per **2² = 4**; doblar el diàmetre les divideix per **2⁵ = 32**: 4 / 32 = **1/8**, és a dir, es redueixen a una **vuitena part**. El resultat és el mateix amb l'expressió en velocitat: la secció es multiplica per 4, la velocitat passa a la meitat (v² → ¼) i D es duplica (÷2): ¼ · ½ = 1/8. Els paranys: dividir pel quadrat del diàmetre (4 / 4 = iguals); dividir pel diàmetre sense corregir la velocitat (4 / 2 = el doble); o tractar el cabal com a lineal (2 / 32 = 1/16). *(§4.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-PDC-05 · 🔴 Avançat**
+**P13-PDC-05 · 🟡 Mitjà**
 Segons el manual, quina diferència de pèrdua hi ha entre una mànega de 45 mm i una de 70 mm a 8 bar i 700 l/min?
 - A) La de 45 perd gairebé 1,8 bar; la de 70, poc més de 0,2 bar.
 - B) Totes dues perden el mateix, perquè el cabal és el mateix.
-- C) La de 70 perd gairebé 1,8 bar; la de 45, poc més de 0,2 bar.
+- C) La de 70 perd gairebé 1,8 bar; la de 45, poc més de 0,2.
 - D) La de 45 perd uns 0,56 bar; la de 70, uns 0,16 bar.
 
 *Solució:* **A)** — a 8 bar i 700 l/min, una de **45 mm** perd **gairebé 1,8 bar** i una de **70 mm**, **poc més de 0,2 bar**: **entre 8 i 9 vegades menys**, perquè les pèrdues són inversament proporcionals a la 5a potència del diàmetre. Els 0,56 i 0,16 bar són l'exemple de les dues mànegues de 70 en paral·lel. *(§4.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-PDC-06 · 🔴 Avançat**
-Quins accessoris poden donar pèrdues singulars molt notables, segons el manual?
-- A) Els trams llargs i rectes de mànega de 70 mm ben estesa pel terra.
-- B) Les llances automàtiques en posició FLUSH.
-- C) Una T, una vàlvula mig oberta o un plec en la mànega.
-- D) Els ràcords Barcelona, per la junta de goma.
+**P13-PDC-06 · 🟡 Mitjà**
+Segons el manual, quins elements poden produir pèrdues de càrrega singulars molt notables en una instal·lació de mànegues?
+- A) Els trams llargs i rectes de mànega de 70 mm ben estesa.
+- B) Les llances automàtiques treballant en posició FLUSH.
+- C) Una bifurcació en T, una vàlvula mig oberta o un escanyament.
+- D) Els ràcords Barcelona, per la fricció de la goma.
 
-*Solució:* **C)** — les **pèrdues singulars** solen ser petites i es poden negligir, però certs accessoris en poden produir de **molt notables**: **bifurcacions en T, una vàlvula mig oberta o un escanyament/plec** en una mànega flexible. Els trams llargs i rectes donen pèrdues **lineals**. *(§4.4)*
+*Solució:* **C)** — les **pèrdues singulars** solen ser petites i sovint es poden negligir, però certs accessoris en poden produir de **molt notables**: **bifurcacions en T, una vàlvula mig oberta o un escanyament/plec** en una mànega flexible. Els trams llargs i rectes donen pèrdues **lineals**, no singulars. *(§4.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-PDC-07 · ⚫ Molt difícil**
-S'allarga una instal·lació al triple de longitud i, alhora, el cabal es redueix a la meitat. Com varien les pèrdues de càrrega?
+**P13-PDC-07 · 🔴 Avançat**
+S'allarga una instal·lació de mànegues al triple de longitud i, alhora, el cabal es redueix a la meitat. Com varien les pèrdues de càrrega lineals?
 - A) Es multipliquen per 1,5.
 - B) Es multipliquen per 6.
-- C) No varien gens.
-- D) Per 0,75.
+- C) No varien.
+- D) Es multipliquen per 0,75.
 
-*Solució:* **D)** — les pèrdues són **proporcionals a la longitud** (× 3) i **al quadrat del cabal** ((½)² = × ¼): 3 × ¼ = **× 0,75**. Multiplicar per 1,5 és tractar el cabal com a lineal; per 6, multiplicar per 2 en lloc de dividir. *(§4.4)*
+*Solució:* **D)** — les pèrdues **lineals** són **proporcionals a la longitud** (× 3) i **al quadrat del cabal** ((½)² = × ¼): 3 × ¼ = **× 0,75**. Multiplicar per 1,5 és tractar el cabal com a lineal; per 6, multiplicar per 2 en lloc de dividir. *(§4.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-PDC-08 · ⚫ Molt difícil**
+**P13-PDC-08 · 🔴 Avançat**
 Quina afirmació sobre posar dues mànegues de 70 mm en paral·lel entre dos punts és correcta, segons l'exemple del manual?
 - A) Cada mànega perd 0,56 bar i entre totes dues passen 600 l/min.
 - B) Cada una perd 0,16 bar i entre totes dues passen 1.200 l/min.
@@ -493,55 +566,77 @@ Quina afirmació sobre posar dues mànegues de 70 mm en paral·lel entre dos pun
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P13-PDC-09 · ⚫ Molt difícil**
+Una bomba dona 10 bar i ha de portar 1.200 l/min a un monitor situat 30 m més amunt, a una distància de 5 trams de mànega de 70 mm. Segons l'exemple del manual, amb 1.200 l/min una sola mànega de 70 mm perd 0,56 bar per tram, i en una estesa doble en paral·lel (dues línies de 5 trams, 600 l/min per mànega) cada mànega en perd 0,16 per tram. Quina pressió arriba al monitor amb l'estesa doble i amb la senzilla?
+- A) 6,2 bar amb la doble i 4,2 bar amb la senzilla.
+- B) 5,4 bar amb la doble i 4,2 bar amb la senzilla.
+- C) 9,2 bar amb la doble i 7,2 bar amb la senzilla.
+- D) 4,2 bar amb la doble i 6,2 bar amb la senzilla.
+
+*Solució:* **A)** — el desnivell de 30 m consumeix **3 bar**. Amb l'estesa **doble en paral·lel**, l'aigua travessa 5 trams a 0,16 bar: 0,8 bar → 10 − 3 − 0,8 = **6,2 bar**. Amb la **senzilla**, 5 × 0,56 = 2,8 bar → 10 − 3 − 2,8 = **4,2 bar**. 5,4 bar és sumar les pèrdues de les dues mànegues paral·leles com si anessin **en sèrie**; 9,2 i 7,2 bar, oblidar el desnivell; i l'última, invertir l'efecte del paral·lel, que **redueix** les pèrdues. *(§4.4 · §4.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P13-PDC-10 · ⚫ Molt difícil**
+Assenyala la resposta **CORRECTA** sobre les pèrdues de càrrega en una instal·lació:
+- A) Les lineals són proporcionals a la longitud i a v², i les singulars també depenen de la longitud.
+- B) Les singulars depenen de la velocitat i del tipus de component, i en instal·lacions llargues solen ser petites.
+- C) En un tram horitzontal de secció constant, el fregament fa perdre pressió dinàmica i l'estàtica es manté.
+- D) Les lineals són inversament proporcionals a la longitud i directament proporcionals a la rugositat interior.
+
+*Solució:* **B)** — les **pèrdues singulars** (colzes, bifurcacions, vàlvules, ràcords…) **no depenen de la longitud**, sinó de la **velocitat i del tipus de component** (`ΔH_S = K · v²/2g`), i quan les instal·lacions són llargues i els components ben dissenyats **solen ser petites comparades amb les lineals**. Les falses: les singulars **no** depenen de la longitud; en un tram horitzontal de secció constant es perd **pressió estàtica** i la dinàmica es manté (la velocitat és constant); i les lineals són **directament** proporcionals a la longitud. *(§4.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ## Teòrics
 
 ### 6. Propietats dels líquids *(§2)*
 
 **P13-PROP-01 · 🟢 Bàsic**
-Quina és la densitat aproximada de l'aigua de mar?
-- A) 1.000 kg/m³.
-- B) 1.013 kg/m³.
-- C) 1.025 kg/m³.
-- D) 1.400 kg/m³.
+Quina densitat aproximada té l'aigua de mar i com afecta l'aspiració respecte de l'aigua dolça?
+- A) 1.000 kg/m³, igual que la dolça: l'aspiració no canvia.
+- B) 1.013 kg/m³: l'aspiració no varia de manera apreciable.
+- C) 1.025 kg/m³: pesa més i costa més de fer pujar a l'aspiració.
+- D) 1.025 kg/m³: pesa més i, per l'empenta, puja millor.
 
-*Solució:* **C)** — l'aigua de mar, amb les sals dissoltes, fa **1.025 kg/m³**, una mica més que l'aigua dolça (1.000 kg/m³ a 4 °C). El 1.400 és la densitat relativa de la mel (1,4) i el 1.013 ve del 1,013 bar de l'atmosfera. *(§2.1)*
+*Solució:* **C)** — l'aigua de mar, per les sals dissoltes, té una densitat d'uns **1.025 kg/m³**, una mica superior a la de l'aigua dolça (1.000 kg/m³). En aspiració, la **densitat** també afecta: l'aigua de mar **pesa més i costa més de fer pujar**. El 1.013 ve de l'1,013 bar de l'atmosfera, i l'empenta d'Arquimedes no intervé en l'aspiració, on qui empeny l'aigua és la pressió atmosfèrica. *(§2.1 · §4.5.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
 **P13-PROP-02 · 🟢 Bàsic**
-Què li passa a la viscositat d'un **líquid** quan augmenta la temperatura?
-- A) Disminueix.
-- B) Augmenta.
-- C) No varia.
-- D) Només depèn de la densitat.
+Com varia la viscositat dinàmica amb la temperatura en els líquids i en els gasos?
+- A) En els líquids disminueix i en els gasos augmenta.
+- B) En els líquids augmenta i en els gasos disminueix.
+- C) Disminueix en tots dos quan augmenta la temperatura.
+- D) No varia: només depèn de la densitat del fluid.
 
-*Solució:* **A)** — en els **líquids** la viscositat **disminueix** amb la temperatura (l'oli calent flueix millor); en els **gasos** és a l'inrevés, augmenta. I no s'ha de confondre viscositat amb densitat: són independents (l'oli és molt viscós i **poc** dens). *(§2.2)*
+*Solució:* **A)** — en els **líquids** la viscositat dinàmica **disminueix** quan augmenta la temperatura; en els **gasos** és a l'inrevés, **augmenta**. L'aigua té una viscositat molt baixa, **0,001 Pa·s**. Viscositat i densitat són conceptes diferents i no tenen per què estar relacionats: l'oli és molt viscós i poc dens. *(§2.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-PROP-03 · 🟡 Mitjà**
+**P13-PROP-03 · 🟢 Bàsic**
 Per què a 3.000 m d'altitud l'aigua bull a uns 90 °C i no a 100 °C?
 - A) Perquè l'aigua és menys densa en altitud.
 - B) Perquè la viscositat disminueix amb l'altitud.
-- C) Perquè la pressió de vapor de l'aigua augmenta amb l'altitud.
+- C) Perquè la pressió de vapor de l'aigua augmenta amb l'altitud i supera la de l'ambient.
 - D) Perquè la pressió ambient és menor i la pressió de vapor s'hi iguala a menys temperatura.
 
-*Solució:* **D)** — el **punt d'ebullició** és la temperatura a la qual la pressió de vapor s'iguala a la **pressió de l'ambient**. Si l'ambient té menys pressió, l'igualem abans. El parany és «Perquè la pressió de vapor de l'aigua augmenta amb l'altitud»: la pressió de vapor depèn de la **temperatura** del líquid, no de l'altitud. *(§2.3)*
+*Solució:* **D)** — el **punt d'ebullició** és la temperatura a la qual la pressió de vapor s'iguala a la **pressió de l'ambient**. Si l'ambient té menys pressió, l'igualem abans. El parany és l'afirmació que la pressió de vapor augmenta amb l'altitud: la pressió de vapor depèn de la **temperatura** del líquid, no de l'altitud. *(§2.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-PROP-04 · 🟡 Mitjà**
-Quin efecte busquem afegint humectants i tensioactius (sabons) a l'aigua d'extinció?
-- A) Augmentar la tensió superficial.
-- B) Reduir la tensió superficial.
-- C) Augmentar la densitat de l'aigua.
-- D) Reduir la viscositat de l'aigua.
+**P13-PROP-04 · 🟢 Bàsic**
+Quin efecte es busca en afegir humectants i tensioactius (sabons) a l'aigua d'extinció?
+- A) Augmentar la tensió superficial perquè l'aigua formi gotes.
+- B) Reduir la tensió superficial perquè penetri en materials porosos.
+- C) Augmentar la densitat de l'aigua perquè el raig assoleixi més abast.
+- D) Reduir la viscositat perquè disminueixin les pèrdues de càrrega.
 
-*Solució:* **B)** — **reduint** la tensió superficial l'aigua penetra més fàcilment en materials sòlids porosos i es poden formar bombolles (escumes d'extinció). *(§2.4)*
+*Solució:* **B)** — amb additius **humectants i tensioactius** es **redueix la tensió superficial** de l'aigua perquè **penetri més fàcilment en materials sòlids porosos**, o per formar bombolles (escumes d'extinció). *(§2.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-PROP-05 · 🔴 Avançat**
+**P13-PROP-05 · 🟡 Mitjà**
 Per què a temperatura ambient l'aigua no bull, però sí que ho fa si fem el buit dins d'un recipient?
 - A) Perquè en fer el buit augmenta la temperatura de l'aigua fins als 100 °C.
 - B) Perquè la seva pressió de vapor és de 0,0316 bar; amb el buit per sota, bull.
@@ -552,7 +647,7 @@ Per què a temperatura ambient l'aigua no bull, però sí que ho fa si fem el bu
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-PROP-06 · 🔴 Avançat**
+**P13-PROP-06 · 🟡 Mitjà**
 Què indica una densitat relativa superior a 1?
 - A) Que la substància és més viscosa que l'aigua.
 - B) Que la substància sura en aigua dolça, com el gasoil.
@@ -563,64 +658,75 @@ Què indica una densitat relativa superior a 1?
 
 > **PAU** — ⬜ pendent · Feedback:
 
+**P13-PROP-07 · ⚫ Molt difícil**
+Indica la resposta **INCORRECTA** sobre la pressió de vapor de l'aigua i els seus efectes en una bomba que aspira:
+- A) La pressió de vapor augmenta amb la temperatura, i a temperatura ambient és d'uns 0,0316 bar.
+- B) Si la pressió a l'entrada baixa prou, es formen bombolles de vapor que col·lapsen en zones de més pressió.
+- C) Com més calenta és l'aigua aspirada, més alçada d'aspiració s'assoleix, perquè la pressió de vapor baixa.
+- D) A 3.000 m d'altitud l'aigua bull a uns 90 °C, perquè la pressió ambient és més baixa.
+
+*Solució:* **C)** — és falsa: la **pressió de vapor augmenta** amb la temperatura, de manera que l'aigua calenta es vaporitza abans quan es fa la depressió de l'aspiració; el manual inclou la **temperatura de l'aigua i la pressió de vapor** entre els factors que **limiten** l'alçada d'aspiració. La resta és certa: **0,0316 bar** a temperatura ambient; la **cavitació** forma bombolles de vapor quan la pressió baixa i col·lapsen en arribar a una zona de més pressió; i el punt d'ebullició baixa a uns **90 °C** a 3.000 m perquè la pressió ambient és menor. *(§2.3 · §4.5.3 · §4.7)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
 ### 7. Circulació i fenòmens hidrodinàmics *(§4.1 · §4.5–§4.7)*
 
 **P13-FEN-01 · 🟢 Bàsic**
-Quin tipus de circulació de fluids és el més comú a bombers?
-- A) La forçada, en què el líquid és impulsat per una bomba.
-- B) La lliure, en què el fluid es mou per gravetat.
-- C) La lliure amb superfície lliure, com en rius i canals.
-- D) Cap en concret: depèn del diàmetre de la conducció.
+Segons la força motriu, com es classifica la circulació d'un fluid per una conducció, i quina és la més comuna en la intervenció de bombers?
+- A) Lliure (per gravetat) i forçada (per bomba); la més comuna és la forçada.
+- B) Laminar i turbulenta; la més comuna és la laminar, amb menys pèrdues.
+- C) Lliure (per gravetat) i forçada (per bomba); la més comuna és la lliure.
+- D) Laminar i turbulenta; la més comuna és la turbulenta, impulsada per bomba.
 
-*Solució:* **A)** — la **circulació forçada** permet impulsar l'aigua a grans distàncies i superar desnivells, i és la més comuna en intervenció. La **lliure** es mou només per **gravetat** (un dipòsit elevat que descarrega cap a una planta baixa) i és **poc habitual** en emergències. *(§4.1.1)*
+*Solució:* **A)** — segons la força motriu, la circulació és **lliure** (el fluid es mou per **gravetat**, sense impuls mecànic, com un dipòsit elevat que descarrega a una planta baixa; poc habitual en emergències) o **forçada** (impulsat per una **bomba**), que és **la més comuna a bombers** perquè permet impulsar l'aigua a grans distàncies i superar desnivells. Laminar i turbulent és una altra classificació: la del **règim de flux**. *(§4.1.1 · §4.1.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
 **P13-FEN-02 · 🟢 Bàsic**
-Quin règim de flux és el més habitual a les instal·lacions de bombers i què implica?
-- A) El laminar, amb menys pèrdues d'energia.
-- B) El laminar, amb més pèrdues d'energia.
-- C) El turbulent, amb més pèrdues d'energia.
-- D) El turbulent, amb menys pèrdues d'energia.
+En una línia d'atac on l'aigua circula a velocitat elevada, quin règim de flux es dona i quines conseqüències té?
+- A) Laminar: capes paral·leles sense barrejar-se, i menys pèrdues.
+- B) Laminar: moviment amb remolins, i més pèrdues d'energia.
+- C) Turbulent: moviment desordenat amb remolins, i més pèrdues.
+- D) Turbulent: capes paral·leles a gran velocitat, i menys pèrdues.
 
-*Solució:* **C)** — el **flux turbulent** es dona a velocitat elevada, amb remolins i moviment desordenat; l'energia es dissipa més ràpid i per tant hi ha **més pèrdues**. El **laminar** (capes paral·leles, sense barrejar-se, a velocitat baixa) és **poc freqüent** en sistemes de bombers. *(§4.1.2)*
+*Solució:* **C)** — a velocitat elevada el règim és **turbulent**: moviment desordenat amb **remolins**, l'energia es dissipa més ràpidament i hi ha **més pèrdues d'energia**; és el més habitual en intervenció. El **laminar** (capes paral·leles sense barrejar-se, a velocitat baixa) és **poc freqüent** en sistemes de bombers. *(§4.1.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
 **P13-FEN-03 · 🟢 Bàsic**
-Quan un fluid passa per un estretament d'un conducte tancat (efecte Venturi), què passa?
-- A) La velocitat baixa i la pressió puja.
-- B) Pugen totes dues.
-- C) La velocitat puja i la pressió baixa.
-- D) Baixen totes dues.
+En un premesclador en línia, com s'aconsegueix que l'escumogen sigui aspirat cap al flux d'aigua?
+- A) Amb un eixamplament que frena l'aigua i fa augmentar la pressió estàtica.
+- B) Amb una bomba volumètrica auxiliar que injecta l'escumogen a pressió.
+- C) Amb un estretament on la velocitat puja i la pressió baixa fins a succió.
+- D) Amb un estretament on la velocitat baixa i la pressió estàtica puja.
 
-*Solució:* **C)** — a l'estretament la velocitat **augmenta** (continuïtat) i la pressió estàtica **disminueix** (Bernoulli). Es pot dissenyar perquè la pressió arribi a ser negativa i produeixi **succió**: és el principi del premesclador en línia, que aspira l'escumogen. *(§4.5.1)*
-
-> **PAU** — ⬜ pendent · Feedback:
-
-**P13-FEN-04 · 🟡 Mitjà**
-Segons el teorema de Torricelli, de què depèn la velocitat de sortida d'un líquid per un forat?
-- A) Només de l'alçada de columna de líquid per damunt del forat.
-- B) De la mida del forat.
-- C) De la densitat del líquid.
-- D) Del volum total del dipòsit.
-
-*Solució:* **A)** — la velocitat de sortida **no depèn de la mida del forat**, només de l'alçada de columna. Només aplica amb superfície lliure en contacte amb l'atmosfera i pèrdues de càrrega negligibles. *(§4.5.2)*
+*Solució:* **C)** — és l'**efecte Venturi**: en un **estretament** del conducte la **velocitat augmenta** (continuïtat) i la **pressió estàtica disminueix** (Bernoulli); es pot dissenyar perquè baixi per sota de l'atmosfèrica i produeixi **succió**, que aspira l'escumogen i l'introdueix al flux principal. En un eixamplament passa a l'inrevés (l'aigua es frena i la pressió puja). *(§4.5.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-FEN-05 · 🟡 Mitjà**
+**P13-FEN-04 · 🟢 Bàsic**
+Segons el teorema de Torricelli, de què depèn la velocitat de sortida d'un líquid per un forat d'un dipòsit obert?
+- A) De la mida del forat i de l'alçada de líquid sobre el forat.
+- B) Només de l'alçada de la columna de líquid sobre el forat.
+- C) Del volum total de líquid que conté el dipòsit.
+- D) De la mida del forat i de la pressió atmosfèrica.
+
+*Solució:* **B)** — la velocitat de sortida **no depèn de la mida del forat**, **només de l'alçada de la columna** de líquid que hi ha per sobre. El teorema surt d'aplicar Bernoulli entre la superfície lliure i el forat, i només val amb superfície lliure a pressió atmosfèrica i pèrdues de càrrega negligibles. *(§4.5.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P13-FEN-05 · 🟢 Bàsic**
 A la pràctica, quina alçada màxima d'aspiració es pot aconseguir amb les bombes de bombers?
 - A) 10,33 m.
 - B) 5 m.
 - C) 15 m.
 - D) 7–8 m.
 
-*Solució:* **D)** — a la pràctica **no es pot passar de 7 o 8 metres** d'aspiració, per la suma de quatre factors: la variació de la pressió atmosfèrica, la impossibilitat de fer el **buit absolut**, la conversió d'energia en velocitat i les pèrdues de càrrega. Els **10,33 m** són el valor **teòric** a nivell del mar, que **mai** s'assoleix. *(§4.5.3)*
+*Solució:* **D)** — a la pràctica **no es pot arribar a més de 7 o 8 metres** d'aspiració, per la suma de quatre factors: la variació de la pressió atmosfèrica, la impossibilitat del **buit absolut**, la conversió d'energia en velocitat i les pèrdues de càrrega. Els 10,33 m són l'alçada teòrica amb buit perfecte a nivell del mar, que no s'assoleix mai. *(§4.5.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-FEN-06 · 🟡 Mitjà**
+**P13-FEN-06 · 🟢 Bàsic**
 En una maniobra d'aspiració, què fa pujar realment l'aigua pel manegot?
 - A) El buit, que estira l'aigua cap amunt.
 - B) La pressió atmosfèrica, que empeny l'aigua.
@@ -631,29 +737,29 @@ En una maniobra d'aspiració, què fa pujar realment l'aigua pel manegot?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-FEN-07 · 🟡 Mitjà**
-Quant s'ha de trigar, aproximadament, a tancar una vàlvula de bola d'una mànega de 70 mm per evitar el cop d'ariet?
-- A) 1 segon.
-- B) 3 segons.
+**P13-FEN-07 · 🟢 Bàsic**
+Segons el manual, quin és el temps de referència del tancament lent i progressiu d'una vàlvula de bola en una mànega de 70 mm, per evitar el cop d'ariet?
+- A) Uns 2 segons.
+- B) Uns 3 segons.
 - C) Uns 8 segons.
-- D) 30 segons.
+- D) Uns 30 segons.
 
-*Solució:* **C)** — les **vàlvules de bola** són les perilloses (les de rosca ja triguen prou per si soles) i s'han de tancar lenta i progressivament, **uns 8 segons en mànegues de 70 mm**, i més com més gran és el cabal. *(§4.6)*
+*Solució:* **C)** — les **vàlvules de bola** són les perilloses (les de rosca ja triguen prou per si soles) i s'han de tancar lenta i progressivament, **uns 8 segons en mànegues de 70 mm**, sobretot com més gran és el cabal. Tancaments de 2 o 3 segons són precisament els bruscos que generen la sobrepressió, i el manual no dona cap referència de 30 segons. *(§4.6)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-FEN-08 · 🔴 Avançat**
+**P13-FEN-08 · 🟡 Mitjà**
 On és més probable que es produeixi la cavitació dins d'una bomba centrífuga?
 - A) A l'entrada axial i al dors dels àleps del rodet.
-- B) A la sortida tangencial del col·lector.
-- C) A la voluta.
-- D) Als ràcords de sortida.
+- B) A la sortida tangencial del col·lector, on la velocitat és màxima.
+- C) A la voluta, on l'energia cinètica es transforma en pressió.
+- D) Als ràcords de sortida de la impulsió, on la pressió és màxima.
 
-*Solució:* **A)** — la cavitació apareix on la pressió és **més baixa**, i això és l'**entrada axial i el dors dels àleps del rodet**. A mesura que el fluid avança pel rodet la pressió augmenta, les bombolles de vapor **imploden** i arranquen material. Es dona sobretot en operacions d'aspiració. *(§4.7)*
+*Solució:* **A)** — la cavitació apareix on la pressió és **més baixa**, i això és l'**entrada axial i el dors dels àleps del rodet**. A mesura que el fluid avança pel rodet la pressió augmenta, les bombolles de vapor **imploden** i arranquen material. Es dona sobretot en operacions d'aspiració. La voluta i la sortida d'impulsió són zones on la pressió ja ha pujat: allà les bombolles col·lapsen, no es formen. *(§4.7 · §5.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-FEN-09 · 🔴 Avançat**
+**P13-FEN-09 · 🟡 Mitjà**
 Com s'han de tancar les vàlvules de bola d'una instal·lació?
 - A) Lentament, sobretot com més gran sigui el cabal.
 - B) De cop, per evitar que l'aigua es buidi de la mànega.
@@ -664,7 +770,7 @@ Com s'han de tancar les vàlvules de bola d'una instal·lació?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-FEN-10 · 🔴 Avançat**
+**P13-FEN-10 · 🟡 Mitjà**
 Quin d'aquests NO és un dels usos de l'efecte Venturi que recull el manual?
 - A) Els premescladors en línia que aspiren l'escumogen.
 - B) Els carburadors, on l'aire accelerat aspira el combustible.
@@ -675,56 +781,78 @@ Quin d'aquests NO és un dels usos de l'efecte Venturi que recull el manual?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-FEN-11 · ⚫ Molt difícil**
-Indica la resposta INCORRECTA sobre els límits pràctics de l'aspiració:
+**P13-FEN-11 · 🔴 Avançat**
+Indica la resposta **INCORRECTA** sobre els límits pràctics de l'aspiració amb les bombes de bombers:
 - A) No és el buit el que estira l'aigua, sinó la pressió atmosfèrica que l'empeny.
 - B) L'aigua de mar costa més de fer pujar perquè té més densitat.
-- C) Amb un buit perfecte les nostres bombes poden aspirar fins a uns 10 metres.
+- C) A nivell del mar i amb un bon buit, s'aspira a la pràctica fins a uns 10 m.
 - D) Com més alçada d'aspiració hi ha, menys cabal dona la bomba.
 
-*Solució:* **C)** — és falsa perquè a la pràctica **no es pot arribar a més de 7 o 8 metres** d'aspiració, entre altres raons per la **impossibilitat del buit absolut** (sempre queden restes d'aire), la pressió de vapor, la conversió en velocitat i les pèrdues de càrrega. La resta és literal: **la pressió atmosfèrica empeny**, l'**aigua de mar** pesa més i **més alçada, menys cabal**. *(§4.5.3)*
+*Solució:* **C)** — és falsa perquè a la pràctica **no es pot arribar a més de 7 o 8 metres** d'aspiració, per la **impossibilitat del buit absolut** (sempre queden restes d'aire), la pressió de vapor, la conversió en velocitat i les pèrdues de càrrega. La resta és literal: **la pressió atmosfèrica empeny**, l'**aigua de mar** pesa més i, **com més alçada, menys cabal**. *(§4.5.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P13-FEN-12 · ⚫ Molt difícil**
+Quina descripció del cop d'ariet en una instal·lació de mànegues és correcta, segons el manual?
+- A) Sobrepressió per una reducció brusca del cabal, que es propaga com una ona de xoc; el risc el donen les vàlvules de rosca.
+- B) Depressió per una reducció brusca del cabal, que es propaga com una ona de xoc; el risc el donen les vàlvules de bola.
+- C) Sobrepressió per una reducció brusca del cabal, que es propaga com una ona de xoc; el risc el donen les vàlvules de bola.
+- D) Sobrepressió per un augment brusc del cabal, que es propaga com una ona de xoc; el risc el donen les vàlvules de bola.
+
+*Solució:* **C)** — el **cop d'ariet** és una **sobrepressió** produïda per una **reducció brusca del cabal**: l'energia cinètica del fluid es transforma en energia de pressió i crea una **ona de xoc** que pot ser diverses vegades superior a la pressió de treball. Les vàlvules on cal cura són les **de bola**, que s'han de tancar lenta i progressivament (uns 8 s en mànegues de 70 mm). Amb les **de rosca** no hi ha problema, perquè es triga prou a tancar-les; no és una depressió; i no el provoca un augment de cabal. *(§4.6)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P13-FEN-13 · ⚫ Molt difícil**
+Durant una aspiració des d'un pou amb una alçada d'aspiració elevada, el bomber que opera la bomba centrífuga detecta vibracions, soroll a la bomba i una pèrdua de rendiment hidràulic. Quin fenomen és, on es produeix i què el redueix?
+- A) Cavitació a l'entrada axial i al dors dels àleps del rodet; augmentar el règim de gir per compensar la pèrdua de cabal.
+- B) Cavitació a la voluta de sortida; reduir l'alçada d'aspiració, assegurar l'estanquitat i no forçar la bomba.
+- C) Cop d'ariet a l'entrada axial del rodet; reduir l'alçada d'aspiració, assegurar l'estanquitat i no forçar la bomba.
+- D) Cavitació a l'entrada axial i al dors dels àleps; reduir l'alçada d'aspiració, assegurar l'estanquitat i no forçar-la.
+
+*Solució:* **D)** — és **cavitació**: la pressió baixa tant que es formen **bombolles de vapor** que col·lapsen en zones de més pressió, amb vibracions, soroll i pèrdua de rendiment. Es dona sobretot en **aspiració**, i el lloc més probable és **l'entrada axial de la bomba i el dors dels àleps del rodet**, on hi ha les pressions més baixes. Per evitar-la cal **assegurar l'estanquitat, evitar alçades d'aspiració elevades i no forçar la bomba**. Forçar el règim de gir és just el contrari; la voluta és zona de pressió alta; i el cop d'ariet és una sobrepressió per tancament brusc. *(§4.7 · §4.6)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
 ### 8. Bombes *(§5)*
 
 **P13-BOM-01 · 🟢 Bàsic**
-Quin tipus de bomba és el més utilitzat pels bombers?
-- A) Centrífuga.
-- B) Volumètrica de pistó.
-- C) Peristàltica.
-- D) De membrana.
- 
-*Solució:* **A)** — les **centrífugues** són les més utilitzades: senzilles i robustes, econòmiques de fabricar i mantenir, i donen **grans cabals a pressions moderades**. Les peristàltiques i de membrana les portem al furgó de risc químic, per a líquids agressius. *(§5.1 · §5.2.1)*
+Quines característiques fan de la bomba centrífuga la més utilitzada pels bombers?
+- A) És senzilla i robusta, i dona grans cabals a pressions moderades.
+- B) És autocebant i dona pressions molt elevades en cada cicle.
+- C) Manté el cabal constant sigui quina sigui la pressió de sortida.
+- D) És estanca entre rodet i carcassa, i dona un flux polsant molt regular.
+
+*Solució:* **A)** — les **centrífugues** són les més utilitzades pels bombers perquè són **senzilles i robustes**, fàcils i econòmiques de fabricar i mantenir, i donen **grans cabals a pressions moderades**. Ser autocebant, donar pressions molt elevades i mantenir el cabal constant són trets de les **volumètriques**; i en una centrífuga **no hi ha estanquitat** entre el rodet i la carcassa. *(§5.1 · §5.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-BOM-02 · 🟡 Mitjà**
-Què passa si es **tanca la sortida** d'una bomba en funcionament?
-- A) Totes dues, centrífuga i volumètrica, s'aturen soles.
-- B) Totes dues poden seguir funcionant sense cap problema.
-- C) La centrífuga s'atura i la volumètrica segueix.
-- D) La centrífuga segueix girant i escalfa l'aigua; la volumètrica necessita un by-pass.
+**P13-BOM-02 · 🟢 Bàsic**
+Què passa si es **tanca la sortida** d'una bomba en funcionament, segons si és centrífuga o volumètrica?
+- A) Totes dues s'aturen soles perquè no poden desplaçar aigua.
+- B) La centrífuga necessita by-pass; la volumètrica escalfa l'aigua.
+- C) La centrífuga s'atura en sec i la volumètrica continua impulsant.
+- D) La centrífuga escalfa l'aigua; la volumètrica necessita by-pass.
 
-*Solució:* **D)** — a la **centrífuga** el rodet pot seguir girant i aportant energia, però l'agitació del fluid es converteix en calor i l'escalfa. A la **volumètrica** la pressió creixeria indefinidament, així que s'atura o cal un **by-pass / vàlvula de sobrepressió**. *(§5.1 · §5.2)*
+*Solució:* **D)** — a la **centrífuga** el rodet pot seguir girant i aportant energia (només en forma de pressió), però l'agitació del fluid es converteix en **calor** i l'escalfa. A la **volumètrica** la pressió augmentaria indefinidament, així que s'atura o cal un **by-pass o vàlvula de sobrepressió**. *(§5.1 · §5.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-BOM-03 · 🟡 Mitjà**
+**P13-BOM-03 · 🟢 Bàsic**
 Com s'aconsegueix **més pressió** en una bomba centrífuga?
-- A) Fent el rodet més ample axialment.
+- A) Fent el rodet més ample axialment, amb el mateix diàmetre, per moure més aigua.
 - B) Fent passar l'aigua de la sortida d'un rodet a l'entrada axial d'un altre.
 - C) Tancant parcialment l'aspiració.
-- D) Substituint el rodet tancat per un d'obert.
+- D) Substituint el rodet tancat per un d'obert, que és més senzill i admet sediments.
 
 *Solució:* **B)** — és la **bomba de dues etapes**, repetible (**multietapa o multicel·lular**). El parany és «Fent el rodet més ample axialment»: un rodet amb més amplada axial (mateix diàmetre) dona **més cabal**, no més pressió. I el rodet obert de «Substituint el rodet tancat per un d'obert» és més barat i admet sediments, però té **pitjor** rendiment. *(§5.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-BOM-04 · 🟡 Mitjà**
+**P13-BOM-04 · 🟢 Bàsic**
 Què caracteritza una **turbobomba**?
-- A) És una bomba volumètrica de paletes.
-- B) L'acciona un motor elèctric submergit i necessita encebament.
+- A) És una bomba volumètrica de paletes, accionada per un motor de combustió interna.
+- B) L'acciona un motor elèctric submergit i, per això, necessita encebament previ.
 - C) L'acciona un motor hidràulic amb aigua, és submergible i no li cal encebament.
 - D) Està optimitzada per a cabals petits a molta alçada d'impulsió.
 
@@ -732,7 +860,7 @@ Què caracteritza una **turbobomba**?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-BOM-05 · 🟡 Mitjà**
+**P13-BOM-05 · 🟢 Bàsic**
 Com és la corba característica pressió/cabal d'una bomba **centrífuga**?
 - A) A més cabal, més pressió.
 - B) A més cabal, menys pressió.
@@ -743,18 +871,18 @@ Com és la corba característica pressió/cabal d'una bomba **centrífuga**?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-BOM-06 · 🟡 Mitjà**
+**P13-BOM-06 · 🟢 Bàsic**
 Quina forma té la corba pressió/cabal d'una bomba **volumètrica**?
-- A) La mateixa que la d'una centrífuga.
-- B) Una recta horitzontal: la pressió no varia mai.
-- C) Una corba descendent suau.
-- D) Gairebé una recta vertical: el cabal es manté pràcticament constant sigui quina sigui la pressió.
+- A) La mateixa que la d'una centrífuga: a més cabal, menys pressió.
+- B) Una recta horitzontal: la pressió és constant sigui quin sigui el cabal.
+- C) Una corba descendent suau, diferent per a cada velocitat de gir.
+- D) Gairebé una recta vertical: el cabal és pràcticament constant.
 
-*Solució:* **D)** — el **desplaçament positiu** fa que el cabal no depengui de la pressió. La pressió puja fins a un límit (la vàlvula de sobrepressió, o el trencament d'un component) mentre el cabal es manté, amb només una lleugera disminució a pressions molt altes per les **fuites internes**. *(§5.3.3)*
+*Solució:* **D)** — el **desplaçament positiu** fa que el **cabal sigui gairebé constant** independentment de la pressió, i la corba és **gairebé una recta vertical**. La pressió puja fins a un límit (vàlvula de sobrepressió o trencament d'un component), amb només una lleugera disminució del cabal a pressions molt altes per les **fuites internes**. *(§5.3.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-BOM-07 · 🔴 Avançat**
+**P13-BOM-07 · 🟡 Mitjà**
 Què és el **punt de funcionament** d'una instal·lació?
 - A) On es creuen la corba de la bomba i la corba resistent de la instal·lació.
 - B) La pressió màxima que dona la bomba amb totes les sortides de la instal·lació tancades.
@@ -765,18 +893,18 @@ Què és el **punt de funcionament** d'una instal·lació?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-BOM-08 · 🔴 Avançat**
-Què ens interessa **sobretot** d'un hidrant?
+**P13-BOM-08 · 🟡 Mitjà**
+Segons el manual, què interessa **sobretot** d'un hidrant quan s'hi alimenta una autobomba?
 - A) La seva capacitat de proveir cabal.
 - B) La pressió que dona en estàtic.
 - C) La seva velocitat de gir.
 - D) El diàmetre del ràcord de sortida.
 
-*Solució:* **A)** — la pressió ja l'aconseguim amb les nostres bombes; el que l'hidrant ha d'aportar és **cabal**. *Un hidrant que doni molta pressió en estàtic no implica que sigui bo:* n'hi ha que passen de 5 bar en estàtic però, en demanar aigua, cauen en picat i no donen més de **500 l/min** (canonada petita o llarga), davant d'un altre amb menys pressió estàtica que en subministra **2.500**. La seva corba és de l'estil de la d'una centrífuga, però només n'hi ha **una** (no hi ha velocitats de gir), per això «La seva velocitat de gir» no té sentit. *(§5.3.2)*
+*Solució:* **A)** — d'un hidrant ens interessa sobretot la **capacitat de proveir cabal**; la pressió ja l'aconseguim amb les nostres bombes. *Un hidrant que doni molta pressió en estàtic no implica que sigui bo:* n'hi ha que passen de 5 bar en estàtic però, en demanar aigua, cauen en picat i no donen més de **500 l/min**, davant d'un altre amb menys pressió estàtica que en subministra **2.500**. La seva corba és de l'estil de la d'una centrífuga, però només n'hi ha **una**, perquè no hi ha velocitats de gir. *(§5.3.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-BOM-09 · ⚫ Molt difícil**
+**P13-BOM-09 · 🔴 Avançat**
 Indica la resposta **INCORRECTA** sobre les bombes:
 - A) En una bomba centrífuga no hi ha estanquitat entre el rodet i la carcassa, i dona grans cabals a pressions moderades.
 - B) En una bomba volumètrica el cabal és gairebé constant independentment de la pressió, i la seva corba P/Q és gairebé una línia vertical.
@@ -787,7 +915,7 @@ Indica la resposta **INCORRECTA** sobre les bombes:
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-BOM-10 · 🔴 Avançat**
+**P13-BOM-10 · 🟡 Mitjà**
 Què és una bomba de dues etapes?
 - A) Una bomba amb dos rodets en paral·lel per doblar el cabal.
 - B) L'aigua d'un rodet passa a l'entrada axial d'un altre: més pressió.
@@ -798,7 +926,7 @@ Què és una bomba de dues etapes?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-BOM-11 · 🔴 Avançat**
+**P13-BOM-11 · 🟡 Mitjà**
 Quina diferència hi ha entre un rodet obert i un de tancat?
 - A) L'obert és més car i eficient; el tancat, per a líquids amb sediments.
 - B) L'obert és més senzill i per a sediments; el tancat, més eficient i car.
@@ -809,53 +937,75 @@ Quina diferència hi ha entre un rodet obert i un de tancat?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-BOM-12 · 🔴 Avançat**
+**P13-BOM-12 · 🟡 Mitjà**
 Què passa si es tanca la sortida d'una bomba volumètrica sense by-pass ni vàlvula de sobrepressió?
 - A) El rodet continua girant i l'aigua s'escalfa per l'agitació.
 - B) La bomba deixa de cebar i aspira aire.
-- C) La pressió augmentaria indefinidament.
+- C) La pressió augmenta indefinidament.
 - D) El cabal baixa a zero i la pressió es manté a la de treball.
 
 *Solució:* **C)** — a diferència de les centrífugues, les **volumètriques** fan avançar el líquid costi el que costi: si es tanca la sortida s'aturen o han de tenir un **by-pass o vàlvula de sobrepressió**, perquè si no **la pressió augmentaria infinitament**. L'escalfament per agitació és el de la **centrífuga** amb la sortida tancada. *(§5.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-BOM-13 · ⚫ Molt difícil**
+**P13-BOM-13 · 🔴 Avançat**
 Una bomba centrífuga treballa a 2.400 rpm en una instal·lació horitzontal: 17 bar i 340 l/min. Si la mateixa instal·lació ha de superar 100 m de desnivell, on s'equilibra el punt de funcionament?
 - A) 27 bar i 340 l/min: la pressió puja exactament 10 bar.
 - B) 27 bar i 180 l/min, el cabal que dona la bomba a 27 bar.
 - C) 26 bar i 325 l/min, igual que si augmentés la velocitat de gir.
-- D) 22 bar i 270 l/min.
+- D) 22 bar i 270 l/min: amb menys cabal baixen les pèrdues.
 
 *Solució:* **D)** — amb 100 m de desnivell (10 bar estàtics) el nou punt **no** és 10 bar per sobre: a 27 bar la bomba només dona ~180 l/min i, amb tan poc cabal, les **pèrdues disminueixen**; s'equilibra a **22 bar i 270 l/min**. Els 26 bar i 325 l/min són el resultat de pujar a 2.800 rpm sense desnivell. *(§5.3.4)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P13-BOM-14 · ⚫ Molt difícil**
+Assenyala la resposta **CORRECTA** sobre la bomba de pistons axials utilitzada en oleohidràulica:
+- A) Els pistons treballen contra un pla inclinat, i l'entrada i la sortida del fluid es fan per vàlvules antiretorn.
+- B) En la de desplaçament variable, amb el plat a 0° el cabal és màxim, i inclinant-lo al revés s'inverteix el flux.
+- C) En la de desplaçament variable, amb el plat a 0° el cabal és zero, i inclinant-lo al revés s'inverteix el flux.
+- D) L'angle del pla inclinat determina la cursa dels pistons, i la bomba porta vàlvules d'entrada i de sortida.
+
+*Solució:* **C)** — en la bomba de **desplaçament variable (plat oscil·lant)**, amb el plat **a 0° (perpendicular) el cabal és zero**; com més s'inclina, més desplaçament i més cabal, i amb **angles negatius s'inverteix el sentit** del fluid. La bomba de pistons axials **no té vàlvules**: l'entrada i la sortida es fan per **lluernes**; l'angle del pla sí que determina la cursa, però l'afirmació hi afegeix unes vàlvules que no té. *(§5.2.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P13-BOM-15 · ⚫ Molt difícil**
+Una bomba centrífuga treballa a 2.400 rpm donant 20 bar amb 300 l/min, segons la corba d'exemple del manual. En obrir una segona sortida, el cabal demanat puja a 400 l/min. Quina pressió dona ara la bomba i a quin règim cal pujar-la per tornar a tenir 20 bar amb aquest cabal?
+- A) Uns 10 bar; cal pujar-la a uns 3.000 rpm.
+- B) Uns 10 bar; cal pujar-la a uns 2.800 rpm.
+- C) Uns 30 bar; cal baixar-la a uns 2.000 rpm.
+- D) Es mantenen els 20 bar; no cal tocar el règim.
+
+*Solució:* **B)** — en una centrífuga, **a més cabal, menys pressió**: a 2.400 rpm, si el cabal puja de 300 a **400 l/min**, la pressió cau a **10 bar**. Per mantenir **20 bar amb 400 l/min** cal augmentar el règim a **2.800 rpm**. Els 3.000 rpm són els que calen per tenir 300 l/min a **30 bar**, una altra lectura de la mateixa corba; i la pressió no pot pujar ni mantenir-se en augmentar el cabal amb el mateix règim. *(§5.3.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
 ### 9. Instal·lacions: mànegues, manegots i llances *(§6)*
 
 **P13-INS-01 · 🟢 Bàsic**
-Assenyala la resposta **CORRECTA** respecte al **ràcord Barcelona**:
-- A) És asimètric: cal un ràcord mascle i un de femella.
-- B) Necessita 2 claus de ganxo per acoblar-lo.
-- C) Es pot desconnectar amb la mànega sota pressió.
-- D) És simètric i sota pressió no es pot desconnectar.
+Assenyala la resposta **CORRECTA** respecte al ràcord Barcelona de les mànegues de Bombers:
+- A) És simètric i cal acoblar-lo amb 2 claus de ganxo.
+- B) És asimètric (mascle i femella) i, sota pressió, no es pot desconnectar.
+- C) S'acobla sense eines i és estanc amb pressió relativa negativa.
+- D) És simètric, s'acobla sense eines i sota pressió no es desconnecta.
 
-*Solució:* **D)** — el **ràcord Barcelona** és **simètric** —qualsevol ràcord de la mateixa mida connecta amb un altre—, s'acobla **sense eines**, és estanc gràcies a la junta de goma i **sota pressió no es pot desconnectar**, que és precisament la seva garantia de seguretat. Les **2 claus de ganxo** són del ràcord **Storz**, el dels manegots d'aspiració. *(§6.1 · §6.2)*
+*Solució:* **D)** — el **ràcord Barcelona** és **simètric** (qualsevol ràcord de la mateixa mida connecta amb un altre), s'acobla i es desacobla **sense eines**, és estanc gràcies a la junta de goma i **sota pressió no es pot desconnectar**. Les **2 claus de ganxo** són del ràcord **Storz** dels manegots, que s'usa precisament perquè el Barcelona **no garanteix l'estanquitat amb pressions relatives negatives**. *(§6.1 · §6.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-INS-02 · 🟡 Mitjà**
+**P13-INS-02 · 🟢 Bàsic**
 Per què als manegots d'aspiració no s'hi fa servir el ràcord Barcelona?
-- A) Perquè no aguantaria les pressions de treball de la bomba.
-- B) Perquè no garanteix l'estanquitat amb pressions relatives **negatives.**
+- A) Perquè no aguantaria les pressions de treball de la bomba en la impulsió.
+- B) Perquè no garanteix l'estanquitat amb pressions relatives negatives.
 - C) Perquè pesa massa per a un manegot semirígid.
 - D) Perquè no és simètric i costa d'acoblar.
 
-*Solució:* **B)** — en aspiració treballem amb **depressió** (pressió relativa negativa) i el Barcelona no hi és estanc; per això s'usen els **ràcords Storz**, que necessiten 2 claus de ganxo. I per això mateix les mànegues flexibles no serveixen per aspirar: **col·lapsarien**. *(§6.2)*
+*Solució:* **B)** — en aspiració es treballa amb **depressió** (pressió relativa negativa) i el Barcelona **no garanteix l'estanquitat** en aquestes condicions; per això els manegots porten **ràcords Storz**, que necessiten 2 claus de ganxo. Per la mateixa depressió, les mànegues flexibles no serveixen per aspirar: **col·lapsarien**. *(§6.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-INS-03 · 🟡 Mitjà**
+**P13-INS-03 · 🟢 Bàsic**
 Quina funció fa la **vàlvula de peu** ("pinya") a l'extrem del manegot?
 - A) Regular el cabal d'entrada a la bomba.
 - B) Mantenir la secció circular del manegot.
@@ -866,29 +1016,29 @@ Quina funció fa la **vàlvula de peu** ("pinya") a l'extrem del manegot?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-INS-04 · 🟡 Mitjà**
-Quines pressions corresponen a cada diàmetre de mànega?
-- A) 25 mm → 18 bar · 45 mm → 20 bar · 70 mm → 40 bar.
-- B) Les tres treballen a 20 bar.
+**P13-INS-04 · 🟢 Bàsic**
+Segons el manual, quines pressions corresponen a cada diàmetre de mànega?
+- A) 25 mm → 18 bar de prova · 45 mm → 20 bar de prova · 70 mm → 40 bar de treball.
+- B) Les tres tenen la mateixa pressió de prova, de 20 bar, perquè són de baixa pressió.
 - C) 25 mm → 40 bar de treball · 45 mm → 20 bar de prova · 70 mm → 18 bar de prova.
-- D) 25 mm → 20 bar · 45 mm → 40 bar · 70 mm → 18 bar.
+- D) 25 mm → 20 bar de prova · 45 mm → 40 bar de treball · 70 mm → 18 bar de prova.
 
-*Solució:* **C)** — les mànegues de **25 mm** poden anar amb bombes d'**alta pressió**, amb **40 bar de treball**; les de **45** i **70 mm** són de **baixa pressió**, amb pressió de **prova** de **20** i **18 bar** respectivament. La regla que ho fixa tot és que com més **gran** és el diàmetre, **menys** pressió admet: qualsevol combinació que posi els 40 bar al 70 mm té l'ordre invertit. *(§6.1.1 · §6.1.2 · §6.1.3)*
-
-> **PAU** — ⬜ pendent · Feedback:
-
-**P13-INS-05 · 🟡 Mitjà**
-Quina diferència hi ha entre una llança de **cabal variable** i una **selectora**?
-- A) La variable permet regular el cabal i la forma del raig per separat.
-- B) La variable té un únic mecanisme que canvia cabal i forma del raig alhora; la selectora els regula de manera independent.
-- C) La selectora manté la pressió constant a la punta.
-- D) La variable només serveix per a incendis forestals.
-
-*Solució:* **B)** — a la de **cabal variable**, girant el capçal es modifiquen **simultàniament** el cabal i la forma. La **selectora** sol tenir **tres comandaments** independents: vàlvula de bola, capçal giratori i selector de cabal (amb una posició **FLUSH** de màxima obertura que **no és cabal de treball**, serveix per expulsar brutícia). El parany és «La selectora manté la pressió constant a la punta»: la que manté la **pressió constant a la punta** és l'**automàtica**. *(§6.3.3)*
+*Solució:* **C)** — les mànegues de **25 mm** poden treballar amb bombes d'**alta pressió**, amb una **pressió de treball de 40 bar**; les de **45 mm** s'usen amb bombes de baixa pressió i tenen una **pressió de prova de 20 bar**; i les de **70 mm**, una **pressió de prova de 18 bar**. Compte: per a la de 25 mm el manual dona la pressió de **treball**, i per a les altres dues, la de **prova**. *(§6.1.1 · §6.1.2 · §6.1.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-INS-06 · 🟡 Mitjà**
+**P13-INS-05 · 🟢 Bàsic**
+Quina diferència hi ha entre una llança de **cabal variable** i una llança **selectora** de cabal?
+- A) La variable regula cabal i forma per separat; la selectora, amb un sol comandament.
+- B) La variable canvia cabal i forma alhora; la selectora, de manera independent.
+- C) La selectora manté constant la pressió en punta; la variable, el cabal.
+- D) La variable només s'utilitza en incendis forestals; la selectora, en urbans.
+
+*Solució:* **B)** — a la de **cabal variable** hi ha un únic mecanisme: en girar el capçal es modifiquen **simultàniament** el cabal i la forma del raig. La **selectora** els regula **de manera independent**, amb tres comandaments: vàlvula de bola, capçal giratori i selector de cabal (amb una posició **FLUSH** que **no és cabal de treball**). Mantenir la **pressió constant en punta** és propi de la llança **automàtica**. *(§6.3.3)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P13-INS-06 · 🟢 Bàsic**
 Quina forma de raig és la que **absorbeix més calor** de l'incendi?
 - A) El con d'atac.
 - B) El raig tens.
@@ -899,7 +1049,7 @@ Quina forma de raig és la que **absorbeix més calor** de l'incendi?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-INS-07 · 🟡 Mitjà**
+**P13-INS-07 · 🟢 Bàsic**
 A quina pressió es refereix habitualment el **cabal nominal** amb què es classifiquen les llances?
 - A) A 3 bar.
 - B) A 10 bar.
@@ -910,9 +1060,9 @@ A quina pressió es refereix habitualment el **cabal nominal** amb què es class
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-INS-08 · 🔴 Avançat**
+**P13-INS-08 · 🟡 Mitjà**
 Quina limitació tenen els **monitors portàtils**?
-- A) Poden treballar en qualsevol angle sempre que la pressió no passi de 6 bar.
+- A) Poden treballar en qualsevol angle vertical sempre que la pressió no passi de 6 bar en punta.
 - B) Han d'anar ancorats i no poden treballar per sota d'uns 30°–35° respecte a l'horitzontal.
 - C) No cal ancorar-los si el cabal és baix.
 - D) Es poden fer servir sense ancorar si la mànega és de 25 mm.
@@ -921,40 +1071,40 @@ Quina limitació tenen els **monitors portàtils**?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-INS-09 · 🔴 Avançat**
-En les llances d'escuma, què diferencia la **baixa** de la **mitja expansió**?
-- A) La baixa incorpora més aire i genera molt més volum d'escuma, però arriba bastant més a prop.
-- B) La mitja té més distància de projecció que la baixa.
-- C) La baixa només es pot fer servir amb mànegues de 70 mm.
-- D) La baixa incorpora poc aire i arriba més lluny; la mitja fa més volum però arriba menys.
+**P13-INS-09 · 🟡 Mitjà**
+En les llances d'escuma, què diferencia la de **baixa** expansió de la de **mitja** expansió?
+- A) La baixa incorpora més aire i produeix més volum d'escuma, amb menys abast de projecció.
+- B) La mitja té més abast de projecció i més adherència en superfícies verticals que la baixa.
+- C) La baixa només es pot utilitzar amb llances d'escuma de 70 mm.
+- D) La baixa incorpora poc aire i té més abast; la mitja fa més volum però menys abast.
 
-*Solució:* **D)** — per la mànega arriba l'**escumant** (aigua + escumogen) i és a la mateixa llança on s'hi afegeix l'**aire** que genera l'escuma; el **grau d'expansió** és justament la quantitat d'aire incorporada. La **baixa** en porta poca: més distància de projecció (encara que menys que amb aigua sola) i bona adherència vertical. La **mitja** en porta més: molt més volum, menys abast. Atribuir **més volum** a la baixa o **més abast** a la mitja és invertir exactament les dues característiques. ⚠️ Per obtenir escuma de qualitat cal treballar amb la **pressió d'entrada recomanada pel fabricant**, que és el que condiciona la correcta incorporació d'aire. *(§6.3.5)*
+*Solució:* **D)** — per la mànega arriba l'**escumant** (aigua + escumogen) i la llança hi incorpora **aire**; les llances es classifiquen pel **grau d'expansió** (coeficient d'expansió) de l'escuma. La de **baixa expansió** incorpora **poca quantitat d'aire**: **més abast de projecció** (inferior, però, al del raig d'aigua sola) i bona **adherència en superfícies verticals**. La de **mitja expansió** incorpora més aire i genera **molt més volum** d'escuma, però amb **menys abast de projecció**. Atribuir més volum a la baixa o més abast a la mitja inverteix les dues propietats; i n'hi ha de 25, 45 i 70 mm. *(§6.3.5)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-INS-10 · 🔴 Avançat**
-Assenyala la resposta **CORRECTA** respecte a les obertures de les formes de raig:
+**P13-INS-10 · 🟡 Mitjà**
+Assenyala la resposta **CORRECTA** respecte a les obertures de les formes de raig d'una llança:
 - A) El con d'atac arriba fins als 120°, i la cortina de protecció fins als 50°.
-- B) El **con d'atac** s'obre fins a uns **50°**, i la **cortina de protecció** va **dels 50° als 120°–130°**.
-- C) Totes dues formes comparteixen la mateixa obertura i es diferencien pel cabal.
+- B) El con d'atac s'obre fins a uns 50°, i la cortina va dels 50° als 120°–130°.
+- C) Totes dues formes tenen la mateixa obertura i només es diferencien pel cabal.
 - D) La cortina de protecció és la forma que absorbeix més calor de l'incendi.
 
-*Solució:* **B)** — el **con d'atac** s'eixampla fins a uns **50°**: abasta més superfície però menys distància, i és **la forma en què s'absorbeix més calor** de l'incendi. La **cortina de protecció** —ventall o pantalla— és un con molt més obert, **a partir dels 50° i fins als 120°–130°**, i el seu propòsit és un altre: **protegir persones, béns o zones de la radiació** del foc. *(§6.3.1)*
+*Solució:* **B)** — el **con d'atac** s'eixampla fins a uns **50°**: abasta més superfície però menys distància, i és **la forma en què s'absorbeix més calor** de l'incendi. La **cortina de protecció** (ventall o pantalla) és un con molt més obert, **a partir dels 50° i fins a la màxima obertura (120°–130°)**, i serveix per **protegir persones, béns o zones de la radiació** del foc. *(§6.3.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-INS-11 · 🔴 Avançat**
+**P13-INS-11 · 🟡 Mitjà**
 Quin requisit tenen els **monitors portàtils** abans de posar-los en servei, i com funciona el seu sistema d'oscil·lació?
 - A) Només cal connectar-los a una línia de 70 mm; l'oscil·lació és sempre manual.
 - B) Cal purgar la línia; l'oscil·lació la mou un motor elèctric independent.
-- C) Han d'anar **ancorats a un punt fix o estaca**, i l'oscil·lació la mou una **turbina accionada per la mateixa aigua**.
-- D) Han d'anar lastrats amb sacs de sorra; l'oscil·lació es controla per ràdio.
+- C) Han d'anar ancorats a un punt fix o estaca; l'oscil·lació la mou una turbina d'aigua.
+- D) Han d'anar lastrats amb sacs de sorra; l'oscil·lació es controla per ràdio des del vehicle.
 
-*Solució:* **C)** — els monitors portàtils **han d'estar ancorats a un punt fix o a una estaca** abans d'entrar en servei, perquè treballen amb **grans cabals** i la reacció és massa elevada per controlar-la manualment. Alguns incorporen **sistema d'oscil·lació** —moviment continu de costat a costat entre dos límits— accionat per una **turbina moguda per la mateixa aigua**. Per això el seu moviment vertical està limitat i **no poden treballar per sota de 30°–35°** respecte de l'horitzontal. *(§6.3.4)*
+*Solució:* **C)** — els monitors portàtils **han d'estar ancorats a un punt fix o a una estaca** abans de posar-los en servei, perquè treballen amb grans cabals i una reacció massa elevada per controlar-la manualment. Alguns incorporen **sistema d'oscil·lació** (moviment continu de costat a costat entre dos límits), accionat per una **turbina moguda per la mateixa aigua**. A més, el moviment vertical està limitat: no poden treballar per sota d'uns **30°–35°** respecte a l'horitzontal. *(§6.3.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-INS-12 · ⚫ Molt difícil**
+**P13-INS-12 · 🔴 Avançat**
 Assenyala la resposta **CORRECTA** sobre les mànegues i les llances:
 - A) La mànega de 45 mm té una pressió de prova de 20 bar, i hi caben gairebé 4 litres per metre lineal.
 - B) El con d'atac arriba fins a uns 50° d'obertura, i és la forma de raig amb què s'absorbeix menys calor de l'incendi.
@@ -965,18 +1115,18 @@ Assenyala la resposta **CORRECTA** sobre les mànegues i les llances:
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-INS-13 · 🔴 Avançat**
+**P13-INS-13 · 🟡 Mitjà**
 Quina forma de raig fa una cortina de protecció i per a què s'utilitza?
-- A) Un con de fins a 50°, per absorbir el màxim de calor.
-- B) Un raig tens, per arribar lluny i remoure el combustible.
-- C) Un con de 50° a 120–130°, per protegir de la radiació.
+- A) Un con de fins a 50°, per absorbir el màxim de calor de l'incendi.
+- B) Un raig tens, per assolir la màxima distància de projecció.
+- C) Un con de 50° a 120°–130°, per protegir de la radiació del foc.
 - D) Un con de 30° a 35°, per evitar que el monitor llisqui enrere.
 
-*Solució:* **C)** — la **cortina de protecció** (ventall o pantalla) és un **con molt obert, a partir dels 50° fins a la màxima obertura (120°–130°)**, i protegeix persones, béns o zones de la **radiació** del foc. El con d'atac (fins a 50°) és el que absorbeix més calor. *(§6.3.1)*
+*Solució:* **C)** — la **cortina de protecció** (ventall o pantalla) és un **con molt obert, a partir dels 50° fins a la màxima obertura (120°–130°)**, i protegeix persones, béns o zones de la **radiació** del foc. El **con d'atac** (fins a 50°) és el que absorbeix més calor, i el raig tens dona la màxima distància de projecció i força d'impacte. *(§6.3.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-INS-14 · 🔴 Avançat**
+**P13-INS-14 · 🟡 Mitjà**
 Quins diàmetres de manegot té Bombers i amb quin ràcord es connecten?
 - A) De 110 mm a les autobombes i 80 mm a les motobombes, amb ràcord Storz.
 - B) De 70 mm a totes les bombes, amb ràcord Barcelona.
@@ -987,13 +1137,35 @@ Quins diàmetres de manegot té Bombers i amb quin ràcord es connecten?
 
 > **PAU** — ⬜ pendent · Feedback:
 
-**P13-INS-15 · ⚫ Molt difícil**
-Indica la resposta INCORRECTA sobre les mànegues de bombers:
+**P13-INS-15 · 🔴 Avançat**
+Indica la resposta **INCORRECTA** sobre les mànegues de Bombers:
 - A) Les de 25 mm treballen fins a 40 bar i hi cap mig litre per metre.
-- B) Les de 45 mm tenen pressió de prova de 20 bars i hi caben 30 litres per tram.
-- C) Les de 70 mm, amb prova de 18 bars, són les més usades amb llança.
+- B) Les de 45 mm tenen pressió de prova de 20 bar i hi caben 30 litres per tram de 20 m.
+- C) Les de 70 mm, amb prova de 18 bar, són les més usades en línies d'atac amb llança.
 - D) Les capes 1a i 3a són impermeables, i la 2a dona la resistència a la pressió.
 
-*Solució:* **C)** — és falsa perquè les de **70 mm** són les més utilitzades per **alimentar cisternes i monitors**; el seu pes i poca maniobrabilitat les fan **poc adequades per a línies d'atac amb llança**. La resta és literal: 25 mm a **40 bar** i **0,5 l/m**, 45 mm amb prova de **20 bars** i **30 l** per tram, i les **capes 1a i 3a** impermeables amb la **2a** resistent. *(§6.1)*
+*Solució:* **C)** — és falsa perquè les de **70 mm** són les més utilitzades per **alimentar cisternes i monitors**; el seu pes i poca maniobrabilitat les fan **poc adequades per a línies d'atac amb llança**. La resta és literal: 25 mm a **40 bar** i **0,5 l/m**, 45 mm amb prova de **20 bar** i **30 l** per tram, i les **capes 1a i 3a** impermeables amb la **2a** resistent. *(§6.1)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P13-INS-16 · ⚫ Molt difícil**
+Un binomi treballa amb una llança selectora de 45 mm i el bomber de punta nota que la reacció del raig és difícil de controlar. Mantenint la mateixa llança, quina combinació de canvis redueix la reacció?
+- A) Baixar la pressió, seleccionar un cabal menor i obrir el con.
+- B) Pujar la pressió, seleccionar un cabal menor i obrir el con.
+- C) Baixar la pressió, seleccionar un cabal major i obrir el con.
+- D) Baixar la pressió, seleccionar un cabal menor i passar a raig tens.
+
+*Solució:* **A)** — per a una mateixa llança, la **reacció del raig** depèn de tres factors: a **més pressió**, més velocitat i més reacció; a **més cabal**, més massa d'aigua en moviment i més reacció; i amb un **con molt obert** la reacció és sensiblement menor que amb **raig tens**, on tota la força va cap endavant. Cal, doncs, **baixar la pressió, reduir el cabal i obrir el con**. Cada distractor inverteix un dels tres factors. A més, les llances de més de 25 mm solen requerir el suport del segon bomber del binomi. *(§6.3.2)*
+
+> **PAU** — ⬜ pendent · Feedback:
+
+**P13-INS-17 · ⚫ Molt difícil**
+Indica la resposta **INCORRECTA** sobre les mànegues de Bombers:
+- A) Els trams habituals són de 20 m, però per alimentar autobombes des d'hidrant n'hi ha de 5 o 10 m.
+- B) La capa exterior és groga per ser més visible i resisteix l'abrasió, els productes químics i la flama.
+- C) Amb pressions elevades el diàmetre augmenta lleugerament, i això redueix una mica la pèrdua de càrrega.
+- D) Per a les autoescales es fabriquen trams més curts, de 5 o 10 m, perquè pesin menys en alçada.
+
+*Solució:* **D)** — és falsa: per a les **autoescales** es fabriquen trams **més llargs, de 30 o 40 m**; els de **5 o 10 m** són per a l'**alimentació d'autobombes des de l'hidrant**. La resta és literal: el tram habitual és de **20 m**; la **capa exterior groga** protegeix de talls i abrasió i és resistent als productes químics, a la flama i a les altes temperatures; i l'elasticitat fa que el diàmetre augmenti lleugerament amb la pressió, cosa que redueix una mica la pèrdua de càrrega i acumula energia elàstica. *(§6.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
