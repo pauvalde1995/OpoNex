@@ -436,7 +436,7 @@ SIMULACRE_SPECS = { complet:{preguntes:100,minuts:120}, mig:{preguntes:50,minuts
 | 2 | **Simulacre** | `SimulacreOptions` (formato fijo) | ✅ |
 | 3 | **Examen oficial** | tria la convocatòria (2019.1 … 2025) → `test-run?mode=oficial&examen=81/23` | ✅ com un simulacre |
 | 4 | **Vocabulari** | `TestConfigurator` (temes + Format, sense sucre) → `test-run?mode=vocabulari` | ❌ |
-| 5 | **Fórmules i magnituds** | botó «Obrir la xuleta» → `/xuleta` | — |
+| 5 | Icona d'Opovers a la barra de pestanyes — ❌ **descartat (Pau, 10/12/2026)**: es va provar la V (opció C) i s'entenen millor la casa, la mancuerna i el llibre. La V es queda a les capçaleres de Fit i Study | `(tabs)/_layout.tsx` | ❌ Descartat |
 
 - Los 5 comparten **`FormatFields`** (nº preguntes + temps) y **`StartTestButton`**: una sola copia, no cinco. Añadir un 6º = una entrada en `testPurposes.ts` + un `case` en la pantalla.
 - **Solo el Test clàssic lleva el toggle "Ets de sucre"** (es el único que da nota); los otros muestran *"No dona nota per a la mitjana"* para que el hueco no quede mudo.
