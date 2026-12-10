@@ -1130,7 +1130,7 @@ Quin òrgan territorial de la SG Operativa dirigeix i inspecciona els parcs i la
 - C) Les unitats territorials dirigeixen i inspeccionen els parcs; l'Àrea d'Operacions fa la direcció estratègica.
 - D) L'Àrea d'Operacions dirigeix i inspecciona els parcs; les unitats territorials fan la direcció estratègica.
 
-*Solució:* **B)** — l'**Àrea d'Operacions** **dirigeix i inspecciona els parcs** i la Sala Territorial de la regió *(art. 57)*, i les **regions d'emergències** fan la **direcció estratègica** al territori *(art. 56)*. Les **unitats territorials** són el **nivell operatiu intermedi** *(art. 58)*. *(§2.4)*
+*Solució:* **B)** — l'**Àrea d'Operacions** **dirigeix i inspecciona els parcs** i la Sala Territorial de la regió *(art. 57)*, i les **regions d'emergències** fan la **direcció estratègica** al territori *(art. 56)*. L'art. 56 també diu que les regions **dirigeixen** els parcs, però la **inspecció** és de l'Àrea d'Operacions, i la direcció estratègica no és mai de l'Àrea: per això la A és falsa. Les **unitats territorials** són el **nivell operatiu intermedi** *(art. 58)*. *(§2.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

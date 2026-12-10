@@ -143,7 +143,7 @@ Quina parella de generació d'incendis i resposta és correcta?
 - C) Tercera: intensitat i focus secundaris a distància; resposta amb anàlisi i foc tècnic.
 - D) Quarta: simultaneïtat de diversos grans incendis; resposta amb coordinació interterritorial.
 
-*Solució:* **C)** — la **tercera generació (1980-2000)** es caracteritza per la **intensitat i els focus secundaris a distància**, i la resposta és l'**anàlisi tècnic i el foc tècnic**. A la **primera** la solució són els **tallafocs i la sectorització**; a la **segona**, més recursos i desplegament immediat; la **simultaneïtat** és de la **cinquena**. *(§1.4)*
+*Solució:* **C)** — la **tercera generació (1980-2000)** es caracteritza per la **intensitat i els focus secundaris a distància**, i la resposta és l'**anàlisi tècnic i el foc tècnic**. Cada distractor encerta un element i falla l'altre: la **primera** (1950-1970) sí que és la de la **continuïtat del combustible**, però la seva solució van ser els **tallafocs i la sectorització**; la **segona** (1970-1980) sí que és la de la **velocitat de propagació**, però la solució van ser **més recursos i desplegament immediat**; i la **coordinació interterritorial** respon a la **simultaneïtat**, que és de la **cinquena** (2010), no de la quarta, que és la de la **interfície urbana-forestal**. *(§1.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -734,7 +734,7 @@ Un foc avança amb alineació 3/3 i arriba a una carena on el vessant de darrere
 - C) Un canvi a millor: el foc s'afeblirà, és una oportunitat.
 - D) És un punt crític on cal replegar-se, perquè hi haurà plena alineació.
 
-*Solució:* **C)** — en passar a un vessant amb **menys pendent a favor, més ombra i protegit del vent**, les forces deixen d'alinear-se: és un **punt de canvi a millor**, on el foc **s'afebleix** i hi ha una **oportunitat** d'actuació. A pitjor seria més sol, pendent positiu i vent frontal. *(§3.3.3)*
+*Solució:* **C)** — en passar la carena, el foc entra en un vessant **obac** (orientació freda: 0), **baixa** en lloc de pujar (pendent: 0) i és **protegit del vent** (vent: 0): l'alineació cau de 3/3 cap a 0/3. És un **punt de canvi a millor** (menys pendent, més ombra, protegit del vent), on el foc **s'afebleix** i hi ha una **oportunitat** d'actuació. A pitjor seria el contrari: més exposició solar, pendent positiu i vent frontal, amb risc de salt o flameig sobtat (A). La B és falsa perquè l'alineació suma **tres** factors (orientació, pendent i vent), no només el vent; i la D confon el canvi a millor amb un **punt crític**, que és on el foc s'intensifica. *(§3.3.1 · §3.3.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -1103,7 +1103,7 @@ Assenyala la resposta **CORRECTA** sobre el protocol LACES:
 - C) En castellà es coneix com a OACEL, i la L vol dir «Línia de defensa».
 - D) Les rutes d'escapament es decideixen en el moment d'iniciar la retirada.
 
-*Solució:* **B)** — tota maniobra comença des d'un **punt d'ancoratge** que **el foc no pugui superar** (carreteres, tallafocs, rius, zones cremades). La zona de seguretat té un radi de **4 vegades l'alçada de flama**; la **L** és **Lookout** (guaita); i les rutes d'escapament s'han de conèixer **per endavant**. *(§5.4)*
+*Solució:* **B)** — tota maniobra comença des d'un **punt d'ancoratge** que **el foc no pugui superar** (carreteres, tallafocs, rius, zones ja cremades): és la **A** del LACES (*Anchor point*, ampliada amb *Awareness*). Les altres fallen: la **zona de seguretat** (*Safety zones*) ha de tenir, com a norma, un radi de **4 vegades l'alçada de flama esperada**, no 2; en castellà sí que es coneix com a **OACEL**, però la **L** del LACES és **Lookout** (guaita, observador permanent), no cap «línia de defensa»; i les **rutes d'escapament** s'han de conèixer **per endavant**, planificades i senyalitzades, no decidir-les en el moment de la retirada. *(§5.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

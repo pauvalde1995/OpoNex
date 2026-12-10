@@ -165,7 +165,7 @@ Una bombera rep la radiació d'un objecte calent, que es pot considerar una font
 - C) Es multiplica per 16.
 - D) Es multiplica per 4.
 
-*Solució:* **D)** — la intensitat **es multiplica per 4**. Calen dues lleis alhora: la potència radiada creix amb la **quarta potència de la temperatura** (`E ∝ T⁴`: doblar T la multiplica per 2⁴ = **16**) i la intensitat rebuda és **inversament proporcional al quadrat de la distància** (`I ∝ 1/d²`: doblar la distància la divideix per 2² = **4**). El resultat és 16 / 4 = **4**. Els paranys: oblidar la quarta potència i tractar la temperatura com a lineal (×2 / 4 = la meitat), quedar-se només amb la temperatura (×16) o creure que el doble de temperatura i el doble de distància s'anul·len. *(§9.1.3)*
+*Solució:* **D)** — la intensitat **es multiplica per 4**. Calen dues lleis alhora: la potència radiada creix amb la **quarta potència de la temperatura absoluta** (llei de Stefan-Boltzmann) (`E ∝ T⁴`: doblar T la multiplica per 2⁴ = **16**) i la intensitat rebuda és **inversament proporcional al quadrat de la distància** (`I ∝ 1/d²`: doblar la distància la divideix per 2² = **4**). El resultat és 16 / 4 = **4**. Els paranys: oblidar la quarta potència i tractar la temperatura com a lineal (×2 / 4 = la meitat), quedar-se només amb la temperatura (×16) o creure que el doble de temperatura i el doble de distància s'anul·len. *(§9.1.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -209,7 +209,7 @@ Amb 60 litres d'escumogen dosificat al 6 % i un coeficient d'expansió de 10:1, 
 - C) 10 m³.
 - D) 3,6 m³ d'escuma de baixa expansió.
 
-*Solució:* **C)** — 60 L al **6 %** donen 60 / 0,06 = **1.000 L de solució escumant**; amb expansió **10:1**, 1.000 × 10 = **10.000 L = 10 m³** d'escuma. *(§13.2.2)*
+*Solució:* **C)** — el **coeficient d'expansió** és el quocient **volum d'escuma / volum de solució escumant** (aigua + escumogen), no el de l'escumogen sol. Pas 1: amb una dosificació del **6 %**, els 60 L d'escumogen són el 6 % de la solució → 60 / 0,06 = **1.000 L de solució** (940 L d'aigua + 60 L d'escumogen). Pas 2: amb expansió **10:1**, 1.000 × 10 = **10.000 L = 10 m³** d'escuma, que és de **baixa expansió** (fins a 20:1). Els paranys: aplicar l'expansió a l'escumogen sol (60 × 10 = 600 L); quedar-se amb la solució sense expandir-la (1.000 L); o multiplicar pel percentatge en lloc de dividir-hi (60 × 6 × 10 = 3.600 L = 3,6 m³), encara que el tipus «baixa expansió» sigui correcte. *(§13.2.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

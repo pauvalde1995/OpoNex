@@ -156,7 +156,7 @@ En el marc internacional de recerca i rescat urbà, quina parella de concepte i 
 - C) USAR: grup de la UE per a terratrèmols.
 - D) STRAC: classificació de cinc categories d'equips.
 
-*Solució:* **A)** — l'**OSOCC** (On-Site Operations Coordination Centre) és el sistema de l'ONU que **coordina sobre el terreny** els equips USAR. L'**INSARAG** és el grup assessor que fixa guies i estàndards; els **USAR** es classifiquen en **tres categories**. *(§1.2)*
+*Solució:* **A)** — l'**OSOCC** (*On-Site Operations Coordination Centre*) és el sistema de **coordinació sobre el terreny** de l'ONU a través del qual es coordinen els equips USAR. Les altres parelles estan mal definides: l'**INSARAG** no és un equip, sinó el **Grup Assessor Internacional de Recerca i Rescat**, creat sota Nacions Unides arran de Ciutat de Mèxic (1985) i Armènia (1988), que fixa guies, criteris de classificació i estàndards mínims; **USAR** (*Urban Search and Rescue*) designa els **equips de recerca i rescat urbà**, no un grup de la UE; i l'**STRAC** és la **certificació** per al Mecanisme Europeu de Protecció Civil que el GREC va començar el 2025, mentre que els equips USAR es classifiquen en **tres** categories (lleugers, mitjans i pesats), no en cinc. *(§1.2 · §1.3.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

@@ -1115,7 +1115,7 @@ Indica la resposta **INCORRECTA** sobre els elements d'una xarxa d'evacuació d'
 - C) El sifó és un tub en forma d'«U» invertida que desguassa per gravetat, i funciona encara que no estigui ple.
 - D) Les càmeres de neteja acumulen petites aportacions d'aigua i les alliberen de cop per netejar les canonades.
 
-*Solució:* **C)** — és falsa perquè el **sifó necessita estar ple**: la columna de líquid d'una branca ha d'arrossegar la de l'altra, i funciona mentre el nivell de sortida estigui per sota de la superfície lliure del dipòsit. Sí que és un tub en «U» invertida que desguassa per gravetat. La resta és literal: els **sobreeixidors** de les xarxes unitàries deriven l'excés de pluja a un curs natural, els **ràpids** controlen la velocitat on el pendent és massa pronunciat, i les **càmeres de neteja** alliberen l'aigua de manera sobtada per netejar les canonades. *(§3.2.1)*
+*Solució:* **C)** — és falsa perquè el **sifó necessita estar ple** (encebat): el pes de la columna de líquid de la branca de sortida crea una depressió al punt alt que fa pujar el líquid per la branca d'entrada (la columna d'una branca arrossega la de l'altra); si hi entra aire i la columna es trenca, el flux s'atura. Funciona mentre la sortida estigui **per sota de la superfície lliure del dipòsit**: aquesta diferència d'alçada és el que l'impulsa. Sí que és un tub en «U» invertida que desguassa per gravetat. La resta és literal: els **sobreeixidors** de les xarxes unitàries deriven l'excés de pluja a un curs natural, els **ràpids** controlen la velocitat on el pendent és massa pronunciat, i les **càmeres de neteja** alliberen l'aigua de manera sobtada per netejar les canonades. *(§3.2.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

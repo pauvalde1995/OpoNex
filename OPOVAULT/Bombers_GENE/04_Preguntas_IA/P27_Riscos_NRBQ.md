@@ -723,7 +723,7 @@ Quina parella de maniobra i objectiu és correcta?
 - C) Diluir: la mitigació més recomanable per a qualsevol producte.
 - D) Recipient de fortuna: tapar un embornal amb lona i sorra.
 
-*Solució:* **A)** — **despressuritzar** és reduir la pressió d'un dipòsit de gas liquat escalfat **obrint controladament una vàlvula de fase gas**. El **confinament** manté la població a l'interior; **diluir** és **poc recomanable**; i tapar amb lona i sorra és el **tap**, no el recipient de fortuna. *(§4.1 · §4.2)*
+*Solució:* **A)** — **despressuritzar** és reduir la pressió d'un dipòsit de gas liquat escalfat **obrint controladament una vàlvula de fase gas**: per la fase gas surt vapor, mentre que per la fase líquida sortiria líquid, que en vaporitzar-se multiplica el volum centenars de vegades. El **confinament** manté la població a l'interior; **diluir** és **poc recomanable**; i tapar amb lona i sorra és el **tap**, no el recipient de fortuna. *(§4.1 · §4.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

@@ -512,7 +512,7 @@ Les funcions d'una autoescala es reparteixen en salvament, extinció i assistèn
 - C) Grua lleugera: salvament, amb tot el braç · grua pesada: extinció, amb el primer tram.
 - D) Grua lleugera: salvament, amb tot el braç · grua pesada: assistència tècnica, amb el primer tram.
 
-*Solució:* **D)** — el manual posa la **grua lleugera** dins del **salvament** i la fa **amb tot el braç**, amb la càrrega a l'extrem de l'últim tram; la **grua pesada** és una **assistència tècnica** i es fa amb el **primer tram**, amb els altres recollits, només en emergències. Els distractors intercanvien els grups, intercanvien els trams o posen la grua pesada a l'extinció. *(§4.2 · §4.2.1)*
+*Solució:* **D)** — el manual posa la **grua lleugera** dins del **salvament** i la fa **amb tot el braç**, amb la càrrega a l'extrem de l'últim tram; la **grua pesada** és una **assistència tècnica** i es fa amb el **primer tram**, amb els altres recollits, només en emergències. La raó és mecànica: amb només el primer tram, el braç de palanca és curt i el **moment** que la càrrega fa sobre l'escala i els estabilitzadors és petit, cosa que permet elevar més pes; amb tot el braç estès, la càrrega admissible a l'extrem és molt menor. Els distractors intercanvien els grups, intercanvien els trams o posen la grua pesada a l'extinció. *(§4.2 · §4.2.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

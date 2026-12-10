@@ -658,7 +658,7 @@ Durant una extracció en Pla A, la víctima entra en aturada cardíaca davant de
 - C) L'immediat, amb un desmunt total del sostre.
 - D) Cap: s'atura l'extracció fins que arribi el SEM.
 
-*Solució:* **A)** — l'alliberament **d'emergència** només s'aplica en **aturada cardíaca presenciada** o incendi no controlable; si és possible, amb la maniobra de **Rautek**. *(§3.2.5)*
+*Solució:* **A)** — l'**alliberament d'emergència** és el **cas extrem de l'immediat** i només s'aplica en **aturada cardíaca presenciada** o **incendi no controlable** immediatament: la víctima s'extreu ja, amb la maniobra de **Rautek** si és possible, perquè la RCP eficaç demana la víctima en decúbit supí sobre una superfície dura, fora del vehicle. El **Pla A** és per a víctimes **estables**, i l'aturada obliga a deixar-lo (B). L'**immediat** (C) és per a perill vital imminent amb **mínimes maniobres**, i un **desmunt total del sostre** és una maniobra de gran generació d'espais, incompatible amb el temps d'una aturada; i aturar l'extracció fins que arribi el SEM (D) deixa la víctima sense RCP eficaç. *(§3.2.5 · §3.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

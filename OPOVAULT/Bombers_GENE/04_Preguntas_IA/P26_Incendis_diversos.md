@@ -635,7 +635,7 @@ Quina d'aquestes llistes recull només propulsions en què el manual limita l'ai
 - C) GNC, GNL i, quan el vessament és molt persistent, el dièsel.
 - D) GNC, GNL i, mentre dura el thermal runaway, l'elèctric.
 
-*Solució:* **A)** — el manual limita l'aigua a **protegir exposicions properes** en el **GNC** (l'aigua directa sobre els cilindres pot desactivar els **dispositius d'alleujament de pressió** i provocar trencaments), en el **GNL** (aigua directa **desaconsellada**) i en l'**elèctric** quan la bateria crema sense afectar l'entorn i es valora **deixar cremar**. Cada distractor falla un element: en el **GLP** cal **refredar els dipòsits**; en el **dièsel**, els vessaments es controlen amb escuma o absorbents; i en l'elèctric, si s'intervé sobre el thermal runaway, cal **refredament sostingut de les bateries**. *(§2.7.2)*
+*Solució:* **A)** — el manual limita l'aigua a **protegir exposicions properes** en el **GNC** (els **dispositius d'alleujament de pressió** dels cilindres s'activen per temperatura: si l'aigua directa els refreda mentre el cilindre continua escalfant-se, no s'obren, la pressió interna puja i el cilindre pot trencar-se), en el **GNL** (aigua directa **desaconsellada**) i en l'**elèctric** quan la bateria crema sense afectar l'entorn i es valora **deixar cremar**. Cada distractor falla un element: en el **GLP** cal **refredar els dipòsits**; en el **dièsel**, els vessaments es controlen amb escuma o absorbents; i en l'elèctric, si s'intervé sobre el thermal runaway, cal **refredament sostingut de les bateries**. *(§2.7.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

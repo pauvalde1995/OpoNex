@@ -343,13 +343,13 @@ Quants litres d'aigua conté una instal·lació de **4 mànegues de 70 mm** de 2
 > **PAU** — ⬜ pendent · Feedback:
 
 **P13-CAB-05 · 🔴 Avançat**
-Per una conducció circula aigua a **2 m/s**. En un tram, la conducció s'estreny fins a la **meitat del diàmetre**. Què passa a l'estretor?
+Per una conducció circula aigua a **2 m/s**. En un tram, la conducció s'estreny fins a la **meitat del diàmetre**. Què passa a l'estretor? (ρ = 1.000 kg/m³)
 - A) La velocitat puja a 4 m/s, la pressió dinàmica és d'uns 0,08 bar i la pressió estàtica augmenta.
 - B) La velocitat puja a 8 m/s, la pressió dinàmica és d'uns 0,32 bar i la pressió estàtica disminueix.
 - C) La velocitat puja a 8 m/s, la pressió dinàmica és d'uns 0,32 bar i la pressió estàtica augmenta.
 - D) La velocitat puja a 4 m/s, la pressió dinàmica és d'uns 0,08 bar i l'estàtica disminueix.
 
-*Solució:* **B)** — la secció depèn del **quadrat del diàmetre**: a la meitat de diàmetre, la secció és **una quarta part**, i per **continuïtat** (`S₁·v₁ = S₂·v₂`) la velocitat es multiplica per 4: **8 m/s**. La pressió dinàmica és `½·ρ·v²` = 500 · 64 = 32.000 Pa = **0,32 bar**. I per **Bernoulli** (efecte **Venturi**), el que guanya la pressió dinàmica ho perd l'**estàtica**, que **disminueix**. Els paranys: fer la velocitat proporcional al diàmetre i no a la secció (4 m/s → 0,08 bar), i creure que en estrènyer-se la conducció la pressió estàtica puja. *(§4.2.2 · §4.3 · §4.5.1)*
+*Solució:* **B)** — la secció depèn del **quadrat del diàmetre**: a la meitat de diàmetre, la secció és **una quarta part**, i per **continuïtat** (`S₁·v₁ = S₂·v₂`) la velocitat es multiplica per 4: **8 m/s**. La pressió dinàmica és `½·ρ·v²` = 500 · 64 = 32.000 Pa = **0,32 bar**. I per **Bernoulli** (efecte **Venturi**), en una conducció horitzontal `P + ½·ρ·v²` es manté constant (sense pèrdues): la dinàmica passa de 500 · 2² = 2.000 Pa (0,02 bar) a 0,32 bar, i l'**estàtica** **disminueix** en la mateixa quantitat, uns 0,30 bar. Els paranys: fer la velocitat proporcional al diàmetre i no a la secció (4 m/s → 0,08 bar), i creure que en estrènyer-se la conducció la pressió estàtica puja. *(§4.2.2 · §4.3 · §4.5.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -949,13 +949,13 @@ Què passa si es tanca la sortida d'una bomba volumètrica sense by-pass ni vàl
 > **PAU** — ⬜ pendent · Feedback:
 
 **P13-BOM-13 · 🔴 Avançat**
-Una bomba centrífuga treballa a 2.400 rpm en una instal·lació horitzontal: 17 bar i 340 l/min. Si la mateixa instal·lació ha de superar 100 m de desnivell, on s'equilibra el punt de funcionament?
+En l'exemple del manual, una bomba centrífuga a 2.400 rpm en una instal·lació horitzontal té el punt de funcionament a 17 bar i 340 l/min. Si la mateixa instal·lació ha de superar 100 m de desnivell, on s'equilibra el nou punt de funcionament?
 - A) 27 bar i 340 l/min: la pressió puja exactament 10 bar.
 - B) 27 bar i 180 l/min, el cabal que dona la bomba a 27 bar.
 - C) 26 bar i 325 l/min, igual que si augmentés la velocitat de gir.
 - D) 22 bar i 270 l/min: amb menys cabal baixen les pèrdues.
 
-*Solució:* **D)** — amb 100 m de desnivell (10 bar estàtics) el nou punt **no** és 10 bar per sobre: a 27 bar la bomba només dona ~180 l/min i, amb tan poc cabal, les **pèrdues disminueixen**; s'equilibra a **22 bar i 270 l/min**. Els 26 bar i 325 l/min són el resultat de pujar a 2.800 rpm sense desnivell. *(§5.3.4)*
+*Solució:* **D)** — el **punt de funcionament** és la **intersecció** de la corba característica de la bomba amb la **corba resistent** de la instal·lació (pèrdues de càrrega més desnivell). Els 100 m de desnivell afegeixen una pressió estàtica `ρ·g·h` = 1.000 · 9,8 · 100 ≈ 980.000 Pa ≈ **10 bar**, que no depèn del cabal: la corba resistent puja sencera. Però en una **centrífuga**, com més pressió, menys cabal: a 27 bar la bomba només dona ~180 l/min, i amb tan poc cabal les **pèrdues de càrrega**, proporcionals al **quadrat del cabal**, baixen molt, de manera que la instal·lació ja no demana 27 bar. L'equilibri queda entremig: **22 bar i 270 l/min**. Comprovació d'ordre de magnitud: 17 · (270/340)² ≈ 10,7 bar de pèrdues, més ≈ 10 bar de desnivell, ≈ 21 bar, coherent amb el manual. Els paranys: A suposa que el cabal no canvia (comportament d'una bomba volumètrica, no d'una centrífuga); B és un punt de la corba de la bomba que no és a la corba resistent; i C (26 bar i 325 l/min) és el resultat de pujar a **2.800 rpm** sense desnivell, que augmenta pressió **i** cabal. *(§5.3.4 · §4.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

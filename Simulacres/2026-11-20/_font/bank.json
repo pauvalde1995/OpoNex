@@ -5257,12 +5257,12 @@
   "stem": "Indica la resposta **INCORRECTA** sobre el comitè de seguretat i salut i els delegats de prevenció:",
   "opts": {
    "A": "El comitè es reuneix cada trimestre i adopta les seves pròpies normes de funcionament.",
-   "B": "Els delegats sindicals i els responsables tècnics de prevenció hi participen amb veu però sense vot.",
+   "B": "Els delegats sindicals i els responsables tècnics de prevenció no inclosos en la composició hi participen amb veu però sense vot.",
    "C": "El comitè és paritari, amb els delegats de prevenció d'una banda i, de l'altra, l'empresariat o els seus representants en nombre igual al dels delegats.",
    "D": "El temps de les reunions del comitè s'imputa al crèdit d'hores mensuals dels delegats de prevenció, tot i que acompanyar els inspectors de Treball no hi computa."
   },
   "ans": "D",
-  "expl": "el temps de les **reunions del comitè** **no** s'imputa al **crèdit d'hores**: és **temps de treball efectiu**, igual que el de qualsevol reunió convocada per l'empresariat en matèria de prevenció i el de les **visites** de l'art. 36.2.a i c `[art. 37]`. Les altres són certes: reunions **trimestrals** i normes pròpies `[art. 38.3]`, **veu sense vot** per als delegats sindicals i els responsables tècnics, i composició **paritària** `[art. 38.2]`. *(§1.6.3 · §1.6.4)*"
+  "expl": "el temps de les **reunions del comitè** **no** s'imputa al **crèdit d'hores**: és **temps de treball efectiu**, igual que el de qualsevol reunió convocada per l'empresariat en matèria de prevenció i el de les **visites** de l'art. 36.2.a i c `[art. 37]`. Les altres són certes: reunions **trimestrals** i normes pròpies `[art. 38.3]`, **veu sense vot** per als delegats sindicals i els responsables tècnics **no inclosos en la composició**, i composició **paritària** `[art. 38.2]`. *(§1.6.3 · §1.6.4)*"
  },
  {
   "id": "P03-ORG-01",
@@ -12807,7 +12807,7 @@
    "D": "L'Àrea d'Operacions dirigeix i inspecciona els parcs; les unitats territorials fan la direcció estratègica."
   },
   "ans": "B",
-  "expl": "l'**Àrea d'Operacions** **dirigeix i inspecciona els parcs** i la Sala Territorial de la regió *(art. 57)*, i les **regions d'emergències** fan la **direcció estratègica** al territori *(art. 56)*. Les **unitats territorials** són el **nivell operatiu intermedi** *(art. 58)*. *(§2.4)*"
+  "expl": "l'**Àrea d'Operacions** **dirigeix i inspecciona els parcs** i la Sala Territorial de la regió *(art. 57)*, i les **regions d'emergències** fan la **direcció estratègica** al territori *(art. 56)*. L'art. 56 també diu que les regions **dirigeixen** els parcs, però la **inspecció** és de l'Àrea d'Operacions, i la direcció estratègica no és mai de l'Àrea: per això la A és falsa. Les **unitats territorials** són el **nivell operatiu intermedi** *(art. 58)*. *(§2.4)*"
  },
  {
   "id": "P08-CAL-01",
@@ -12957,7 +12957,7 @@
    "D": "Es multiplica per 4."
   },
   "ans": "D",
-  "expl": "la intensitat **es multiplica per 4**. Calen dues lleis alhora: la potència radiada creix amb la **quarta potència de la temperatura** (`E ∝ T⁴`: doblar T la multiplica per 2⁴ = **16**) i la intensitat rebuda és **inversament proporcional al quadrat de la distància** (`I ∝ 1/d²`: doblar la distància la divideix per 2² = **4**). El resultat és 16 / 4 = **4**. Els paranys: oblidar la quarta potència i tractar la temperatura com a lineal (×2 / 4 = la meitat), quedar-se només amb la temperatura (×16) o creure que el doble de temperatura i el doble de distància s'anul·len. *(§9.1.3)*"
+  "expl": "la intensitat **es multiplica per 4**. Calen dues lleis alhora: la potència radiada creix amb la **quarta potència de la temperatura absoluta** (llei de Stefan-Boltzmann) (`E ∝ T⁴`: doblar T la multiplica per 2⁴ = **16**) i la intensitat rebuda és **inversament proporcional al quadrat de la distància** (`I ∝ 1/d²`: doblar la distància la divideix per 2² = **4**). El resultat és 16 / 4 = **4**. Els paranys: oblidar la quarta potència i tractar la temperatura com a lineal (×2 / 4 = la meitat), quedar-se només amb la temperatura (×16) o creure que el doble de temperatura i el doble de distància s'anul·len. *(§9.1.3)*"
  },
  {
   "id": "P08-CAL-11",
@@ -13017,7 +13017,7 @@
    "D": "3,6 m³ d'escuma de baixa expansió."
   },
   "ans": "C",
-  "expl": "60 L al **6 %** donen 60 / 0,06 = **1.000 L de solució escumant**; amb expansió **10:1**, 1.000 × 10 = **10.000 L = 10 m³** d'escuma. *(§13.2.2)*"
+  "expl": "el **coeficient d'expansió** és el quocient **volum d'escuma / volum de solució escumant** (aigua + escumogen), no el de l'escumogen sol. Pas 1: amb una dosificació del **6 %**, els 60 L d'escumogen són el 6 % de la solució → 60 / 0,06 = **1.000 L de solució** (940 L d'aigua + 60 L d'escumogen). Pas 2: amb expansió **10:1**, 1.000 × 10 = **10.000 L = 10 m³** d'escuma, que és de **baixa expansió** (fins a 20:1). Els paranys: aplicar l'expansió a l'escumogen sol (60 × 10 = 600 L); quedar-se amb la solució sense expandir-la (1.000 L); o multiplicar pel percentatge en lloc de dividir-hi (60 × 6 × 10 = 3.600 L = 3,6 m³), encara que el tipus «baixa expansió» sigui correcte. *(§13.2.2)*"
  },
  {
   "id": "P08-CAL-15",
@@ -20337,7 +20337,7 @@
    "D": "Les càmeres de neteja acumulen petites aportacions d'aigua i les alliberen de cop per netejar les canonades."
   },
   "ans": "C",
-  "expl": "és falsa perquè el **sifó necessita estar ple**: la columna de líquid d'una branca ha d'arrossegar la de l'altra, i funciona mentre el nivell de sortida estigui per sota de la superfície lliure del dipòsit. Sí que és un tub en «U» invertida que desguassa per gravetat. La resta és literal: els **sobreeixidors** de les xarxes unitàries deriven l'excés de pluja a un curs natural, els **ràpids** controlen la velocitat on el pendent és massa pronunciat, i les **càmeres de neteja** alliberen l'aigua de manera sobtada per netejar les canonades. *(§3.2.1)*"
+  "expl": "és falsa perquè el **sifó necessita estar ple** (encebat): el pes de la columna de líquid de la branca de sortida crea una depressió al punt alt que fa pujar el líquid per la branca d'entrada (la columna d'una branca arrossega la de l'altra); si hi entra aire i la columna es trenca, el flux s'atura. Funciona mentre la sortida estigui **per sota de la superfície lliure del dipòsit**: aquesta diferència d'alçada és el que l'impulsa. Sí que és un tub en «U» invertida que desguassa per gravetat. La resta és literal: els **sobreeixidors** de les xarxes unitàries deriven l'excés de pluja a un curs natural, els **ràpids** controlen la velocitat on el pendent és massa pronunciat, i les **càmeres de neteja** alliberen l'aigua de manera sobtada per netejar les canonades. *(§3.2.1)*"
  },
  {
   "id": "P12-AIG-14",
@@ -20959,7 +20959,7 @@
   "tema": 13,
   "bloc": "CAB",
   "dif": "🔴",
-  "stem": "Per una conducció circula aigua a **2 m/s**. En un tram, la conducció s'estreny fins a la **meitat del diàmetre**. Què passa a l'estretor?",
+  "stem": "Per una conducció circula aigua a **2 m/s**. En un tram, la conducció s'estreny fins a la **meitat del diàmetre**. Què passa a l'estretor? (ρ = 1.000 kg/m³)",
   "opts": {
    "A": "La velocitat puja a 4 m/s, la pressió dinàmica és d'uns 0,08 bar i la pressió estàtica augmenta.",
    "B": "La velocitat puja a 8 m/s, la pressió dinàmica és d'uns 0,32 bar i la pressió estàtica disminueix.",
@@ -20967,7 +20967,7 @@
    "D": "La velocitat puja a 4 m/s, la pressió dinàmica és d'uns 0,08 bar i l'estàtica disminueix."
   },
   "ans": "B",
-  "expl": "la secció depèn del **quadrat del diàmetre**: a la meitat de diàmetre, la secció és **una quarta part**, i per **continuïtat** (`S₁·v₁ = S₂·v₂`) la velocitat es multiplica per 4: **8 m/s**. La pressió dinàmica és `½·ρ·v²` = 500 · 64 = 32.000 Pa = **0,32 bar**. I per **Bernoulli** (efecte **Venturi**), el que guanya la pressió dinàmica ho perd l'**estàtica**, que **disminueix**. Els paranys: fer la velocitat proporcional al diàmetre i no a la secció (4 m/s → 0,08 bar), i creure que en estrènyer-se la conducció la pressió estàtica puja. *(§4.2.2 · §4.3 · §4.5.1)*"
+  "expl": "la secció depèn del **quadrat del diàmetre**: a la meitat de diàmetre, la secció és **una quarta part**, i per **continuïtat** (`S₁·v₁ = S₂·v₂`) la velocitat es multiplica per 4: **8 m/s**. La pressió dinàmica és `½·ρ·v²` = 500 · 64 = 32.000 Pa = **0,32 bar**. I per **Bernoulli** (efecte **Venturi**), en una conducció horitzontal `P + ½·ρ·v²` es manté constant (sense pèrdues): la dinàmica passa de 500 · 2² = 2.000 Pa (0,02 bar) a 0,32 bar, i l'**estàtica** **disminueix** en la mateixa quantitat, uns 0,30 bar. Els paranys: fer la velocitat proporcional al diàmetre i no a la secció (4 m/s → 0,08 bar), i creure que en estrènyer-se la conducció la pressió estàtica puja. *(§4.2.2 · §4.3 · §4.5.1)*"
  },
  {
   "id": "P13-CAB-06",
@@ -21769,7 +21769,7 @@
   "tema": 13,
   "bloc": "BOM",
   "dif": "🔴",
-  "stem": "Una bomba centrífuga treballa a 2.400 rpm en una instal·lació horitzontal: 17 bar i 340 l/min. Si la mateixa instal·lació ha de superar 100 m de desnivell, on s'equilibra el punt de funcionament?",
+  "stem": "En l'exemple del manual, una bomba centrífuga a 2.400 rpm en una instal·lació horitzontal té el punt de funcionament a 17 bar i 340 l/min. Si la mateixa instal·lació ha de superar 100 m de desnivell, on s'equilibra el nou punt de funcionament?",
   "opts": {
    "A": "27 bar i 340 l/min: la pressió puja exactament 10 bar.",
    "B": "27 bar i 180 l/min, el cabal que dona la bomba a 27 bar.",
@@ -21777,7 +21777,7 @@
    "D": "22 bar i 270 l/min: amb menys cabal baixen les pèrdues."
   },
   "ans": "D",
-  "expl": "amb 100 m de desnivell (10 bar estàtics) el nou punt **no** és 10 bar per sobre: a 27 bar la bomba només dona ~180 l/min i, amb tan poc cabal, les **pèrdues disminueixen**; s'equilibra a **22 bar i 270 l/min**. Els 26 bar i 325 l/min són el resultat de pujar a 2.800 rpm sense desnivell. *(§5.3.4)*"
+  "expl": "el **punt de funcionament** és la **intersecció** de la corba característica de la bomba amb la **corba resistent** de la instal·lació (pèrdues de càrrega més desnivell). Els 100 m de desnivell afegeixen una pressió estàtica `ρ·g·h` = 1.000 · 9,8 · 100 ≈ 980.000 Pa ≈ **10 bar**, que no depèn del cabal: la corba resistent puja sencera. Però en una **centrífuga**, com més pressió, menys cabal: a 27 bar la bomba només dona ~180 l/min, i amb tan poc cabal les **pèrdues de càrrega**, proporcionals al **quadrat del cabal**, baixen molt, de manera que la instal·lació ja no demana 27 bar. L'equilibri queda entremig: **22 bar i 270 l/min**. Comprovació d'ordre de magnitud: 17 · (270/340)² ≈ 10,7 bar de pèrdues, més ≈ 10 bar de desnivell, ≈ 21 bar, coherent amb el manual. Els paranys: A suposa que el cabal no canvia (comportament d'una bomba volumètrica, no d'una centrífuga); B és un punt de la corba de la bomba que no és a la corba resistent; i C (26 bar i 325 l/min) és el resultat de pujar a **2.800 rpm** sense desnivell, que augmenta pressió **i** cabal. *(§5.3.4 · §4.4)*"
  },
  {
   "id": "P13-BOM-14",
@@ -25917,7 +25917,7 @@
    "D": "A: 40 m; B: 2 m."
   },
   "ans": "D",
-  "expl": "la **zona A** és **dues vegades i mitja l'alçada** de l'arbre: 2,5 × 16 = **40 m**; la **zona B**, l'espai immediat de l'operador, té un **radi mínim de 2 m**. *(§3.3)*"
+  "expl": "la **zona A** és **dues vegades i mitja l'alçada** de l'arbre: 2,5 × 16 = **40 m**; la **zona B**, l'espai immediat de l'operador, té un **radi mínim de 2 m**, dins del qual no hi pot haver ningú, ni altres bombers. Els paranys: prendre la zona A igual a l'alçada (16 m), intercanviar els dos valors o fer-la del doble de l'alçada (32 m). *(§3.3)*"
  },
  {
   "id": "P16-MOTO-10",
@@ -28437,7 +28437,7 @@
    "D": "Grua lleugera: salvament, amb tot el braç · grua pesada: assistència tècnica, amb el primer tram."
   },
   "ans": "D",
-  "expl": "el manual posa la **grua lleugera** dins del **salvament** i la fa **amb tot el braç**, amb la càrrega a l'extrem de l'últim tram; la **grua pesada** és una **assistència tècnica** i es fa amb el **primer tram**, amb els altres recollits, només en emergències. Els distractors intercanvien els grups, intercanvien els trams o posen la grua pesada a l'extinció. *(§4.2 · §4.2.1)*"
+  "expl": "el manual posa la **grua lleugera** dins del **salvament** i la fa **amb tot el braç**, amb la càrrega a l'extrem de l'últim tram; la **grua pesada** és una **assistència tècnica** i es fa amb el **primer tram**, amb els altres recollits, només en emergències. La raó és mecànica: amb només el primer tram, el braç de palanca és curt i el **moment** que la càrrega fa sobre l'escala i els estabilitzadors és petit, cosa que permet elevar més pes; amb tot el braç estès, la càrrega admissible a l'extrem és molt menor. Els distractors intercanvien els grups, intercanvien els trams o posen la grua pesada a l'extinció. *(§4.2 · §4.2.1)*"
  },
  {
   "id": "P18-ESP-01",
@@ -31077,7 +31077,7 @@
    "D": "A 110 bar sona un doble «bip-bip» que indica que cal iniciar la sortida, i l'alarma d'immobilitat s'activa als 10 segons sense moviment i queda fixada als 30 segons més."
   },
   "ans": "A",
-  "expl": "a **110 bar**, el doble \"bip-bip\" indica que cal **iniciar la sortida** de la zona calenta. L'**alarma d'immobilitat** s'activa quan no es detecta moviment durant **30 segons**, i si en els **10 segons** següents tampoc no se'n detecta, **queda fixada** i només es desactiva manualment. Els paranys: els **170 bar** marquen la **meitat del temps de treball**; els **60 bar** són l'**alarma de reserva** (so continu fins a 0, aproximadament el 25 %); i intercanviar els 30 i els 10 segons. *(§3.2)*"
+  "expl": "a **110 bar**, el doble \"bip-bip\" indica que cal **iniciar la sortida** de la zona calenta. L'**alarma d'immobilitat** s'activa quan no es detecta moviment durant **30 segons**, i si en els **10 segons** següents tampoc no se'n detecta, **queda fixada** i només es desactiva manualment. Els paranys: els **170 bar** marquen la **meitat del temps de treball**; els **60 bar** són l'**alarma de reserva** (so continu fins a 0 bar; en una ampolla de 300 bar, el 20 % de la càrrega); i intercanviar els 30 i els 10 segons. *(§3.2)*"
  },
  {
   "id": "P20-ERA-10",
@@ -36652,12 +36652,12 @@
   "stem": "Abans de posar en marxa una VPP en un incendi estructural, quina combinació de condicions s'ha de complir?",
   "opts": {
    "A": "Punt de sortida identificat, ventilador apuntant al focus i porta d'entrada oberta.",
-   "B": "Punt de sortida identificat, flux no dirigit al focus i porta d'entrada ben tancada.",
-   "C": "Flux no dirigit al focus i porta d'entrada tancada, encara sense punt de sortida.",
-   "D": "Punt de sortida identificat i porta d'entrada tancada, amb el flux dirigit cap al focus."
+   "B": "Punt de sortida identificat, flux no dirigit al focus i porta d'entrada segellada pel con d'aire.",
+   "C": "Flux no dirigit al focus i porta d'entrada segellada pel con d'aire, encara sense punt de sortida.",
+   "D": "Punt de sortida identificat i porta d'entrada segellada pel con d'aire, amb el flux dirigit cap al focus."
   },
   "ans": "B",
-  "expl": "la **VPP** mai s'aplica **sense identificar el punt de sortida** del fum, **mai en direcció directa al focus** (n'augmentaria la potència) i amb la **porta d'entrada ben tancada** pel flux. Cada distractor falla exactament una d'aquestes condicions. *(§4.4.3)*"
+  "expl": "la **VPP** introdueix aire net amb un ventilador i crea **sobrepressió** a l'interior, de manera que el fum surt per una **obertura de sortida establerta prèviament**. Cal complir tres condicions alhora: (1) **mai sense identificar el punt de sortida**: sense sortida, la sobrepressió empeny el fum i la calor cap a zones no afectades; (2) **mai en direcció directa al focus**: l'aportació d'aire (oxigen) n'incrementaria la potència; i (3) la porta d'entrada ha de quedar **ben tancada pel flux**: el **con d'aire** del ventilador, col·locat a la distància necessària, ha de cobrir tota l'obertura, perquè no hi hagi retorn de fum i tota la pressió vagi cap a dins. La porta és oberta, però **segellada per l'aire**: una porta tancada físicament no deixaria entrar el flux. La A i la D dirigeixen el flux al focus, i la C no té punt de sortida. *(§4.4.3)*"
  },
  {
   "id": "P24-VENT-09",
@@ -36822,7 +36822,7 @@
    "D": "1, 3, 4 i 2."
   },
   "ans": "D",
-  "expl": "l'ordre de prioritat és: (1) espais de **baixa** probabilitat de supervivència (**porta oberta** cap al focus, **6–10 min**): l'habitació 1; (2) de **mitja** probabilitat (**una porta tancada**, **> 10 min**): la 3; (3) de **mínima** probabilitat (**dins el recinte** de l'incendi, **< 6 min**): la 4; i (4) d'**alta** probabilitat (**dues portes tancades** o una porta EI, **quasi il·limitada**): la 2. Es comença per qui té **menys temps**; els d'alta probabilitat aguanten més. Els paranys: començar pel recinte de l'incendi; ordenar de més a menys probabilitat; o deixar el recinte de l'incendi per al final, darrere dels espais d'alta probabilitat. *(§4.3.1)*"
+  "expl": "l'ordre del manual **no** és simplement «de menys a més temps de supervivència»: (1) espais de **baixa** probabilitat (porta **oberta** cap al focus, **6–10 min**): l'habitació 1; (2) de **mitja** (**una sola porta tancada**, **> 10 min**): la 3; (3) de **mínima** (**dins el recinte** de l'incendi, **< 6 min**): la 4; i (4) d'**alta** (**dues portes tancades** o una porta EI, supervivència **quasi il·limitada**): la 2. La baixa i la mitja van primer perquè són víctimes **tempodependents** que encara poden sobreviure i tenen poc temps; la mínima va després perquè, pel risc **tèrmic** i **respiratori** del recinte de l'incendi, és **gairebé incompatible amb la vida** i només s'hi entra si no hi ha altres opcions o hi ha indicis clars; i l'alta, al final, perquè aguanta més. Els paranys: ordenar estrictament de menys a més temps i començar pel recinte de l'incendi (A); ordenar de més a menys probabilitat (B); o deixar el recinte de l'incendi al final, darrere dels espais d'alta probabilitat (C). *(§4.3.1)*"
  },
  {
   "id": "P24-RES-10",
@@ -37332,7 +37332,7 @@
    "D": "Quarta: simultaneïtat de diversos grans incendis; resposta amb coordinació interterritorial."
   },
   "ans": "C",
-  "expl": "la **tercera generació (1980-2000)** es caracteritza per la **intensitat i els focus secundaris a distància**, i la resposta és l'**anàlisi tècnic i el foc tècnic**. A la **primera** la solució són els **tallafocs i la sectorització**; a la **segona**, més recursos i desplegament immediat; la **simultaneïtat** és de la **cinquena**. *(§1.4)*"
+  "expl": "la **tercera generació (1980-2000)** es caracteritza per la **intensitat i els focus secundaris a distància**, i la resposta és l'**anàlisi tècnic i el foc tècnic**. Cada distractor encerta un element i falla l'altre: la **primera** (1950-1970) sí que és la de la **continuïtat del combustible**, però la seva solució van ser els **tallafocs i la sectorització**; la **segona** (1970-1980) sí que és la de la **velocitat de propagació**, però la solució van ser **més recursos i desplegament immediat**; i la **coordinació interterritorial** respon a la **simultaneïtat**, que és de la **cinquena** (2010), no de la quarta, que és la de la **interfície urbana-forestal**. *(§1.4)*"
  },
  {
   "id": "P25-HIST-10",
@@ -38127,7 +38127,7 @@
    "D": "És un punt crític on cal replegar-se, perquè hi haurà plena alineació."
   },
   "ans": "C",
-  "expl": "en passar a un vessant amb **menys pendent a favor, més ombra i protegit del vent**, les forces deixen d'alinear-se: és un **punt de canvi a millor**, on el foc **s'afebleix** i hi ha una **oportunitat** d'actuació. A pitjor seria més sol, pendent positiu i vent frontal. *(§3.3.3)*"
+  "expl": "en passar la carena, el foc entra en un vessant **obac** (orientació freda: 0), **baixa** en lloc de pujar (pendent: 0) i és **protegit del vent** (vent: 0): l'alineació cau de 3/3 cap a 0/3. És un **punt de canvi a millor** (menys pendent, més ombra, protegit del vent), on el foc **s'afebleix** i hi ha una **oportunitat** d'actuació. A pitjor seria el contrari: més exposició solar, pendent positiu i vent frontal, amb risc de salt o flameig sobtat (A). La B és falsa perquè l'alineació suma **tres** factors (orientació, pendent i vent), no només el vent; i la D confon el canvi a millor amb un **punt crític**, que és on el foc s'intensifica. *(§3.3.1 · §3.3.3)*"
  },
  {
   "id": "P25-CPS-12",
@@ -38622,7 +38622,7 @@
    "D": "Les rutes d'escapament es decideixen en el moment d'iniciar la retirada."
   },
   "ans": "B",
-  "expl": "tota maniobra comença des d'un **punt d'ancoratge** que **el foc no pugui superar** (carreteres, tallafocs, rius, zones cremades). La zona de seguretat té un radi de **4 vegades l'alçada de flama**; la **L** és **Lookout** (guaita); i les rutes d'escapament s'han de conèixer **per endavant**. *(§5.4)*"
+  "expl": "tota maniobra comença des d'un **punt d'ancoratge** que **el foc no pugui superar** (carreteres, tallafocs, rius, zones ja cremades): és la **A** del LACES (*Anchor point*, ampliada amb *Awareness*). Les altres fallen: la **zona de seguretat** (*Safety zones*) ha de tenir, com a norma, un radi de **4 vegades l'alçada de flama esperada**, no 2; en castellà sí que es coneix com a **OACEL**, però la **L** del LACES és **Lookout** (guaita, observador permanent), no cap «línia de defensa»; i les **rutes d'escapament** s'han de conèixer **per endavant**, planificades i senyalitzades, no decidir-les en el moment de la retirada. *(§5.4)*"
  },
  {
   "id": "P25-SEG-12",
@@ -39462,7 +39462,7 @@
    "D": "GNC, GNL i, mentre dura el thermal runaway, l'elèctric."
   },
   "ans": "A",
-  "expl": "el manual limita l'aigua a **protegir exposicions properes** en el **GNC** (l'aigua directa sobre els cilindres pot desactivar els **dispositius d'alleujament de pressió** i provocar trencaments), en el **GNL** (aigua directa **desaconsellada**) i en l'**elèctric** quan la bateria crema sense afectar l'entorn i es valora **deixar cremar**. Cada distractor falla un element: en el **GLP** cal **refredar els dipòsits**; en el **dièsel**, els vessaments es controlen amb escuma o absorbents; i en l'elèctric, si s'intervé sobre el thermal runaway, cal **refredament sostingut de les bateries**. *(§2.7.2)*"
+  "expl": "el manual limita l'aigua a **protegir exposicions properes** en el **GNC** (els **dispositius d'alleujament de pressió** dels cilindres s'activen per temperatura: si l'aigua directa els refreda mentre el cilindre continua escalfant-se, no s'obren, la pressió interna puja i el cilindre pot trencar-se), en el **GNL** (aigua directa **desaconsellada**) i en l'**elèctric** quan la bateria crema sense afectar l'entorn i es valora **deixar cremar**. Cada distractor falla un element: en el **GLP** cal **refredar els dipòsits**; en el **dièsel**, els vessaments es controlen amb escuma o absorbents; i en l'elèctric, si s'intervé sobre el thermal runaway, cal **refredament sostingut de les bateries**. *(§2.7.2)*"
  },
  {
   "id": "P26-MAN-15",
@@ -40857,7 +40857,7 @@
    "D": "Recipient de fortuna: tapar un embornal amb lona i sorra."
   },
   "ans": "A",
-  "expl": "**despressuritzar** és reduir la pressió d'un dipòsit de gas liquat escalfat **obrint controladament una vàlvula de fase gas**. El **confinament** manté la població a l'interior; **diluir** és **poc recomanable**; i tapar amb lona i sorra és el **tap**, no el recipient de fortuna. *(§4.1 · §4.2)*"
+  "expl": "**despressuritzar** és reduir la pressió d'un dipòsit de gas liquat escalfat **obrint controladament una vàlvula de fase gas**: per la fase gas surt vapor, mentre que per la fase líquida sortiria líquid, que en vaporitzar-se multiplica el volum centenars de vegades. El **confinament** manté la població a l'interior; **diluir** és **poc recomanable**; i tapar amb lona i sorra és el **tap**, no el recipient de fortuna. *(§4.1 · §4.2)*"
  },
  {
   "id": "P27-MAN-17",
@@ -43992,7 +43992,7 @@
    "D": "STRAC: classificació de cinc categories d'equips."
   },
   "ans": "A",
-  "expl": "l'**OSOCC** (On-Site Operations Coordination Centre) és el sistema de l'ONU que **coordina sobre el terreny** els equips USAR. L'**INSARAG** és el grup assessor que fixa guies i estàndards; els **USAR** es classifiquen en **tres categories**. *(§1.2)*"
+  "expl": "l'**OSOCC** (*On-Site Operations Coordination Centre*) és el sistema de **coordinació sobre el terreny** de l'ONU a través del qual es coordinen els equips USAR. Les altres parelles estan mal definides: l'**INSARAG** no és un equip, sinó el **Grup Assessor Internacional de Recerca i Rescat**, creat sota Nacions Unides arran de Ciutat de Mèxic (1985) i Armènia (1988), que fixa guies, criteris de classificació i estàndards mínims; **USAR** (*Urban Search and Rescue*) designa els **equips de recerca i rescat urbà**, no un grup de la UE; i l'**STRAC** és la **certificació** per al Mecanisme Europeu de Protecció Civil que el GREC va començar el 2025, mentre que els equips USAR es classifiquen en **tres** categories (lleugers, mitjans i pesats), no en cinc. *(§1.2 · §1.3.1)*"
  },
  {
   "id": "P30-ORG-11",
@@ -47187,7 +47187,7 @@
    "D": "Cap: s'atura l'extracció fins que arribi el SEM."
   },
   "ans": "A",
-  "expl": "l'alliberament **d'emergència** només s'aplica en **aturada cardíaca presenciada** o incendi no controlable; si és possible, amb la maniobra de **Rautek**. *(§3.2.5)*"
+  "expl": "l'**alliberament d'emergència** és el **cas extrem de l'immediat** i només s'aplica en **aturada cardíaca presenciada** o **incendi no controlable** immediatament: la víctima s'extreu ja, amb la maniobra de **Rautek** si és possible, perquè la RCP eficaç demana la víctima en decúbit supí sobre una superfície dura, fora del vehicle. El **Pla A** és per a víctimes **estables**, i l'aturada obliga a deixar-lo (B). L'**immediat** (C) és per a perill vital imminent amb **mínimes maniobres**, i un **desmunt total del sostre** és una maniobra de gran generació d'espais, incompatible amb el temps d'una aturada; i aturar l'extracció fins que arribi el SEM (D) deixa la víctima sense RCP eficaç. *(§3.2.5 · §3.3)*"
  },
  {
   "id": "P32-VAL-12",
@@ -50127,7 +50127,7 @@
    "D": "Directa, nedant sense cap assegurament."
   },
   "ans": "C",
-  "expl": "si la víctima **no pot col·laborar**, la indirecta és inefectiva; amb **risc de pèrdua de flotabilitat** en un **escenari gran** (platges), el manual indica les **combinades**, i en **làmines d'aigua extenses** o platges s'usa la combinada amb **línia de rescat** (cap flotant de llarga distància). L'armilla amb bossa és per a rieres i canals amb pendent. *(§4.4)*"
+  "expl": "si la víctima **no pot col·laborar**, la maniobra **indirecta** és inefectiva (A). Amb **risc de pèrdua de flotabilitat** en un **escenari gran** (platges), el manual indica les **combinades**, que sumen el contacte directe i un sistema de recuperació des de terra; i en **làmines d'aigua extenses** o platges, la combinada que toca és la de **línia de rescat** (cap flotant de llarga distància). La combinada amb **armilla i bossa** al sistema desembragable (B) és per a rieres urbanes, torrents o canals amb pendent. La **directa** (D) és d'**alt risc** i queda per quan no hi ha alternativa; a més, el manual l'exigeix amb EPI aquàtic i personal de suport a la vora, mai «sense cap assegurament». *(§4.4.1 · §4.4.2 · §4.4.3)*"
  },
  {
   "id": "P34-RESC-10",

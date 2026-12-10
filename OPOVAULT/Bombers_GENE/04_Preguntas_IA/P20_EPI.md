@@ -560,7 +560,7 @@ Assenyala la resposta **CORRECTA** sobre els avisos i les alarmes de l'ERA:
 - C) A 60 bar comença un so continu que indica la meitat del temps de treball, i l'alarma d'immobilitat queda fixada als 30 segons.
 - D) A 110 bar sona un doble «bip-bip» que indica que cal iniciar la sortida, i l'alarma d'immobilitat s'activa als 10 segons sense moviment i queda fixada als 30 segons més.
 
-*Solució:* **A)** — a **110 bar**, el doble "bip-bip" indica que cal **iniciar la sortida** de la zona calenta. L'**alarma d'immobilitat** s'activa quan no es detecta moviment durant **30 segons**, i si en els **10 segons** següents tampoc no se'n detecta, **queda fixada** i només es desactiva manualment. Els paranys: els **170 bar** marquen la **meitat del temps de treball**; els **60 bar** són l'**alarma de reserva** (so continu fins a 0, aproximadament el 25 %); i intercanviar els 30 i els 10 segons. *(§3.2)*
+*Solució:* **A)** — a **110 bar**, el doble "bip-bip" indica que cal **iniciar la sortida** de la zona calenta. L'**alarma d'immobilitat** s'activa quan no es detecta moviment durant **30 segons**, i si en els **10 segons** següents tampoc no se'n detecta, **queda fixada** i només es desactiva manualment. Els paranys: els **170 bar** marquen la **meitat del temps de treball**; els **60 bar** són l'**alarma de reserva** (so continu fins a 0 bar; en una ampolla de 300 bar, el 20 % de la càrrega); i intercanviar els 30 i els 10 segons. *(§3.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

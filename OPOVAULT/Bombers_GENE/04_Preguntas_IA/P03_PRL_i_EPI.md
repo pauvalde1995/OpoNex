@@ -1038,11 +1038,11 @@ Indica la resposta **INCORRECTA** sobre delegats de prevenció i comitè:
 **P03-COM-06 · ⚫ Molt difícil**
 Indica la resposta **INCORRECTA** sobre el comitè de seguretat i salut i els delegats de prevenció:
 - A) El comitè es reuneix cada trimestre i adopta les seves pròpies normes de funcionament.
-- B) Els delegats sindicals i els responsables tècnics de prevenció hi participen amb veu però sense vot.
+- B) Els delegats sindicals i els responsables tècnics de prevenció no inclosos en la composició hi participen amb veu però sense vot.
 - C) El comitè és paritari, amb els delegats de prevenció d'una banda i, de l'altra, l'empresariat o els seus representants en nombre igual al dels delegats.
 - D) El temps de les reunions del comitè s'imputa al crèdit d'hores mensuals dels delegats de prevenció, tot i que acompanyar els inspectors de Treball no hi computa.
 
-*Solució:* **D)** — el temps de les **reunions del comitè** **no** s'imputa al **crèdit d'hores**: és **temps de treball efectiu**, igual que el de qualsevol reunió convocada per l'empresariat en matèria de prevenció i el de les **visites** de l'art. 36.2.a i c `[art. 37]`. Les altres són certes: reunions **trimestrals** i normes pròpies `[art. 38.3]`, **veu sense vot** per als delegats sindicals i els responsables tècnics, i composició **paritària** `[art. 38.2]`. *(§1.6.3 · §1.6.4)*
+*Solució:* **D)** — el temps de les **reunions del comitè** **no** s'imputa al **crèdit d'hores**: és **temps de treball efectiu**, igual que el de qualsevol reunió convocada per l'empresariat en matèria de prevenció i el de les **visites** de l'art. 36.2.a i c `[art. 37]`. Les altres són certes: reunions **trimestrals** i normes pròpies `[art. 38.3]`, **veu sense vot** per als delegats sindicals i els responsables tècnics **no inclosos en la composició**, i composició **paritària** `[art. 38.2]`. *(§1.6.3 · §1.6.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

@@ -580,7 +580,7 @@ S'ha de tallar amb motoserra un arbre de 16 m d'alçada. Quins perímetres de le
 - C) A: 32 m; B: 5 m.
 - D) A: 40 m; B: 2 m.
 
-*Solució:* **D)** — la **zona A** és **dues vegades i mitja l'alçada** de l'arbre: 2,5 × 16 = **40 m**; la **zona B**, l'espai immediat de l'operador, té un **radi mínim de 2 m**. *(§3.3)*
+*Solució:* **D)** — la **zona A** és **dues vegades i mitja l'alçada** de l'arbre: 2,5 × 16 = **40 m**; la **zona B**, l'espai immediat de l'operador, té un **radi mínim de 2 m**, dins del qual no hi pot haver ningú, ni altres bombers. Els paranys: prendre la zona A igual a l'alçada (16 m), intercanviar els dos valors o fer-la del doble de l'alçada (32 m). *(§3.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

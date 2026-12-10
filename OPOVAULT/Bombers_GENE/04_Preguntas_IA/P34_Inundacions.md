@@ -730,7 +730,7 @@ Una persona esgotada, que ja no pot col·laborar i perd flotabilitat, és en una
 - C) Combinada amb línia de rescat.
 - D) Directa, nedant sense cap assegurament.
 
-*Solució:* **C)** — si la víctima **no pot col·laborar**, la indirecta és inefectiva; amb **risc de pèrdua de flotabilitat** en un **escenari gran** (platges), el manual indica les **combinades**, i en **làmines d'aigua extenses** o platges s'usa la combinada amb **línia de rescat** (cap flotant de llarga distància). L'armilla amb bossa és per a rieres i canals amb pendent. *(§4.4)*
+*Solució:* **C)** — si la víctima **no pot col·laborar**, la maniobra **indirecta** és inefectiva (A). Amb **risc de pèrdua de flotabilitat** en un **escenari gran** (platges), el manual indica les **combinades**, que sumen el contacte directe i un sistema de recuperació des de terra; i en **làmines d'aigua extenses** o platges, la combinada que toca és la de **línia de rescat** (cap flotant de llarga distància). La combinada amb **armilla i bossa** al sistema desembragable (B) és per a rieres urbanes, torrents o canals amb pendent. La **directa** (D) és d'**alt risc** i queda per quan no hi ha alternativa; a més, el manual l'exigeix amb EPI aquàtic i personal de suport a la vora, mai «sense cap assegurament». *(§4.4.1 · §4.4.2 · §4.4.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

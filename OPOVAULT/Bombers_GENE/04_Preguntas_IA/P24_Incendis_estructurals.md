@@ -765,11 +765,11 @@ On se situen els mitjans de la ventilació per pressió negativa (VPN)?
 **P24-VENT-08 · 🔴 Avançat**
 Abans de posar en marxa una VPP en un incendi estructural, quina combinació de condicions s'ha de complir?
 - A) Punt de sortida identificat, ventilador apuntant al focus i porta d'entrada oberta.
-- B) Punt de sortida identificat, flux no dirigit al focus i porta d'entrada ben tancada.
-- C) Flux no dirigit al focus i porta d'entrada tancada, encara sense punt de sortida.
-- D) Punt de sortida identificat i porta d'entrada tancada, amb el flux dirigit cap al focus.
+- B) Punt de sortida identificat, flux no dirigit al focus i porta d'entrada segellada pel con d'aire.
+- C) Flux no dirigit al focus i porta d'entrada segellada pel con d'aire, encara sense punt de sortida.
+- D) Punt de sortida identificat i porta d'entrada segellada pel con d'aire, amb el flux dirigit cap al focus.
 
-*Solució:* **B)** — la **VPP** mai s'aplica **sense identificar el punt de sortida** del fum, **mai en direcció directa al focus** (n'augmentaria la potència) i amb la **porta d'entrada ben tancada** pel flux. Cada distractor falla exactament una d'aquestes condicions. *(§4.4.3)*
+*Solució:* **B)** — la **VPP** introdueix aire net amb un ventilador i crea **sobrepressió** a l'interior, de manera que el fum surt per una **obertura de sortida establerta prèviament**. Cal complir tres condicions alhora: (1) **mai sense identificar el punt de sortida**: sense sortida, la sobrepressió empeny el fum i la calor cap a zones no afectades; (2) **mai en direcció directa al focus**: l'aportació d'aire (oxigen) n'incrementaria la potència; i (3) la porta d'entrada ha de quedar **ben tancada pel flux**: el **con d'aire** del ventilador, col·locat a la distància necessària, ha de cobrir tota l'obertura, perquè no hi hagi retorn de fum i tota la pressió vagi cap a dins. La porta és oberta, però **segellada per l'aire**: una porta tancada físicament no deixaria entrar el flux. La A i la D dirigeixen el flux al focus, i la C no té punt de sortida. *(§4.4.3)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -892,7 +892,7 @@ En un pis incendiat, l'equip de recerca té quatre habitacions per revisar: la *
 - C) 1, 3, 2 i 4.
 - D) 1, 3, 4 i 2.
 
-*Solució:* **D)** — l'ordre de prioritat és: (1) espais de **baixa** probabilitat de supervivència (**porta oberta** cap al focus, **6–10 min**): l'habitació 1; (2) de **mitja** probabilitat (**una porta tancada**, **> 10 min**): la 3; (3) de **mínima** probabilitat (**dins el recinte** de l'incendi, **< 6 min**): la 4; i (4) d'**alta** probabilitat (**dues portes tancades** o una porta EI, **quasi il·limitada**): la 2. Es comença per qui té **menys temps**; els d'alta probabilitat aguanten més. Els paranys: començar pel recinte de l'incendi; ordenar de més a menys probabilitat; o deixar el recinte de l'incendi per al final, darrere dels espais d'alta probabilitat. *(§4.3.1)*
+*Solució:* **D)** — l'ordre del manual **no** és simplement «de menys a més temps de supervivència»: (1) espais de **baixa** probabilitat (porta **oberta** cap al focus, **6–10 min**): l'habitació 1; (2) de **mitja** (**una sola porta tancada**, **> 10 min**): la 3; (3) de **mínima** (**dins el recinte** de l'incendi, **< 6 min**): la 4; i (4) d'**alta** (**dues portes tancades** o una porta EI, supervivència **quasi il·limitada**): la 2. La baixa i la mitja van primer perquè són víctimes **tempodependents** que encara poden sobreviure i tenen poc temps; la mínima va després perquè, pel risc **tèrmic** i **respiratori** del recinte de l'incendi, és **gairebé incompatible amb la vida** i només s'hi entra si no hi ha altres opcions o hi ha indicis clars; i l'alta, al final, perquè aguanta més. Els paranys: ordenar estrictament de menys a més temps i començar pel recinte de l'incendi (A); ordenar de més a menys probabilitat (B); o deixar el recinte de l'incendi al final, darrere dels espais d'alta probabilitat (C). *(§4.3.1)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

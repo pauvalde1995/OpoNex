@@ -53,9 +53,11 @@ SIMS["S3"] = dict(SIMS["S1"], titol="Simulacre 3 · Temari complet", dif=DIF_MOL
 # del S1, el S2 ni el S3. Llavor 4857: lletres equilibrades i cap parella de preguntes quasi iguals
 SIMS["S4"] = dict(SIMS["S1"], titol="Simulacre 4 · Temari complet", dif=DIF_DUR,
                   exclou=" ".join(os.path.join(HERE, f) for f in ("usades_S1_S2.txt", "usades_S3.txt")))
-# S5: escala nova (DIF_2026_12) i sense cap pregunta del S1–S4
-SIMS["S5"] = dict(SIMS["S1"], titol="Simulacre 5 · Temari complet", dif=DIF_2026_12,
-                  exclou=" ".join(os.path.join(HERE, f) for f in ("usades_S1_S2.txt", "usades_S3.txt", "usades_S4.txt")))
+# S5 (10/12/2026, Pau): refet després de la revisió del banc i més dur (feedback d'en Ferran):
+# sense 🟡, meitat 🔴 i meitat ⚫. Exclou el S1–S4 i el primer S5 del 09/12 (usades_S5_v1.txt)
+DIF_S5 = {"🔴": 0.50, "⚫": 0.50}
+SIMS["S5"] = dict(SIMS["S1"], titol="Simulacre 5 · Temari complet", dif=DIF_S5,
+                  exclou=" ".join(os.path.join(HERE, f) for f in ("usades_S1_S2.txt", "usades_S3.txt", "usades_S4.txt", "usades_S5_v1.txt")))
 
 
 def dif_targets(quota, mix):
