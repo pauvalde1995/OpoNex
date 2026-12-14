@@ -41,18 +41,18 @@ export function ModuleMark({ module, size = 30 }: ModuleMarkProps) {
   const isFit = module === 'fit';
   // Marca de dos brazos (V de Opovers o Δ de OpoDelta, ver OpoNexLogo)
   if (BRAND_MARK) {
+    const mark = BRAND_MARK;
     return (
+      // El braç ENCÈS es pinta l'últim: amb el traç gruixut (20) l'apagat li tapava la punta
       <Svg width={size} height={size} viewBox="0 0 100 100">
-        <Path
-          d={BRAND_MARK.study} fill="none"
-          stroke={Colors.teal} strokeOpacity={isFit ? DIM_ALPHA : LIVE_ALPHA}
-          strokeWidth={BRAND_MARK.stroke} strokeLinecap="round" strokeLinejoin="round"
-        />
-        <Path
-          d={BRAND_MARK.fit} fill="none"
-          stroke={Colors.orange} strokeOpacity={isFit ? LIVE_ALPHA : DIM_ALPHA}
-          strokeWidth={BRAND_MARK.stroke} strokeLinecap="round" strokeLinejoin="round"
-        />
+        {(isFit ? (['study', 'fit'] as const) : (['fit', 'study'] as const)).map(arm => (
+          <Path
+            key={arm} d={mark[arm]} fill="none"
+            stroke={arm === 'fit' ? Colors.orange : Colors.teal}
+            strokeOpacity={(arm === 'fit') === isFit ? LIVE_ALPHA : DIM_ALPHA}
+            strokeWidth={mark.stroke} strokeLinecap="round" strokeLinejoin="round"
+          />
+        ))}
       </Svg>
     );
   }

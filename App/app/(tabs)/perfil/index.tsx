@@ -29,6 +29,7 @@ import { useStudyHours } from '@/features/study/hooks/useStudyHours';
 import { useTestResults } from '@/features/study/hooks/useTestResults';
 import { useFitSummary } from '@/features/fit/hooks/useFitSummary';
 import { questionsStats } from '@/features/study/resultsLog';
+import { NotificationsSection } from '@/features/notifications/components/NotificationsSection';
 
 // 🔴 20/11/2026 — ja no hi ha cap USER inventat: tot surt del perfil del compte
 // (`user:info`), del registre d'hores i del de tests. Sense perfil (p. ex. amb
@@ -230,6 +231,10 @@ export default function PerfilPage() {
             </View>
           </TouchableOpacity>
         </View>
+
+        {/* ── Notificacions (10/12/2026) ── */}
+        <Text style={s.sectionLabel}>NOTIFICACIONS</Text>
+        <NotificationsSection cardStyle={s.card} dividerStyle={s.divider} />
 
         {/* ── Configuración ── */}
         <Text style={s.sectionLabel}>CONFIGURACIÓ</Text>

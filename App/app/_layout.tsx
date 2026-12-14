@@ -7,6 +7,7 @@ import { View, StyleSheet } from 'react-native';
 import { Colors } from '@/core/theme/colors';
 import { Barlow_600SemiBold, Barlow_700Bold } from '@expo-google-fonts/barlow';
 import { StudySessionProvider } from '@/features/study/SessionProvider';
+import { NotificationsRoot } from '@/features/notifications/NotificationsRoot';
 import { AwayModal } from '@/features/study/components/AwayModal';
 import { EndSessionModal } from '@/features/study/components/EndSessionModal';
 import { AliasConflictModal } from '@/features/auth/components/ProfileModals';
@@ -76,6 +77,8 @@ export default function RootLayout() {
           /focus que desde la SessionPill, así que vive aquí y no en una pantalla */}
       <EndSessionModal />
       <AliasConflictModal />
+      {/* Notificacions (10/12/2026): programar-les i respondre als botons */}
+      <NotificationsRoot />
       {/* la recompensa (core loop): la sesión puede acabar con el foco minimizado,
           así que la celebración no puede vivir dentro de una pantalla */}
       <SessionCelebration />

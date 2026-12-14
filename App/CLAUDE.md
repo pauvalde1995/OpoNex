@@ -608,10 +608,20 @@ en el `Repàs`, porque no haber contestado no es haber resuelto. El param es
 - `app.json`: `ITSAppUsesNonExemptEncryption: false`, `privacyManifests` d'iOS i
   `blockedPermissions` d'Android. `eas.json`: perfil `production` amb claus i `autoIncrement`.
 
+### 🔔 Notificacions (10/12/2026, Pau)
+Totes **locals** (sense servidor), totes configurables a **Perfil → NOTIFICACIONS** (interruptor + hora). Codi a `src/features/notifications/`.
+- **Feina del dia** (8:00) «Avui tens N tasques» · **Et queda** (21:00) amb el botó **«Passar a demà»** · **Data de l'examen** (10:00) quan falten 30 / 7 / 1 dies (teòric i prova física) · **Crono a la barra** (només Android).
+- `schedule.ts` → `rescheduleAll()`: esborra i torna a programar els pròxims 7 dies. El contingut és fix en programar-lo: per això es reprograma en obrir l'app, en sortir-ne, en desar el Planning (`onPlanSaved`) i en canviar les preferències. Preferències a `notif:settings` (del dispositiu: NO viatgen al compte, com el permís).
+- **Passar a demà** (`postponeToTomorrow` a `planner.ts`): mou les pendents a l'endemà amb `postponed: true`. **Com a molt 1 cop per tasca** (`canPostpone`), contra la procrastinació. També a la caixa AVUI de l'Inici a partir de les 18:00 (2 tocs). Les ajornades porten «ajornada» a AVUI i «· AJORNADA» al Planning. «Copiar passada» no copia la marca.
+- `NotificationsRoot` (layout arrel) respon als tocs: «Passar a demà» → mou i obre el Planning; tocar el recordatori → l'Inici. Recorda l'última resposta tractada (`notif:handled`) per no ajornar dos cops.
+- **Crono a la barra (Android)**: mòdul natiu propi **`modules/timer-notification`** (Kotlin, autolinking d'Expo). En SORTIR de l'app amb una sessió d'estudi viva, notificació fixa amb el temps (el compta Android: `setUsesChronometer`, compte enrere al temporitzador i al pomodoro), el tema i els botons **Pausa/Continua · Atura**, que obren `oponex://focus?act=toggle|stop`. En tornar a l'app, marxa. Si l'usuari la tanca, la sessió continua (el temps surt dels timestamps). iOS (Live Activity): més endavant.
+- Icona: `assets/images/notification-icon.png` (V blanca, la genera el plugin com `notification_icon`). 🔴 **Només es pot provar a l'APK** (a web els interruptors surten desactivats).
+
 ### Marca — Opovers (03/12/2026)
 - Interruptor **`BRAND`** a `src/core/config.ts` (`'opovers'` ara; `'opodelta'` i `'oponex'` es conserven). `BRAND_NAME` per als textos.
 - Símbol = **V** (la X partida): `\` teal = Study · `/` taronja = Fit (`BRAND_MARK` a `OpoNexLogo.tsx`; també `ModuleMark`).
 - Logotip «opo·V·ers» en minúscules: **un sol SVG** amb els contorns de Barlow SemiBold (`components/wordmark.ts`, generat amb fontTools; amb `<Text>`+`<Svg>` la V quedava baixa a Android). V de traç 136. `alignOnV` centra la V sota el símbol (splash).
+- 🔄 **Símbol amb traç 20** (abans 14; Pau, 10/12/2026 — mostres a `App/.design/v_propostes.html` i `v_gruix.html`). Al `ModuleMark` el braç encès es pinta l'últim. Les icones PNG s'han tornat a generar amb el traç 20, a la mateixa mida (la V d'Android queda dins el cercle segur: 328 de 338 px). El logotip «opoVers» manté la seva V.
 - Icones PNG (`assets/images`) generades amb la V. `app.json`: `name` = Opovers; slug/package/scheme segueixen `oponex` (canviar-los = app nova a Android).
 
 ### Iconos de módulo — `ModuleMark` (`ServiceIcons.tsx`)
@@ -804,7 +814,7 @@ darkAccentColor entreno: '#B84E14'
 - Autenticación real (Google/Apple/Email)
 - Lógica de tracking real (conectar UI con backend)
 - Integración Stripe para OpoNex Connect
-- Notificaciones push
+- Notificaciones push — ✅ locals fetes el 10/12/2026 (vegeu § Notificacions); push des del servidor, no cal de moment
 
 ---
 

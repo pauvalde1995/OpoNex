@@ -24,7 +24,7 @@ import { WORDMARK } from './wordmark';
 type BrandMark = { fit: string; study: string; stroke: number; name: string; after: string };
 const MARKS: Record<'opodelta' | 'opovers', BrandMark> = {
   opodelta: { fit: 'M50 26 L26 70 L50 70', study: 'M50 26 L74 70 L50 70', stroke: 13, name: 'DELTA', after: 'ELTA' },
-  opovers:  { fit: 'M76 26 L50 76',        study: 'M24 26 L50 76',        stroke: 14, name: 'VERS',  after: 'ERS'  },
+  opovers:  { fit: 'M76 26 L50 76',        study: 'M24 26 L50 76',        stroke: 20, name: 'VERS',  after: 'ERS'  },
 };
 /** Marca de dos brazos activa, o null con la X de OpoNex. */
 export const BRAND_MARK: BrandMark | null = BRAND === 'oponex' ? null : MARKS[BRAND];

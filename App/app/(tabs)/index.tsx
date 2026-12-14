@@ -6,15 +6,16 @@ import { RankModal } from '@/features/rank/components/RankModal';
 import { useRank } from '@/features/rank/useRank';
 import type { RankView } from '@/features/rank/rank';
 import { useState, useCallback, useEffect } from 'react';
-import { View, Text, StyleSheet, TouchableOpacity, ScrollView } from 'react-native';
+import { View, Text, StyleSheet, TouchableOpacity, ScrollView, Platform } from 'react-native';
+import * as Haptics from 'expo-haptics';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter, useFocusEffect } from 'expo-router';
-import { IconPlayerPlay, IconStopwatch, IconBook, IconClipboardCheck, IconTargetArrow } from '@tabler/icons-react-native';
+import { IconPlayerPlay, IconStopwatch, IconBook, IconClipboardCheck, IconTargetArrow, IconArrowForwardUp } from '@tabler/icons-react-native';
 import { FitSubIconRow } from '@/features/fit/components/FitSubIcons';
 import { useStudySession } from '@/features/study/SessionProvider';
-import { Colors } from '@/core/theme/colors';
+import { Colors, alpha } from '@/core/theme/colors';
 import { OponexMark } from '@/features/onboarding/components/OpoNexLogo';
-import { ENTRY_COLORS, GOLDEN_COLOR, todayIndex, loadWeeks, saveWeek, fitSubsOf, isFitSession, provesOf } from '@/features/fit/planner';
+import { ENTRY_COLORS, GOLDEN_COLOR, todayIndex, loadWeeks, saveWeek, fitSubsOf, isFitSession, provesOf, canPostpone, postponeToTomorrow } from '@/features/fit/planner';
 import { provesMarkedToday } from '@/features/fit/scores';
 import { PlanOverviewCard, PLAN_WEEKS_FROM, PLAN_WEEKS_TO } from '@/features/fit/components/PlanOverviewCard';
 import type { WeekPlan, PlanEntry } from '@/features/fit/planner';
@@ -230,10 +231,27 @@ const AHORA_ROW_H = 36;   // alçada fixa: la caixa mostra 2 files i la resta fa
 const AHORA_GAP   = 5;
 const AHORA_PEEK  = 12;   // tros de la 3a fila que es veu: diu "hi ha més, fes scroll"
 
-function AhoraCard({ plan, router, rank }: {
-  plan: WeekPlan; router: ReturnType<typeof useRouter>; rank: RankView | null;
+// «Passar a demà» a AVUI: només al vespre (abans, encara hi ets a temps)
+const POSTPONE_FROM_HOUR = 18;
+
+function AhoraCard({ plan, router, rank, onPostponed }: {
+  plan: WeekPlan; router: ReturnType<typeof useRouter>; rank: RankView | null; onPostponed: () => void;
 }) {
   const [rankOpen, setRankOpen] = useState(false);
+  // Passar a demà (Pau, 10/12/2026): 2 tocs, com desmarcar; cada tasca, com a molt 1 cop
+  const [armed, setArmed] = useState(false);
+  useEffect(() => { if (!armed) return; const t = setTimeout(() => setArmed(false), 3000); return () => clearTimeout(t); }, [armed]);
+  const postponable = ((plan[todayIndex()] ?? []) as PlanEntry[]).filter(canPostpone);
+  const showPostpone = postponable.length > 0 && new Date().getHours() >= POSTPONE_FROM_HOUR;
+  async function postpone() {
+    if (!armed) { setArmed(true); return; }
+    setArmed(false);
+    const d = new Date();
+    const iso = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    await postponeToTomorrow(iso);
+    if (Platform.OS !== 'web') void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success);
+    onPostponed();
+  }
   const { session, start } = useStudySession();
   const live    = !!session && session.status !== 'done';
   // Només el que es pot LLANÇAR des d'aquí (Pau, 23/11/2026): un entreno només de
@@ -307,6 +325,7 @@ function AhoraCard({ plan, router, rank }: {
                 {label}
               </Text>
               {e.hours !== undefined && <Text style={[s.ahoraHours, { color }]}>{String(e.hours).replace('.', ',')}h</Text>}
+              {e.postponed && <Text style={s.ahoraPostponed}>ajornada</Text>}
             </View>
             <View style={s.ahoraBtns}>
               {e.type === 'study' && <>
@@ -322,6 +341,15 @@ function AhoraCard({ plan, router, rank }: {
         );
       })}
       </ScrollView>
+
+      {showPostpone && (
+        <TouchableOpacity style={[s.postponeBtn, armed && s.postponeBtnArmed]} onPress={() => void postpone()} activeOpacity={0.75}>
+          <IconArrowForwardUp size={14} color={armed ? Colors.blueLight : Colors.textMuted} />
+          <Text style={[s.postponeText, armed && { color: Colors.blueLight }]}>
+            {armed ? 'Toca per confirmar' : `Passar ${postponable.length === 1 ? 'la pendent' : `les ${postponable.length} pendents`} a demà`}
+          </Text>
+        </TouchableOpacity>
+      )}
     </View>
   );
 }
@@ -394,7 +422,7 @@ export default function Dashboard() {
       <NoticesCard />
 
       {/* 2. Siguiente tarea + punts d'avui */}
-      <AhoraCard plan={plan} router={router} rank={rank} />
+      <AhoraCard plan={plan} router={router} rank={rank} onPostponed={() => { loadPlan(); reloadRank(); }} />
 
       {/* 3. Planning — setmana (dies en horitzontal) o mes (matriu) */}
       <PlanOverviewCard
@@ -454,6 +482,10 @@ const s = StyleSheet.create({
   ahoraRowBody:   { flex: 1, flexDirection: 'row', alignItems: 'center', gap: 7 },
   ahoraMain:      { flexShrink: 1, fontFamily: 'Barlow-SemiBold', fontSize: 13 },
   ahoraHours:     { fontFamily: 'Barlow-SemiBold', fontSize: 12 },
+  ahoraPostponed: { fontFamily: 'Barlow-Medium', fontSize: 10, color: Colors.textMuted, letterSpacing: 0.3 },
+  postponeBtn:      { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6, paddingVertical: 7, borderRadius: 10, borderWidth: 1, borderColor: Colors.border },
+  postponeBtnArmed: { borderColor: alpha(Colors.blue, 0.6), backgroundColor: alpha(Colors.blue, 0.12) },
+  postponeText:     { fontFamily: 'Barlow-SemiBold', fontSize: 12, color: Colors.textMuted },
   ahoraBtns:      { flexDirection: 'row', gap: 6 },
   ahoraBtn:       { width: 28, height: 28, borderRadius: 8, alignItems: 'center', justifyContent: 'center' },
   ptsBox:   { alignItems: 'flex-end', gap: 2, paddingTop: 2 },

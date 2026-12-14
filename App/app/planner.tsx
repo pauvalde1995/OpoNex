@@ -251,6 +251,7 @@ function EntryBar({ entry, onRemove, isMoving = false, isNew = false, onStartMov
             {entry.type === 'simulacro' && <IconTarget size={9} color={color + 'BB'} />}
             {entry.type === 'rest'      && <IconMoon   size={9} color={color + 'BB'} />}
             <Text style={[s.entryType, { color: color + 'AA' }]}>{ENTRY_LABELS[entry.type].toUpperCase()}</Text>
+            {entry.postponed && <Text style={[s.entryType, { color: Colors.textMuted }]}>· AJORNADA</Text>}
           </View>
           <View style={s.entryLabelRow}>
             {entry.type === 'fit' && <FitSubIconRow keys={fitSubsOf(entry)} size={14} color={color} gap={4} />}
@@ -798,7 +799,7 @@ export default function PlannerPage() {
       const fresh = ((src[d] ?? []) as PlanEntry[])
         .filter(e => !have.some(h => h.type === e.type && h.label === e.label))
         // La còpia és un PLA nou: res ve marcat com a fet
-        .map(({ done: _d, doneHours: _h, hoursEntryId: _i, ...e }) => ({
+        .map(({ done: _d, doneHours: _h, hoursEntryId: _i, postponed: _p, ...e }) => ({
           ...e, id: Date.now().toString() + Math.random().toString(36).slice(2),
         }));
       if (fresh.length) { next[d] = [...have, ...fresh]; added += fresh.length; }

@@ -2,9 +2,12 @@ import { createContext, useContext, useEffect, useRef, useState, type ReactNode 
 import { AppState, Platform } from 'react-native';
 import * as Haptics from 'expo-haptics';
 import { appendHours, MIN_LOGGABLE_HOURS } from './hoursLog';
-import { markTodayDone } from '@/features/fit/planner';
+import { markTodayDone, STUDY_SUBJECTS } from '@/features/fit/planner';
+import { readNotifSettings } from '@/features/notifications/settings';
+import { askPermissionOnce } from '@/features/notifications/schedule';
+import { showTimerNotification, hideTimerNotification } from '../../../modules/timer-notification';
 import {
-  AWAY_ASK_MS, advance, clearStoredSession, createSession, discardAway, hoursOf,
+  AWAY_ASK_MS, advance, clearStoredSession, createSession, discardAway, displayMs, fmtClock, hoursOf, unscaleMs,
   pauseSession, readSession, resumeSession, scaleMs, stopSession, writeSession,
   type SessionConfig, type SessionMode, type StudySession,
 } from './session';
@@ -28,6 +31,25 @@ type Ctx = {
 };
 
 const SessionCtx = createContext<Ctx | null>(null);
+
+// Crono a la barra de notificacions (Android; Pau, 10/12/2026). Surt en SORTIR de l'app
+// amb una sessió viva i marxa en tornar-hi. El temps el compta Android sol; els botons
+// (Pausa / Atura) obren l'app a /focus?act=… Si l'usuari la tanca, la sessió continua.
+async function showSessionNotification(s: StudySession) {
+  if (s.status === 'done' || !(await readNotifSettings()).timer.on) return;
+  const tema = s.tema ? STUDY_SUBJECTS.find(t => t.num === s.tema) : undefined;
+  const what = tema ? `T${tema.num} · ${tema.title}` : 'Sessió d\'estudi';
+  const title = s.mode === 'pomodoro' ? (s.phase === 'work' ? `Pomodoro · ${s.cycle}/${s.config.cycles}` : 'Descans')
+    : s.mode === 'timer' ? 'Temporitzador' : 'Estudiant';
+  const ms = displayMs(s);
+  const running = s.status === 'running';
+  const countDown = s.mode !== 'crono';
+  showTimerNotification({
+    title, body: running ? what : `En pausa · ${fmtClock(ms)} · ${what}`,
+    baseMs: countDown ? Date.now() + unscaleMs(ms) : Date.now() - unscaleMs(ms),
+    countDown, running, pauseLabel: running ? 'Pausa' : 'Continua', stopLabel: 'Atura', scheme: 'oponex',
+  });
+}
 
 export function useStudySession(): Ctx {
   const ctx = useContext(SessionCtx);
@@ -63,6 +85,8 @@ export function StudySessionProvider({ children }: { children: ReactNode }) {
     if (!ready) return;
     if (session) writeSession(session);
     else clearStoredSession();
+    // Sessió acabada o descartada → fora la notificació del crono
+    if (!session || session.status === 'done') hideTimerNotification();
   }, [session, ready]);
 
   // Este intervalo NO mide: solo repinta el reloj. Si se congela (background) no
@@ -112,6 +136,7 @@ export function StudySessionProvider({ children }: { children: ReactNode }) {
       if (!cur) return;
 
       if (state === 'active') {
+        hideTimerNotification();
         if (cur.awaySince === null) return;
         // en tiempo de sesión: con TIME_SCALE alto, el umbral de ausencia se
         // alcanza en segundos y el AwayModal se puede probar sin esperar 15 min
@@ -120,8 +145,9 @@ export function StudySessionProvider({ children }: { children: ReactNode }) {
         setSession(back);
         setNow(Date.now());
         if (back.status !== 'done' && away >= AWAY_ASK_MS) setAwayMs(away);
-      } else if (cur.status === 'running' && cur.awaySince === null) {
-        setSession({ ...cur, awaySince: Date.now() });
+      } else {
+        if (state === 'background') void showSessionNotification(advance(cur));
+        if (cur.status === 'running' && cur.awaySince === null) setSession({ ...cur, awaySince: Date.now() });
       }
     });
     return () => sub.remove();
@@ -133,6 +159,7 @@ export function StudySessionProvider({ children }: { children: ReactNode }) {
       if (Platform.OS !== 'web') Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium);
       setSession(createSession(mode, config, tema, planId));
       setNow(Date.now());
+      void askPermissionOnce();   // per al crono a la barra
     },
     toggle: () => setSession(cur => {
       if (!cur || cur.status === 'done') return cur;

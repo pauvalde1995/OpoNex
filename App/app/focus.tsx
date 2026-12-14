@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef } from 'react';
 import { View, Text, StyleSheet, TouchableOpacity } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { useRouter } from 'expo-router';
+import { useLocalSearchParams, useRouter } from 'expo-router';
 import {
   IconChevronDown, IconBrain, IconCoffee,
   IconPlayerPlay, IconPlayerPause, IconPlayerStop,
@@ -23,6 +23,20 @@ export default function FocusScreen() {
   const { session, ready, now, toggle, requestEnd } = useStudySession();
 
   const leftRef = useRef(false);
+
+  // Botons de la notificació del crono (Android, 10/12/2026): obren /focus?act=toggle|stop.
+  // Es fa un sol cop per enllaç i es treu el paràmetre perquè no es repeteixi.
+  const { act } = useLocalSearchParams<{ act?: string }>();
+  const actDone = useRef(false);   // la sessió canvia abans que s'esborri el paràmetre: no fer-ho 2 cops
+  const hasSession = !!session;
+  useEffect(() => {
+    if (!act) { actDone.current = false; return; }
+    if (!ready || !hasSession || actDone.current) return;
+    actDone.current = true;
+    if (act === 'toggle') toggle();
+    else if (act === 'stop') requestEnd();
+    router.setParams({ act: undefined });
+  }, [act, ready, hasSession, toggle, requestEnd, router]);
 
   const done = session?.status === 'done';
 

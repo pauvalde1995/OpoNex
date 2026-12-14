@@ -16,6 +16,7 @@ export type PlanEntry = {
   doneHours?: number;      // estudi: les hores confirmades en marcar-la (0 = ja eren al registre)
   hoursEntryId?: string;   // l'entrada de `study:hoursLog` que va crear, per treure-la si es desmarca
   auto?: boolean;          // creada sola en desar una marca no planificada (24/11/2026)
+  postponed?: boolean;     // passada a demà (Pau, 10/12/2026): com a molt UN cop per tasca
 };
 
 // 0 = Lunes … 6 = Domingo
@@ -151,10 +152,18 @@ export async function loadWeeks(from: number, to: number): Promise<Record<number
   return Object.fromEntries(offs.map((o, i) => [o, parsePlan(rows[i][1])]));
 }
 
+// Qui vulgui saber que el Planning ha canviat (les notificacions es reprogramen)
+const planListeners = new Set<() => void>();
+export function onPlanSaved(fn: () => void): () => void {
+  planListeners.add(fn);
+  return () => { planListeners.delete(fn); };
+}
+
 export async function saveWeek(offset: number, plan: WeekPlan): Promise<void> {
   const empty = Object.values(plan).every(e => !e || e.length === 0);
   if (empty) await AsyncStorage.removeItem(weekKey(offset));
   else await AsyncStorage.setItem(weekKey(offset), JSON.stringify(plan));
+  planListeners.forEach(fn => fn());
 }
 
 /** Data (mitjanit local) del dia `day` (0 = dl) de la setmana `offset`. */
@@ -207,6 +216,33 @@ export function weekDayOfIso(iso: string): { week: number; day: number } {
   const mon = new Date(date); mon.setDate(date.getDate() - day);
   const cur = mondayOf(0); cur.setHours(0, 0, 0, 0);
   return { week: Math.round((mon.getTime() - cur.getTime()) / (7 * 86_400_000)), day };
+}
+
+// ── Passar a demà (Pau, 10/12/2026) ─────────────────────────────────────────
+// Des de la notificació del vespre o des d'AVUI. Contra la procrastinació, cada tasca
+// es pot ajornar com a molt UN cop: una d'ajornada que tampoc es fa queda com a no feta
+// (l'usuari la pot esborrar o tornar a planificar a mà).
+export const canPostpone = (e: PlanEntry) => isTickable(e) && !e.done && !e.auto && !e.postponed;
+
+const isoLocal = (d: Date) =>
+  `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+
+/** Mou les tasques pendents (ajornables) del dia `iso` a l'endemà. Torna quantes ha mogut. */
+export async function postponeToTomorrow(iso: string): Promise<number> {
+  const from = weekDayOfIso(iso);
+  const [y, m, d] = iso.split('-').map(Number);
+  const to = weekDayOfIso(isoLocal(new Date(y, m - 1, d + 1)));
+  const weeks = await loadWeeks(Math.min(from.week, to.week), Math.max(from.week, to.week));
+  const src: WeekPlan = { ...(weeks[from.week] ?? {}) };
+  const list = (src[from.day] ?? []) as PlanEntry[];
+  const moving = list.filter(canPostpone);
+  if (moving.length === 0) return 0;
+  src[from.day] = list.filter(e => !canPostpone(e));
+  const dst: WeekPlan = to.week === from.week ? src : { ...(weeks[to.week] ?? {}) };
+  dst[to.day] = [...((dst[to.day] ?? []) as PlanEntry[]), ...moving.map(e => ({ ...e, postponed: true }))];
+  await saveWeek(from.week, src);
+  if (to.week !== from.week) await saveWeek(to.week, dst);
+  return moving.length;
 }
 
 export type MarkSaved = { date: string; prova: FitSubKey; simulacre: boolean };
