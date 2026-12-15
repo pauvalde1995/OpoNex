@@ -300,9 +300,9 @@ Assenyala la resposta **CORRECTA** sobre els principis de l'acció preventiva:
 - A) El primer principi és avaluar els riscos existents al lloc de treball.
 - B) La protecció individual té prioritat sobre la col·lectiva quan el risc és greu i imminent, perquè s'aplica més de pressa.
 - C) Els principis obliguen a adaptar la persona a les exigències del treball, i no el treball a les característiques de la persona.
-- D) Les tres primeres lletres són, per aquest ordre, evitar els riscos, avaluar els que no es poden evitar i combatre'ls en el seu origen.
+- D) Els tres primers principis són, per aquest ordre, evitar els riscos, avaluar els que no es poden evitar i combatre'ls en el seu origen.
 
-*Solució:* **D)** — l'ordre de les tres primeres lletres és **evitar els riscos → avaluar els que no es poden evitar → combatre'ls en el seu origen**. 🔑 la **regla d'or** de tot el tema: **evitar → avaluar el que no s'ha pogut evitar → col·lectiva → individual**. L'avaluació **no és el primer pas** (només s'avalua el que **no s'ha pogut evitar**), la **col·lectiva sempre va primer** i el principi és adaptar **la feina a la persona**, no al revés. *(§1.2)*
+*Solució:* **D)** — l'ordre dels tres primers principis és **evitar els riscos → avaluar els que no es poden evitar → combatre'ls en el seu origen**. 🔑 la **regla d'or** de tot el tema: **evitar → avaluar el que no s'ha pogut evitar → col·lectiva → individual**. L'avaluació **no és el primer pas** (només s'avalua el que **no s'ha pogut evitar**), la **col·lectiva sempre va primer** i el principi és adaptar **la feina a la persona**, no al revés. *(§1.2)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

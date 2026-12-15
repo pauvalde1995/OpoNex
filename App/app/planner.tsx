@@ -759,8 +759,13 @@ export default function PlannerPage() {
     if (didInitial.current) return;
     const by = headerY.current[start.week];
     if (by === undefined || startRowY.current === null) return;
-    scrollRef.current?.scrollTo({ y: Math.max(0, by + startRowY.current - 4), animated: false });
-    setTimeout(() => { didInitial.current = true; }, 300);
+    const y = Math.max(0, by + startRowY.current - 4);
+    // A Android el scrollTo s'ignora si arriba abans que el ScrollView acabi de pintar
+    // (Pau, 14/12/2026: al mòbil no obria a avui). Es repeteix fins que la llista hi és.
+    const go = () => scrollRef.current?.scrollTo({ y, animated: false });
+    go();
+    [60, 200, 450].forEach(ms => setTimeout(() => { if (scrollY.current < y - 8) go(); }, ms));
+    setTimeout(() => { didInitial.current = true; }, 600);
   }
 
   // Botó "Avui": torna ràpid al dia d'avui

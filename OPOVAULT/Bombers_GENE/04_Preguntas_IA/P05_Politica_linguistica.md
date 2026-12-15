@@ -717,7 +717,7 @@ A quin personal ha de garantir el Govern l'**ensenyament del català** (art. 11.
 
 **P05-CAP-05 · 🟡 Mitjà**
 Indica la resposta **INCORRECTA** sobre la capacitació lingüística del personal (art. 11 de la Llei 1/1998):
-- A) L'exigència de l'apartat 1 abasta l'expressió oral i l'escrita.
+- A) L'exigència de coneixement del català abasta l'expressió oral i l'escrita.
 - B) L'acreditació en la selecció inclou el personal laboral.
 - C) La llei fixa directament el nivell de català exigible a cada grup de classificació.
 - D) El Govern ha de fomentar mesures de reciclatge lingüístic.

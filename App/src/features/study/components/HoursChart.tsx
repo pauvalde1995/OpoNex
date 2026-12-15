@@ -1,5 +1,5 @@
-import { useEffect, useRef } from 'react';
-import { View, Text, StyleSheet, ScrollView } from 'react-native';
+import { useEffect, useRef, useState } from 'react';
+import { View, Text, StyleSheet, ScrollView, TouchableOpacity } from 'react-native';
 import { Colors, alpha } from '@/core/theme/colors';
 import type { Bucket, Granularity } from '../hoursLog';
 
@@ -7,6 +7,24 @@ const TEAL    = Colors.teal;
 const CHART_H = 132;   // alto útil de las barras
 const COL_W   = 30;    // ancho de columna — fijo, para que el scroll tenga sentido
 const COL_GAP = 5;
+const AXIS_W  = 26;    // eix Y fix, fora del scroll
+
+// Sostre «rodó» de l'eix (1 · 2 · 5 × 10ⁿ), perquè les marques siguin números nets
+function niceTop(v: number): number {
+  const p = Math.pow(10, Math.floor(Math.log10(v)));
+  const n = v / p;
+  return (n <= 1 ? 1 : n <= 2 ? 2 : n <= 5 ? 5 : 10) * p;
+}
+const fmtH = (h: number) => String(Math.round(h * 10) / 10).replace('.', ',');
+
+// Text del període tocat: «dl. 14/12» · «Setmana del 7/12» · «desembre 2026»
+function periodText(key: string, g: Granularity): string {
+  const [y, m, d] = key.split('-').map(Number);
+  const date = new Date(y, m - 1, d);
+  if (g === 'day')  return date.toLocaleDateString('ca-ES', { weekday: 'short', day: 'numeric', month: 'numeric' });
+  if (g === 'week') return `Setmana del ${d}/${m}`;
+  return date.toLocaleDateString('ca-ES', { month: 'long', year: 'numeric' });
+}
 
 // Volumen de estudio por periodo. Las barras se escalan contra el periodo MÁS alto
 // de la ventana (no contra el objetivo): si no, una semana floja saldría plana y
@@ -26,6 +44,10 @@ type Props = {
 
 export function HoursChart({ buckets, granularity, goalHours }: Props) {
   const scrollRef = useRef<ScrollView | null>(null);
+  // Tocar una barra → el detall a sota (Pau, 14/12/2026). Canviar de vista ho tanca
+  const [sel, setSel] = useState<string | null>(null);
+  useEffect(() => { setSel(null); }, [granularity]);
+  const picked = buckets.find(b => b.key === sel) ?? null;
 
   // al cambiar de granularidad el contenido cambia de ancho: hay que volver al final
   useEffect(() => {
@@ -37,15 +59,23 @@ export function HoursChart({ buckets, granularity, goalHours }: Props) {
   const showGoal = granularity === 'week' && goalHours > 0;
   const empty    = peak === 0;
 
-  // techo del eje: el pico, pero sin que el objetivo se salga del cuadro
-  const top   = Math.max(peak, showGoal ? goalHours : 0, 1);
+  // sostre de l'eix: el pic (sense que l'objectiu surti del quadre), arrodonit
+  const top   = niceTop(Math.max(peak, showGoal ? goalHours : 0, 1));
+  const ticks = [top, top / 2, 0];
   const goalY = showGoal ? (goalHours / top) * CHART_H : 0;
 
   const contentW = buckets.length * COL_W + (buckets.length - 1) * COL_GAP;
 
   return (
     <View>
-      <ScrollView
+      <View style={s.row}>
+      {/* Eix Y (Pau, 14/12/2026): sense ell les barres no deien quant era cada una */}
+      <View style={[s.axis, { height: CHART_H }]}>
+        {ticks.map(t => (
+          <Text key={t} style={[s.tick, { bottom: (t / top) * CHART_H - 6 }]}>{fmtH(t)}h</Text>
+        ))}
+      </View>
+      <ScrollView style={{ flex: 1 }}
         ref={scrollRef}
         horizontal
         showsHorizontalScrollIndicator={false}
@@ -53,6 +83,7 @@ export function HoursChart({ buckets, granularity, goalHours }: Props) {
       >
         <View style={{ width: contentW }}>
           <View style={[s.plot, { height: CHART_H }]}>
+            {ticks.map(t => <View key={t} style={[s.grid, { bottom: (t / top) * CHART_H }]} />)}
             {showGoal && (
               <View style={[s.goalLine, { bottom: goalY }]}>
                 <Text style={s.goalTag}>{goalHours}h</Text>
@@ -64,11 +95,9 @@ export function HoursChart({ buckets, granularity, goalHours }: Props) {
               // Barra partida (Pau, 24/11/2026): estudi (ple, a baix) + tests (clar, a dalt)
               const testH = b.hours > 0 ? (Math.min(b.testHours, b.hours) / b.hours) * Math.max(h, 3) : 0;
               return (
-                <View key={b.key} style={s.col}>
-                  {/* el valor solo sobre las barras con horas: 0h repetido treinta veces es ruido */}
-                  {b.hours > 0 && (
-                    <Text style={[s.val, b.isCurrent && s.valNow]}>{String(b.hours).replace('.', ',')}</Text>
-                  )}
+                <TouchableOpacity key={b.key} style={[s.col, sel !== null && sel !== b.key && { opacity: 0.35 }]}
+                  activeOpacity={0.7} onPress={() => setSel(cur => (cur === b.key ? null : b.key))}
+                  accessibilityLabel={`${b.label}: ${fmtH(b.hours)} hores`}>
                   <View
                     style={[
                       s.bar,
@@ -79,7 +108,7 @@ export function HoursChart({ buckets, granularity, goalHours }: Props) {
                     {testH > 0 && <View style={[s.barTest, { height: testH }]} />}
                     {b.hours > 0 && <View style={s.barStudy} />}
                   </View>
-                </View>
+                </TouchableOpacity>
               );
             })}
           </View>
@@ -93,6 +122,17 @@ export function HoursChart({ buckets, granularity, goalHours }: Props) {
           </View>
         </View>
       </ScrollView>
+      </View>
+
+      {picked && (
+        <View style={s.pick}>
+          <Text style={s.pickWhen}>{periodText(picked.key, granularity)}</Text>
+          <Text style={s.pickVal}>{fmtH(picked.hours)} h</Text>
+          {picked.hours > 0 && (
+            <Text style={s.pickSplit}>Estudi {fmtH(picked.hours - picked.testHours)} h · Test {fmtH(picked.testHours)} h</Text>
+          )}
+        </View>
+      )}
 
       {empty
         ? <Text style={s.emptyText}>Encara no has registrat cap hora</Text>
@@ -108,6 +148,15 @@ export function HoursChart({ buckets, granularity, goalHours }: Props) {
 
 const s = StyleSheet.create({
   scrollContent: { paddingRight: 2 },
+  row:   { flexDirection: 'row' },
+  axis:  { width: AXIS_W, position: 'relative' },
+  tick:  { position: 'absolute', right: 4, fontFamily: 'Barlow-Regular', fontSize: 9, lineHeight: 12, color: Colors.textMuted },
+  grid:  { position: 'absolute', left: 0, right: 0, height: 1, backgroundColor: alpha(Colors.textMuted, 0.15) },
+
+  pick:      { flexDirection: 'row', alignItems: 'baseline', flexWrap: 'wrap', gap: 8, marginTop: 10, paddingVertical: 8, paddingHorizontal: 10, borderRadius: 10, backgroundColor: Colors.surfaceSunken },
+  pickWhen:  { fontFamily: 'Barlow-SemiBold', fontSize: 12, color: Colors.textSecondary },
+  pickVal:   { fontFamily: 'Barlow-SemiBold', fontSize: 14, color: TEAL },
+  pickSplit: { fontFamily: 'Barlow-Regular', fontSize: 11, color: Colors.textMuted },
 
   plot: { flexDirection: 'row', alignItems: 'flex-end', gap: COL_GAP },
   col:  { width: COL_W, alignItems: 'center', gap: 3 },
@@ -120,8 +169,6 @@ const s = StyleSheet.create({
   barStudy: { width: '100%', flex: 1, backgroundColor: TEAL },
   barEmpty: { backgroundColor: Colors.border },
 
-  val:    { fontFamily: 'Barlow-SemiBold', fontSize: 9, color: Colors.textDim },
-  valNow: { color: TEAL },
 
   // línea del objetivo — discontinua
   goalLine: {

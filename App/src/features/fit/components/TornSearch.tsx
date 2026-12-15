@@ -1,8 +1,10 @@
 import { useEffect, useRef, useState } from 'react';
-import { View, Text, StyleSheet, TouchableOpacity, TextInput, ActivityIndicator } from 'react-native';
-import { IconSearch, IconX, IconUsersGroup, IconCheck, IconClock, IconUserPlus } from '@tabler/icons-react-native';
+import { View, Text, StyleSheet, TouchableOpacity, TextInput, ActivityIndicator, Modal } from 'react-native';
+import { IconSearch, IconX, IconUsersGroup, IconCheck, IconClock, IconUserPlus, IconPlus } from '@tabler/icons-react-native';
 import { Colors, FitColors, alpha } from '@/core/theme';
 import { ParcBox } from './ParcBox';
+import { AddGym } from './AddGym';
+import { cachedGyms, type Gym } from '../gyms';
 import { searchTorns, requestJoin, cancelRequest, type TornHit, type Parc } from '../services/guardia';
 
 // Buscar Parcs i Torns (Pau, 27/11/2026). Funciona en els dos sentids: buscar un
@@ -21,6 +23,16 @@ export function TornSearch({ onQuery, onOpen, onAddTorn, onRanking }: {
   const [busy, setBusy]   = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [acting, setActing] = useState<string | null>(null);
+  // Cap resultat → crear el Parc aquí mateix (Pau, 14/12/2026) i, triat, un Torn dins
+  const [adding, setAdding] = useState(false);
+  const [gyms, setGyms]     = useState<Gym[]>([]);
+  const openAdd = () => { void cachedGyms().then(setGyms); setAdding(true); };
+  const picked = (g: Gym) => {
+    setAdding(false);
+    // un gimnàs només del mòbil no pot ser Parc (els altres no el veurien)
+    if (g.status === 'local') { setError('Aquest gimnàs només és al teu mòbil: torna-ho a provar amb connexió.'); return; }
+    onAddTorn({ id: g.id, name: g.name, town: g.town });
+  };
   const seq = useRef(0);
   const active = q.trim().length >= 2;
 
@@ -79,8 +91,17 @@ export function TornSearch({ onQuery, onOpen, onAddTorn, onRanking }: {
 
       {error && active && <Text style={s.err}>{error}</Text>}
       {active && !busy && hits.length === 0 && !error && (
-        <Text style={s.none}>{`Cap Parc ni Torn amb «${q.trim()}».`}</Text>
+        <View style={{ gap: 8 }}>
+          <Text style={s.none}>{`Cap Parc ni Torn amb «${q.trim()}».`}</Text>
+          <TouchableOpacity style={s.create} onPress={openAdd} activeOpacity={0.75}>
+            <IconPlus size={15} color={Colors.parc} />
+            <Text style={s.createTxt}>Crear el Parc «{q.trim()}»</Text>
+          </TouchableOpacity>
+        </View>
       )}
+      <Modal visible={adding} animationType="fade" onRequestClose={() => setAdding(false)}>
+        {adding && <AddGym gyms={gyms} initialName={q.trim()} onClose={() => setAdding(false)} onPick={picked} />}
+      </Modal>
 
       {active && groups.map(g => (
         <ParcBox key={g.key} parc={g.parc} onAdd={() => onAddTorn(g.parc)} onRanking={g.parc ? () => onRanking(g.parc!) : undefined}>
@@ -130,6 +151,8 @@ const s = StyleSheet.create({
   input:   { flex: 1, minWidth: 0, fontFamily: 'Barlow-SemiBold', fontSize: 14, color: FitColors.text, outlineStyle: 'none' } as object,
   err:     { fontFamily: 'Barlow-SemiBold', fontSize: 13, color: Colors.amber },
   none:    { fontFamily: 'Barlow-Regular', fontSize: 13, color: Colors.textMuted, paddingHorizontal: 4 },
+  create:    { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6, paddingVertical: 11, borderRadius: 12, borderWidth: 1, borderStyle: 'dashed', borderColor: alpha(Colors.parc, 0.5) },
+  createTxt: { fontFamily: 'Barlow-SemiBold', fontSize: 13, color: Colors.parc },
   torn: {
     flexDirection: 'row', alignItems: 'center', gap: 10,
     backgroundColor: Colors.surface, borderRadius: 12, borderWidth: 1, borderColor: Colors.border,

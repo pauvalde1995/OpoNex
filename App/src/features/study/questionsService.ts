@@ -127,27 +127,60 @@ export async function fetchQuestionsWithSource(temes: number[] = [], tipus: Ques
     // 🔴 Egress (02/12/2026): abans es baixava el pool sencer a CADA test (un
     // simulacre ≈ 3,5 MB). Ara una consulta de ~50 bytes diu la versió del banc
     // i només es baixen els temes que no són al dispositiu o que han canviat.
-    const stamp = await bankStamp();
     const wanted = temes.length ? temes : TEMA_INDEX.map(t => t.numero);
     const keys = wanted.map(t => CK(t, tipus));
     const stamps = await readStamps();
-    const hit = await readCacheMany<QuizQuestion[]>(keys.filter(k => stamps[k] === stamp));
-    const missing = wanted.filter(t => !hit.has(CK(t, tipus)));
 
-    let fresh: QuizQuestion[] = [];
-    if (missing.length) {
-      // Tots els temes = sense filtre (una consulta menys llarga que un IN de 34)
-      fresh = await fromNetwork(missing.length === wanted.length && !temes.length ? [] : missing, tipus);
-      await cacheWrite(missing, fresh, tipus).catch(() => {});
-      for (const t of missing) stamps[CK(t, tipus)] = stamp;
-      writeCacheMany([[STAMPS_KEY, stamps]]).catch(() => {});
+    // ⏱️ 14/12/2026 (Pau: «a vegades tarda a carregar»): si el servidor no diu la
+    // versió en STAMP_WAIT_MS i tots els temes ja són al mòbil, el test arrenca amb
+    // aquests i l'actualització acaba per darrere (la propera vegada ja hi serà).
+    const stampP = bankStamp();
+    const stamp = await Promise.race([stampP, wait(STAMP_WAIT_MS).then(() => null)]);
+    if (stamp === null) {
+      const all = await readCacheMany<QuizQuestion[]>(keys.filter(k => stamps[k]));
+      if (all.size === keys.length) {
+        void stampP.then(st => refreshStale(wanted, tipus, st)).catch(() => {});
+        return { questions: [...all.values()].flat(), source: 'xarxa' };
+      }
     }
-    return { questions: [...[...hit.values()].flat(), ...fresh], source: 'xarxa' };
+    return await loadWith(stamp ?? await stampP, wanted, keys, stamps, temes, tipus);
   } catch (e) {
     const cached = await fromCache(temes, tipus);
     if (cached) return { ...cached, source: 'cache' };
     throw e;   // sin red y sin caché no hay nada que servir: que lo diga la UI
   }
+}
+
+const STAMP_WAIT_MS = 2500;
+const wait = (ms: number) => new Promise(r => setTimeout(r, ms));
+
+// Per darrere: torna a baixar els temes desats que el banc ha canviat
+async function refreshStale(wanted: number[], tipus: QuestionTipus, stamp: string): Promise<void> {
+  const stamps = await readStamps();
+  const stale = wanted.filter(t => stamps[CK(t, tipus)] !== stamp);
+  if (!stale.length) return;
+  const fresh = await fromNetwork(stale, tipus);
+  await cacheWrite(stale, fresh, tipus);
+  for (const t of stale) stamps[CK(t, tipus)] = stamp;
+  await writeCacheMany([[STAMPS_KEY, stamps]]);
+}
+
+async function loadWith(
+  stamp: string, wanted: number[], keys: string[], stamps: Record<string, string>,
+  temes: number[], tipus: QuestionTipus,
+): Promise<QuestionsResult> {
+  const hit = await readCacheMany<QuizQuestion[]>(keys.filter(k => stamps[k] === stamp));
+  const missing = wanted.filter(t => !hit.has(CK(t, tipus)));
+
+  let fresh: QuizQuestion[] = [];
+  if (missing.length) {
+    // Tots els temes = sense filtre (una consulta menys llarga que un IN de 34)
+    fresh = await fromNetwork(missing.length === wanted.length && !temes.length ? [] : missing, tipus);
+    await cacheWrite(missing, fresh, tipus).catch(() => {});
+    for (const t of missing) stamps[CK(t, tipus)] = stamp;
+    writeCacheMany([[STAMPS_KEY, stamps]]).catch(() => {});
+  }
+  return { questions: [...[...hit.values()].flat(), ...fresh], source: 'xarxa' };
 }
 
 // Versió del banc: nº de preguntes servibles + l'última modificació. Qualsevol

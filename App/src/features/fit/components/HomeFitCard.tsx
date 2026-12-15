@@ -116,7 +116,7 @@ const s = StyleSheet.create({
   ex:      { flex: 1, alignItems: 'center', gap: 2, paddingVertical: 4, borderRadius: 8, backgroundColor: T.cell },
   exVal:   { fontFamily: 'BarlowCondensed-Bold', fontSize: 15, lineHeight: 17, color: T.text },
   rank:    { gap: 5 },
-  rankRow: { flexDirection: 'row', alignItems: 'baseline', gap: 5 },
+  rankRow: { flexDirection: 'row', alignItems: 'center', gap: 5 },   // amb 'baseline' la icona quedava desquadrada (Pau, 14/12)
   rankPos: { fontFamily: 'BarlowCondensed-Bold', fontSize: 18, lineHeight: 20, color: T.text },
   rankOf:  { flex: 1, fontFamily: 'Barlow-Regular', fontSize: 11, color: T.dim },
 });

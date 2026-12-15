@@ -116,10 +116,11 @@ function StatBox({ value, unit, accentColor, darkAccentColor, delta, label, targ
   const showDelta = delta !== 0;
   const up    = delta >= 0;
   const arrow = up ? '▲' : '▼';
-  const planned = target.week > 0;
+  // Contra l'OBJECTIU del Perfil (Pau, 14/12/2026; abans, contra el planificat): l'objectiu
+  // és estable i és el que importa; el planificat ja surt als punts d'avui. Sense objectiu, el planificat.
+  const planned = !(target.goal > 0) && target.week > 0;
   const total = planned ? target.week : target.goal;
   const fill = total > 0 ? Math.min(1, value / total) : 0;
-  const tick = planned && target.toDate > 0 && target.toDate < target.week ? target.toDate / target.week : null;
   const done = total > 0 && value >= total;
   const fmt = (n: number) => String(Math.round(n * 10) / 10).replace('.', ',');
   return (
@@ -137,7 +138,6 @@ function StatBox({ value, unit, accentColor, darkAccentColor, delta, label, targ
         <View style={s.planWrap}>
           <View style={s.planTrack}>
             <View style={[s.planFill, { width: `${fill * 100}%`, backgroundColor: accentColor }]} />
-            {tick !== null && <View style={[s.planTick, { left: `${tick * 100}%` }]} />}
           </View>
           <Text style={s.planTxt}>
             {done ? '✓ ' : ''}{fmt(value)}/{fmt(total)}{unit} {planned ? 'planificat' : 'objectiu'}
@@ -213,11 +213,13 @@ const QUICK_TEST_N = 10;
 // només els reals. Passar del possible es permet (l'esforç de més també suma)
 function TodayPoints({ pts, max, onPress }: { pts: number; max: number; onPress: () => void }) {
   const full = max > 0 && pts >= max;
+  // Passat el possible, només els punts fets (Pau, 14/12/2026): «47 / 33» liava
+  const showMax = max > 0 && pts <= max;
   return (
     <TouchableOpacity style={s.ptsBox} onPress={onPress} hitSlop={8} activeOpacity={0.7}
-      accessibilityLabel={max > 0 ? `${pts} de ${max} punts avui` : `${pts} punts avui`}>
+      accessibilityLabel={showMax ? `${pts} de ${max} punts avui` : `${pts} punts avui`}>
       <Text style={s.ptsNum}>
-        {pts}{max > 0 && <Text style={s.ptsMax}> / {max}</Text>}<Text style={s.ptsMax}> pts{full ? ' ✓' : ''}</Text>
+        {pts}{showMax && <Text style={s.ptsMax}> / {max}</Text>}<Text style={s.ptsMax}> pts{full ? ' ✓' : ''}</Text>
       </Text>
       {max > 0 && (
         <View style={s.ptsTrack}>
@@ -470,7 +472,6 @@ const s = StyleSheet.create({
   planWrap:      { alignSelf: 'stretch', gap: 3, marginTop: 3 },
   planTrack:     { height: 4, borderRadius: 2, backgroundColor: Colors.divider },
   planFill:      { height: '100%', borderRadius: 2 },
-  planTick:      { position: 'absolute', top: -2, width: 2, height: 8, marginLeft: -1, borderRadius: 1, backgroundColor: Colors.textMuted },
   planTxt:       { fontFamily: 'Barlow-SemiBold', fontSize: 9, color: Colors.textMuted, textAlign: 'center' },
 
   // ── 2. Ahora / Siguiente ──

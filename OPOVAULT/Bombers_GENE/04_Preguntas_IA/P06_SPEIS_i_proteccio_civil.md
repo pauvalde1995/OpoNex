@@ -1336,24 +1336,24 @@ Quina combinació d'actor i competència és correcta segons els articles 42 a 4
 ## 13. Les competències de l'alcalde *(§2.4)*
 
 **P06-ALC-01 · 🟡 Mitjà**
-Quines competències de l'article 48.2 de la Llei 4/1997 **NO** pot delegar l'alcalde?
-- A) Les de les lletres a, c, e, j i k.
-- B) Les de les lletres a, d, e, f i j.
-- C) Les de les lletres a, b, c, d i e.
-- D) Totes: la direcció de la protecció civil municipal és indelegable.
+Quina d'aquestes combinacions recull **només competències que l'alcalde NO pot delegar** en matèria de protecció civil (Llei 4/1997)?
+- A) Elaborar el pla bàsic d'emergència municipal, mantenir el catàleg de recursos mobilitzables i exercir la potestat sancionadora.
+- B) Elaborar el pla bàsic d'emergència municipal, declarar l'activació del pla i exercir la potestat sancionadora.
+- C) Mantenir el catàleg de recursos mobilitzables, presidir la Comissió Municipal de Protecció Civil i exercir la potestat sancionadora.
+- D) Exercir el comandament superior del pla activat, requerir la col·laboració de particulars i mantenir el catàleg de recursos.
 
-*Solució:* **A)** `[art. 48.3]` — **no** pot delegar les de les lletres **a, c, e, j i k**: **elaborar i sotmetre el pla al ple** (a) · el **catàleg de recursos** (c) · la **direcció i comandament superiors** del pla activat (e) · la **potestat sancionadora** (j) · i **les altres funcions legals** (k). *(§2.4)*
+*Solució:* **A)** `[art. 48.3]` — l'alcalde **no** pot delegar **elaborar el pla i sotmetre'l al ple**, **elaborar i mantenir el catàleg de recursos**, la **direcció i el comandament superiors** del pla activat, la **potestat sancionadora** ni **les altres funcions que li atribueixin les lleis**. Cada distractor hi cola una competència **delegable**: **declarar l'activació** del pla, **presidir la Comissió Municipal de Protecció Civil** o **requerir la col·laboració** d'entitats privades i particulars. *(§2.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
 **P06-ALC-02 · 🟡 Mitjà**
 Pot l'alcalde **delegar la declaració d'activació** d'un pla municipal segons la Llei 4/1997?
 - A) No, perquè comporta l'exercici de la direcció del pla.
-- B) Sí: la lletra d) de l'article 48.2 és delegable.
+- B) Sí: declarar l'activació és una de les competències delegables.
 - C) Només si el pla ho preveu expressament.
 - D) Sí, però en el tinent d'alcalde de seguretat ciutadana.
 
-*Solució:* **B)** — **sí que la pot delegar**: la **lletra d)** de l'**article 48.2** és una de les delegables. La pregunta oficial `81/19.2#41` demana justament quina funció **pot** ser delegada. ⚠️ **Sorprèn** que **declarar l'activació (d) sí que és delegable** mentre que **exercir-ne el comandament (e) no ho és**. La lletra d) inclou també **declarar-ne la desactivació** i **comunicar-ho al conseller mitjançant el Cecat**. *(§2.4)*
+*Solució:* **B)** — **sí que la pot delegar** `[art. 48.2 i 48.3]`. La pregunta oficial `81/19.2#41` demana justament quina funció **pot** ser delegada. ⚠️ **Sorprèn** que **declarar l'activació sí que és delegable** mentre que **exercir-ne la direcció i el comandament superiors no ho és**. La mateixa competència inclou **declarar-ne la desactivació** i **comunicar-ho al conseller mitjançant el Cecat**. *(§2.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 
@@ -1391,13 +1391,13 @@ Quina d'aquestes combinacions recull **només funcions delegables** de l'alcalde
 > **PAU** — ⬜ pendent · Feedback:
 
 **P06-ALC-06 · ⚫ Molt difícil**
-Quantes de les onze competències de l'article 48.2 de la Llei 4/1997 pot delegar l'alcalde, i quina n'és una d'aquestes?
-- A) Cinc; la declaració de l'activació dels plans municipals.
-- B) Sis; la declaració de l'activació dels plans municipals.
-- C) Sis; l'exercici de la direcció i el comandament superiors del pla activat.
-- D) Set; l'elaboració i el manteniment del catàleg de recursos i serveis mobilitzables.
+Quina d'aquestes competències de l'alcalde en matèria de protecció civil **NO** es pot delegar (Llei 4/1997)?
+- A) Declarar la desactivació del pla municipal i comunicar-ho al conseller mitjançant el Cecat.
+- B) Exercir la direcció superior del Centre de Coordinació Operativa Local.
+- C) Exercir la direcció i el comandament superiors del pla municipal activat.
+- D) Exercir les facultats d'inspecció que la Llei de protecció civil atribueix als municipis.
 
-*Solució:* **B)** — l'alcalde pot delegar tot **llevat de les lletres a, c, e, j i k** `[art. 48.3]`: de les **onze** competències, **cinc** són indelegables i **sis** delegables (b, d, f, g, h, i), entre elles **declarar l'activació** (d). El **cinc** és el nombre d'**indelegables**, i el **comandament superior** (e) i el **catàleg** (c) no es poden delegar. *(§2.4)*
+*Solució:* **C)** `[art. 48.3]` — la **direcció i el comandament superiors** del pla activat són **indelegables**. El parany és que **dues direccions sí que es deleguen**: la **direcció superior del Centre de Coordinació Operativa Local** (el centre, no el pla) i, amb la declaració d'**activació**, també la de **desactivació** i la **comunicació al conseller via Cecat**. Les **facultats d'inspecció** també són delegables. *(§2.4)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

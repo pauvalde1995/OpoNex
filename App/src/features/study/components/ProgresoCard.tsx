@@ -155,7 +155,7 @@ const s = StyleSheet.create({
   fill:       { height: '100%', backgroundColor: TEAL },
   fillTest:   { backgroundColor: alpha(TEAL, 0.45) },
   splitRow:   { flexDirection: 'row', gap: 16, marginTop: 2 },
-  splitItem:  { flexDirection: 'row', alignItems: 'baseline', gap: 4 },
+  splitItem:  { flexDirection: 'row', alignItems: 'center', gap: 4 },   // 'baseline' desquadrava la icona (Pau, 14/12)
   splitVal:   { fontFamily: 'Barlow-SemiBold', fontSize: 13, color: TEAL },
   splitLbl:   { fontFamily: 'Barlow-Regular', fontSize: 11, color: Colors.textMuted },
   qRow:       { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },

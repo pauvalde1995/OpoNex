@@ -2,7 +2,7 @@ import React, { useState, useRef } from 'react';
 import { View, Text, StyleSheet, TouchableOpacity, ScrollView } from 'react-native';
 import Svg, { Rect, Line, Defs, Pattern, G, LinearGradient, Stop, Text as SvgText } from 'react-native-svg';
 import {
-  IconPlus, IconChevronRight, IconX, IconCalendar, IconTrophy, IconMathAvg, IconStack2, IconStar, IconClock,
+  IconPlus, IconX, IconCalendar, IconTrophy, IconMathAvg, IconStack2, IconStar, IconClock,
 } from '@tabler/icons-react-native';
 import { FitColors, Colors, alpha } from '@/core/theme';
 import {
@@ -179,12 +179,11 @@ function BarChart({ id, bars, period, color, ticks, picked, onPick }: {
 
 // ─── Secció d'una prova ───────────────────────────────────────────────────────
 
-export function ExerciseSection({ k, entries, barem, onAdd, onHistory }: {
+export function ExerciseSection({ k, entries, barem, onAdd }: {
   k: ExerciseKey;
   entries: ScoreEntry[];     // la més recent primer
   barem: Barem | null;
   onAdd: () => void;
-  onHistory: () => void;   // "Sessions" obre l'historial: l'únic lloc on s'esborren marques
 }) {
   const meta = EXERCISE_META[k];
   const Icon = EXERCISE_ICON[k];
@@ -439,13 +438,8 @@ export function ExerciseSection({ k, entries, barem, onAdd, onHistory }: {
               </>
             )}
             <View style={s.vbar} />
-            <TouchableOpacity style={s.stat} onPress={onHistory} activeOpacity={0.7}>
-              <Text style={s.statLabel}>Sessions</Text>
-              <View style={s.statRow}>
-                <Text style={s.statValue}>{entries.length}</Text>
-                <IconChevronRight size={12} color={Colors.textMuted} />
-              </View>
-            </TouchableOpacity>
+            {/* Sense «>» ni toc (Pau, 14/12/2026): l'historial ja és al botó de NOTA GLOBAL */}
+            <Stat label="Sessions" value={String(entries.length)} sub="" />
           </View>
         </>
       )}

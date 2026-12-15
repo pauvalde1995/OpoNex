@@ -848,13 +848,13 @@ Assenyala la resposta **CORRECTA** sobre el títol preliminar de l'Estatut:
 > **PAU** — ⬜ pendent · Feedback:
 
 **P01-GEN-10 · ⚫ Molt difícil**
-Assenyala la resposta **CORRECTA** sobre l'article 2 de l'Estatut:
-- A) L'apartat 2 integra la Generalitat pel Parlament, la Presidència, el Govern i els ens locals que les lleis determinin.
-- B) L'apartat 3 afegeix al sistema institucional els municipis, les vegueries i les comarques, sens perjudici de la seva autonomia.
-- C) L'apartat 4 estableix que els poders de la Generalitat emanen del Parlament de Catalunya.
-- D) L'apartat 1 defineix la Generalitat com l'Administració ordinària en què s'organitza l'autogovern.
+Assenyala la resposta **CORRECTA** sobre la Generalitat segons l'article 2 de l'Estatut:
+- A) La integren el Parlament, la Presidència, el Govern i els ens locals que les lleis determinin.
+- B) Els municipis, les vegueries i les comarques també integren el seu sistema institucional, sens perjudici de la seva autonomia.
+- C) Els poders de la Generalitat emanen del Parlament de Catalunya.
+- D) És l'Administració ordinària en què s'organitza l'autogovern de Catalunya.
 
-*Solució:* **B)** — els **ens locals** s'afegeixen al sistema institucional a l'**apartat 3**, no a l'integració de l'apartat 2 (Parlament, Presidència, Govern i **altres institucions del capítol V** del títol II). Els poders emanen del **poble de Catalunya** (apartat 4) i la Generalitat és el **sistema institucional** de l'autogovern (apartat 1), no l'Administració ordinària. *(§5)*
+*Solució:* **B)** `[art. 2.3]` — els **municipis, les vegueries, les comarques** i els altres ens locals **també integren el sistema institucional** de la Generalitat, com a ens en què s'**organitza territorialment**, **sens perjudici de la seva autonomia**. Els ens locals **no** són entre les institucions que **integren** la Generalitat (Parlament, Presidència, Govern i les **altres institucions del capítol V** del títol II); els poders emanen del **poble de Catalunya**, no del Parlament; i la Generalitat és el **sistema institucional** en què s'organitza **políticament** l'autogovern, no una Administració. *(§5)*
 
 > **PAU** — ⬜ pendent · Feedback:
 

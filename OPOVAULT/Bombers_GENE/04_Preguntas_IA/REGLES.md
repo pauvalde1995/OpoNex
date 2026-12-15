@@ -133,6 +133,11 @@ seu. El **PAM** és el municipal per a un risc concret i el **PBEM**, el bàsic 
    no es pot impugnar per qui ha estudiat amb un altre manual. *(P23-AUTO-07)*
 7. **Prova de l'impugnador.** Abans de donar una pregunta per bona: *si jo fos l'opositor que l'ha
    fallat, amb quin manual o norma la podria impugnar?* Si hi ha resposta, es reescriu.
+8. **Es pregunta el CONTINGUT, mai la numeració** *(Pau, 14/12/2026)*. ❌ «les de les lletres a, c,
+   e, j i k», «l'apartat 3 diu…», «la lletra d) és delegable», «quantes de les onze…». L'opositor
+   no ha d'empollar en quina lletra o apartat va cada cosa: les opcions **diuen les competències**
+   («elaborar el pla, mantenir el catàleg…»). L'article es pot citar a l'enunciat o a la solució
+   com a font, però **no pot ser el que es pregunta**. *(P06-ALC-01, -02, -06 · P01-GEN-10)*
 
 ---
 

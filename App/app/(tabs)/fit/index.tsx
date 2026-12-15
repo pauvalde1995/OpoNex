@@ -290,7 +290,6 @@ export default function FitPage() {
           entries={scores[k]}
           barem={barem}
           onAdd={() => router.push({ pathname: '/fit/add-score', params: { ex: k } })}
-          onHistory={() => router.push('/fit/score-history')}
         />
       ))}
 
