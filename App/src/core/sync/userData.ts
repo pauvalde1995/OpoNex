@@ -79,6 +79,19 @@ async function loadMeta(): Promise<Meta> {
 const saveMeta = () => raw.setItem(META_KEY, JSON.stringify(meta)).catch(() => {});
 
 const setLocal = (k: string, v: string | null) => (v === null ? raw.removeItem(k) : raw.setItem(k, v));
+
+// ─── Avís de dades noves del núvol (15/12/2026) ──────────────────────────────
+// Entrar espera la sincronització com a molt uns segons; si la xarxa va lenta,
+// les pantalles s'obren abans i les dades arriben després. Sense aquest avís es
+// veien buides fins a tornar a obrir l'app (semblava que s'havien esborrat).
+let applied = 0;                                   // valors del núvol escrits al dispositiu
+const cloudListeners = new Set<() => void>();
+/** Avisa quan una sincronització ha portat dades noves al dispositiu */
+export function notifyCloudData() { cloudListeners.forEach(cb => cb()); }
+export function onCloudData(cb: () => void): () => void {
+  cloudListeners.add(cb);
+  return () => { cloudListeners.delete(cb); };
+}
 async function setBase(k: string, v: string | null) {
   if (!MERGERS[k]) return;
   await setLocal(BASE_PREFIX + k, v);
@@ -146,6 +159,7 @@ async function reconcile(m: Meta, r: Row) {
 
   if (!dirty) {
     await setLocal(k, r.value);
+    applied++;
     m.ts[k] = rts; m.rts[k] = rts;
     await setBase(k, r.value);
     return;
@@ -167,6 +181,7 @@ async function reconcile(m: Meta, r: Row) {
   // No fusionable: guanya la més nova
   if ((m.ts[k] ?? 0) < rts) {
     await setLocal(k, r.value);
+    applied++;
     m.ts[k] = rts; m.rts[k] = rts;
     m.dirty = m.dirty.filter(x => x !== k);
     await setBase(k, r.value);
@@ -263,6 +278,7 @@ async function retire(m: Meta) {
  * llocs i puja les que falten. Sense xarxa no falla: es queda amb el local.
  */
 export function syncAccount(uid: string): Promise<void> {
+  const before = applied;
   return serial(async () => {
     const m = await loadMeta();
 
@@ -284,6 +300,7 @@ export function syncAccount(uid: string): Promise<void> {
       if (st) {
         for (const e of JSON.parse(st) as { key: string; value: string | null; ts: number }[]) {
           await setLocal(e.key, e.value);
+          applied++;
           m.ts[e.key] = e.ts;
           markDirty(m, e.key);
         }
@@ -314,7 +331,10 @@ export function syncAccount(uid: string): Promise<void> {
       }
     }
     await saveMeta();
-  }).then(() => { void flush(); });
+  }).then(() => {
+    if (applied !== before) notifyCloudData();
+    void flush();
+  });
 }
 
 /**

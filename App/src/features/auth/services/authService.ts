@@ -1,5 +1,5 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { syncAccount, signOutUserData, discardOrphanData, withTimeout } from '@/core/sync/userData';
+import { syncAccount, signOutUserData, discardOrphanData, withTimeout, notifyCloudData } from '@/core/sync/userData';
 import type { AuthError, Session } from '@supabase/supabase-js';
 import { supabase, isSupabaseConfigured } from '@/core/supabase';
 import { BAREM_KEY } from '@/features/fit/types';
@@ -143,6 +143,7 @@ export async function syncProfile(userId: string): Promise<void> {
     return;
   }
   if (!data.genere) return;
+  const hadInfo = (await AsyncStorage.getItem(USER_INFO_KEY)) !== null;
   await applyLocally({
     alias: data.alias,
     nom: data.nom ?? undefined,
@@ -154,6 +155,8 @@ export async function syncProfile(userId: string): Promise<void> {
     objectiuFit: data.objectiu_fit ?? FIT_GOAL_DEFAULT,
     oposicionsFetes: data.oposicions_fetes ?? 0,
   }, userId);
+  // Si el perfil arriba amb les pantalles ja obertes, que es tornin a llegir
+  if (!hadInfo) notifyCloudData();
 }
 
 /** Puja el perfil. Si falla, queda pendent al dispositiu i el pròxim arrencada ho reintenta. */
@@ -386,9 +389,9 @@ export async function signIn(email: string, password: string): Promise<AuthResul
   try {
     const { data, error } = await supabase.auth.signInWithPassword({ email: email.trim(), password });
     if (error) return { status: 'error', message: message(error) };
-    await syncProfile(data.user.id);
-    // Les marques, el Planning i l'estudi d'aquest compte (màxim 6 s)
-    await withTimeout(syncAccount(data.user.id), 6000);
+    // Perfil + marques, Planning i estudi del compte, ABANS d'entrar (màxim 15 s;
+    // si arriben més tard, `onCloudData` fa que les pantalles es tornin a llegir)
+    await withTimeout(Promise.all([syncProfile(data.user.id).catch(() => undefined), syncAccount(data.user.id)]), 15000);
     return { status: 'ok' };
   } catch (e) {
     return { status: 'error', message: message(e as Error) };
@@ -438,14 +441,22 @@ export async function requestPasswordReset(email: string): Promise<AuthResult> {
 /** Comprova el codi i posa la contrasenya nova. Si va bé, la sessió queda iniciada. */
 export async function resetPasswordWithCode(email: string, code: string, password: string): Promise<AuthResult> {
   if (!supabase) return { status: 'error', message: 'No hi ha connexió amb el servidor.' };
-  const { error } = await supabase.auth.verifyOtp({ email: email.trim().toLowerCase(), token: code.trim(), type: 'recovery' });
+  const { data, error } = await supabase.auth.verifyOtp({ email: email.trim().toLowerCase(), token: code.trim(), type: 'recovery' });
   if (error) {
     const c = (error as AuthError).code;
     return { status: 'error', message: c === 'otp_expired' || /token|otp/i.test(error.message)
       ? 'El codi no és correcte o ha caducat. Demana\'n un de nou.' : message(error) };
   }
   const { error: e2 } = await supabase.auth.updateUser({ password });
-  return e2 ? { status: 'error', message: message(e2) } : { status: 'ok' };
+  if (e2) return { status: 'error', message: message(e2) };
+  // 🔴 15/12/2026: es un INICIO DE SESIÓN como `signIn` y tiene que bajar lo mismo
+  // (perfil + datos de la cuenta) ANTES de ir a las pestañas. Sin esto el dispositivo
+  // (vacío tras cerrar sesión) entraba sin perfil ni datos: parecía que se habían borrado.
+  const uid = data.user?.id ?? data.session?.user.id;
+  if (uid) {
+    await withTimeout(Promise.all([syncProfile(uid).catch(() => undefined), syncAccount(uid)]), 15000).catch(() => undefined);
+  }
+  return { status: 'ok' };
 }
 
 export async function readUserInfo(): Promise<OnboardingData | null> {

@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react';
 import { View, StyleSheet } from 'react-native';
 import { Tabs } from 'expo-router';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -6,6 +7,7 @@ import { FitIcon, StudyIcon } from '@/features/onboarding/components/ServiceIcon
 import { SessionPill } from '@/features/study/components/SessionPill';
 import { Colors } from '@/core/theme/colors';
 import { STUDY_ONLY } from '@/core/config';
+import { onCloudData } from '@/core/sync/userData';
 
 // 02/12/2026 — a Android sortia una línia BLANCA just sobre la barra: React
 // Navigation hi posa `borderColor` del tema per defecte (clar, #D8D8D8) i
@@ -51,11 +53,16 @@ function resetToRootOnPress(target: 'fit' | 'study') {
 
 export default function TabLayout() {
   const insets = useSafeAreaInsets();
+  // 15/12/2026: si les dades del compte arriben amb les pestanyes ja obertes (xarxa
+  // lenta en entrar), es tornen a muntar perquè cada pantalla les llegeixi de nou.
+  const [epoch, setEpoch] = useState(0);
+  useEffect(() => onCloudData(() => setEpoch(e => e + 1)), []);
   return (
     // La píldora flota sobre la tab bar en TODAS las tabs: una sesión de estudio en
     // curso no puede desaparecer de vista porque te vayas a mirar tus marcas de Fit.
     <View style={s.root}>
       <Tabs
+      key={epoch}
       screenOptions={{
         headerShown: false,
         // el fons de l'escena per defecte és el del tema clar (gris gairebé blanc)

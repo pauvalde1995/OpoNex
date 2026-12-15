@@ -18,11 +18,9 @@ export default function Index() {
     if (STUDY_ONLY || DEV_START === 'dashboard') return;
     void getSession().then(async session => {
       if (session) {
-        // Reintenta subir el perfil si el onboarding se quedó pendiente (sin red,
-        // o porque la cuenta esperaba la confirmación del correo). No bloquea.
-        void syncProfile(session.user.id);
-        // Les dades del compte, abans d'entrar (màxim 4 s: sense xarxa, el local)
-        await withTimeout(syncAccount(session.user.id), 4000);
+        // Perfil (o reintento de subirlo) + datos de la cuenta, antes de entrar (máx. 4 s:
+        // sin red, lo local). Si llegan más tarde, `onCloudData` refresca las pantallas.
+        await withTimeout(Promise.all([syncProfile(session.user.id).catch(() => undefined), syncAccount(session.user.id).catch(() => undefined)]), 4000);
       }
       setLoggedIn(Boolean(session));
     });
