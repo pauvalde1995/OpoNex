@@ -79,9 +79,16 @@ const fmtH = (h: number) => `${String(h).replace('.', ',')}h`;
 const labelOf = (e: PlanEntry) => (e.type === 'study' && e.hours ? `${e.label} ${fmtH(e.hours)}` : e.label);
 const listOf = (es: PlanEntry[]) => es.map(labelOf).join(' · ');
 
-async function schedule(content: Notifications.NotificationContentInput, date: Date) {
+// 🔴 15/12/2026: cada recordatori té un IDENTIFICADOR FIX (`morning:2026-12-15`…) i
+// programar-lo de nou el SUBSTITUEIX. Abans s'esborrava tot i es tornava a programar:
+// si Android congelava l'app entre les dues coses (passa en anar a segon pla), et
+// quedaves sense cap recordatori. Ara només s'esborren els que ja no toquen.
+
+async function schedule(id: string, content: Notifications.NotificationContentInput, date: Date, keep: Set<string>) {
   if (date.getTime() <= Date.now() + 30_000) return;
+  keep.add(id);
   await Notifications.scheduleNotificationAsync({
+    identifier: id,
     content: { sound: false, ...content },
     trigger: { type: Notifications.SchedulableTriggerInputTypes.DATE, date, channelId: CHANNEL_ID },
   });
@@ -95,8 +102,8 @@ export function rescheduleAll(): Promise<void> {
   chain = chain.then(async () => {
     await setupNotifications();
     if (!(await ensurePermission(false))) return;
-    await Notifications.cancelAllScheduledNotificationsAsync();
     const st = await readNotifSettings();
+    const keep = new Set<string>();
 
     const today = new Date(); today.setHours(0, 0, 0, 0);
     const weeks = await loadWeeks(0, 2);
@@ -106,20 +113,20 @@ export function rescheduleAll(): Promise<void> {
       const { week, day: wd } = weekDayOfIso(dIso);
       const tasks = ((weeks[week]?.[wd] ?? []) as PlanEntry[]).filter(isTickable);
       if (st.morning.on && tasks.length) {
-        await schedule({
+        await schedule(`morning:${dIso}`, {
           title: tasks.length === 1 ? 'Avui tens 1 tasca' : `Avui tens ${tasks.length} tasques`,
           body: listOf(tasks), data: { kind: 'morning', iso: dIso },
-        }, at(day, st.morning.time));
+        }, at(day, st.morning.time), keep);
       }
       const pending = tasks.filter(e => !e.done);
       if (st.evening.on && pending.length) {
         const postponable = pending.some(canPostpone);
-        await schedule({
+        await schedule(`evening:${dIso}`, {
           title: 'Et queda per fer',
           body: listOf(pending) + (postponable ? '' : ' · ja ajornada'),
           categoryIdentifier: postponable ? CAT_EVENING : CAT_EVENING_OPEN,
           data: { kind: 'evening', iso: dIso },
-        }, at(day, st.evening.time));
+        }, at(day, st.evening.time), keep);
       }
     }
 
@@ -133,12 +140,20 @@ export function rescheduleAll(): Promise<void> {
         const [y, m, d] = eIso.split('-').map(Number);
         for (const n of EXAM_MILESTONES) {
           const day = new Date(y, m - 1, d - n);
-          await schedule({
+          await schedule(`exam:${name === 'la prova física' ? 'fisica' : 'teoric'}:${n}`, {
             title: n === 1 ? `Demà és ${name}` : `Falten ${n} dies per a ${name}`,
             body: n === 1 ? 'Descansa bé. Tot el que has fet compta.' : 'Mira el Planning d\'aquesta setmana.',
             data: { kind: 'exam', iso: eIso },
-          }, at(day, st.exam.time));
+          }, at(day, st.exam.time), keep);
         }
+      }
+    }
+
+    // Els que ja no toquen (tasca feta, apagats…). Tots els programats són d'aquí (el
+    // crono és un mòdul a part): també cau qualsevol de les versions d'abans (id aleatori)
+    for (const n of await Notifications.getAllScheduledNotificationsAsync()) {
+      if (!keep.has(n.identifier)) {
+        await Notifications.cancelScheduledNotificationAsync(n.identifier);
       }
     }
   }).catch(() => { /* sense notificacions: l'app va igual */ });

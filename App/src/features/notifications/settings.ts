@@ -38,10 +38,11 @@ export async function writeNotifSettings(s: NotifSettings): Promise<void> {
   try { await AsyncStorage.setItem(NOTIF_KEY, JSON.stringify(s)); } catch { /* noop */ }
 }
 
-export function useNotifSettings(): { settings: NotifSettings; save: (s: NotifSettings) => void } {
+export function useNotifSettings(): { settings: NotifSettings; save: (s: NotifSettings) => Promise<void> } {
   const [settings, setSettings] = useState<NotifSettings>(NOTIF_DEFAULTS);
   useFocusEffect(useCallback(() => { void readNotifSettings().then(setSettings); }, []));
-  const save = useCallback((s: NotifSettings) => { setSettings(s); void writeNotifSettings(s); }, []);
+  // Es pot esperar: qui reprograma ha de llegir l'hora NOVA, no l'anterior
+  const save = useCallback((s: NotifSettings) => { setSettings(s); return writeNotifSettings(s); }, []);
   return { settings, save };
 }
 

@@ -6,6 +6,8 @@ import { requireOptionalNativeModule } from 'expo';
 type Native = {
   show(title: string, body: string, baseMs: number, countDown: boolean, running: boolean, labels: string[]): void;
   hide(): void;
+  canExactAlarms(): boolean;
+  openExactAlarmSettings(): void;
 };
 
 const native = Platform.OS === 'android' ? requireOptionalNativeModule<Native>('TimerNotification') : null;
@@ -21,4 +23,14 @@ export function showTimerNotification(o: {
 
 export function hideTimerNotification(): void {
   try { native?.hide(); } catch { /* res a amagar */ }
+}
+
+/** Android 12+: si l'app pot programar alarmes EXACTES (sense, els recordatoris poden arribar hores tard) */
+export function canExactAlarms(): boolean {
+  try { return native ? native.canExactAlarms() : true; } catch { return true; }
+}
+
+/** Obre «Alarmes i recordatoris» de l'app al sistema */
+export function openExactAlarmSettings(): void {
+  try { native?.openExactAlarmSettings(); } catch { /* noop */ }
 }

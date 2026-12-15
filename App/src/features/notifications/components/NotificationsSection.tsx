@@ -1,10 +1,11 @@
 import { useEffect, useState } from 'react';
-import { Modal, View, Text, StyleSheet, TouchableOpacity, Pressable, Switch, Platform, Linking } from 'react-native';
+import { Modal, View, Text, StyleSheet, TouchableOpacity, Pressable, Switch, Platform, Linking, AppState } from 'react-native';
 import { IconChevronRight, IconSun, IconMoon, IconFlag, IconStopwatch, IconX } from '@tabler/icons-react-native';
 import { Colors, alpha } from '@/core/theme/colors';
 import { WheelPicker } from '@/features/study/components/WheelPicker';
 import { useNotifSettings, type NotifSettings } from '../settings';
 import { ensurePermission, rescheduleAll } from '../schedule';
+import { canExactAlarms, openExactAlarmSettings } from '../../../../modules/timer-notification';
 
 // NOTIFICACIONS a Perfil (Pau, 10/12/2026): cada una s'encén o s'apaga i, les programades,
 // porten la seva hora. Encendre'n una és quan es demana el permís del sistema.
@@ -24,12 +25,26 @@ export function NotificationsSection({ cardStyle, dividerStyle }: { cardStyle: o
   const { settings, save } = useNotifSettings();
   const [denied, setDenied] = useState(false);
   const [editing, setEditing] = useState<Kind | null>(null);
+  // Android 12+: sense «Alarmes i recordatoris», els recordatoris poden arribar hores tard.
+  // Es torna a mirar en tornar de la configuració (i llavors es reprograma, ja exactes).
+  const [exact, setExact] = useState(true);
+  useEffect(() => {
+    if (Platform.OS !== 'android') return;
+    setExact(canExactAlarms());
+    const sub = AppState.addEventListener('change', st => {
+      if (st !== 'active') return;
+      const now = canExactAlarms();
+      setExact(prev => { if (now && !prev) void rescheduleAll(); return now; });
+    });
+    return () => sub.remove();
+  }, []);
+  const anyTimed = settings.morning.on || settings.evening.on || settings.exam.on;
 
   const native = Platform.OS !== 'web';
   // timer només existeix a Android (iOS: Live Activity, més endavant)
   const rows = ROWS.filter(r => r.key !== 'timer' || Platform.OS === 'android');
 
-  const apply = (next: NotifSettings) => { save(next); void rescheduleAll(); };
+  const apply = (next: NotifSettings) => { void save(next).then(() => rescheduleAll()); };
 
   const toggle = async (key: keyof NotifSettings, on: boolean) => {
     if (on && native) {
@@ -72,6 +87,11 @@ export function NotificationsSection({ cardStyle, dividerStyle }: { cardStyle: o
             </View>
           );
         })}
+        {native && !exact && anyTimed && (
+          <TouchableOpacity onPress={openExactAlarmSettings} activeOpacity={0.7}>
+            <Text style={s.note}>Perquè els avisos arribin a l&apos;hora, permet «Alarmes i recordatoris». <Text style={s.link}>Obrir</Text></Text>
+          </TouchableOpacity>
+        )}
         {!native && <Text style={s.note}>Les notificacions funcionen a l&apos;app del mòbil.</Text>}
         {denied && (
           <TouchableOpacity onPress={() => void Linking.openSettings()} activeOpacity={0.7}>

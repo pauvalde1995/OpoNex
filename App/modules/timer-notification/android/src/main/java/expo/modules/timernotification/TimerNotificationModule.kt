@@ -1,5 +1,6 @@
 package expo.modules.timernotification
 
+import android.app.AlarmManager
 import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.app.PendingIntent
@@ -7,6 +8,7 @@ import android.content.Context
 import android.content.Intent
 import android.net.Uri
 import android.os.Build
+import android.provider.Settings
 import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
 import expo.modules.kotlin.modules.Module
@@ -68,6 +70,29 @@ class TimerNotificationModule : Module() {
 
     Function("hide") {
       NotificationManagerCompat.from(context).cancel(NOTIFICATION_ID)
+    }
+
+    // ALARMES EXACTES (15/12/2026): sense aquest permís (Android 12+), els recordatoris
+    // programats van «a hora aproximada» i Android els pot endarrerir HORES.
+    Function("canExactAlarms") {
+      if (Build.VERSION.SDK_INT < Build.VERSION_CODES.S) {
+        true
+      } else {
+        (context.getSystemService(Context.ALARM_SERVICE) as AlarmManager).canScheduleExactAlarms()
+      }
+    }
+
+    // Obre la pantalla del sistema «Alarmes i recordatoris» d'aquesta app
+    Function("openExactAlarmSettings") {
+      val ctx = context
+      val pkg = Uri.parse("package:" + ctx.packageName)
+      val action = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) Settings.ACTION_REQUEST_SCHEDULE_EXACT_ALARM
+                   else Settings.ACTION_APPLICATION_DETAILS_SETTINGS
+      try {
+        ctx.startActivity(Intent(action, pkg).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+      } catch (e: Exception) {
+        ctx.startActivity(Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, pkg).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+      }
     }
   }
 
