@@ -43,6 +43,13 @@ html{scroll-behavior:smooth}
 .opo-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
 .opo-facts div{display:flex;align-items:center;gap:14px}.opo-facts b{font-family:'Space Grotesk',sans-serif;font-size:44px;line-height:1;color:#FFFFFF;min-width:62px}
 .opo-facts div>span{font-size:15px;color:#E6F1F5;line-height:1.35}.opo-facts small{font-size:13px;color:#7FA3B2}
+.split{display:flex;gap:80px;align-items:center}.split.rev{flex-direction:row-reverse}
+.split-txt{flex:1;min-width:0;display:flex;flex-direction:column;gap:14px}
+.split-ph{flex:none;width:300px;margin:0}
+.flist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:20px}
+.flist li{display:flex;gap:16px;align-items:flex-start}
+.flist b{font-family:'Space Grotesk',sans-serif;font-size:19px;color:#FFFFFF}.flist li span span{font-size:16px;color:#A9C2CC}
+@media (max-width:900px){.split,.split.rev{flex-direction:column;align-items:stretch;gap:44px}.split-ph{width:260px;align-self:center}}
 .feat{display:flex;flex-wrap:wrap;justify-content:center;gap:18px}
 .shots-wrap{position:relative;margin:0 -32px}
 .shots{display:flex;gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 32px 16px;scrollbar-width:none}.shots::-webkit-scrollbar{display:none}
@@ -280,120 +287,85 @@ html{scroll-behavior:smooth}
 </section>
 
 <!-- ESTUDI -->
-<section id="study" class="wrap" style="display: flex; flex-direction: column; gap: 44px; margin-bottom: 140px; scroll-margin-top: 90px">
-  <div class="rv" style="display: flex; flex-direction: column; gap: 14px; max-width: 720px">
+<section id="study" class="wrap split" style="margin-bottom: 140px; scroll-margin-top: 90px">
+  <div class="split-txt rv">
     <p style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600; letter-spacing: 3px; color: #2fe0a8"><span style="width: 12px; height: 12px; border-radius: 3px; background: #2fe0a8"></span>ESTUDI</p>
-    <h2 class="h2" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 56px; line-height: 1.04; letter-spacing: -1.5px; color: #FFFFFF">El temari, sota control.</h2>
-    <p style="margin: 0; font-size: 19px; color: #A9C2CC">Tot el que necessites per a la prova teòrica, amb el format real de l'examen.</p>
+    <h2 class="h2" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 56px; line-height: 1.04; letter-spacing: -1.5px; color: #FFFFFF">Estudia amb mètode.</h2>
+    <p style="margin: 0 0 12px; font-size: 19px; color: #A9C2CC">Tot el que necessites per a la prova teòrica, amb el format real de l'examen.</p>
+    <ul class="flist">
+      
+        <li>
+          <span style="flex: none; width: 42px; height: 42px; border-radius: 12px; background: #08332F; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2fe0a8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19a9 9 0 0 1 9 0a9 9 0 0 1 9 0 M3 6a9 9 0 0 1 9 0a9 9 0 0 1 9 0 M3 6l0 13 M12 6l0 13 M21 6l0 13"></path></svg></span>
+          <span style="display: flex; flex-direction: column; gap: 2px"><b>Temari 2026</b><span>Els 34 temes, per seccions i pensats per llegir al mòbil.</span></span>
+        </li>
+      
+        <li>
+          <span style="flex: none; width: 42px; height: 42px; border-radius: 12px; background: #08332F; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2fe0a8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2h-2 M9 5a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2 M9 14l2 2l4 -4"></path></svg></span>
+          <span style="display: flex; flex-direction: column; gap: 2px"><b>Tests per tema</b><span>Es corregeixen al moment. Si falles, obres el temari a la frase que té la resposta.</span></span>
+        </li>
+      
+        <li>
+          <span style="flex: none; width: 42px; height: 42px; border-radius: 12px; background: #08332F; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2fe0a8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0 M12 7a5 5 0 1 0 5 5 M13 3.055a9 9 0 1 0 7.941 7.945 M15 6v3h3l3 -3h-3v-3l-3 3 M15 9l-3 3"></path></svg></span>
+          <span style="display: flex; flex-direction: column; gap: 2px"><b>Simulacres</b><span>70 preguntes en 80 minuts. Cada error resta ¼, com el dia de l’examen.</span></span>
+        </li>
+      
+        <li>
+          <span style="flex: none; width: 42px; height: 42px; border-radius: 12px; background: #08332F; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2fe0a8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8.1 8.1 0 0 0 -15.5 -2m-.5 -4v4h4 M4 13a8.1 8.1 0 0 0 15.5 2m.5 4v-4h-4 M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"></path></svg></span>
+          <span style="display: flex; flex-direction: column; gap: 2px"><b>Repàs</b><span>Les preguntes que falles o deixes en blanc tornen fins que les encertes.</span></span>
+        </li>
+      
+        <li>
+          <span style="flex: none; width: 42px; height: 42px; border-radius: 12px; background: #08332F; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2fe0a8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 4v16h-12a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12 M19 16h-12a2 2 0 0 0 -2 2 M9 8h6"></path></svg></span>
+          <span style="display: flex; flex-direction: column; gap: 2px"><b>Vocabulari i xuleta</b><span>Tests de vocabulari de cada tema i una xuleta amb les fórmules i els valors clau.</span></span>
+        </li>
+      
+        <li>
+          <span style="flex: none; width: 42px; height: 42px; border-radius: 12px; background: #08332F; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2fe0a8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19l16 0 M4 15l4 -6l4 2l4 -5l4 4"></path></svg></span>
+          <span style="display: flex; flex-direction: column; gap: 2px"><b>Estadístiques</b><span>La nota de cada tema i de cada bloc, i com evoluciona.</span></span>
+        </li>
+      
+        <li>
+          <span style="flex: none; width: 42px; height: 42px; border-radius: 12px; background: #08332F; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2fe0a8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0 M12 7v5l3 3"></path></svg></span>
+          <span style="display: flex; flex-direction: column; gap: 2px"><b>Hores d’estudi</b><span>Crono, temporitzador o pomodoro. Si surts de l’app a consultar alguna cosa, el temps continua comptant.</span></span>
+        </li>
+      
+    </ul>
   </div>
-  <div class="feat">
-    
-      <article class="box rv" style="flex: 0 1 calc((100% - 36px) / 3); min-width: 260px; box-sizing: border-box; background: #071E2B; border: 1px solid #13445C; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
-        <span style="width: 48px; height: 48px; border-radius: 14px; background: #08332F; display: flex; align-items: center; justify-content: center">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2fe0a8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19a9 9 0 0 1 9 0a9 9 0 0 1 9 0 M3 6a9 9 0 0 1 9 0a9 9 0 0 1 9 0 M3 6l0 13 M12 6l0 13 M21 6l0 13"></path></svg>
-        </span>
-        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">Temari 2026</h3>
-        <p style="margin: 0; font-size: 16px; color: #A9C2CC">Els 34 temes, per seccions i pensats per llegir al mòbil.</p>
-      </article>
-    
-      <article class="box rv" style="flex: 0 1 calc((100% - 36px) / 3); min-width: 260px; box-sizing: border-box; background: #071E2B; border: 1px solid #13445C; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
-        <span style="width: 48px; height: 48px; border-radius: 14px; background: #08332F; display: flex; align-items: center; justify-content: center">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2fe0a8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2h-2 M9 5a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2 M9 14l2 2l4 -4"></path></svg>
-        </span>
-        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">Tests per tema</h3>
-        <p style="margin: 0; font-size: 16px; color: #A9C2CC">Es corregeixen al moment. Si falles, obres el temari a la frase que té la resposta.</p>
-      </article>
-    
-      <article class="box rv" style="flex: 0 1 calc((100% - 36px) / 3); min-width: 260px; box-sizing: border-box; background: #071E2B; border: 1px solid #13445C; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
-        <span style="width: 48px; height: 48px; border-radius: 14px; background: #08332F; display: flex; align-items: center; justify-content: center">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2fe0a8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0 M12 7a5 5 0 1 0 5 5 M13 3.055a9 9 0 1 0 7.941 7.945 M15 6v3h3l3 -3h-3v-3l-3 3 M15 9l-3 3"></path></svg>
-        </span>
-        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">Simulacres</h3>
-        <p style="margin: 0; font-size: 16px; color: #A9C2CC">70 preguntes en 80 minuts. Cada error resta ¼, com el dia de l’examen.</p>
-      </article>
-    
-      <article class="box rv" style="flex: 0 1 calc((100% - 36px) / 3); min-width: 260px; box-sizing: border-box; background: #071E2B; border: 1px solid #13445C; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
-        <span style="width: 48px; height: 48px; border-radius: 14px; background: #08332F; display: flex; align-items: center; justify-content: center">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2fe0a8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8.1 8.1 0 0 0 -15.5 -2m-.5 -4v4h4 M4 13a8.1 8.1 0 0 0 15.5 2m.5 4v-4h-4 M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"></path></svg>
-        </span>
-        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">Repàs</h3>
-        <p style="margin: 0; font-size: 16px; color: #A9C2CC">Les preguntes que falles o deixes en blanc tornen fins que les encertes.</p>
-      </article>
-    
-      <article class="box rv" style="flex: 0 1 calc((100% - 36px) / 3); min-width: 260px; box-sizing: border-box; background: #071E2B; border: 1px solid #13445C; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
-        <span style="width: 48px; height: 48px; border-radius: 14px; background: #08332F; display: flex; align-items: center; justify-content: center">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2fe0a8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 4v16h-12a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12 M19 16h-12a2 2 0 0 0 -2 2 M9 8h6"></path></svg>
-        </span>
-        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">Vocabulari i xuleta</h3>
-        <p style="margin: 0; font-size: 16px; color: #A9C2CC">Tests de vocabulari de cada tema i una xuleta amb les fórmules i els valors clau.</p>
-      </article>
-    
-      <article class="box rv" style="flex: 0 1 calc((100% - 36px) / 3); min-width: 260px; box-sizing: border-box; background: #071E2B; border: 1px solid #13445C; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
-        <span style="width: 48px; height: 48px; border-radius: 14px; background: #08332F; display: flex; align-items: center; justify-content: center">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2fe0a8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19l16 0 M4 15l4 -6l4 2l4 -5l4 4"></path></svg>
-        </span>
-        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">Estadístiques</h3>
-        <p style="margin: 0; font-size: 16px; color: #A9C2CC">La nota de cada tema i de cada bloc, i com evoluciona.</p>
-      </article>
-    
-      <article class="box rv" style="flex: 0 1 calc((100% - 36px) / 3); min-width: 260px; box-sizing: border-box; background: #071E2B; border: 1px solid #13445C; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
-        <span style="width: 48px; height: 48px; border-radius: 14px; background: #08332F; display: flex; align-items: center; justify-content: center">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2fe0a8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0 M12 7v5l3 3"></path></svg>
-        </span>
-        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">Hores d’estudi</h3>
-        <p style="margin: 0; font-size: 16px; color: #A9C2CC">Crono, temporitzador o pomodoro. Si surts de l’app a consultar alguna cosa, el temps continua comptant.</p>
-      </article>
-    
-  </div>
+  <figure class="split-ph rv"><div class="phone"><img src="img/app_test.jpg" alt="Una pregunta de test corregida, amb el temari a sota" loading="lazy" width="390" height="844"></div></figure>
 </section>
 
 <!-- FIT -->
-<section id="fit" class="wrap" style="display: flex; flex-direction: column; gap: 44px; margin-bottom: 140px; scroll-margin-top: 90px">
-  <div class="rv" style="display: flex; flex-direction: column; gap: 14px; max-width: 720px">
+<section id="fit" class="wrap split rev" style="margin-bottom: 140px; scroll-margin-top: 90px">
+  <div class="split-txt rv">
     <p style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600; letter-spacing: 3px; color: #ff8a55"><span style="width: 12px; height: 12px; border-radius: 3px; background: #ff6a2b"></span>FIT</p>
-    <h2 class="h2" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 56px; line-height: 1.04; letter-spacing: -1.5px; color: #FFFFFF">L'entrenament, amb nota.</h2>
-    <p style="margin: 0; font-size: 19px; color: #A9C2CC">Apuntes la marca i l'app et diu la nota del barem oficial i quants segons et falten per pujar mig punt.</p>
+    <h2 class="h2" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 56px; line-height: 1.04; letter-spacing: -1.5px; color: #FFFFFF">Cada segon compta.</h2>
+    <p style="margin: 0 0 12px; font-size: 19px; color: #A9C2CC">Apuntes la marca i l'app et diu la nota del barem oficial i quants segons et falten per pujar mig punt.</p>
+    <ul class="flist">
+      
+        <li>
+          <span style="flex: none; width: 42px; height: 42px; border-radius: 12px; background: #3A1A0C; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ff8a55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18 M20 18v3 M16 16v5 M12 13v8 M8 16v5 M3 11c6 0 5 -5 9 -5s3 5 9 5"></path></svg></span>
+          <span style="display: flex; flex-direction: column; gap: 2px"><b>Progrés</b><span>Gràfics de cada prova per dies, setmanes o mesos, i tram a tram: veus on guanyes i on perds segons.</span></span>
+        </li>
+      
+        <li>
+          <span style="flex: none; width: 42px; height: 42px; border-radius: 12px; background: #3A1A0C; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ff8a55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13a7 7 0 1 0 14 0a7 7 0 0 0 -14 0 M14.5 10.5l-2.5 2.5 M17 8l1 -1 M14 3h-4"></path></svg></span>
+          <span style="display: flex; flex-direction: column; gap: 2px"><b>Cronòmetre per trams</b><span>Cronometra la prova sencera o tram a tram i descobreix on perds els segons.</span></span>
+        </li>
+      
+        <li>
+          <span style="flex: none; width: 42px; height: 42px; border-radius: 12px; background: #3A1A0C; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ff8a55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a2 2 0 1 0 4 0a2 2 0 0 0 -4 0 M8 21v-1a2 2 0 0 1 2 -2h4a2 2 0 0 1 2 2v1 M15 5a2 2 0 1 0 4 0a2 2 0 0 0 -4 0 M17 10h2a2 2 0 0 1 2 2v1 M5 5a2 2 0 1 0 4 0a2 2 0 0 0 -4 0 M3 13v-1a2 2 0 0 1 2 -2h2"></path></svg></span>
+          <span style="display: flex; flex-direction: column; gap: 2px"><b>Torn i Parc</b><span>Crea el teu Torn al gimnàs on entreneu (el Parc). Un sol mòbil cronometra tot el grup i cadascú rep la seva marca.</span></span>
+        </li>
+      
+        <li>
+          <span style="flex: none; width: 42px; height: 42px; border-radius: 12px; background: #3A1A0C; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ff8a55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21l8 0 M12 17l0 4 M7 4l10 0 M17 4v8a5 5 0 0 1 -10 0v-8 M3 9a2 2 0 1 0 4 0a2 2 0 1 0 -4 0 M17 9a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"></path></svg></span>
+          <span style="display: flex; flex-direction: column; gap: 2px"><b>Rànquings</b><span>Del teu Torn, del teu Parc, d’altres Parcs o de tota la comunitat, per nota o per temps.</span></span>
+        </li>
+      
+    </ul>
+    <p style="margin: 8px 0 0; padding-top: 18px; border-top: 1px solid #13445C; font-size: 15px; color: #A9C2CC">La comunitat fa créixer el mapa: qualsevol opositor pot afegir el seu gimnàs i crear-hi un Torn, i així cada setmana hi ha més Parcs i més Torns.</p>
   </div>
-  <div class="feat">
-    
-      <article class="box rv" style="flex: 0 1 calc((100% - 36px) / 3); min-width: 260px; box-sizing: border-box; background: #071E2B; border: 1px solid #13445C; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
-        <span style="width: 48px; height: 48px; border-radius: 14px; background: #3A1A0C; display: flex; align-items: center; justify-content: center">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff8a55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18 M20 18v3 M16 16v5 M12 13v8 M8 16v5 M3 11c6 0 5 -5 9 -5s3 5 9 5"></path></svg>
-        </span>
-        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">Progrés</h3>
-        <p style="margin: 0; font-size: 16px; color: #A9C2CC">Gràfics de cada prova per dies, setmanes o mesos, i tram a tram: veus on guanyes i on perds segons.</p>
-      </article>
-    
-      <article class="box rv" style="flex: 0 1 calc((100% - 36px) / 3); min-width: 260px; box-sizing: border-box; background: #071E2B; border: 1px solid #13445C; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
-        <span style="width: 48px; height: 48px; border-radius: 14px; background: #3A1A0C; display: flex; align-items: center; justify-content: center">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff8a55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13a7 7 0 1 0 14 0a7 7 0 0 0 -14 0 M14.5 10.5l-2.5 2.5 M17 8l1 -1 M14 3h-4"></path></svg>
-        </span>
-        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">Cronòmetre per trams</h3>
-        <p style="margin: 0; font-size: 16px; color: #A9C2CC">Cronometra la prova sencera o tram a tram i descobreix on perds els segons.</p>
-      </article>
-    
-      <article class="box rv" style="flex: 0 1 calc((100% - 36px) / 3); min-width: 260px; box-sizing: border-box; background: #071E2B; border: 1px solid #13445C; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
-        <span style="width: 48px; height: 48px; border-radius: 14px; background: #3A1A0C; display: flex; align-items: center; justify-content: center">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff8a55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21l8 0 M12 17l0 4 M7 4l10 0 M17 4v8a5 5 0 0 1 -10 0v-8 M3 9a2 2 0 1 0 4 0a2 2 0 1 0 -4 0 M17 9a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"></path></svg>
-        </span>
-        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">Rànquings</h3>
-        <p style="margin: 0; font-size: 16px; color: #A9C2CC">Del teu Torn, del teu Parc, d’altres Parcs o de tota la comunitat, per nota o per temps.</p>
-      </article>
-    
-    <article class="box rv" style="flex: 1 1 100%; box-sizing: border-box; background: #071E2B; border: 1px solid #13445C; border-radius: 22px; padding: 30px; display: flex; flex-wrap: wrap; gap: 30px">
-      <div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
-        <span style="width: 48px; height: 48px; border-radius: 14px; background: #3A1A0C; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff8a55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a2 2 0 1 0 4 0a2 2 0 0 0 -4 0 M8 21v-1a2 2 0 0 1 2 -2h4a2 2 0 0 1 2 2v1 M15 5a2 2 0 1 0 4 0a2 2 0 0 0 -4 0 M17 10h2a2 2 0 0 1 2 2v1 M5 5a2 2 0 1 0 4 0a2 2 0 0 0 -4 0 M3 13v-1a2 2 0 0 1 2 -2h2"></path></svg></span>
-        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">Crea el teu Torn</h3>
-        <p style="margin: 0; font-size: 16px; color: #A9C2CC">El grup amb qui entrenes. Un sol mòbil cronometra tothom i cada company rep la seva marca i decideix si l'accepta.</p>
-      </div>
-      <div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
-        <span style="width: 48px; height: 48px; border-radius: 14px; background: #3A1A0C; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff8a55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l18 0 M3 7v1a3 3 0 0 0 6 0v-1m0 1a3 3 0 0 0 6 0v-1m0 1a3 3 0 0 0 6 0v-1h-18l2 -4h14l2 4 M5 21l0 -10.15 M19 21l0 -10.15 M9 21v-4a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v4"></path></svg></span>
-        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">El teu Parc</h3>
-        <p style="margin: 0; font-size: 16px; color: #A9C2CC">El gimnàs on entreneu. Tots els Torns del Parc, junts en una sola classificació.</p>
-      </div>
-      <p style="flex: 1 1 100%; margin: 0; padding-top: 18px; border-top: 1px solid #13445C; font-size: 15px; color: #E6F1F5">La comunitat fa créixer el mapa: qualsevol opositor pot afegir el seu gimnàs i crear-hi un Torn, i així cada setmana hi ha més Parcs i més Torns.</p>
-    </article>
-  </div>
+  <figure class="split-ph rv"><div class="phone"><img src="img/app_chart.jpg" alt="El gràfic de progrés d'una prova" loading="lazy" width="390" height="844"></div></figure>
 </section>
 
 <!-- RÀNQUINGS -->
