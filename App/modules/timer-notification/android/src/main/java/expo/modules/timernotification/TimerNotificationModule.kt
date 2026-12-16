@@ -16,7 +16,7 @@ import expo.modules.kotlin.modules.ModuleDefinition
 
 // Crono d'estudi a la barra de notificacions (Pau, 10/12/2026).
 // El temps el compta Android (`setUsesChronometer`): no cal que el JS corri en segon pla.
-// Els botons obren l'app amb un enllaç (oponex://focus?act=…) i la pantalla de focus
+// Els botons obren l'app amb un enllaç (opovers://focus?act=…) i la pantalla de focus
 // fa l'acció; així la sessió es queda sempre en un sol lloc (SessionProvider).
 class TimerNotificationModule : Module() {
   private val context: Context
@@ -33,7 +33,7 @@ class TimerNotificationModule : Module() {
       val ctx = context
       val pauseLabel = labels.getOrElse(0) { "Pausa" }
       val stopLabel = labels.getOrElse(1) { "Atura" }
-      val scheme = labels.getOrElse(2) { "oponex" }
+      val scheme = labels.getOrElse(2) { "opovers" }
       ensureChannel(ctx)
       val builder = NotificationCompat.Builder(ctx, CHANNEL_ID)
         .setSmallIcon(smallIcon(ctx))

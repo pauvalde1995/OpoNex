@@ -1,10 +1,13 @@
-// Textos legals de l'app (23/11/2026).
+// Textos legals de l'app (23/11/2026 · revisats el 15/12/2026).
 //
 // ⚠️ ESBORRANY: redactat a partir del que l'app recull DE VERITAT avui (onboarding,
-// Supabase Auth, respostes i valoracions de preguntes). Abans de publicar l'app:
+// Supabase Auth, dades sincronitzades al compte, rànquings i Torns, gimnasos amb ubicació
+// opcional, correus de Resend). Abans de publicar l'app:
 //   1. Omplir les dades entre [claudàtors] (responsable, NIF, adreça, correu).
 //   2. Que ho revisi algú que en sàpiga (RGPD / LOPDGDD / LSSI).
 //   3. Si l'app comença a recollir alguna dada nova, afegir-la aquí.
+//   4. Comprovar la REGIÓ del projecte de Supabase (Settings → General): el text diu UE.
+// La mateixa política s'ha de publicar a opovers.com/privacitat (Google Play demana una URL).
 
 import { BRAND_NAME } from '@/core/config';
 
@@ -13,12 +16,12 @@ export type LegalDoc = 'avis' | 'privacitat' | 'termes' | 'cookies';
 export type LegalSection = { title?: string; body: string[] };
 export type LegalText = { title: string; updated: string; sections: LegalSection[] };
 
-const UPDATED = '4 de desembre de 2026';
+const UPDATED = '15 de desembre de 2026';
 
 const RESPONSABLE = '[Nom i cognoms del titular]';
 const NIF = '[NIF]';
 const ADRECA = '[Adreça postal]';
-const CONTACTE = '[correu de contacte]';
+const CONTACTE = 'hola@opovers.com';
 
 export const LEGAL_TEXTS: Record<LegalDoc, LegalText> = {
   avis: {
@@ -71,37 +74,60 @@ export const LEGAL_TEXTS: Record<LegalDoc, LegalText> = {
       {
         title: 'Quines dades recollim',
         body: [
-          "• En crear el compte: correu electrònic, contrasenya (xifrada; ningú la pot llegir), nom d'usuari, gènere, edat (opcional), oposició que prepares, objectius setmanals i oposicions fetes.",
-          "• Mentre fas servir l'app: les respostes als tests, les valoracions (👎😐👍) i els comentaris que deixes a les preguntes.",
-          "• Al teu mòbil, i només al teu mòbil: les hores d'estudi, les marques de les proves físiques, la planificació setmanal i els resultats dels tests.",
-          "No recollim alçada, pes ni cap altra dada de salut, ni la teva ubicació.",
+          "• En crear el compte: correu electrònic, contrasenya (xifrada; ningú la pot llegir), nom i cognoms, nom d'usuari, gènere, edat (opcional), oposició que prepares, objectius setmanals i oposicions fetes.",
+          "• Mentre fas servir l'app, i les guardem al teu compte perquè les recuperis en qualsevol mòbil: hores d'estudi, resultats dels tests i simulacres, marques de les proves físiques, planificació, dates d'examen, gimnasos i el teu casc.",
+          "• Les respostes als tests i, si en deixes, les valoracions i els comentaris de les preguntes.",
+          "• Si formes part d'un Torn: de quins Torns ets membre i les marques que t'envien o envies als companys.",
+          "No recollim alçada, pes ni cap altra dada de salut.",
+        ],
+      },
+      {
+        title: 'Ubicació',
+        body: [
+          "Només si tu ho permets, l'app fa servir la ubicació del mòbil per ordenar els gimnasos de més a prop a més lluny. Es fa servir al mòbil i no la guardem.",
+          "Si afegeixes un gimnàs, en desem el nom, el poble i el punt del mapa on és el gimnàs (no on ets tu), perquè la resta d'usuaris el puguin trobar.",
+        ],
+      },
+      {
+        title: 'Què veuen els altres usuaris',
+        body: [
+          "• El teu nom d'usuari i les teves notes i temps de les proves físiques, als rànquings (Comunitat, Parc i Torn). Per classificar-te al barem que et toca (Dones / Resta) també es fa servir el gènere, però no es mostra.",
+          "• Els membres dels teus Torns veuen el teu nom d'usuari.",
+          "El teu nom i cognoms, el correu, l'edat i la resta de dades no els veu ningú més.",
         ],
       },
       {
         title: 'Per a què les fem servir',
         body: [
-          "• Gestionar el teu compte i que puguis entrar des de qualsevol mòbil.",
+          "• Gestionar el teu compte i que puguis entrar des de qualsevol mòbil amb les teves dades.",
           "• El gènere serveix per aplicar el barem oficial de les proves físiques que et correspon (Dones / Resta).",
+          "• Mostrar els rànquings i fer funcionar els Torns.",
+          "• Enviar-te els correus del compte, com el codi per recuperar la contrasenya.",
           "• Les respostes, valoracions i comentaris serveixen per millorar el banc de preguntes: detectar preguntes errònies, massa fàcils o mal redactades.",
+          "Els recordatoris de l'app (feina del dia, el que et queda, data de l'examen) es programen al mòbil: no passen per cap servidor.",
           'No venem les teves dades ni les fem servir per a publicitat.',
         ],
       },
       {
         title: 'Base legal',
         body: [
-          "El teu consentiment, que dones en crear el compte, i l'execució del servei que demanes. Pots retirar el consentiment quan vulguis esborrant el compte.",
+          "L'execució del servei que demanes en crear el compte i el teu consentiment. Pots retirar el consentiment quan vulguis esborrant el compte.",
         ],
       },
       {
         title: 'On es guarden i amb qui es comparteixen',
         body: [
-          "Les dades del compte es guarden a Supabase, el nostre proveïdor de base de dades, en servidors de la Unió Europea. Supabase només les tracta per encàrrec nostre. No les cedim a ningú més, tret que ho exigeixi la llei.",
+          "• Supabase, el nostre proveïdor de base de dades i d'inici de sessió, guarda les dades del compte en servidors de la Unió Europea.",
+          "• Resend envia els correus del compte des de servidors de la Unió Europea.",
+          "• OpenStreetMap rep el text que escrius al cercador d'adreces i el punt del mapa quan afegeixes un gimnàs, i serveix les imatges del mapa.",
+          "Aquests proveïdors només tracten les dades per encàrrec nostre. No les cedim a ningú més, tret que ho exigeixi la llei.",
         ],
       },
       {
         title: 'Quant de temps',
         body: [
-          "Mentre tinguis el compte. El pots esborrar quan vulguis des de l'app (Perfil → Esborrar el compte), sense haver-nos d'escriure. Si l'esborres, eliminem les dades personals; les respostes i valoracions es poden conservar de forma anònima, sense res que t'identifiqui, per mantenir les estadístiques de les preguntes.",
+          `Mentre tinguis el compte. El pots esborrar quan vulguis des de l'app (Perfil → Esborrar el compte). Si ja no tens l'app, escriu a ${CONTACTE} des del correu del compte i l'esborrarem.`,
+          "Si l'esborres, eliminem les teves dades personals i desapareixes dels rànquings i dels Torns. Les respostes i valoracions es poden conservar de forma anònima, sense res que t'identifiqui, per mantenir les estadístiques de les preguntes. Els gimnasos que hagis afegit es queden, sense cap vincle amb tu.",
         ],
       },
       {
@@ -113,6 +139,10 @@ export const LEGAL_TEXTS: Record<LegalDoc, LegalText> = {
       {
         title: 'Edat mínima',
         body: ["Per crear un compte has de tenir com a mínim 16 anys."],
+      },
+      {
+        title: 'Canvis',
+        body: ["Si canviem aquesta política, t'ho direm a l'app abans que s'apliqui."],
       },
     ],
   },
@@ -139,9 +169,17 @@ export const LEGAL_TEXTS: Record<LegalDoc, LegalText> = {
         ],
       },
       {
+        title: 'Rànquings i Torns',
+        body: [
+          "Als rànquings surten el teu nom d'usuari i les teves notes i temps de les proves físiques.",
+          "Dins d'un Torn, un company pot cronometrar-te i enviar-te la marca. No entra a les teves dades fins que tu l'acceptes.",
+        ],
+      },
+      {
         title: 'Ús correcte',
         body: [
           "Els comentaris a les preguntes han de ser respectuosos i servir per millorar-les.",
+          "Les marques han de ser reals. Enviar marques falses a un company o inflar les teves per pujar al rànquing pot suposar que les esborrem.",
           `No hi tolerem noms ofensius ni usuaris abusius. Si en veus algun, escriu-nos a ${CONTACTE}: si cal, canviarem el nom o tancarem el compte.`,
         ],
       },

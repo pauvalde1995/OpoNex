@@ -4,6 +4,7 @@ import type { AuthError, Session } from '@supabase/supabase-js';
 import { supabase, isSupabaseConfigured } from '@/core/supabase';
 import { BAREM_KEY } from '@/features/fit/types';
 import { GOAL_KEY, GOAL_MIN, GOAL_MAX } from '@/features/study/hoursLog';
+import { rescheduleAll } from '@/features/notifications/schedule';
 
 // Cuentas reales (Supabase Auth) — 20/11/2026.
 //
@@ -376,8 +377,10 @@ export async function signUp(email: string, password: string, d: OnboardingData)
     await discardOrphanData();
     await applyLocally(d);
     if (!data.session || !data.user) return { status: 'confirm' };
-    await syncProfile(data.user.id);
-    await withTimeout(syncAccount(data.user.id), 6000);
+    // Si la xarxa falla ara, el compte ja existeix: el perfil queda pendent a
+    // `user:onboarding` i `app/index.tsx` el torna a pujar a la propera arrencada
+    await syncProfile(data.user.id).catch(() => undefined);
+    await withTimeout(syncAccount(data.user.id), 6000).catch(() => undefined);
     return { status: 'ok' };
   } catch (e) {
     return { status: 'error', message: message(e as Error) };
@@ -391,7 +394,13 @@ export async function signIn(email: string, password: string): Promise<AuthResul
     if (error) return { status: 'error', message: message(error) };
     // Perfil + marques, Planning i estudi del compte, ABANS d'entrar (màxim 15 s;
     // si arriben més tard, `onCloudData` fa que les pantalles es tornin a llegir)
-    await withTimeout(Promise.all([syncProfile(data.user.id).catch(() => undefined), syncAccount(data.user.id)]), 15000);
+    // 🔴 Un error de xarxa aquí NO pot fer fallar l'entrada: la sessió ja està oberta i
+    // les dades es tornen a demanar soles (onAuthStateChange / en obrir l'app)
+    await withTimeout(Promise.all([
+      syncProfile(data.user.id).catch(() => undefined),
+      syncAccount(data.user.id).catch(() => undefined),
+    ]), 15000);
+    void rescheduleAll();   // els recordatoris del Planning que acaba d'arribar
     return { status: 'ok' };
   } catch (e) {
     return { status: 'error', message: message(e as Error) };
@@ -409,6 +418,7 @@ export async function signOut(): Promise<void> {
   if (supabase) await supabase.auth.signOut().catch(() => undefined);
   await AsyncStorage.multiRemove([LOCAL_PROFILE_KEY, PENDING_KEY, USER_INFO_KEY]);
   await setAliasConflict(false);
+  void rescheduleAll();   // sense sessió: treu els recordatoris d'aquest compte
 }
 
 /**
@@ -423,6 +433,7 @@ export async function deleteAccount(): Promise<AuthResult> {
   await supabase.auth.signOut({ scope: 'local' }).catch(() => undefined);
   await AsyncStorage.clear().catch(() => undefined);
   await setAliasConflict(false);
+  void rescheduleAll();   // sense sessió: treu els recordatoris d'aquest compte
   return { status: 'ok' };
 }
 

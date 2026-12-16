@@ -29,7 +29,7 @@ export const GymMap = forwardRef<GymMapHandle, GymMapProps>(function GymMap(
   return (
     <WebView
       ref={web}
-      source={{ html, baseUrl: 'https://oponex.app/' }}
+      source={{ html, baseUrl: 'https://opovers.com/' }}
       originWhitelist={['*']}
       style={s.map}
       onMessage={e => {

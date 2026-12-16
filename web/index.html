@@ -1,0 +1,592 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opovers — l'univers de les oposicions</title>
+<meta name="description" content="Opovers t'ajuda a preparar l'oposició de Bombers de la Generalitat: temari, tests, simulacres, proves físiques i el pla de cada dia, en una sola app.">
+<meta property="og:title" content="Opovers — l'univers de les oposicions">
+<meta property="og:description" content="Temari, tests, simulacres i proves físiques en una sola app.">
+<meta property="og:image" content="https://opovers.com/og.png">
+<meta name="theme-color" content="#03101C">
+<link rel="icon" href="/favicon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&amp;family=Barlow:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#03101C}
+a{color:#2fe0a8;text-decoration:none}a:hover{color:#7ff0cb}
+html{scroll-behavior:smooth}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.nav a.lk{color:#A9C2CC;transition:color .2s}.nav a.lk:hover{color:#FFFFFF}
+.box{transition:transform .3s ease,border-color .3s ease,background-color .3s ease}
+.box:hover{transform:translateY(-6px);border-color:#2E6A85!important;background-color:#0D3548!important}
+.helm{transition:transform .35s cubic-bezier(.2,.8,.2,1.4)}
+.helm:hover{transform:translateY(-8px) rotate(-4deg)}
+.btn{transition:transform .2s ease,filter .2s ease}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes seek{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
+.vline{stroke-dasharray:100;stroke-dashoffset:100;animation:draw 1s cubic-bezier(.65,0,.35,1) forwards}
+.ltr{display:inline-block;opacity:0;animation:rise .7s cubic-bezier(.2,.8,.2,1) forwards}
+.later{opacity:0;animation:fade 1s ease forwards}
+.bob{animation:bob 1.6s ease-in-out infinite}
+.track{display:flex;gap:0;width:max-content;animation:marquee 38s linear infinite}
+.dot{animation:pulse 1.8s ease-in-out infinite}
+@supports (animation-timeline: view()){
+  .rv{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 28%}
+}
+@media (max-width:720px){
+  .wrap{padding:0 20px}
+  .h1{font-size:46px!important;letter-spacing:-1.5px!important}
+  .h2{font-size:38px!important}
+  .hide-sm{display:none!important}
+  .helmets{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+  .intro-word{font-size:56px!important}
+}
+@media (prefers-reduced-motion:reduce){
+  .vline,.ltr,.later,.bob,.track,.dot,.rv{animation:none!important;opacity:1!important;stroke-dashoffset:0!important;transform:none!important}
+}
+</style>
+
+<style>:root{--dlOp:0;--dlPE:none;--dlY:16px;--hintOp:1;--introH:100vh;--logoOp:0;--mainOpacity:0;--mainY:40px;--navOpacity:0;--navY:-100%;--rootH:100vh;--rootOy:hidden;--seekAnim:seek 1.8s ease-in-out 1.6s infinite;--slotW:0.6em;--triggerPE:auto;--vLetterOp:1;--vS:2;--vY:-1.85em;--wordMT:2.35em;--wordOp:1}</style>
+</head>
+<body>
+
+<div style="background: #03101C; color: #E6F1F5; font-family: 'Barlow', system-ui, sans-serif; font-size: 17px; line-height: 1.55; overflow-x: clip; overflow-y: var(--rootOy); height: var(--rootH); position: relative">
+
+<!-- ENTRADA: 1) es dibuixa la V (teal i després taronja) a sobre d'«opovers» amb la v blanca;
+     2) la V baixa una mica, com si busqués la lletra; 3) en tocar o fer scroll, la V baixa fins a la v
+     i s'hi encaixa; 4) surten els botons de descàrrega; 5) en fer scroll, el nom puja i, en travessar
+     la barra, s'encongeix fins al logo centrat del menú, que el substitueix i s'hi queda -->
+<section id="entrada" aria-label="Opovers" style="position: relative; height: var(--introH); min-height: 600px; transition: height 1.2s cubic-bezier(.65,0,.35,1)">
+  <button type="button" aria-label="Entra a la web d'Opovers" id="enter-btn" style="position: absolute; inset: 0; z-index: 1; margin: 0; padding: 0; border: 0; background: transparent; cursor: pointer; pointer-events: var(--triggerPE)"></button>
+  <div style="position: absolute; inset: 0; z-index: 2; pointer-events: none; padding: 24px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 30px; color: #FFFFFF">
+    <span id="intro-word" class="intro-word" style="position: relative; z-index: 40; display: flex; align-items: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 96px; line-height: 1; letter-spacing: -3px; margin-top: var(--wordMT); opacity: var(--wordOp); transition: margin-top 1.2s cubic-bezier(.65,0,.35,1)">
+      <span class="ltr" style="animation-delay: 1.3s">o</span><span class="ltr" style="animation-delay: 1.37s">p</span><span class="ltr" style="animation-delay: 1.44s">o</span>
+      <span style="position: relative; display: flex; align-items: center; justify-content: center; height: 1em; width: var(--slotW); transition: width 1s cubic-bezier(.65,0,.35,1) .15s">
+        <span style="opacity: var(--vLetterOp); transition: opacity .45s ease .6s"><span class="ltr" style="animation-delay: 1.51s">v</span></span>
+        <svg viewBox="0 0 100 100" aria-hidden="true" style="position: absolute; left: 50%; top: 50%; width: 1em; height: 1em; overflow: visible; transform: translate(-50%, -50%) translateY(var(--vY)) scale(var(--vS)); transition: transform 1.2s cubic-bezier(.65,0,.35,1)">
+          <g style="animation: var(--seekAnim)">
+            <line class="vline" x1="12" y1="10" x2="50" y2="90" pathLength="100" stroke="#2fe0a8" stroke-width="20" stroke-linecap="round"></line>
+            <line class="vline" x1="88" y1="10" x2="50" y2="90" pathLength="100" stroke="#ff6a2b" stroke-width="20" stroke-linecap="round" style="animation-delay: .5s"></line>
+          </g>
+        </svg>
+      </span>
+      <span class="ltr" style="animation-delay: 1.58s">e</span><span class="ltr" style="animation-delay: 1.65s">r</span><span class="ltr" style="animation-delay: 1.72s">s</span>
+    </span>
+    <span class="later" style="animation-delay: 2.1s; font-size: 15px; font-weight: 600; letter-spacing: 4px; color: #7FA3B2; text-align: center">L'UNIVERS DE LES OPOSICIONS</span>
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; opacity: var(--dlOp); transform: translateY(var(--dlY)); pointer-events: var(--dlPE); transition: opacity .8s ease 1.1s, transform .9s cubic-bezier(.2,.8,.2,1) 1.1s">
+      <a class="btn" href="#descarrega" style="display: flex; align-items: center; gap: 12px; background: #FFFFFF; color: #03101C; padding: 14px 26px 14px 22px; border-radius: 16px; min-height: 48px; box-sizing: border-box">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="#03101C" aria-hidden="true"><path d="M6 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 6 3.5z"></path></svg>
+        <span style="display: flex; flex-direction: column; line-height: 1.15; text-align: left"><span style="font-size: 12px; color: #33505E">Descarrega-la a</span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 19px; font-weight: 700">Google Play</span></span>
+      </a>
+      <a class="btn" href="#descarrega" style="display: flex; align-items: center; gap: 12px; background: #FFFFFF; color: #03101C; padding: 14px 26px 14px 22px; border-radius: 16px; min-height: 48px; box-sizing: border-box">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#03101C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"></rect><path d="M11 18h2"></path></svg>
+        <span style="display: flex; flex-direction: column; line-height: 1.15; text-align: left"><span style="font-size: 12px; color: #33505E">Descarrega-la a</span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 19px; font-weight: 700">l'App Store</span></span>
+      </a>
+      <span style="flex-basis: 100%; text-align: center; font-size: 14px; font-weight: 600; color: #2fe0a8">Gratis durant el llançament</span>
+    </div>
+  </div>
+  <span style="position: absolute; z-index: 2; bottom: 36px; left: 0; right: 0; pointer-events: none; opacity: var(--hintOp); transition: opacity .4s ease">
+    <span class="later" style="animation-delay: 2.8s; display: flex; flex-direction: column; align-items: center; gap: 8px; font-size: 14px; color: #A9C2CC">
+      Toca o fes scroll
+      <svg class="bob" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#A9C2CC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg>
+    </span>
+  </span>
+</section>
+
+<!-- MENÚ -->
+<header class="nav" style="position: fixed; top: 0; left: 0; right: 0; z-index: 30; background: rgba(3,16,28,0.78); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid #0F3347; transform: translateY(var(--navY)); opacity: var(--navOpacity); transition: transform .7s cubic-bezier(.2,.8,.2,1) .35s, opacity .7s ease .35s">
+  <div class="wrap" style="display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 16px; padding-top: 16px; padding-bottom: 16px">
+    <nav aria-label="Principal" style="display: flex; align-items: center; gap: 26px; font-size: 15px">
+      <a class="lk hide-sm" href="#study">Estudi</a>
+      <a class="lk hide-sm" href="#fit">Fit</a>
+      <a class="lk hide-sm" href="#ranquings">Rànquings</a>
+      <a class="lk hide-sm" href="#oposicions">Oposicions</a>
+    </nav>
+    <a id="nav-logo" href="#entrada" aria-label="Opovers, inici" style="display: flex; align-items: center; gap: 0.5px; color: #FFFFFF; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 26px; line-height: 1; letter-spacing: -0.8px; opacity: var(--logoOp)">
+      <span>opo</span>
+      <svg width="27" height="26" viewBox="0 0 100 100" aria-hidden="true"><line x1="12" y1="10" x2="50" y2="90" stroke="#2fe0a8" stroke-width="20" stroke-linecap="round"></line><line x1="88" y1="10" x2="50" y2="90" stroke="#ff6a2b" stroke-width="20" stroke-linecap="round"></line></svg>
+      <span>ers</span>
+    </a>
+    <div style="display: flex; justify-content: flex-end">
+      <a class="btn" href="#descarrega" style="background: #FFFFFF; color: #03101C; font-weight: 600; font-size: 15px; padding: 11px 20px; border-radius: 999px">Descarrega</a>
+    </div>
+  </div>
+</header>
+
+<main style="opacity: var(--mainOpacity); transform: translateY(var(--mainY)); transition: opacity 1s ease .25s, transform 1.1s cubic-bezier(.2,.8,.2,1) .25s">
+
+<!-- INTRODUCCIÓ: títol + Estudi/Fit, després els dos segments i les oposicions, una columna per cap -->
+<section id="inici" class="wrap" style="display: flex; flex-direction: column; gap: 72px; padding-top: 72px; padding-bottom: 104px; scroll-margin-top: 80px">
+  <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
+    <div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+      <p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 3px; color: #7FA3B2">OPOSICIONS · ESTUDI I FÍSIC</p>
+      <h1 class="h1" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 80px; line-height: 0.98; letter-spacing: -3px; color: #FFFFFF">T'ajudem a preparar l'oposició.</h1>
+      <div style="display: flex; flex-wrap: wrap; gap: 14px">
+        <a class="btn" href="#study" style="display: flex; align-items: center; gap: 12px; background: #2fe0a8; color: #04342C; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; padding: 14px 28px 14px 20px; border-radius: 999px">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#04342C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5z M4 19a2 2 0 0 1 2-2h13"></path></svg>
+          Estudi
+        </a>
+        <a class="btn" href="#fit" style="display: flex; align-items: center; gap: 12px; background: #ff6a2b; color: #1F0A00; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; padding: 14px 28px 14px 20px; border-radius: 999px">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F0A00" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4v16 M18 4v16 M2 9v6 M22 9v6 M6 12h12"></path></svg>
+          Fit
+        </a>
+      </div>
+      <p style="margin: 0; max-width: 540px; font-size: 20px; color: #A9C2CC">Temari, tests, entrenament físic i el pla de cada dia. Tot en una sola app, pensada per a qui es juga la plaça.</p>
+    </div>
+    <div style="flex: 1 1 340px; min-width: 0; display: flex; justify-content: center">
+      <svg viewBox="0 0 400 420" style="width: 100%; max-width: 380px; height: auto" role="img" aria-label="La V d'Opovers: el braç teal és l'estudi i el taronja, el físic">
+        <line x1="60" y1="40" x2="200" y2="380" stroke="#2fe0a8" stroke-width="64" stroke-linecap="round"></line>
+        <line x1="340" y1="40" x2="200" y2="380" stroke="#ff6a2b" stroke-width="64" stroke-linecap="round" opacity="0.92"></line>
+        <text x="96" y="145" fill="#03101C" font-family="Space Grotesk" font-weight="700" font-size="22" letter-spacing="3" transform="rotate(67.6 96 145)">ESTUDI</text>
+        <text x="262" y="250" fill="#03101C" font-family="Space Grotesk" font-weight="700" font-size="22" letter-spacing="3" transform="rotate(-67.6 262 250)">FIT</text>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Els dos segments -->
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
+    <a class="box rv" href="#study" style="background: #071E2B; border: 1px solid #13445C; border-top: 4px solid #2fe0a8; border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 14px; color: #E6F1F5">
+      <span style="font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700; color: #2fe0a8">Estudi</span>
+      <span style="font-size: 18px; color: #FFFFFF; font-weight: 600">La prova teòrica, tema a tema.</span>
+      <span style="font-size: 16px; color: #A9C2CC">Tests que es corregeixen al moment i t'obren el temari on hi ha la resposta, simulacres amb el format i la penalització oficials, i repàs del que falles.</span>
+      <span style="font-size: 15px; font-weight: 600; color: #2fe0a8">Veure l'Estudi →</span>
+    </a>
+    <a class="box rv" href="#fit" style="background: #071E2B; border: 1px solid #13445C; border-top: 4px solid #ff6a2b; border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 14px; color: #E6F1F5">
+      <span style="font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700; color: #ff8a55">Fit</span>
+      <span style="font-size: 18px; color: #FFFFFF; font-weight: 600">Les proves físiques, amb la nota del barem.</span>
+      <span style="font-size: 16px; color: #A9C2CC">Cronometra les tres proves per trams, mira la nota que treuries avui i entrena i competeix amb el teu grup.</span>
+      <span style="font-size: 15px; font-weight: 600; color: #ff8a55">Veure el Fit →</span>
+    </a>
+  </div>
+
+  <!-- Les oposicions: una columna per cap -->
+  <div id="oposicions" style="display: flex; flex-direction: column; gap: 22px; scroll-margin-top: 100px">
+    <div class="rv" style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px">
+      <h2 class="h2" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 40px; line-height: 1.1; letter-spacing: -1px; color: #FFFFFF">Les oposicions que preparem</h2>
+      <span style="font-size: 15px; color: #A9C2CC">Vols una altra oposició? <a href="mailto:hola@opovers.com">hola@opovers.com</a></span>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px">
+      
+        <article class="box rv" style="border: 1px solid #2fe0a8; border-radius: 24px; padding: 30px; display: flex; flex-direction: column; gap: 18px; background: #061B27">
+          <span style="display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 600; letter-spacing: 2px; color: #2fe0a8"><span style="width: 8px; height: 8px; border-radius: 50%; background: #2fe0a8"></span>DISPONIBLE</span>
+          <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; line-height: 1.1; color: #FFFFFF">Bombers de la Generalitat</h3>
+          <div style="display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; border-top: 1px solid #13445C; padding-top: 18px">
+            <span style="display: flex; flex-direction: column"><span style="font-size: 12px; font-weight: 600; letter-spacing: 2px; color: #7FA3B2">DIES PER A L'EXAMEN</span><span style="font-size: 14px; color: #A9C2CC">Teòric · 30/01/2027</span></span>
+            <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 48px; line-height: 1; color: #F5B833"><span class="js-days"></span></span>
+          </div>
+        </article>
+      
+        <article class="box rv" style="border: 1px dashed #2E6A85; border-radius: 24px; padding: 30px; display: flex; flex-direction: column; gap: 18px; background: #061B27">
+          <span style="display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 600; letter-spacing: 2px; color: #7FA3B2"><span style="width: 8px; height: 8px; border-radius: 50%; background: #7FA3B2"></span>PRÒXIMAMENT</span>
+          <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; line-height: 1.1; color: #FFFFFF">Mossos d’Esquadra</h3>
+          <div style="display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; border-top: 1px solid #13445C; padding-top: 18px">
+            <span style="display: flex; flex-direction: column"><span style="font-size: 12px; font-weight: 600; letter-spacing: 2px; color: #7FA3B2">DIES PER A L'EXAMEN</span><span style="font-size: 14px; color: #A9C2CC">Data per confirmar</span></span>
+            <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 48px; line-height: 1; color: #7FA3B2">—</span>
+          </div>
+        </article>
+      
+    </div>
+  </div>
+</section>
+
+<!-- ESTUDI -->
+<section id="study" class="wrap" style="display: flex; flex-direction: column; gap: 44px; margin-bottom: 140px; scroll-margin-top: 90px">
+  <div class="rv" style="display: flex; flex-direction: column; gap: 14px; max-width: 720px">
+    <p style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600; letter-spacing: 3px; color: #2fe0a8"><span style="width: 12px; height: 12px; border-radius: 3px; background: #2fe0a8"></span>ESTUDI</p>
+    <h2 class="h2" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 56px; line-height: 1.04; letter-spacing: -1.5px; color: #FFFFFF">El temari, sota control.</h2>
+    <p style="margin: 0; font-size: 19px; color: #A9C2CC">Tot el que necessites per a la prova teòrica, amb el format real de l'examen.</p>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 18px">
+    
+      <article class="box rv" style="background: #071E2B; border: 1px solid #13445C; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
+        <span style="width: 48px; height: 48px; border-radius: 14px; background: #08332F; display: flex; align-items: center; justify-content: center">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2fe0a8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5z M4 19a2 2 0 0 1 2-2h13"></path></svg>
+        </span>
+        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">Temari 2026</h3>
+        <p style="margin: 0; font-size: 16px; color: #A9C2CC">Els 34 temes, per seccions i pensats per llegir al mòbil.</p>
+      </article>
+    
+      <article class="box rv" style="background: #071E2B; border: 1px solid #13445C; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
+        <span style="width: 48px; height: 48px; border-radius: 14px; background: #08332F; display: flex; align-items: center; justify-content: center">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2fe0a8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8 M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"></path></svg>
+        </span>
+        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">Tests per tema</h3>
+        <p style="margin: 0; font-size: 16px; color: #A9C2CC">Es corregeixen al moment. Si falles, obres el temari a la frase que té la resposta.</p>
+      </article>
+    
+      <article class="box rv" style="background: #071E2B; border: 1px solid #13445C; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
+        <span style="width: 48px; height: 48px; border-radius: 14px; background: #08332F; display: flex; align-items: center; justify-content: center">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2fe0a8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v5l3 2 M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z"></path></svg>
+        </span>
+        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">Simulacres</h3>
+        <p style="margin: 0; font-size: 16px; color: #A9C2CC">70 preguntes en 80 minuts. Cada error resta ¼, com el dia de l’examen.</p>
+      </article>
+    
+      <article class="box rv" style="background: #071E2B; border: 1px solid #13445C; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
+        <span style="width: 48px; height: 48px; border-radius: 14px; background: #08332F; display: flex; align-items: center; justify-content: center">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2fe0a8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.5-6.3L21 8 M21 3v5h-5 M21 12a9 9 0 0 1-15.5 6.3L3 16 M3 21v-5h5"></path></svg>
+        </span>
+        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">Repàs</h3>
+        <p style="margin: 0; font-size: 16px; color: #A9C2CC">Les preguntes que falles o deixes en blanc tornen fins que les encertes.</p>
+      </article>
+    
+      <article class="box rv" style="background: #071E2B; border: 1px solid #13445C; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
+        <span style="width: 48px; height: 48px; border-radius: 14px; background: #08332F; display: flex; align-items: center; justify-content: center">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2fe0a8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V4h16v3 M9 20h6 M12 4v16"></path></svg>
+        </span>
+        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">Vocabulari i fórmules</h3>
+        <p style="margin: 0; font-size: 16px; color: #A9C2CC">Tests de vocabulari de cada tema i una xuleta amb les fórmules i els valors clau.</p>
+      </article>
+    
+      <article class="box rv" style="background: #071E2B; border: 1px solid #13445C; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
+        <span style="width: 48px; height: 48px; border-radius: 14px; background: #08332F; display: flex; align-items: center; justify-content: center">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2fe0a8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2h4 M12 14l3-3 M12 22a8 8 0 1 0 0-16 8 8 0 0 0 0 16z"></path></svg>
+        </span>
+        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">Hores d’estudi</h3>
+        <p style="margin: 0; font-size: 16px; color: #A9C2CC">Crono, temporitzador o pomodoro. Si surts de l’app a consultar alguna cosa, el temps continua comptant.</p>
+      </article>
+    
+  </div>
+  <div class="rv" style="background: #06241F; border: 1px solid #1B5E55; border-radius: 24px; padding: 28px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+    <div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+      <span style="font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 700; color: #FFFFFF">Comença a estudiar avui.</span>
+      <span style="font-size: 16px; color: #A9C2CC">Els temes que ja has fet es desen al mòbil: pots fer tests sense connexió, al tren o a la biblioteca.</span>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 12px">
+      
+        <a class="btn" href="#descarrega" style="display: flex; align-items: center; gap: 12px; background: #FFFFFF; color: #03101C; padding: 12px 24px 12px 18px; border-radius: 14px; min-height: 48px; box-sizing: border-box">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="#03101C" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 6 3.5z"></path></svg>
+          <span style="display: flex; flex-direction: column; line-height: 1.15; text-align: left"><span style="font-size: 12px; color: #33505E">Descarrega-la a</span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 700">Google Play</span></span>
+        </a>
+      
+        <a class="btn" href="#descarrega" style="display: flex; align-items: center; gap: 12px; background: #FFFFFF; color: #03101C; padding: 12px 24px 12px 18px; border-radius: 14px; min-height: 48px; box-sizing: border-box">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#03101C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 2h6a3 3 0 0 1 3 3v14a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V5a3 3 0 0 1 3-3z M11 18h2"></path></svg>
+          <span style="display: flex; flex-direction: column; line-height: 1.15; text-align: left"><span style="font-size: 12px; color: #33505E">Descarrega-la a</span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 700">l’App Store</span></span>
+        </a>
+      
+    </div>
+  </div>
+</section>
+
+<!-- FIT -->
+<section id="fit" class="wrap" style="display: flex; flex-direction: column; gap: 44px; margin-bottom: 140px; scroll-margin-top: 90px">
+  <div class="rv" style="display: flex; flex-direction: column; gap: 14px; max-width: 720px">
+    <p style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600; letter-spacing: 3px; color: #ff8a55"><span style="width: 12px; height: 12px; border-radius: 3px; background: #ff6a2b"></span>FIT</p>
+    <h2 class="h2" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 56px; line-height: 1.04; letter-spacing: -1.5px; color: #FFFFFF">L'entrenament, amb nota.</h2>
+    <p style="margin: 0; font-size: 19px; color: #A9C2CC">Apuntes la marca i l'app et diu la nota del barem oficial i quants segons et falten per pujar mig punt.</p>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 18px">
+    
+      <article class="box rv" style="background: #071E2B; border: 1px solid #13445C; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
+        <span style="width: 48px; height: 48px; border-radius: 14px; background: #3A1A0C; display: flex; align-items: center; justify-content: center">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff8a55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4v16 M18 4v16 M2 9v6 M22 9v6 M6 12h12"></path></svg>
+        </span>
+        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">Les tres proves</h3>
+        <p style="margin: 0; font-size: 16px; color: #A9C2CC">Incendi de vegetació, incendi estructural i rescat aquàtic, amb el barem de Dones o de Resta.</p>
+      </article>
+    
+      <article class="box rv" style="background: #071E2B; border: 1px solid #13445C; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
+        <span style="width: 48px; height: 48px; border-radius: 14px; background: #3A1A0C; display: flex; align-items: center; justify-content: center">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff8a55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18 M7 15l4-4 3 3 6-6"></path></svg>
+        </span>
+        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">Nota al moment</h3>
+        <p style="margin: 0; font-size: 16px; color: #A9C2CC">Temps i penalitzacions es converteixen en nota, i veus quants segons et falten per al mig punt següent.</p>
+      </article>
+    
+      <article class="box rv" style="background: #071E2B; border: 1px solid #13445C; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
+        <span style="width: 48px; height: 48px; border-radius: 14px; background: #3A1A0C; display: flex; align-items: center; justify-content: center">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff8a55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2h4 M12 14V10 M12 22a8 8 0 1 0 0-16 8 8 0 0 0 0 16z M19 6l1.5-1.5"></path></svg>
+        </span>
+        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">Cronòmetre per trams</h3>
+        <p style="margin: 0; font-size: 16px; color: #A9C2CC">Cronometra la prova sencera o tram a tram i descobreix on perds els segons.</p>
+      </article>
+    
+      <article class="box rv" style="background: #071E2B; border: 1px solid #13445C; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
+        <span style="width: 48px; height: 48px; border-radius: 14px; background: #3A1A0C; display: flex; align-items: center; justify-content: center">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff8a55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2 M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z M22 21v-2a4 4 0 0 0-3-3.9 M16 3.1a4 4 0 0 1 0 7.8"></path></svg>
+        </span>
+        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">Torns</h3>
+        <p style="margin: 0; font-size: 16px; color: #A9C2CC">Un sol mòbil cronometra tot el grup. Cada company rep la seva marca i decideix si l’accepta.</p>
+      </article>
+    
+      <article class="box rv" style="background: #071E2B; border: 1px solid #13445C; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
+        <span style="width: 48px; height: 48px; border-radius: 14px; background: #3A1A0C; display: flex; align-items: center; justify-content: center">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff8a55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20z M12 18a6 6 0 1 0 0-12 6 6 0 0 0 0 12z M12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"></path></svg>
+        </span>
+        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">Evolució</h3>
+        <p style="margin: 0; font-size: 16px; color: #A9C2CC">Gràfics de cada prova per dies, setmanes o mesos, i també tram a tram.</p>
+      </article>
+    
+      <article class="box rv" style="background: #071E2B; border: 1px solid #13445C; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
+        <span style="width: 48px; height: 48px; border-radius: 14px; background: #3A1A0C; display: flex; align-items: center; justify-content: center">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff8a55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15a6 6 0 1 0 0-12 6 6 0 0 0 0 12z M8.2 13.9L7 22l5-3 5 3-1.2-8.1"></path></svg>
+        </span>
+        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; color: #FFFFFF">Medalles</h3>
+        <p style="margin: 0; font-size: 16px; color: #A9C2CC">Bronze, plata i or quan la nota global arriba al 7, al 8 i al 9.</p>
+      </article>
+    
+  </div>
+  <div class="rv" style="background: #24120A; border: 1px solid #6B3418; border-radius: 24px; padding: 28px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+    <div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+      <span style="font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 700; color: #FFFFFF">Comença a entrenar amb nota.</span>
+      <span style="font-size: 16px; color: #A9C2CC">Apunta la primera marca i mira quina nota treuries avui.</span>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 12px">
+      
+        <a class="btn" href="#descarrega" style="display: flex; align-items: center; gap: 12px; background: #FFFFFF; color: #03101C; padding: 12px 24px 12px 18px; border-radius: 14px; min-height: 48px; box-sizing: border-box">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="#03101C" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 6 3.5z"></path></svg>
+          <span style="display: flex; flex-direction: column; line-height: 1.15; text-align: left"><span style="font-size: 12px; color: #33505E">Descarrega-la a</span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 700">Google Play</span></span>
+        </a>
+      
+        <a class="btn" href="#descarrega" style="display: flex; align-items: center; gap: 12px; background: #FFFFFF; color: #03101C; padding: 12px 24px 12px 18px; border-radius: 14px; min-height: 48px; box-sizing: border-box">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#03101C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 2h6a3 3 0 0 1 3 3v14a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V5a3 3 0 0 1 3-3z M11 18h2"></path></svg>
+          <span style="display: flex; flex-direction: column; line-height: 1.15; text-align: left"><span style="font-size: 12px; color: #33505E">Descarrega-la a</span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 700">l’App Store</span></span>
+        </a>
+      
+    </div>
+  </div>
+</section>
+
+<!-- RÀNQUINGS -->
+<section id="ranquings" class="wrap" style="display: flex; flex-direction: column; gap: 44px; margin-bottom: 140px; scroll-margin-top: 90px">
+  <div class="rv" style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
+    <p style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600; letter-spacing: 3px; color: #ff8a55"><span style="width: 12px; height: 12px; border-radius: 3px; background: #ff6a2b"></span>FIT · RÀNQUINGS</p>
+    <h2 class="h2" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 56px; line-height: 1.04; letter-spacing: -1.5px; color: #FFFFFF">Mesura't amb qui entrena al teu costat.</h2>
+    <p style="margin: 0; font-size: 19px; color: #A9C2CC">Classificacions per nota i per temps, de l'últim mes fins a mig any, o de rècord.</p>
+  </div>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 18px">
+    
+      <article class="box rv" style="background: #071E2B; border: 1px solid #13445C; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 12px">
+        <span style="font-family: 'Space Grotesk', sans-serif; font-size: 15px; font-weight: 700; letter-spacing: 2px; color: #ff8a55">01</span>
+        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; color: #FFFFFF">El teu Torn</h3>
+        <p style="margin: 0; font-size: 16px; color: #A9C2CC">El grup amb qui entrenes. Cronometreu junts i competiu junts; només el veuen els membres.</p>
+      </article>
+    
+      <article class="box rv" style="background: #071E2B; border: 1px solid #13445C; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 12px">
+        <span style="font-family: 'Space Grotesk', sans-serif; font-size: 15px; font-weight: 700; letter-spacing: 2px; color: #ff8a55">02</span>
+        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; color: #FFFFFF">El teu Parc</h3>
+        <p style="margin: 0; font-size: 16px; color: #A9C2CC">El gimnàs on entreneu: tots els Torns del Parc en una sola classificació.</p>
+      </article>
+    
+      <article class="box rv" style="background: #071E2B; border: 1px solid #13445C; border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 12px">
+        <span style="font-family: 'Space Grotesk', sans-serif; font-size: 15px; font-weight: 700; letter-spacing: 2px; color: #ff8a55">03</span>
+        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; color: #FFFFFF">La comunitat</h3>
+        <p style="margin: 0; font-size: 16px; color: #A9C2CC">Tots els opositors d’Opovers, cadascú amb el barem que li toca.</p>
+      </article>
+    
+  </div>
+  <div class="rv" style="background: #0B2E3F; border-radius: 28px; padding: 40px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
+    <div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+      <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 32px; line-height: 1.1; color: #FFFFFF">Puja de casc.</h3>
+      <p style="margin: 0; font-size: 17px; color: #A9C2CC">El casc puja amb la teva nota i amb la feina de cada setmana: hores d'estudi, tests i entrenaments. Si afluixes, baixa a poc a poc.</p>
+    </div>
+    <div class="helmets" style="flex: 2 1 480px; min-width: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px">
+      
+        <div class="helm" style="background: #061B27; border: 1px solid #13445C; border-radius: 18px; padding: 18px 6px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center">
+          <svg width="52" height="40" viewBox="0 0 56 44" aria-hidden="true"><path d="M6 34 C6 16 16 6 28 6 C40 6 50 16 50 34 Z" fill="#F0B429"></path><rect x="2" y="33" width="52" height="7" rx="3.5" fill="#F0B429"></rect><path d="M28 8 L28 33" stroke="#03101C" stroke-opacity="0.25" stroke-width="3"></path></svg>
+          <span style="font-weight: 600; font-size: 15px; color: #FFFFFF">Bomber</span>
+          <span style="font-size: 12px; color: #7FA3B2">on comences</span>
+        </div>
+      
+        <div class="helm" style="background: #061B27; border: 1px solid #13445C; border-radius: 18px; padding: 18px 6px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center">
+          <svg width="52" height="40" viewBox="0 0 56 44" aria-hidden="true"><path d="M6 34 C6 16 16 6 28 6 C40 6 50 16 50 34 Z" fill="#E5484D"></path><rect x="2" y="33" width="52" height="7" rx="3.5" fill="#E5484D"></rect><path d="M28 8 L28 33" stroke="#03101C" stroke-opacity="0.25" stroke-width="3"></path></svg>
+          <span style="font-weight: 600; font-size: 15px; color: #FFFFFF">Caporal</span>
+          <span style="font-size: 12px; color: #7FA3B2">nota &gt; 6</span>
+        </div>
+      
+        <div class="helm" style="background: #061B27; border: 1px solid #13445C; border-radius: 18px; padding: 18px 6px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center">
+          <svg width="52" height="40" viewBox="0 0 56 44" aria-hidden="true"><path d="M6 34 C6 16 16 6 28 6 C40 6 50 16 50 34 Z" fill="#3E8EDE"></path><rect x="2" y="33" width="52" height="7" rx="3.5" fill="#3E8EDE"></rect><path d="M28 8 L28 33" stroke="#03101C" stroke-opacity="0.25" stroke-width="3"></path></svg>
+          <span style="font-weight: 600; font-size: 15px; color: #FFFFFF">Sergent</span>
+          <span style="font-size: 12px; color: #7FA3B2">nota &gt; 7</span>
+        </div>
+      
+        <div class="helm" style="background: #061B27; border: 1px solid #13445C; border-radius: 18px; padding: 18px 6px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center">
+          <svg width="52" height="40" viewBox="0 0 56 44" aria-hidden="true"><path d="M6 34 C6 16 16 6 28 6 C40 6 50 16 50 34 Z" fill="#9AA7AE"></path><rect x="2" y="33" width="52" height="7" rx="3.5" fill="#9AA7AE"></rect><path d="M28 8 L28 33" stroke="#03101C" stroke-opacity="0.25" stroke-width="3"></path></svg>
+          <span style="font-weight: 600; font-size: 15px; color: #FFFFFF">Oficial</span>
+          <span style="font-size: 12px; color: #7FA3B2">nota &gt; 8</span>
+        </div>
+      
+        <div class="helm" style="background: #061B27; border: 1px solid #13445C; border-radius: 18px; padding: 18px 6px; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center">
+          <svg width="52" height="40" viewBox="0 0 56 44" aria-hidden="true"><path d="M6 34 C6 16 16 6 28 6 C40 6 50 16 50 34 Z" fill="#F4F7F8"></path><rect x="2" y="33" width="52" height="7" rx="3.5" fill="#F4F7F8"></rect><path d="M28 8 L28 33" stroke="#03101C" stroke-opacity="0.25" stroke-width="3"></path></svg>
+          <span style="font-weight: 600; font-size: 15px; color: #FFFFFF">Inspector</span>
+          <span style="font-size: 12px; color: #7FA3B2">nota &gt; 9</span>
+        </div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- EL TEU DIA -->
+<section id="dia" class="wrap" style="display: flex; flex-direction: column; gap: 44px; margin-bottom: 140px; scroll-margin-top: 90px">
+  <div class="rv" style="display: flex; flex-direction: column; gap: 14px; max-width: 720px">
+    <p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 3px; color: #7FA3B2">EL TEU DIA</p>
+    <h2 class="h2" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 56px; line-height: 1.04; letter-spacing: -1.5px; color: #FFFFFF">Un pla. Cada dia.</h2>
+    <p style="margin: 0; font-size: 19px; color: #A9C2CC">Planifiques la setmana i l'app t'acompanya cada dia.</p>
+  </div>
+  <ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 18px">
+    
+      <li class="box rv" style="border-top: 2px solid #2fe0a8; background: #071E2B; border-radius: 0 0 22px 22px; padding: 28px 30px 32px; display: flex; flex-direction: column; gap: 10px">
+        <span style="font-family: 'Space Grotesk', sans-serif; font-size: 15px; font-weight: 700; letter-spacing: 2px; color: #2fe0a8">MATÍ</span>
+        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px; color: #FFFFFF">La feina del dia</h3>
+        <p style="margin: 0; font-size: 16px; color: #A9C2CC">Una notificació et recorda què tens planificat per avui.</p>
+      </li>
+    
+      <li class="box rv" style="border-top: 2px solid #F5B833; background: #071E2B; border-radius: 0 0 22px 22px; padding: 28px 30px 32px; display: flex; flex-direction: column; gap: 10px">
+        <span style="font-family: 'Space Grotesk', sans-serif; font-size: 15px; font-weight: 700; letter-spacing: 2px; color: #F5B833">DURANT EL DIA</span>
+        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px; color: #FFFFFF">Un toc i comences</h3>
+        <p style="margin: 0; font-size: 16px; color: #A9C2CC">Des de l’Inici llances cada tasca: un test, una sessió d’estudi o el cronòmetre. Quan acabes, es marca sola.</p>
+      </li>
+    
+      <li class="box rv" style="border-top: 2px solid #ff6a2b; background: #071E2B; border-radius: 0 0 22px 22px; padding: 28px 30px 32px; display: flex; flex-direction: column; gap: 10px">
+        <span style="font-family: 'Space Grotesk', sans-serif; font-size: 15px; font-weight: 700; letter-spacing: 2px; color: #ff6a2b">VESPRE</span>
+        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px; color: #FFFFFF">El que et queda</h3>
+        <p style="margin: 0; font-size: 16px; color: #A9C2CC">Et recorda el que tens pendent. Si avui no hi arribes, ho passes a demà, però només un cop.</p>
+      </li>
+    
+  </ol>
+</section>
+
+<!-- CRIDA FINAL: descarregar -->
+<section id="descarrega" class="wrap" style="margin-bottom: 96px; scroll-margin-top: 90px">
+  <div class="rv" style="background: #0B2E3F; border-radius: 32px; padding: 64px 48px; display: flex; flex-direction: column; align-items: center; gap: 26px; text-align: center">
+    <svg width="64" height="64" viewBox="0 0 100 100" aria-hidden="true"><line x1="12" y1="10" x2="50" y2="90" stroke="#2fe0a8" stroke-width="20" stroke-linecap="round"></line><line x1="88" y1="10" x2="50" y2="90" stroke="#ff6a2b" stroke-width="20" stroke-linecap="round"></line></svg>
+    <h2 class="h2" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 52px; line-height: 1.05; letter-spacing: -1.5px; color: #FFFFFF">Descarrega Opovers i comença avui.</h2>
+    <p style="margin: 0; max-width: 560px; color: #A9C2CC; font-size: 19px">Estudi i Fit en una sola app, per preparar-te cada dia. <span style="color: #2fe0a8; font-weight: 600">Gratis durant el llançament.</span></p>
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 14px">
+      
+        <a class="btn" href="#descarrega" style="display: flex; align-items: center; gap: 12px; background: #FFFFFF; color: #03101C; padding: 12px 24px 12px 18px; border-radius: 14px; min-height: 48px; box-sizing: border-box">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="#03101C" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 6 3.5z"></path></svg>
+          <span style="display: flex; flex-direction: column; line-height: 1.15; text-align: left"><span style="font-size: 12px; color: #33505E">Descarrega-la a</span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 700">Google Play</span></span>
+        </a>
+      
+        <a class="btn" href="#descarrega" style="display: flex; align-items: center; gap: 12px; background: #FFFFFF; color: #03101C; padding: 12px 24px 12px 18px; border-radius: 14px; min-height: 48px; box-sizing: border-box">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#03101C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 2h6a3 3 0 0 1 3 3v14a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V5a3 3 0 0 1 3-3z M11 18h2"></path></svg>
+          <span style="display: flex; flex-direction: column; line-height: 1.15; text-align: left"><span style="font-size: 12px; color: #33505E">Descarrega-la a</span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 700">l’App Store</span></span>
+        </a>
+      
+    </div>
+    <p style="margin: 0; font-size: 15px; color: #A9C2CC">Encara no la trobes a la teva botiga? Escriu-nos a <a href="mailto:hola@opovers.com?subject=Vull%20provar%20Opovers">hola@opovers.com</a> i et passem la versió de prova.</p>
+  </div>
+</section>
+
+<!-- PEU -->
+<footer class="wrap" style="border-top: 1px solid #13445C; padding-top: 28px; padding-bottom: 40px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 14px; color: #7FA3B2">
+  <span style="display: flex; flex-direction: column; gap: 4px"><span>© 2026 Opovers</span><span style="font-size: 13px">Opovers no té cap vinculació amb la Generalitat de Catalunya ni amb els cossos convocants.</span></span>
+  <nav aria-label="Legal" style="display: flex; gap: 24px; flex-wrap: wrap">
+    <a href="/privacitat/" style="color: #A9C2CC">Privacitat</a>
+    <a href="/privacitat/" style="color: #A9C2CC">Condicions</a>
+    <a href="mailto:hola@opovers.com" style="color: #A9C2CC">hola@opovers.com</a>
+  </nav>
+</footer>
+</main>
+</div>
+
+<script>
+// Entrada animada d'opovers.com (versió estàtica del prototip). Sense dependències.
+(function () {
+  var root = document.documentElement;
+  var state = { entered: false, unlocked: false, docked: false };
+
+  // Dies per a l'examen teòric de Bombers (30/01/2027)
+  var exam = new Date(2027, 0, 30);
+  var today = new Date(); today.setHours(0, 0, 0, 0);
+  var days = Math.max(0, Math.round((exam - today) / 86400000));
+  document.querySelectorAll('.js-days').forEach(function (el) { el.textContent = String(days); });
+
+  function vals() {
+    var on = state.entered, open = state.unlocked;
+    return {
+      vY: on ? '0em' : '-1.85em',
+      vS: on ? 1 : 2,
+      slotW: on ? '1.04em' : '0.6em',
+      vLetterOp: on ? 0 : 1,
+      wordMT: on ? '0em' : '2.35em',
+      seekAnim: on ? 'none' : 'seek 1.8s ease-in-out 1.6s infinite',
+      hintOp: on ? 0 : 1,
+      triggerPE: open ? 'none' : 'auto',
+      wordOp: state.docked ? 0 : 1,
+      logoOp: state.docked ? 1 : 0,
+      dlOp: on ? 1 : 0,
+      dlY: on ? '0' : '16px',
+      dlPE: on ? 'auto' : 'none',
+      introH: open ? '82vh' : '100vh',
+      rootH: open ? 'auto' : '100vh',
+      rootOy: open ? 'visible' : 'hidden',
+      navY: open ? '0' : '-100%',
+      navOpacity: open ? 1 : 0,
+      mainOpacity: open ? 1 : 0,
+      mainY: open ? '0' : '40px'
+    };
+  }
+  function apply() {
+    var v = vals();
+    for (var k in v) root.style.setProperty('--' + k, String(v[k]));
+  }
+
+  function enter() {
+    if (state.entered) return;
+    state.entered = true; apply();
+    setTimeout(function () { state.unlocked = true; apply(); dock(); }, 1350);
+  }
+  var btn = document.getElementById('enter-btn');
+  if (btn) {
+    btn.addEventListener('click', enter);
+    btn.addEventListener('wheel', enter, { passive: true });
+    btn.addEventListener('touchstart', enter, { passive: true });
+  }
+  // Teclat: fletxa avall, espai o Retorn també entren
+  window.addEventListener('keydown', function (e) {
+    if (!state.entered && (e.key === 'ArrowDown' || e.key === ' ' || e.key === 'Enter' || e.key === 'PageDown')) enter();
+  });
+  // Si s'entra amb un enllaç a una secció (#study…), no fem esperar l'entrada
+  if (location.hash && location.hash !== '#entrada') {
+    state.entered = true; state.unlocked = true;
+  }
+  // Qui prefereix menys moviment entra directament
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    state.entered = true; state.unlocked = true;
+  }
+
+  // En fer scroll, el nom s'encongeix en travessar la barra i el logo del menú el substitueix
+  var raf = 0;
+  function dock() {
+    if (!state.unlocked) return;
+    var w = document.getElementById('intro-word');
+    var l = document.getElementById('nav-logo');
+    if (!w || !l) return;
+    var s = window.scrollY || document.documentElement.scrollTop || 0;
+    w.style.transform = '';
+    var wr = w.getBoundingClientRect(), lr = l.getBoundingClientRect();
+    var cx = wr.left + wr.width / 2, cy = wr.top + wr.height / 2;
+    var lx = lr.left + lr.width / 2, ly = lr.top + lr.height / 2;
+    var total = cy + s - ly;
+    if (total <= 0 || !wr.width) return;
+    var zone = Math.min(total, Math.max(240, wr.height / 2 + (lr.bottom - ly) + 120));
+    var p = Math.min(1, Math.max(0, (s - (total - zone)) / zone));
+    var k = lr.width / wr.width;
+    var e = p * p * (3 - 2 * p);
+    w.style.transform = 'translateX(' + ((lx - cx) * e) + 'px) scale(' + (1 + (k - 1) * e) + ')';
+    var docked = p >= 1;
+    if (docked !== state.docked) { state.docked = docked; apply(); }
+  }
+  function onScroll() {
+    if (raf) return;
+    raf = requestAnimationFrame(function () { raf = 0; dock(); });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+
+  apply();
+  if (state.unlocked) requestAnimationFrame(dock);
+})();
+
+</script>
+</body>
+</html>

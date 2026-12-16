@@ -47,7 +47,7 @@ async function showSessionNotification(s: StudySession) {
   showTimerNotification({
     title, body: running ? what : `En pausa · ${fmtClock(ms)} · ${what}`,
     baseMs: countDown ? Date.now() + unscaleMs(ms) : Date.now() - unscaleMs(ms),
-    countDown, running, pauseLabel: running ? 'Pausa' : 'Continua', stopLabel: 'Atura', scheme: 'oponex',
+    countDown, running, pauseLabel: running ? 'Pausa' : 'Continua', stopLabel: 'Atura', scheme: 'opovers',
   });
 }
 

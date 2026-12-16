@@ -4,6 +4,7 @@ import * as Notifications from 'expo-notifications';
 import { loadWeeks, weekDayOfIso, isTickable, canPostpone, type PlanEntry } from '@/features/fit/planner';
 import { readTheoryExamDate, readPhysicalExamDate } from '@/shared/utils/examDates';
 import { readNotifSettings, parseTime } from './settings';
+import { supabase } from '@/core/supabase';
 
 // NOTIFICACIONS PROGRAMADES (Pau, 10/12/2026) — totes locals, sense servidor:
 //   · matí   → «Avui tens: …» (la feina planificada del dia)
@@ -102,6 +103,13 @@ export function rescheduleAll(): Promise<void> {
   chain = chain.then(async () => {
     await setupNotifications();
     if (!(await ensurePermission(false))) return;
+    // Sense sessió (has sortit o has esborrat el compte) no queda cap recordatori: ni de
+    // tasques que ja no són teves ni de la data d'examen per defecte (15/12/2026)
+    const signedOut = supabase ? !(await supabase.auth.getSession()).data.session : false;
+    if (signedOut) {
+      await Notifications.cancelAllScheduledNotificationsAsync();
+      return;
+    }
     const st = await readNotifSettings();
     const keep = new Set<string>();
 

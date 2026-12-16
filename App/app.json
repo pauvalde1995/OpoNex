@@ -5,7 +5,7 @@
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "oponex",
+    "scheme": "opovers",
     "userInterfaceStyle": "dark",
     "splash": {
       "image": "./assets/images/splash.png",
@@ -14,7 +14,7 @@
     },
     "ios": {
       "supportsTablet": false,
-      "bundleIdentifier": "com.oponex.app",
+      "bundleIdentifier": "com.opovers.app",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false
       },
@@ -52,7 +52,7 @@
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#0a111e"
       },
-      "package": "com.oponex.app",
+      "package": "com.opovers.app",
       "blockedPermissions": [
         "android.permission.READ_EXTERNAL_STORAGE",
         "android.permission.WRITE_EXTERNAL_STORAGE",
