@@ -43,6 +43,12 @@ html{scroll-behavior:smooth}
 .opo-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
 .opo-facts div{display:flex;align-items:center;gap:14px}.opo-facts b{font-family:'Space Grotesk',sans-serif;font-size:44px;line-height:1;color:#FFFFFF;min-width:62px}
 .opo-facts div>span{font-size:15px;color:#E6F1F5;line-height:1.35}.opo-facts small{font-size:13px;color:#7FA3B2}
+.tline{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:26px;position:relative}
+.tline:before{content:"";position:absolute;left:7px;top:10px;bottom:10px;width:2px;background:#13445C}
+.tline li{position:relative;padding-left:38px;display:flex;flex-direction:column;gap:3px}
+.tline li i{position:absolute;left:0;top:3px;width:16px;height:16px;border-radius:50%;background:#03101C;border:3px solid #F5B833;box-sizing:border-box}
+.tline .tl-when{font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:700;letter-spacing:2px;color:#F5B833}
+.tline b{font-family:'Space Grotesk',sans-serif;font-size:20px;color:#FFFFFF}.tline li>span:last-child{font-size:16px;color:#A9C2CC}
 .split{display:flex;gap:80px;align-items:center}.split.rev{flex-direction:row-reverse}
 .split-txt{flex:1;min-width:0;display:flex;flex-direction:column;gap:14px}
 .split-ph{flex:none;width:300px;margin:0}
@@ -444,33 +450,24 @@ html{scroll-behavior:smooth}
 </section>
 
 <!-- EL TEU DIA -->
-<section id="dia" class="wrap" style="display: flex; flex-direction: column; gap: 44px; margin-bottom: 140px; scroll-margin-top: 90px">
-  <div class="rv" style="display: flex; flex-direction: column; gap: 14px; max-width: 720px">
-    <p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 3px; color: #7FA3B2">EL TEU DIA</p>
+<section id="dia" class="wrap split rev" style="margin-bottom: 140px; scroll-margin-top: 90px">
+  <div class="split-txt rv">
+    <p style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600; letter-spacing: 3px; color: #F5B833"><span style="width: 12px; height: 12px; border-radius: 3px; background: #F5B833"></span>PLANIFICACIÓ</p>
     <h2 class="h2" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 56px; line-height: 1.04; letter-spacing: -1.5px; color: #FFFFFF">Un pla. Cada dia.</h2>
-    <p style="margin: 0; font-size: 19px; color: #A9C2CC">Planifiques la setmana i l'app t'acompanya cada dia.</p>
+    <p style="margin: 0 0 12px; font-size: 19px; color: #A9C2CC">Planifiques la setmana en un minut i l'app t'acompanya cada dia i marca el que vas fent.</p>
+    <ol class="tline">
+      
+        <li><i></i><span class="tl-when">ABANS DE LA SETMANA</span><b>Planifica la setmana</b><span>Temes i hores d’estudi, entrenaments i simulacres, dia per dia. Pots copiar la setmana passada, i els dies d’examen surten marcats.</span></li>
+      
+        <li><i></i><span class="tl-when">MATÍ</span><b>La feina del dia</b><span>Una notificació et diu quantes tasques tens avui.</span></li>
+      
+        <li><i></i><span class="tl-when">DURANT EL DIA</span><b>Un toc i comences</b><span>Des de l’Inici llances cada tasca: un test, una sessió d’estudi o el cronòmetre. Quan acabes, es marca sola i suma punts.</span></li>
+      
+        <li><i></i><span class="tl-when">VESPRE</span><b>El que et queda</b><span>Et recorda el que tens pendent. Si avui no hi arribes, ho passes a demà, però només un cop.</span></li>
+      
+    </ol>
   </div>
-  <ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 18px">
-    
-      <li class="box rv" style="border-top: 2px solid #2fe0a8; background: #071E2B; border-radius: 0 0 22px 22px; padding: 28px 30px 32px; display: flex; flex-direction: column; gap: 10px">
-        <span style="font-family: 'Space Grotesk', sans-serif; font-size: 15px; font-weight: 700; letter-spacing: 2px; color: #2fe0a8">MATÍ</span>
-        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px; color: #FFFFFF">La feina del dia</h3>
-        <p style="margin: 0; font-size: 16px; color: #A9C2CC">Una notificació et recorda què tens planificat per avui.</p>
-      </li>
-    
-      <li class="box rv" style="border-top: 2px solid #F5B833; background: #071E2B; border-radius: 0 0 22px 22px; padding: 28px 30px 32px; display: flex; flex-direction: column; gap: 10px">
-        <span style="font-family: 'Space Grotesk', sans-serif; font-size: 15px; font-weight: 700; letter-spacing: 2px; color: #F5B833">DURANT EL DIA</span>
-        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px; color: #FFFFFF">Un toc i comences</h3>
-        <p style="margin: 0; font-size: 16px; color: #A9C2CC">Des de l’Inici llances cada tasca: un test, una sessió d’estudi o el cronòmetre. Quan acabes, es marca sola.</p>
-      </li>
-    
-      <li class="box rv" style="border-top: 2px solid #ff6a2b; background: #071E2B; border-radius: 0 0 22px 22px; padding: 28px 30px 32px; display: flex; flex-direction: column; gap: 10px">
-        <span style="font-family: 'Space Grotesk', sans-serif; font-size: 15px; font-weight: 700; letter-spacing: 2px; color: #ff6a2b">VESPRE</span>
-        <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px; color: #FFFFFF">El que et queda</h3>
-        <p style="margin: 0; font-size: 16px; color: #A9C2CC">Et recorda el que tens pendent. Si avui no hi arribes, ho passes a demà, però només un cop.</p>
-      </li>
-    
-  </ol>
+  <figure class="split-ph rv"><div class="phone"><img src="img/app_planner.jpg" alt="La planificació de la setmana" loading="lazy" width="390" height="844"></div></figure>
 </section>
 
 <!-- CRIDA FINAL: llista d'espera (fins que l'app sigui a les botigues) -->
