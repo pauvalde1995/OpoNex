@@ -29,7 +29,7 @@ body=body.replace('{{days}}','<span class="js-days"></span>')
 keys=sorted(set(re.findall(r'\{\{\s*(\w+)\s*\}\}',body)))
 body=re.sub(r'\{\{\s*(\w+)\s*\}\}',lambda m:'var(--'+m.group(1)+')',body)
 # 5) enllaços entre pàgines
-body=body.replace('href="Legal.dc.html"','href="/privacitat/"')
+body=body.replace('href="Legal.dc.html','href="privacitat/index.html')
 init=';'.join(f'--{k}:{vals[k]}' for k in keys)
 env=dict(l.split('=',1) for l in open('/Users/pauvalde/Desktop/Apps/OpoNex/App/.env').read().splitlines() if '=' in l and not l.startswith('#'))
 js=open('page.js').read().replace('__SB_URL__',env['EXPO_PUBLIC_SUPABASE_URL'].strip()).replace('__SB_KEY__',env['EXPO_PUBLIC_SUPABASE_ANON_KEY'].strip())
@@ -44,7 +44,7 @@ page=f'''<!doctype html>
 <meta property="og:description" content="Temari, tests, simulacres i proves físiques en una sola app.">
 <meta property="og:image" content="https://opovers.com/og.png">
 <meta name="theme-color" content="#03101C">
-<link rel="icon" href="/favicon.png">
+<link rel="icon" href="favicon.png">
 {helmet}
 <style>:root{{{init}}}</style>
 </head>
@@ -62,7 +62,7 @@ print('keys',keys)
 # Legal
 L=open('web/project/Legal.dc.html').read()
 lh=re.search(r'<helmet>(.*?)</helmet>',L,re.S).group(1)
-lb=re.search(r'</helmet>(.*?)</x-dc>',L,re.S).group(1).replace('href="Main.dc.html"','href="/"')
+lb=re.search(r'</helmet>(.*?)</x-dc>',L,re.S).group(1).replace('href="Main.dc.html"','href="../index.html"')
 os.makedirs(os.path.join(OUT,'privacitat'),exist_ok=True)
 open(os.path.join(OUT,'privacitat','index.html'),'w').write(f'''<!doctype html>
 <html lang="ca">
@@ -72,7 +72,7 @@ open(os.path.join(OUT,'privacitat','index.html'),'w').write(f'''<!doctype html>
 <title>Privacitat i condicions — Opovers</title>
 <meta name="description" content="Política de privacitat, condicions d'ús i avís legal d'Opovers. Com esborrar el teu compte.">
 <meta name="theme-color" content="#03101C">
-<link rel="icon" href="/favicon.png">
+<link rel="icon" href="../favicon.png">
 {lh}
 </head>
 <body>
