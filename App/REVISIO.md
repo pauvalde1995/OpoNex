@@ -50,3 +50,4 @@ Una línia per cosa, a la secció de la pantalla. No cal que estigui ben escrit.
 ## Altres / idees
 - A vegades veig que tarda una estona en carregar les preguntes
 - He vist una pregunta que esta malament: Quines competències de l'article 48.2 de la Llei 4/1997 NO pot delegar l'alcalde? - Les de les lletres a, d,e ,f i j... En comptes de donar respostes amb les lletres shan de citar les competències directament. L'opositor no ha d'empollar els articles exactament. 
+- 💡 (16/12/2026, per més endavant) Al resum d'un test acabat, poder **guardar per repàs** alguna pregunta encertada (p. ex. una que has encertat de xamba). Aniria al mateix saco que el Repàs de pendents.

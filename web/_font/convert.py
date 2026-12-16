@@ -21,7 +21,7 @@ body=re.sub(r'<sc-for list="\{\{(\w+)\}\}" as="(\w+)"[^>]*>(.*?)</sc-for>',expan
 # 2) esdeveniments
 body=body.replace('onClick="{{enter}}" onWheel="{{enter}}" onTouchStart="{{enter}}"','id="enter-btn"')
 # 2b) llista d'espera: el botó és un submit normal i el missatge el posa el JS
-body=body.replace(' onClick="{{joinWait}}"','').replace('{{waitMsg}}','')
+body=body.replace(' onClick="{{joinWait}}"','').replace(' onClick="{{shotsPrev}}"','').replace(' onClick="{{shotsNext}}"','').replace('{{waitMsg}}','')
 # 3) valors fixos (enllaços)
 for k in ('playUrl','appStoreUrl'): body=body.replace('{{'+k+'}}',vals[k])
 body=body.replace('{{days}}','<span class="js-days"></span>')

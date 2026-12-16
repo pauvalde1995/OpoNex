@@ -124,6 +124,14 @@
     }).then(function () { wbtn.disabled = false; wbtn.style.opacity = ''; });
   });
 
+  // Carrusel de captures: les fletxes avancen una pantalla
+  var shots = document.getElementById('shots');
+  document.querySelectorAll('[data-shots]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (shots) shots.scrollBy({ left: Number(b.getAttribute('data-shots')) * 290, behavior: 'smooth' });
+    });
+  });
+
   apply();
   if (state.unlocked) requestAnimationFrame(dock);
 })();
