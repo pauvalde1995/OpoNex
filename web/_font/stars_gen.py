@@ -11,12 +11,13 @@ STARS={
 }
 def build(W,H,place,hole,cls,seed):
     random.seed(seed); out=[]
-    for i in range(int(W*H/14000)):
+    for i in range(int(W*H/11000)):
         x=random.uniform(0,W); y=random.uniform(0,H)
-        if hole[0]<x<hole[2] and hole[1]<y<hole[3] and random.random()<.7: continue
+        pass
         r=random.choice([.6,.7,.8,.9,1,1.2,1.5]); o=round(random.uniform(.15,.6),2)
-        tw=' class="tw" style="animation-delay:%.1fs"'%random.uniform(0,5) if random.random()<.1 else ''
-        out.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{r}" fill="#FFFFFF" fill-opacity="{o}"{tw}></circle>')
+        d=random.uniform(0,3.2)
+        anim=f'appear 1.6s ease-out {d:.1f}s both' + (f', twinkle 3.6s ease-in-out {d+2+random.uniform(0,3):.1f}s infinite' if random.random()<.1 else '')
+        out.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="{r}" fill="#FFFFFF" fill-opacity="{o}" style="animation:{anim}"></circle>')
     for name,(X,Y,size,rot) in place.items():
         st,lines=STARS[name]
         ra0=sum(v[0] for v in st.values())/len(st); de0=sum(v[1] for v in st.values())/len(st)
@@ -27,11 +28,12 @@ def build(W,H,place,hole,cls,seed):
         P={k:(X+(x-min(xs))*sc, Y+(y-min(ys))*sc) for k,(x,y) in pts.items()}
         out.append(f'<g class="cst">')
         for a_,b_ in lines:
-            (x1,y1),(x2,y2)=P[a_],P[b_]; out.append(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}"></line>')
+            (x1,y1),(x2,y2)=P[a_],P[b_]; out.append(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" style="animation:appear 2.4s ease-out {random.uniform(2.6,4):.1f}s both"></line>')
         for k,(x,y) in P.items():
             m=st[k][2]; r=round(max(1.4,3.6-0.6*m),2); o=round(min(1,1.02-0.12*m),2)
-            tw=' class="tw" style="animation-delay:%.1fs"'%random.uniform(0,4) if m<1.9 else ''
-            out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="#FFFFFF" fill-opacity="{o}"{tw}></circle>')
+            d=random.uniform(.6,2.4)
+            anim=f'appear 1.6s ease-out {d:.1f}s both' + (f', twinkle 3.6s ease-in-out {d+2+random.uniform(0,3):.1f}s infinite' if m<1.9 else '')
+            out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="#FFFFFF" fill-opacity="{o}" style="animation:{anim}"></circle>')
         out.append('</g>')
     return f'<svg class="stars {cls}" aria-hidden="true" viewBox="0 0 {W} {H}" preserveAspectRatio="xMidYMid slice" width="100%" height="100%" style="position: absolute; inset: 0; z-index: 0; pointer-events: none">'+''.join(out)+'</svg>'
 land=build(1600,1000,{'ossa':(90,90,380,-12),'cassiopea':(1180,110,300,8),'orio':(150,600,300,0),'cigne':(1150,560,320,-20)},(480,220,1120,760),'st-l',11)
