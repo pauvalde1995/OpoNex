@@ -9,8 +9,14 @@ Sense build ni dependències: `index.html`, `privacitat/index.html`, `favicon.pn
 3. Custom domains → `opovers.com` (i `www`).
 4. Comprova https://opovers.com/privacitat/ — és la URL que va a Google Play.
 
+## Llista d'espera
+Els botons «Aviat a Google Play / App Store» porten al formulari del final, que desa el correu a Supabase
+(`supabase/27_llista_espera.sql`, cal executar-lo al SQL Editor). Per veure qui s'hi ha apuntat:
+`select * from llista_espera order by created_at desc;`
+
 ## Pendent abans de publicar
-- Enllaços reals de Google Play / App Store (ara apunten a `#descarrega`).
+- Executar `27_llista_espera.sql` (sense això el formulari dona error).
+- El dia del llançament: botons «Descarrega-la a» amb els enllaços reals de les botigues.
 - Dades del titular a la privacitat (ara entre `[claudàtors]`).
 
 ## Regenerar des del prototip

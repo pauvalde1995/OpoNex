@@ -24,6 +24,18 @@ html{scroll-behavior:smooth}
 .helm{transition:transform .35s cubic-bezier(.2,.8,.2,1.4)}
 .helm:hover{transform:translateY(-8px) rotate(-4deg)}
 .btn{transition:transform .2s ease,filter .2s ease}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.chip{position:relative;cursor:pointer}.chip input{position:absolute;opacity:0;pointer-events:none}
+.chip span{display:block;padding:10px 18px;border-radius:999px;border:1px solid #2E6A85;color:#A9C2CC;font-weight:600;font-size:15px;transition:background-color .2s,color .2s}
+.chip input:checked+span{background:#FFFFFF;color:#03101C;border-color:#FFFFFF}.chip input:focus-visible+span{outline:2px solid #2fe0a8;outline-offset:2px}
+.wl-in{flex:1 1 260px;min-width:0;height:52px;padding:0 18px;border-radius:14px;border:1px solid #2E6A85;background:#03101C;color:#FFFFFF;font:inherit;font-size:17px;box-sizing:border-box}
+.wl-in::placeholder{color:#5F8494}.wl-in:focus{outline:none;border-color:#2fe0a8}
+.shots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.shot{margin:0;display:flex;flex-direction:column;gap:16px}
+.phone{border-radius:34px;padding:9px;background:#0B2E3F;border:1px solid #164A61;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.phone img{display:block;width:100%;height:auto;border-radius:26px}
+.shot figcaption{display:flex;flex-direction:column;gap:4px;font-size:15px;color:#A9C2CC;padding:0 6px}
+.shot figcaption b{font-family:'Space Grotesk',sans-serif;font-size:18px}
+@media (max-width:980px){.shots{grid-template-columns:repeat(4,240px);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;margin:0 -20px;padding-left:20px;padding-right:20px}.shot{scroll-snap-align:start}}
 @keyframes draw{to{stroke-dashoffset:0}}
 @keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
 @keyframes fade{from{opacity:0}to{opacity:1}}
@@ -47,6 +59,8 @@ html{scroll-behavior:smooth}
   .hide-sm{display:none!important}
   .helmets{grid-template-columns:repeat(3,minmax(0,1fr))!important}
   .intro-word{font-size:56px!important}
+  .cta{padding:48px 22px!important}
+  #wl-btn{flex:1 1 100%!important}
 }
 @media (prefers-reduced-motion:reduce){
   .vline,.ltr,.later,.bob,.track,.dot,.rv{animation:none!important;opacity:1!important;stroke-dashoffset:0!important;transform:none!important}
@@ -83,11 +97,11 @@ html{scroll-behavior:smooth}
     <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; opacity: var(--dlOp); transform: translateY(var(--dlY)); pointer-events: var(--dlPE); transition: opacity .8s ease 1.1s, transform .9s cubic-bezier(.2,.8,.2,1) 1.1s">
       <a class="btn" href="#descarrega" style="display: flex; align-items: center; gap: 12px; background: #FFFFFF; color: #03101C; padding: 14px 26px 14px 22px; border-radius: 16px; min-height: 48px; box-sizing: border-box">
         <svg width="24" height="24" viewBox="0 0 24 24" fill="#03101C" aria-hidden="true"><path d="M6 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 6 3.5z"></path></svg>
-        <span style="display: flex; flex-direction: column; line-height: 1.15; text-align: left"><span style="font-size: 12px; color: #33505E">Descarrega-la a</span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 19px; font-weight: 700">Google Play</span></span>
+        <span style="display: flex; flex-direction: column; line-height: 1.15; text-align: left"><span style="font-size: 12px; color: #33505E">Aviat a</span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 19px; font-weight: 700">Google Play</span></span>
       </a>
       <a class="btn" href="#descarrega" style="display: flex; align-items: center; gap: 12px; background: #FFFFFF; color: #03101C; padding: 14px 26px 14px 22px; border-radius: 16px; min-height: 48px; box-sizing: border-box">
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#03101C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"></rect><path d="M11 18h2"></path></svg>
-        <span style="display: flex; flex-direction: column; line-height: 1.15; text-align: left"><span style="font-size: 12px; color: #33505E">Descarrega-la a</span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 19px; font-weight: 700">l'App Store</span></span>
+        <span style="display: flex; flex-direction: column; line-height: 1.15; text-align: left"><span style="font-size: 12px; color: #33505E">Aviat a</span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 19px; font-weight: 700">l'App Store</span></span>
       </a>
       <span style="flex-basis: 100%; text-align: center; font-size: 14px; font-weight: 600; color: #2fe0a8">Gratis durant el llançament</span>
     </div>
@@ -115,7 +129,7 @@ html{scroll-behavior:smooth}
       <span>ers</span>
     </a>
     <div style="display: flex; justify-content: flex-end">
-      <a class="btn" href="#descarrega" style="background: #FFFFFF; color: #03101C; font-weight: 600; font-size: 15px; padding: 11px 20px; border-radius: 999px">Descarrega</a>
+      <a class="btn" href="#descarrega" style="background: #FFFFFF; color: #03101C; font-weight: 600; font-size: 15px; padding: 11px 20px; border-radius: 999px">Avisa'm</a>
     </div>
   </div>
 </header>
@@ -196,6 +210,39 @@ html{scroll-behavior:smooth}
   </div>
 </section>
 
+<!-- L'APP PER DINS -->
+<section id="app" class="wrap" style="display: flex; flex-direction: column; gap: 44px; margin-bottom: 140px; scroll-margin-top: 90px">
+  <div class="rv" style="display: flex; flex-direction: column; gap: 14px; max-width: 720px">
+    <p style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600; letter-spacing: 3px; color: #A9C2CC"><span style="width: 12px; height: 12px; border-radius: 3px; background: linear-gradient(135deg, #2fe0a8 50%, #ff6a2b 50%)"></span>L'APP PER DINS</p>
+    <h2 class="h2" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 56px; line-height: 1.04; letter-spacing: -1.5px; color: #FFFFFF">Obres l'app i saps què toca.</h2>
+    <p style="margin: 0; font-size: 19px; color: #A9C2CC">L'examen, la feina d'avui, la teva nota teòrica i la física. Tot a la primera pantalla.</p>
+  </div>
+  <div class="rv shots">
+    
+      <figure class="shot">
+        <div class="phone"><img src="img/app_inici.jpg" alt="Pantalla d&#x27;Inici d&#x27;Opovers" loading="lazy" width="390" height="844"></div>
+        <figcaption><b style="color: #FFFFFF">Inici</b><span>El compte enrere, les tasques d&#x27;avui i com vas en estudi i en físic.</span></figcaption>
+      </figure>
+    
+      <figure class="shot">
+        <div class="phone"><img src="img/app_test.jpg" alt="Una pregunta de test corregida" loading="lazy" width="390" height="844"></div>
+        <figcaption><b style="color: #2fe0a8">Tests</b><span>Corregits al moment, amb l&#x27;explicació i el tema on hi ha la resposta.</span></figcaption>
+      </figure>
+    
+      <figure class="shot">
+        <div class="phone"><img src="img/app_study.jpg" alt="La pantalla d&#x27;Estudi" loading="lazy" width="390" height="844"></div>
+        <figcaption><b style="color: #2fe0a8">Estudi</b><span>Hores de la setmana, mitjanes i la nota de cada bloc del temari.</span></figcaption>
+      </figure>
+    
+      <figure class="shot">
+        <div class="phone"><img src="img/app_fit.jpg" alt="La nota global de les proves físiques" loading="lazy" width="390" height="844"></div>
+        <figcaption><b style="color: #ff6a2b">Fit</b><span>La nota del barem oficial i els segons que et falten per pujar.</span></figcaption>
+      </figure>
+    
+  </div>
+  <p style="margin: -20px 0 0; font-size: 13px; color: #5F8494">Captures amb dades de mostra.</p>
+</section>
+
 <!-- ESTUDI -->
 <section id="study" class="wrap" style="display: flex; flex-direction: column; gap: 44px; margin-bottom: 140px; scroll-margin-top: 90px">
   <div class="rv" style="display: flex; flex-direction: column; gap: 14px; max-width: 720px">
@@ -263,12 +310,12 @@ html{scroll-behavior:smooth}
       
         <a class="btn" href="#descarrega" style="display: flex; align-items: center; gap: 12px; background: #FFFFFF; color: #03101C; padding: 12px 24px 12px 18px; border-radius: 14px; min-height: 48px; box-sizing: border-box">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="#03101C" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 6 3.5z"></path></svg>
-          <span style="display: flex; flex-direction: column; line-height: 1.15; text-align: left"><span style="font-size: 12px; color: #33505E">Descarrega-la a</span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 700">Google Play</span></span>
+          <span style="display: flex; flex-direction: column; line-height: 1.15; text-align: left"><span style="font-size: 12px; color: #33505E">Aviat a</span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 700">Google Play</span></span>
         </a>
       
         <a class="btn" href="#descarrega" style="display: flex; align-items: center; gap: 12px; background: #FFFFFF; color: #03101C; padding: 12px 24px 12px 18px; border-radius: 14px; min-height: 48px; box-sizing: border-box">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#03101C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 2h6a3 3 0 0 1 3 3v14a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V5a3 3 0 0 1 3-3z M11 18h2"></path></svg>
-          <span style="display: flex; flex-direction: column; line-height: 1.15; text-align: left"><span style="font-size: 12px; color: #33505E">Descarrega-la a</span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 700">l’App Store</span></span>
+          <span style="display: flex; flex-direction: column; line-height: 1.15; text-align: left"><span style="font-size: 12px; color: #33505E">Aviat a</span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 700">l’App Store</span></span>
         </a>
       
     </div>
@@ -342,12 +389,12 @@ html{scroll-behavior:smooth}
       
         <a class="btn" href="#descarrega" style="display: flex; align-items: center; gap: 12px; background: #FFFFFF; color: #03101C; padding: 12px 24px 12px 18px; border-radius: 14px; min-height: 48px; box-sizing: border-box">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="#03101C" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 6 3.5z"></path></svg>
-          <span style="display: flex; flex-direction: column; line-height: 1.15; text-align: left"><span style="font-size: 12px; color: #33505E">Descarrega-la a</span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 700">Google Play</span></span>
+          <span style="display: flex; flex-direction: column; line-height: 1.15; text-align: left"><span style="font-size: 12px; color: #33505E">Aviat a</span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 700">Google Play</span></span>
         </a>
       
         <a class="btn" href="#descarrega" style="display: flex; align-items: center; gap: 12px; background: #FFFFFF; color: #03101C; padding: 12px 24px 12px 18px; border-radius: 14px; min-height: 48px; box-sizing: border-box">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#03101C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 2h6a3 3 0 0 1 3 3v14a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V5a3 3 0 0 1 3-3z M11 18h2"></path></svg>
-          <span style="display: flex; flex-direction: column; line-height: 1.15; text-align: left"><span style="font-size: 12px; color: #33505E">Descarrega-la a</span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 700">l’App Store</span></span>
+          <span style="display: flex; flex-direction: column; line-height: 1.15; text-align: left"><span style="font-size: 12px; color: #33505E">Aviat a</span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 700">l’App Store</span></span>
         </a>
       
     </div>
@@ -453,26 +500,24 @@ html{scroll-behavior:smooth}
   </ol>
 </section>
 
-<!-- CRIDA FINAL: descarregar -->
+<!-- CRIDA FINAL: llista d'espera (fins que l'app sigui a les botigues) -->
 <section id="descarrega" class="wrap" style="margin-bottom: 96px; scroll-margin-top: 90px">
-  <div class="rv" style="background: #0B2E3F; border-radius: 32px; padding: 64px 48px; display: flex; flex-direction: column; align-items: center; gap: 26px; text-align: center">
+  <div class="rv cta" style="background: #0B2E3F; border-radius: 32px; padding: 64px 48px; display: flex; flex-direction: column; align-items: center; gap: 24px; text-align: center">
     <svg width="64" height="64" viewBox="0 0 100 100" aria-hidden="true"><line x1="12" y1="10" x2="50" y2="90" stroke="#2fe0a8" stroke-width="20" stroke-linecap="round"></line><line x1="88" y1="10" x2="50" y2="90" stroke="#ff6a2b" stroke-width="20" stroke-linecap="round"></line></svg>
-    <h2 class="h2" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 52px; line-height: 1.05; letter-spacing: -1.5px; color: #FFFFFF">Descarrega Opovers i comença avui.</h2>
-    <p style="margin: 0; max-width: 560px; color: #A9C2CC; font-size: 19px">Estudi i Fit en una sola app, per preparar-te cada dia. <span style="color: #2fe0a8; font-weight: 600">Gratis durant el llançament.</span></p>
-    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 14px">
-      
-        <a class="btn" href="#descarrega" style="display: flex; align-items: center; gap: 12px; background: #FFFFFF; color: #03101C; padding: 12px 24px 12px 18px; border-radius: 14px; min-height: 48px; box-sizing: border-box">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="#03101C" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 6 3.5z"></path></svg>
-          <span style="display: flex; flex-direction: column; line-height: 1.15; text-align: left"><span style="font-size: 12px; color: #33505E">Descarrega-la a</span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 700">Google Play</span></span>
-        </a>
-      
-        <a class="btn" href="#descarrega" style="display: flex; align-items: center; gap: 12px; background: #FFFFFF; color: #03101C; padding: 12px 24px 12px 18px; border-radius: 14px; min-height: 48px; box-sizing: border-box">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#03101C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 2h6a3 3 0 0 1 3 3v14a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V5a3 3 0 0 1 3-3z M11 18h2"></path></svg>
-          <span style="display: flex; flex-direction: column; line-height: 1.15; text-align: left"><span style="font-size: 12px; color: #33505E">Descarrega-la a</span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 700">l’App Store</span></span>
-        </a>
-      
-    </div>
-    <p style="margin: 0; font-size: 15px; color: #A9C2CC">Encara no la trobes a la teva botiga? Escriu-nos a <a href="mailto:hola@opovers.com?subject=Vull%20provar%20Opovers">hola@opovers.com</a> i et passem la versió de prova.</p>
+    <h2 class="h2" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 52px; line-height: 1.05; letter-spacing: -1.5px; color: #FFFFFF">Sigues dels primers.</h2>
+    <p style="margin: 0; max-width: 600px; color: #A9C2CC; font-size: 19px">Opovers surt aviat a Google Play i a l'App Store. Deixa'ns el correu i t'avisem el dia que surti. Si tens Android, et convidem abans a la versió de prova. <span style="color: #2fe0a8; font-weight: 600">Gratis durant el llançament.</span></p>
+    <form id="wl-form" novalidate style="width: 100%; max-width: 560px; display: flex; flex-direction: column; gap: 14px; margin: 0">
+      <div role="radiogroup" aria-label="El teu mòbil" style="display: flex; justify-content: center; gap: 10px">
+        <label class="chip"><input type="radio" name="plat" value="android" checked><span>Android</span></label>
+        <label class="chip"><input type="radio" name="plat" value="ios"><span>iPhone</span></label>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 10px">
+        <input id="wl-email" class="wl-in" type="email" name="email" autocomplete="email" inputmode="email" placeholder="El teu correu" aria-label="El teu correu" required>
+        <button id="wl-btn" class="btn" type="submit" style="flex: 0 0 auto; height: 52px; padding: 0 28px; border: 0; border-radius: 14px; background: #FFFFFF; color: #03101C; font: inherit; font-size: 17px; font-weight: 700; cursor: pointer">Avisa'm</button>
+      </div>
+      <p id="wl-msg" role="status" aria-live="polite" style="margin: 0; min-height: 22px; font-size: 15px; font-weight: 600; color: #2fe0a8"></p>
+    </form>
+    <p style="margin: 0; font-size: 14px; color: #7FA3B2">Només el farem servir per avisar-te del llançament. Res de publicitat. <a href="/privacitat/">Privacitat</a></p>
   </div>
 </section>
 
@@ -582,6 +627,38 @@ html{scroll-behavior:smooth}
   }
   window.addEventListener('scroll', onScroll, { passive: true });
   window.addEventListener('resize', onScroll);
+
+  // Llista d'espera (16/12/2026): es desa a Supabase amb la clau pública (27_llista_espera.sql)
+  var form = document.getElementById('wl-form');
+  var msg = document.getElementById('wl-msg');
+  var wbtn = document.getElementById('wl-btn');
+  function say(t, ok) { msg.textContent = t; msg.style.color = ok ? '#2fe0a8' : '#F5B833'; }
+  // Els botons de l'App Store marquen iPhone; els de Google Play, Android
+  document.querySelectorAll('a[href="#descarrega"]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      var t = a.textContent || '';
+      var v = /App Store/.test(t) ? 'ios' : /Google Play/.test(t) ? 'android' : null;
+      if (v) { var r = form.querySelector('input[value="' + v + '"]'); if (r) r.checked = true; }
+      setTimeout(function () { var e = document.getElementById('wl-email'); if (e) e.focus({ preventScroll: true }); }, 700);
+    });
+  });
+  if (form) form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var email = (document.getElementById('wl-email').value || '').trim();
+    var plat = (form.querySelector('input[name="plat"]:checked') || {}).value || 'android';
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { say('Revisa el correu: sembla que hi falta alguna cosa.', false); return; }
+    wbtn.disabled = true; wbtn.style.opacity = '.6'; say('Un moment…', true);
+    fetch('https://rwawzrijygayartvimmv.supabase.co/rest/v1/rpc/apuntar_llista_espera', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', apikey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJ3YXd6cmlqeWdheWFydHZpbW12Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODg2ODI3MTAsImV4cCI6MjEwNDI1ODcxMH0.4t5XA2RxAtlEYnnxwduPPVnb3YhbD3L3B4g1bK1Vrig', Authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJ3YXd6cmlqeWdheWFydHZpbW12Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODg2ODI3MTAsImV4cCI6MjEwNDI1ODcxMH0.4t5XA2RxAtlEYnnxwduPPVnb3YhbD3L3B4g1bK1Vrig' },
+      body: JSON.stringify({ correu: email, plataforma: plat })
+    }).then(function (r) {
+      if (!r.ok) throw new Error(String(r.status));
+      form.reset(); say('Fet! T\u2019avisarem el dia que surti.', true);
+    }).catch(function () {
+      say('No s\u2019ha pogut desar. Torna-ho a provar o escriu a hola@opovers.com.', false);
+    }).then(function () { wbtn.disabled = false; wbtn.style.opacity = ''; });
+  });
 
   apply();
   if (state.unlocked) requestAnimationFrame(dock);

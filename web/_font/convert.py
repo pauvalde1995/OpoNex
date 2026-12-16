@@ -20,6 +20,8 @@ def expand(m):
 body=re.sub(r'<sc-for list="\{\{(\w+)\}\}" as="(\w+)"[^>]*>(.*?)</sc-for>',expand,body,flags=re.S)
 # 2) esdeveniments
 body=body.replace('onClick="{{enter}}" onWheel="{{enter}}" onTouchStart="{{enter}}"','id="enter-btn"')
+# 2b) llista d'espera: el botó és un submit normal i el missatge el posa el JS
+body=body.replace(' onClick="{{joinWait}}"','').replace('{{waitMsg}}','')
 # 3) valors fixos (enllaços)
 for k in ('playUrl','appStoreUrl'): body=body.replace('{{'+k+'}}',vals[k])
 body=body.replace('{{days}}','<span class="js-days"></span>')
@@ -29,7 +31,8 @@ body=re.sub(r'\{\{\s*(\w+)\s*\}\}',lambda m:'var(--'+m.group(1)+')',body)
 # 5) enllaços entre pàgines
 body=body.replace('href="Legal.dc.html"','href="/privacitat/"')
 init=';'.join(f'--{k}:{vals[k]}' for k in keys)
-js=open('page.js').read()
+env=dict(l.split('=',1) for l in open('/Users/pauvalde/Desktop/Apps/OpoNex/App/.env').read().splitlines() if '=' in l and not l.startswith('#'))
+js=open('page.js').read().replace('__SB_URL__',env['EXPO_PUBLIC_SUPABASE_URL'].strip()).replace('__SB_KEY__',env['EXPO_PUBLIC_SUPABASE_ANON_KEY'].strip())
 page=f'''<!doctype html>
 <html lang="ca">
 <head>
@@ -77,3 +80,5 @@ open(os.path.join(OUT,'privacitat','index.html'),'w').write(f'''<!doctype html>
 </body>
 </html>
 ''')
+import shutil
+shutil.copytree('web/project/img', os.path.join(OUT,'img'), dirs_exist_ok=True)

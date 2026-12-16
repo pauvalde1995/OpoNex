@@ -92,6 +92,38 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   window.addEventListener('resize', onScroll);
 
+  // Llista d'espera (16/12/2026): es desa a Supabase amb la clau pública (27_llista_espera.sql)
+  var form = document.getElementById('wl-form');
+  var msg = document.getElementById('wl-msg');
+  var wbtn = document.getElementById('wl-btn');
+  function say(t, ok) { msg.textContent = t; msg.style.color = ok ? '#2fe0a8' : '#F5B833'; }
+  // Els botons de l'App Store marquen iPhone; els de Google Play, Android
+  document.querySelectorAll('a[href="#descarrega"]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      var t = a.textContent || '';
+      var v = /App Store/.test(t) ? 'ios' : /Google Play/.test(t) ? 'android' : null;
+      if (v) { var r = form.querySelector('input[value="' + v + '"]'); if (r) r.checked = true; }
+      setTimeout(function () { var e = document.getElementById('wl-email'); if (e) e.focus({ preventScroll: true }); }, 700);
+    });
+  });
+  if (form) form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var email = (document.getElementById('wl-email').value || '').trim();
+    var plat = (form.querySelector('input[name="plat"]:checked') || {}).value || 'android';
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { say('Revisa el correu: sembla que hi falta alguna cosa.', false); return; }
+    wbtn.disabled = true; wbtn.style.opacity = '.6'; say('Un moment…', true);
+    fetch('__SB_URL__/rest/v1/rpc/apuntar_llista_espera', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', apikey: '__SB_KEY__', Authorization: 'Bearer __SB_KEY__' },
+      body: JSON.stringify({ correu: email, plataforma: plat })
+    }).then(function (r) {
+      if (!r.ok) throw new Error(String(r.status));
+      form.reset(); say('Fet! T\u2019avisarem el dia que surti.', true);
+    }).catch(function () {
+      say('No s\u2019ha pogut desar. Torna-ho a provar o escriu a hola@opovers.com.', false);
+    }).then(function () { wbtn.disabled = false; wbtn.style.opacity = ''; });
+  });
+
   apply();
   if (state.unlocked) requestAnimationFrame(dock);
 })();

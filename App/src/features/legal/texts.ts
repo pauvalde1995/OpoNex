@@ -131,6 +131,13 @@ export const LEGAL_TEXTS: Record<LegalDoc, LegalText> = {
         ],
       },
       {
+        title: "Llista d'espera de la web",
+        body: [
+          "Si t'apuntes a la llista d'espera d'opovers.com, guardem el correu i el tipus de mòbil (Android o iPhone) només per avisar-te quan l'app surti i, si tens Android, convidar-te a la versió de prova. Ho fem amb el teu consentiment, que pots retirar quan vulguis.",
+          `Esborrem la llista quan l'app ja és a les botigues i us hem avisat. Si vols sortir-ne abans, escriu a ${CONTACTE}.`,
+        ],
+      },
+      {
         title: 'Els teus drets',
         body: [
           `Pots demanar accedir a les teves dades, corregir-les, esborrar-les, limitar-ne o oposar-te'n al tractament i endur-te-les (portabilitat). Escriu a ${CONTACTE}. Si creus que no les tractem bé, pots reclamar a l'Agència Espanyola de Protecció de Dades (aepd.es) o a l'Autoritat Catalana de Protecció de Dades (apdcat.cat).`,
