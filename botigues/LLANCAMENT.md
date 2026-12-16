@@ -129,3 +129,12 @@ Respostes segons el que fa l'app avui (comprovat al codi el 15/12/2026):
 - [ ] `npx eas-cli build -p android --profile production` (genera l'AAB)
 - [ ] Pujar l'AAB a la **prova tancada** de Play Console, convidar els 12 testers i esperar 14 dies
 - [ ] Sol·licitar l'accés a producció
+
+---
+
+## 7. Pas a pagament (més endavant)
+
+Decidit el 16/12/2026: es llança **gratis durant el llançament** i es passarà a freemium quan Pau tingui resolt autònom i compatibilitat.
+- **Abans de cobrar (Pau):** alta d'autònom o societat · perfil de pagaments de Play Console (banc i fiscal; passes a ser «comerciant» i les dades surten a la fitxa) · autorització de compatibilitat si ja ets funcionari en pràctiques.
+- **Feina tècnica (~1–2 setmanes):** RevenueCat + Google Play Billing · pantalla de pagament · indicador premium al compte · bloqueig del contingut premium a Supabase (RLS) · productes a Play Console i proves amb comptes de test.
+- **Fundadors:** els comptes creats abans del canvi (`profiles.created_at`) conserven el que tenien o tenen descompte.
