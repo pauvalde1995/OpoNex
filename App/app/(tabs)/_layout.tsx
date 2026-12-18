@@ -98,7 +98,7 @@ export default function TabLayout() {
         />
         <Tabs.Screen
           name="study"
-          options={{ title: 'Study', tabBarLabel: 'Study', tabBarIcon: serviceTabIcon(StudyIcon) }}
+          options={{ title: 'Estudi', tabBarLabel: 'Estudi', tabBarIcon: serviceTabIcon(StudyIcon) }}
           listeners={resetToRootOnPress('study')}
         />
         <Tabs.Screen

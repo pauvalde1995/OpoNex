@@ -127,7 +127,7 @@ function SplashStep({ onNext, onLogin }: { onNext: () => void; onLogin: () => vo
       <View style={styles.servicesRow}>
         {([
           { Icon: FitIcon,     label: 'Fit'     },
-          { Icon: StudyIcon,   label: 'Study'   },
+          { Icon: StudyIcon,   label: 'Estudi'  },
           { Icon: ConnectIcon, label: 'Connect' },
         ] as const).map(({ Icon, label }) => (
           <View key={label} style={styles.serviceItem}>
