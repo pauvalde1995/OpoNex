@@ -8,7 +8,7 @@ Sense build ni dependències: `index.html`, `privacitat/index.html`, `favicon.pn
 ```bash
 cd web && npx wrangler deploy      # cal `npx wrangler login` un cop
 ```
-- Serveix opovers.com i www.opovers.com; l'adreça workers.dev està desactivada.
+- Serveix opovers.com; www.opovers.com, opovers.app i www.opovers.app hi redirigeixen (301, `worker.js`). workers.dev desactivat.
 - `.assetsignore` deixa fora `_font/`, aquest README i la configuració.
 - URL de privacitat per a Google Play: https://opovers.com/privacitat/
 

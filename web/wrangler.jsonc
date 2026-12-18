@@ -1,11 +1,20 @@
 {
   "name": "opovers",
+  "main": "worker.js",
   "compatibility_date": "2026-12-16",
   "workers_dev": false,
   "preview_urls": false,
   "routes": [
     { "pattern": "opovers.com", "custom_domain": true },
-    { "pattern": "www.opovers.com", "custom_domain": true }
+    { "pattern": "www.opovers.com", "custom_domain": true },
+    { "pattern": "opovers.app", "custom_domain": true },
+    { "pattern": "www.opovers.app", "custom_domain": true }
   ],
-  "assets": { "directory": ".", "html_handling": "auto-trailing-slash", "not_found_handling": "404-page" }
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
 }
