@@ -136,7 +136,7 @@ async function currentPosition(): Promise<LatLng | null> {
 const NOMINATIM = 'https://nominatim.openstreetmap.org';
 const HEADERS: Record<string, string> = Platform.OS === 'web'
   ? { 'Accept-Language': 'ca' }
-  : { 'Accept-Language': 'ca', 'User-Agent': 'OpoNex app' };
+  : { 'Accept-Language': 'ca', 'User-Agent': 'Opovers/1.0 (hola@opovers.com)' };
 
 export type Place = LatLng & { label: string };
 

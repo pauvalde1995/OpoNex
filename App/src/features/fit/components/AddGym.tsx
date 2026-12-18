@@ -55,12 +55,19 @@ export function AddGym({ gyms, initialName, onPick, onClose }: {
     return () => clearTimeout(t);
   }, [center, zoom]);
 
-  // Cerca d'adreça o poble, amb pausa (Nominatim: 1 petició per segon)
-  useEffect(() => {
-    if (q.trim().length < 3) { setPlaces([]); return; }
-    const t = setTimeout(() => searchPlaces(q).then(setPlaces), 700);
-    return () => clearTimeout(t);
-  }, [q]);
+  // Cerca d'adreça o poble NOMÉS en prémer «Cercar» (18/12/2026): les normes de
+  // Nominatim prohibeixen la cerca mentre s'escriu (autocompletar).
+  const [searching, setSearching] = useState(false);
+  const [noResults, setNoResults] = useState(false);
+  async function runSearch() {
+    if (q.trim().length < 3 || searching) return;
+    setSearching(true); setNoResults(false);
+    const res = await searchPlaces(q);
+    setSearching(false);
+    setPlaces(res);
+    setNoResults(res.length === 0);
+  }
+  function editQ(t: string) { setQ(t); setPlaces([]); setNoResults(false); }
 
   const near = zoom >= 15;
   const dups = useMemo(
@@ -82,8 +89,7 @@ export function AddGym({ gyms, initialName, onPick, onClose }: {
 
   function flyTo(p: Place) {
     map.current?.send({ t: 'fly', lat: p.lat, lng: p.lng, zoom: 16 });
-    setQ('');
-    setPlaces([]);
+    editQ('');
   }
 
   const ready = name.trim().length >= 2 && town.trim().length >= 2 && near;
@@ -114,15 +120,26 @@ export function AddGym({ gyms, initialName, onPick, onClose }: {
         <View style={s.searchWrap}>
           <View style={s.search}>
             <IconSearch size={16} color={Colors.textMuted} />
-            <TextInput style={s.searchInput} value={q} onChangeText={setQ}
+            <TextInput style={s.searchInput} value={q} onChangeText={editQ}
               placeholder="Busca l'adreça o el poble" placeholderTextColor={Colors.textVeryMuted}
-              returnKeyType="search" />
+              returnKeyType="search" onSubmitEditing={runSearch} />
             {q !== '' && (
-              <TouchableOpacity onPress={() => setQ('')} hitSlop={8}>
+              <TouchableOpacity onPress={() => editQ('')} hitSlop={8}>
                 <IconX size={16} color={Colors.textMuted} />
               </TouchableOpacity>
             )}
+            {q.trim().length >= 3 && (
+              <TouchableOpacity style={s.searchBtn} onPress={runSearch} disabled={searching} hitSlop={6}>
+                {searching ? <ActivityIndicator size="small" color="#fff" />
+                  : <Text style={s.searchBtnTxt}>Cercar</Text>}
+              </TouchableOpacity>
+            )}
           </View>
+          {noResults && (
+            <View style={s.places}>
+              <Text style={[s.placeTxt, { padding: 12 }]}>Cap resultat. Prova amb el carrer i el poble.</Text>
+            </View>
+          )}
           {places.length > 0 && (
             <View style={s.places}>
               {places.map(p => (
@@ -209,6 +226,8 @@ const s = StyleSheet.create({
     flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 12, height: 44,
     backgroundColor: alpha(Colors.bgDark, 0.92), borderRadius: 12, borderWidth: 1, borderColor: Colors.border,
   },
+  searchBtn: { backgroundColor: Colors.orange, borderRadius: 8, paddingHorizontal: 10, paddingVertical: 5, minWidth: 64, alignItems: 'center' },
+  searchBtnTxt: { fontFamily: 'Barlow-SemiBold', fontSize: 13, color: '#fff' },
   searchInput: { flex: 1, fontFamily: 'Barlow-SemiBold', fontSize: 14, color: FitColors.text, outlineStyle: 'none' } as any,
   places: { backgroundColor: alpha(Colors.bgDark, 0.96), borderRadius: 12, borderWidth: 1, borderColor: Colors.border, paddingVertical: 4 },
   place:    { flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 12, paddingVertical: 10 },
