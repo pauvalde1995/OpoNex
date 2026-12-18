@@ -71,7 +71,7 @@ respostes dels formularis i la llista del que falta. Les imatges són en aquesta
 |---|---|---|
 | Icona | 512 × 512 PNG | ✅ `icona_512.png` |
 | Gràfic destacat | 1024 × 500 PNG | ✅ `grafic_destacat_1024x500.png` (revisa'l) |
-| Captures de mòbil | 2 a 8, mínim 1080 px de costat curt recomanat | ⏳ Fes-les tu amb el mòbil i dades reals: Inici, un test corregit, el resultat d'un simulacre, la nota global de Fit, el cronòmetre i el rànquing |
+| Captures de mòbil | 2 a 8, proporció màx. 2:1 | ✅ provisionals a `captures_play/` (18/12: les 8 de la web, 675 × 1200, vores amb el fons de l'app). Per a la fitxa definitiva, millor fer-les a 1080 px amb el mòbil |
 
 ---
 
@@ -119,10 +119,10 @@ Respostes segons el que fa l'app avui (comprovat al codi el 15/12/2026):
 
 ## 6. Llista de comprovació abans del primer build de producció
 
-- [ ] Decisions 1–6 de dalt
+- [ ] Decisions 1–6 de dalt (✅ 18/12: compte de Play **personal** creat; compte de prova `revisio@opovers.com` creat amb `supabase/compte_revisio.py`, contrasenya a `supabase/.env.revisio`; falten les dades del titular)
 - [ ] `DEV_START = 'onboarding'` · `TIME_SCALE = 1` · `ALLOW_PAST_PLANNING = false` · `SHOW_OFICIAL = false` (✅ tots correctes el 15/12)
-- [ ] `npm run type-check` i `npm run lint` nets (✅ el 15/12)
-- [ ] hola@opovers.com rep correus (Cloudflare Email Routing → Gmail d'Opovers)
+- [x] `npm run type-check` i `npm run lint` nets (✅ 18/12)
+- [x] hola@opovers.com rep correus (✅ 18/12: Email Routing → Gmail de desenvolupament; hola · pau · bombers. Falta `revisio`)
 - [ ] opovers.com publicat amb la pàgina de privacitat
 - [ ] Provar al mòbil la recuperació de contrasenya amb el correu nou (Resend)
 - [ ] Provar els recordatoris amb «Alarmes i recordatoris» activat
