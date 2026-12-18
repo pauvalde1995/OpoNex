@@ -336,6 +336,16 @@ export function entryMark(key: ExerciseKey, barem: Barem, e: ScoreEntry): number
   return markFor(key, barem, totalSec(key, e));
 }
 
+/** MITJANA de les marques oficials dels últims `days` dies (Pau, 18/12/2026): es pinta a la
+ *  barra de la prova al costat de la millor, per veure com de constant ets. Amb < 2 marques
+ *  a la finestra no n'hi ha (seria la mateixa que la millor). */
+export function averageOfficialMark(k: ExerciseKey, list: ScoreEntry[], barem: Barem, days = CURRENT_WINDOW_DAYS, now = new Date()): { avg: number; n: number } | null {
+  const fromIso = isoDaysAgo(days, now);
+  const ok = list.filter(e => countsForMark(e) && e.date > fromIso);
+  if (ok.length < 2) return null;
+  return { avg: ok.reduce((sum, e) => sum + entryMark(k, barem, e), 0) / ok.length, n: ok.length };
+}
+
 // Segons que cal treure per arribar a una puntuació (0 si ja hi ets)
 export function secsToMark(key: ExerciseKey, barem: Barem, total: number, target: number): number {
   const idx = Math.round((10 - target) / 0.5);

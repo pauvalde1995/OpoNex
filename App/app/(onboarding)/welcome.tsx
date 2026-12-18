@@ -16,7 +16,8 @@ import {
 import { RangeSlider } from '@/shared/components/RangeSlider';
 
 import { Colors, alpha } from '@/core/theme/colors';
-import { OponexMark, OponexLogo, OPONEX_COLORS } from '@/features/onboarding/components/OpoNexLogo';
+import { INTRO_END, Rise, useWordmarkIntro } from '@/features/onboarding/components/SplashIntro';
+import { Starfield } from '@/features/onboarding/components/Starfield';
 import { FitIcon, StudyIcon, ConnectIcon } from '@/features/onboarding/components/ServiceIcons';
 import { OnboardingNav } from '@/features/onboarding/components/OnboardingNav';
 import { TextField } from '@/features/onboarding/components/TextField';
@@ -104,24 +105,27 @@ function StepShell({
 // ─── PASO 0: SPLASH ──────────────────────────────────────────────────────────
 
 function SplashStep({ onNext, onLogin }: { onNext: () => void; onLogin: () => void }) {
+  const intro = useWordmarkIntro(52);
   return (
     <SafeAreaView style={styles.splashRoot} edges={['top', 'bottom']}>
+      {/* L'univers de la web de fons + entrada dinàmica (Pau, 18/12/2026) */}
+      <Starfield />
 
       {/* Hero — flex:1, centrado verticalmente */}
       <View style={styles.splashHero}>
-        <View style={{ marginBottom: 26 }}>
-          <OponexMark size={84} />
-        </View>
-        <View style={{ marginBottom: 18 }}>
-          <OponexLogo variant="split" size={44} alignOnV />
-        </View>
+        {/* La V es dibuixa gran i vola fins al logotip (ja no hi ha el símbol a sobre) */}
+        <View style={{ marginBottom: 20 }}>{intro.logo}</View>
+        <Rise delay={INTRO_END}>
         <View style={styles.subtitleRow}>
-          {/* Verd a l'esquerra i taronja a la dreta, com «opo·V·ers» */}
-          <View style={styles.dotTeal} />
+          {/* Els dos punts del mateix color (Pau, 18/12/2026) */}
+          <View style={styles.dot} />
           <Text style={styles.subtitleText}>ACONSEGUEIX LA TEVA PLAÇA</Text>
-          <View style={styles.dotOrange} />
+          <View style={styles.dot} />
         </View>
+        </Rise>
       </View>
+
+      <Rise delay={INTRO_END + 300}>
 
       {/* Servicios */}
       <View style={styles.servicesRow}>
@@ -150,7 +154,9 @@ function SplashStep({ onNext, onLogin }: { onNext: () => void; onLogin: () => vo
         {'Ja tens compte? '}
         <Text style={styles.splashLoginLink} onPress={onLogin}>Inicia sessió</Text>
       </Text>
+      </Rise>
 
+      {intro.overlay}
     </SafeAreaView>
   );
 }
@@ -798,8 +804,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   subtitleRow:  { flexDirection: 'row', alignItems: 'center', gap: 10 },
-  dotTeal:      { width: 4, height: 4, borderRadius: 2, backgroundColor: OPONEX_COLORS.tealOnDark },
-  dotOrange:    { width: 4, height: 4, borderRadius: 2, backgroundColor: OPONEX_COLORS.orange },
+  dot:          { width: 4, height: 4, borderRadius: 2, backgroundColor: Colors.textVeryMuted },
   subtitleText: { fontFamily: 'Barlow-Medium', fontSize: 13, letterSpacing: 3, color: Colors.textVeryMuted },
 
   servicesRow:  { flexDirection: 'row', width: '100%', marginBottom: 30 },

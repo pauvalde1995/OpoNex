@@ -45,9 +45,11 @@ type Props = {
   variant?: Variant;
   onLight?: boolean;
   mono?:    boolean;
+  /** Sense la V (transparent): l'entrada de l'splash la hi porta volant (18/12/2026) */
+  hideV?:   boolean;
 };
 
-export function OponexLogo({ size = 32, variant = 'split', onLight = false, mono = false, alignOnV = false }: Props) {
+export function OponexLogo({ size = 32, variant = 'split', onLight = false, mono = false, alignOnV = false, hideV = false }: Props) {
   const C = OPONEX_COLORS;
   const base   = onLight ? C.textOnLight : C.textOnDark;
   const teal   = onLight ? C.tealOnLight : C.tealOnDark;
@@ -59,10 +61,11 @@ export function OponexLogo({ size = 32, variant = 'split', onLight = false, mono
   const useIconX     = variant === 'whiteIcon';
 
   if (BRAND === 'opovers') {
+    // «opo» i «ers» en blanc i només la V de colors, com a la web (Pau, 18/12/2026)
     return <OpoversWordmark size={size} alignOnV={alignOnV}
-      opo={mono ? base : variant === 'split' ? teal : base}
-      ers={mono ? base : variant === 'split' ? orange : base}
-      vLeft={mono ? base : teal} vRight={mono ? base : orange} />;
+      opo={base}
+      ers={base}
+      vLeft={hideV ? 'transparent' : mono ? base : teal} vRight={hideV ? 'transparent' : mono ? base : orange} />;
   }
 
   const ls    = size * 0.10;

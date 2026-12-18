@@ -3,15 +3,15 @@ import { View, Text, StyleSheet, TouchableOpacity, ScrollView } from 'react-nati
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter, useFocusEffect } from 'expo-router';
 import {
-  IconPlus, IconHistory, IconTarget, IconMedal, IconStopwatch, IconChevronRight, IconTable, IconInfoCircle,
+  IconPlus, IconHistory, IconTarget, IconMedal, IconStopwatch, IconChevronRight, IconTable, IconInfoCircle, IconMathAvg,
   IconUsersGroup, IconTrophy,
 } from '@tabler/icons-react-native';
 import { ModuleMark } from '@/features/onboarding/components/ServiceIcons';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { FitColors, Colors, alpha } from '@/core/theme';
+import { FitColors, Colors, alpha, mix } from '@/core/theme';
 import {
   EXERCISE_META, EXERCISE_KEYS, EMPTY_SCORES, SCORES_KEY, BAREM_KEY, PASS_MARK,
-  computeGlobalMark, entryMark, latestOfficial, currentOfficial, CURRENT_WINDOW_DAYS, totalSec, secsToMark, fmtTime, fmtMark,
+  computeGlobalMark, entryMark, averageOfficialMark, bestOfficial, latestOfficial, currentOfficial, CURRENT_WINDOW_DAYS, totalSec, secsToMark, fmtTime, fmtMark,
 } from '@/features/fit/types';
 import { markColor, markTier, hasMedal, medalRank, MEDAL_SEEN_KEY } from '@/features/fit/markColor';
 import { MedalAward } from '@/features/fit/components/MedalAward';
@@ -68,6 +68,11 @@ export default function FitPage() {
   // Proves sense cap marca que COMPTI (sencera i, a l'Estructural, amb armilla): les de
   // només parcials no fan nota (abans es comptaven i sortia «Mínim per passar» amb «—»)
   const missing = EXERCISE_KEYS.filter(k => !latestOfficial(scores[k])).length;
+  // Proves sense cap marca als últims 30 dies: la nota surt de l'última (es diu a la ⓘ)
+  const staleProves = EXERCISE_KEYS.flatMap(k => {
+    const last = latestOfficial(scores[k]);
+    return last && !bestOfficial(k, scores[k], CURRENT_WINDOW_DAYS) ? [{ k, date: last.date }] : [];
+  });
 
   // ── Medalla nova: es celebra NOMÉS en pujar de medalla (Pau, 25/11/2026) ──
   const rootRef = useRef<View>(null);
@@ -170,16 +175,6 @@ export default function FitPage() {
                   : `Mínim per passar: ${PASS_MARK}`}
             </Text>
           )}
-          {/* ⓘ Com es calcula, plegat (Pau, 25/11/2026): un toc l'obre i el tanca */}
-          <TouchableOpacity onPress={() => setInfo(v => !v)} hitSlop={8} activeOpacity={0.7}
-            style={s.infoRow} accessibilityLabel="Com es calcula la nota">
-            <IconInfoCircle size={13} color={Colors.textMuted} />
-            {info && (
-              <Text style={s.infoTxt}>
-                Millor marca de cada prova dels últims {CURRENT_WINDOW_DAYS} dies.{'\n'}La nota és la mitjana de les tres.
-              </Text>
-            )}
-          </TouchableOpacity>
         </View>
 
         {/* Una BARRA de progrés per prova (Pau, 25/11/2026 — opció A): la nota sobre 10,
@@ -194,6 +189,8 @@ export default function FitPage() {
             const mark = e && barem ? entryMark(k, barem, e) : null;
             const next = mark !== null && mark < 10 && total !== null && barem
               ? secsToMark(k, barem, total, mark + 0.5) : 0;
+            // Mitjana dels últims 30 dies: una osca dins la barra (l'objectiu és que toqui la millor)
+            const avg = mark !== null && barem ? averageOfficialMark(k, scores[k], barem) : null;
             return (
               <TouchableOpacity key={k} onPress={() => setBaremFor(k)} activeOpacity={0.7}
                 accessibilityLabel={`Barem de ${EXERCISE_META[k].label}`}>
@@ -215,17 +212,46 @@ export default function FitPage() {
                     <View style={[s.gap, { left: `${mark * 10}%`, backgroundColor: alpha(tint, 0.3), borderColor: alpha(tint, 0.7) }]} />
                   )}
                   <View style={s.five} />
+                  {avg && <View style={[s.avgTick, { left: `${avg.avg * 10}%`, backgroundColor: mix(tint, Colors.bgDark, 0.55) }]} />}
                 </View>
                 {/* Què falta per al següent mig punt — motiva sense alarmar */}
                 {/* La fila es pot tocar (obre el seu barem), sense pista visible: el botó
                     «Barem» de dalt ja ho diu (Pau, 25/11/2026) */}
-                <Text style={[s.barHint, { color: mark === null ? Colors.textMuted : tint }]}>
-                  {next > 0 ? `−${next} s → ${fmtMark(mark! + 0.5)}` : mark === null ? 'Sense marca encara' : ' '}
-                </Text>
+                <View style={s.hintRow}>
+                  {avg ? (
+                    <View style={s.avgRow} accessibilityLabel={`Mitjana ${fmtMark(avg.avg)}`}>
+                      <IconMathAvg size={12} color={mix(tint, Colors.textMuted, 0.5)} strokeWidth={2.2} />
+                      <Text style={s.avgTxt}>{fmtMark(avg.avg)}</Text>
+                    </View>
+                  ) : <View />}
+                  <Text style={[s.barHint, { color: mark === null ? Colors.textMuted : tint }]}>
+                    {next > 0 ? `−${next} s → ${fmtMark(mark! + 0.5)}` : mark === null ? 'Sense marca encara' : ' '}
+                  </Text>
+                </View>
               </TouchableOpacity>
             );
           })}
         </View>
+
+        {/* ⓘ Com es calcula, plegat (Pau, 25/11/2026): un toc l'obre i el tanca. Des del
+            18/12/2026 al peu de la caixa, i explica també la mitjana de les barres */}
+        <TouchableOpacity onPress={() => setInfo(v => !v)} hitSlop={8} activeOpacity={0.7}
+          style={[s.infoRow, info && s.infoRowOpen]} accessibilityLabel="Com es calcula la nota">
+          <IconInfoCircle size={13} color={Colors.textMuted} style={{ marginTop: 1 }} />
+          {info && (
+            <View style={s.infoList}>
+              <Text style={s.infoTxt}>• Millor marca de la prova durant els últims {CURRENT_WINDOW_DAYS} dies.</Text>
+              <Text style={s.infoTxt}>
+                • La barra vertical fosca representa la mitjana dels teus últims {CURRENT_WINDOW_DAYS} dies. Com més a prop de l&apos;extrem de la barra, més constant ets.
+              </Text>
+              {staleProves.map(({ k, date }) => (
+                <Text key={k} style={s.infoTxt}>
+                  • {EXERCISE_META[k].label}: cap marca en els últims {CURRENT_WINDOW_DAYS} dies, compta l&apos;última ({date.split('-').reverse().join('/')}).
+                </Text>
+              ))}
+            </View>
+          )}
+        </TouchableOpacity>
       </View>
 
       {/* ── CRONÒMETRE ── — caixa petita: la prova es tria a dins */}
@@ -369,8 +395,11 @@ const s = StyleSheet.create({
   kpiScore: { fontFamily: 'BarlowCondensed-Bold', fontSize: 52, color: Colors.textMuted, lineHeight: 54 },
   kpiMax:   { fontFamily: 'Barlow-Regular', fontSize: 20, color: Colors.textMuted },
   kpiSub:   { fontFamily: 'Barlow-Regular', fontSize: 12, color: Colors.textDim, textAlign: 'center' },
-  infoRow:  { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 5, paddingHorizontal: 12, marginTop: 2 },
-  infoTxt:  { flexShrink: 1, fontFamily: 'Barlow-Regular', fontSize: 11, color: Colors.textMuted, textAlign: 'center' },
+  // Plegada, la ⓘ va centrada; oberta, a l'esquerra amb el text (Pau, 18/12/2026)
+  infoRow:  { flexDirection: 'row', alignItems: 'flex-start', justifyContent: 'center', gap: 6, marginTop: 6 },
+  infoRowOpen: { justifyContent: 'flex-start' },
+  infoList: { flexShrink: 1, gap: 4 },
+  infoTxt:  { fontFamily: 'Barlow-Regular', fontSize: 11, lineHeight: 15, color: Colors.textMuted },
 
   bars:     { gap: 12, marginTop: 4 },
   barHead:  { flexDirection: 'row', alignItems: 'center', gap: 6 },
@@ -383,7 +412,12 @@ const s = StyleSheet.create({
   gap:      { position: 'absolute', top: 0, bottom: 0, width: '5%', borderTopRightRadius: 5, borderBottomRightRadius: 5,
               borderWidth: 1, borderLeftWidth: 0, borderStyle: 'dashed' },
   five:     { position: 'absolute', left: '50%', top: -3, bottom: -3, width: 1.5, backgroundColor: alpha(Colors.textMuted, 0.7) },
-  barHint:  { fontFamily: 'Barlow-SemiBold', fontSize: 11, textAlign: 'right', marginTop: 4 },
+  barHint:  { fontFamily: 'Barlow-SemiBold', fontSize: 11, textAlign: 'right' },
+  hintRow:  { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginTop: 4 },
+  avgRow:   { flexDirection: 'row', alignItems: 'center', gap: 4 },
+  avgTxt:   { fontFamily: 'Barlow-Medium', fontSize: 11, color: Colors.textMuted },
+  // Osca de la mitjana: el to fosc de la prova (el color es posa a la fila)
+  avgTick:  { position: 'absolute', top: -2, bottom: -2, width: 3, marginLeft: -1.5, borderRadius: 1.5 },
   baremBtn: {
     flexDirection: 'row', alignItems: 'center', gap: 4, height: 28, paddingHorizontal: 9, borderRadius: 8,
     backgroundColor: alpha(Colors.orange, 0.12),
