@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import { View, Text, StyleSheet, TouchableOpacity } from 'react-native';
-import { IconBuildingStore, IconTrees, IconPlus, IconTrophy } from '@tabler/icons-react-native';
+import { IconTrees, IconPlus, IconTrophy } from '@tabler/icons-react-native';
+import { IconParc } from './IconParc';
 import { Colors } from '@/core/theme';
 import type { Parc } from '../services/guardia';
 
@@ -16,7 +17,7 @@ export function ParcBox({ parc, onAdd, onRanking, action, children }: {
   action?: ReactNode;
   children?: ReactNode;
 }) {
-  const Icon = parc ? IconBuildingStore : IconTrees;
+  const Icon = parc ? IconParc : IconTrees;
   return (
     <View style={s.box}>
       <View style={s.head}>

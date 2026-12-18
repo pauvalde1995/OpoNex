@@ -8,8 +8,8 @@ import { useRouter, useFocusEffect, useLocalSearchParams } from 'expo-router';
 import * as Haptics from 'expo-haptics';
 import {
   IconChevronLeft, IconUsersGroup, IconShare, IconCopy, IconUserPlus, IconPlus, IconCrown, IconLogout, IconTrophy, IconChevronRight, IconEye, IconEyeOff,
-  IconPencil, IconCheck, IconX, IconRefresh, IconUserMinus, IconChevronDown, IconBuildingStore,
-} from '@tabler/icons-react-native';
+  IconPencil, IconCheck, IconX, IconRefresh, IconUserMinus, IconChevronDown, } from '@tabler/icons-react-native';
+import { IconParc } from '@/features/fit/components/IconParc';
 import { FitColors, Colors, alpha } from '@/core/theme';
 import {
   loadGuardies, createGuardia, joinGuardia, leaveGuardia, myUid, setAdmin, expelMember, renameGuardia, newCode, setParc,
@@ -327,7 +327,7 @@ export default function GuardiaScreen() {
                     <GymSelect value={FREE_GYM} remember={false} onChange={() => {}}
                       renderTrigger={o => (
                         <TouchableOpacity style={s.smallAct} onPress={o}>
-                          <IconBuildingStore size={13} color={Colors.textMuted} />
+                          <IconParc size={13} color={Colors.textMuted} />
                           <Text style={s.smallActTxt}>Triar el Parc</Text>
                         </TouchableOpacity>
                       )}

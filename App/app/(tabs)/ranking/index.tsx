@@ -3,7 +3,8 @@ import { View, Text, StyleSheet, TouchableOpacity, ScrollView, ActivityIndicator
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useFocusEffect, useLocalSearchParams, useRouter } from 'expo-router';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { IconTrophy, IconUsersGroup, IconPlus, IconCrown, IconBuildingStore, IconX, IconSearch, IconLock } from '@tabler/icons-react-native';
+import { IconTrophy, IconUsersGroup, IconPlus, IconCrown, IconX, IconSearch, IconLock } from '@tabler/icons-react-native';
+import { IconParc } from '@/features/fit/components/IconParc';
 import { Colors, alpha } from '@/core/theme/colors';
 import { RANKING_MONTHS, EXERCISE_KEYS, EXERCISE_META, BAREM_KEY, fmtMark, fmtTime, type Barem, type ExerciseKey } from '@/features/fit/types';
 import { EXERCISE_ICON, EXERCISE_COLOR } from '@/features/fit/icons';
@@ -192,7 +193,7 @@ export default function RankingPage() {
           {/* Parc > Torn: primer els Parcs, després els Torns */}
           {parcs.map(p => (
             <Pill key={p.id} on={scope === `parc:${p.id}`} onPress={() => setScope(`parc:${p.id}`)} label={p.name}
-              color={Colors.parc} icon={c => <IconBuildingStore size={13} color={c} />} />
+              color={Colors.parc} icon={c => <IconParc size={13} color={c} />} />
           ))}
           {guardies.map(g => (
             <Pill key={g.id} on={scope === g.id} onPress={() => setScope(g.id)} label={g.name}
@@ -217,7 +218,7 @@ export default function RankingPage() {
             {q.trim().length >= 2 && !finding && hits.length === 0 && <Text style={s.findNone}>No hi ha cap Parc ni Torn amb aquest nom.</Text>}
             {hitParcs.map(p => (
               <TouchableOpacity key={p.id} style={s.findRow} onPress={() => pickParc(p)} activeOpacity={0.7}>
-                <IconBuildingStore size={16} color={Colors.parc} />
+                <IconParc size={16} color={Colors.parc} />
                 <Text style={s.findName} numberOfLines={1}>{p.name}</Text>
                 {p.town ? <Text style={s.findMeta}>{p.town}</Text> : null}
               </TouchableOpacity>

@@ -3,11 +3,14 @@
 Generada el 15/12/2026 a partir del prototip (artifact «Opovers — web (prototip)»).
 Sense build ni dependències: `index.html`, `privacitat/index.html`, `favicon.png`, `og.png`.
 
-## Publicar a Cloudflare Pages
-1. Cloudflare → Workers & Pages → Create → Pages → **Upload assets**.
-2. Arrossega aquesta carpeta `web/` (sense `_font/` ni aquest README; no fan mal si hi són).
-3. Custom domains → `opovers.com` (i `www`).
-4. Comprova https://opovers.com/privacitat/ — és la URL que va a Google Play.
+## Publicar (Cloudflare, des del 18/12/2026)
+És un Worker amb fitxers estàtics (la Pages antiga ja no s'usa): `wrangler.jsonc` aquí mateix.
+```bash
+cd web && npx wrangler deploy      # cal `npx wrangler login` un cop
+```
+- Serveix opovers.com i www.opovers.com; l'adreça workers.dev està desactivada.
+- `.assetsignore` deixa fora `_font/`, aquest README i la configuració.
+- URL de privacitat per a Google Play: https://opovers.com/privacitat/
 
 ## Llista d'espera
 Els botons «Aviat a Google Play / App Store» porten al formulari del final, que desa el correu a Supabase
@@ -15,9 +18,7 @@ Els botons «Aviat a Google Play / App Store» porten al formulari del final, qu
 `select * from llista_espera order by created_at desc;`
 
 ## Pendent abans de publicar
-- Executar `27_llista_espera.sql` (sense això el formulari dona error).
 - El dia del llançament: botons «Descarrega-la a» amb els enllaços reals de les botigues.
-- Dades del titular a la privacitat (ara entre `[claudàtors]`).
 
 ## Regenerar des del prototip
 `_font/convert.py` converteix els `.dc.html` del prototip en aquesta web

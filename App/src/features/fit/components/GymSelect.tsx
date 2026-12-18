@@ -3,8 +3,9 @@ import {
   Modal, View, Text, StyleSheet, TouchableOpacity, Pressable, TextInput, ScrollView,
 } from 'react-native';
 import {
-  IconBuildingStore, IconChevronDown, IconCheck, IconPlus, IconX, IconSearch, IconCurrentLocation, IconTrees,
+  IconChevronDown, IconCheck, IconPlus, IconX, IconSearch, IconCurrentLocation, IconTrees,
 } from '@tabler/icons-react-native';
+import { IconParc } from './IconParc';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { FitColors, Colors, alpha } from '@/core/theme';
 import { searchGyms, gymDistance, fmtDistance, type LatLng } from '../gymSearch';
@@ -82,7 +83,7 @@ export function GymSelect({ value, onChange, onPickGym, remember = true, placeho
     <>
       {renderTrigger ? renderTrigger(() => setOpen(true)) : (
       <Pressable style={s.field} onPress={() => setOpen(true)}>
-        <IconBuildingStore size={16} color={Colors.textMuted} />
+        <IconParc size={16} color={Colors.textMuted} />
         <Text style={[s.value, !value && s.placeholder]} numberOfLines={1}>
           {value || placeholder}
         </Text>

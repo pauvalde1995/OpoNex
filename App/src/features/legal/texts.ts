@@ -3,7 +3,7 @@
 // ⚠️ ESBORRANY: redactat a partir del que l'app recull DE VERITAT avui (onboarding,
 // Supabase Auth, dades sincronitzades al compte, rànquings i Torns, gimnasos amb ubicació
 // opcional, correus de Resend). Abans de publicar l'app:
-//   1. Omplir les dades entre [claudàtors] (responsable, NIF, adreça, correu).
+//   1. ✅ Titular posat el 18/12/2026. NIF i adreça (LSSI) s'afegiran si l'app passa a ser de pagament (Pau).
 //   2. Que ho revisi algú que en sàpiga (RGPD / LOPDGDD / LSSI).
 //   3. Si l'app comença a recollir alguna dada nova, afegir-la aquí.
 //   4. Comprovar la REGIÓ del projecte de Supabase (Settings → General): el text diu UE.
@@ -16,11 +16,9 @@ export type LegalDoc = 'avis' | 'privacitat' | 'termes' | 'cookies';
 export type LegalSection = { title?: string; body: string[] };
 export type LegalText = { title: string; updated: string; sections: LegalSection[] };
 
-const UPDATED = '15 de desembre de 2026';
+const UPDATED = '18 de desembre de 2026';
 
-const RESPONSABLE = '[Nom i cognoms del titular]';
-const NIF = '[NIF]';
-const ADRECA = '[Adreça postal]';
+const RESPONSABLE = 'Pau Valdepeñas Pujol';
 const CONTACTE = 'hola@opovers.com';
 
 export const LEGAL_TEXTS: Record<LegalDoc, LegalText> = {
@@ -31,7 +29,7 @@ export const LEGAL_TEXTS: Record<LegalDoc, LegalText> = {
       {
         title: 'Titular',
         body: [
-          `${BRAND_NAME} és una aplicació per preparar oposicions. En compliment de la Llei 34/2002 de serveis de la societat de la informació (LSSI), el titular és ${RESPONSABLE}, amb NIF ${NIF} i domicili a ${ADRECA}. Contacte: ${CONTACTE}.`,
+          `${BRAND_NAME} és una aplicació per preparar oposicions. ${BRAND_NAME} és un projecte de ${RESPONSABLE}, que n'és el titular. Contacte: ${CONTACTE}.`,
         ],
       },
       {
@@ -68,7 +66,7 @@ export const LEGAL_TEXTS: Record<LegalDoc, LegalText> = {
       {
         title: 'Qui tracta les teves dades',
         body: [
-          `${RESPONSABLE} (NIF ${NIF}, ${ADRECA}). Per a qualsevol qüestió sobre les teves dades: ${CONTACTE}.`,
+          `${BRAND_NAME}, un projecte de ${RESPONSABLE}. Per a qualsevol qüestió sobre les teves dades: ${CONTACTE}.`,
         ],
       },
       {
@@ -205,6 +203,10 @@ export const LEGAL_TEXTS: Record<LegalDoc, LegalText> = {
       {
         title: 'Canvis',
         body: ["Si canviem aquests termes, t'ho direm a l'app."],
+      },
+      {
+        title: 'Llei aplicable',
+        body: ["Aquests termes es regeixen per la llei espanyola. Si hi ha algun desacord, mirarem de resoldre'l primer parlant-ne a hola@opovers.com."],
       },
     ],
   },

@@ -19,3 +19,6 @@ OPOVAULT/.obsidian/workspace*.json
 
 # macOS
 .DS_Store
+
+# Cloudflare (wrangler)
+.wrangler/
