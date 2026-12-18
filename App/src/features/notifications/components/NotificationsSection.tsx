@@ -4,7 +4,7 @@ import { IconChevronRight, IconSun, IconMoon, IconFlag, IconStopwatch, IconX } f
 import { Colors, alpha } from '@/core/theme/colors';
 import { WheelPicker } from '@/features/study/components/WheelPicker';
 import { useNotifSettings, type NotifSettings } from '../settings';
-import { ensurePermission, rescheduleAll } from '../schedule';
+import { ensurePermission, notifDiagnostics, rescheduleAll, sendTestNotification, type NotifDiag } from '../schedule';
 import { canExactAlarms, openExactAlarmSettings } from '../../../../modules/timer-notification';
 
 // NOTIFICACIONS a Perfil (Pau, 10/12/2026): cada una s'encén o s'apaga i, les programades,
@@ -40,11 +40,28 @@ export function NotificationsSection({ cardStyle, dividerStyle }: { cardStyle: o
   }, []);
   const anyTimed = settings.morning.on || settings.evening.on || settings.exam.on;
 
+  // Diagnòstic: es torna a mirar en obrir, en canviar preferències i en tornar a l'app
+  const [diag, setDiag] = useState<NotifDiag | null>(null);
+  const [testSent, setTestSent] = useState(false);
+  const refreshDiag = () => { void notifDiagnostics().then(setDiag); };
+  useEffect(() => {
+    if (Platform.OS === 'web') return;
+    refreshDiag();
+    const sub = AppState.addEventListener('change', st => { if (st === 'active') refreshDiag(); });
+    return () => sub.remove();
+  }, []);
+  const test = async () => {
+    const ok = await sendTestNotification();
+    setDenied(!ok);
+    setTestSent(ok);
+    if (ok) setTimeout(() => setTestSent(false), 15_000);
+  };
+
   const native = Platform.OS !== 'web';
   // timer només existeix a Android (iOS: Live Activity, més endavant)
   const rows = ROWS.filter(r => r.key !== 'timer' || Platform.OS === 'android');
 
-  const apply = (next: NotifSettings) => { void save(next).then(() => rescheduleAll()); };
+  const apply = (next: NotifSettings) => { void save(next).then(() => rescheduleAll()).then(refreshDiag); };
 
   const toggle = async (key: keyof NotifSettings, on: boolean) => {
     if (on && native) {
@@ -93,6 +110,18 @@ export function NotificationsSection({ cardStyle, dividerStyle }: { cardStyle: o
           </TouchableOpacity>
         )}
         {!native && <Text style={s.note}>Les notificacions funcionen a l&apos;app del mòbil.</Text>}
+        {native && diag && (
+          <View style={s.diag}>
+            <Text style={s.diagTxt}>
+              {diag.granted ? 'Permís: sí' : 'Permís: NO'} · Programades: {diag.count}
+              {diag.next ? ` · pròxima: ${fmtNext(diag.next)}` : ''}
+              {diag.error ? `\nError: ${diag.error}` : ''}
+            </Text>
+            <TouchableOpacity onPress={() => void test()} activeOpacity={0.7} hitSlop={6}>
+              <Text style={s.testLink}>{testSent ? 'Enviada (10 s)' : 'Provar'}</Text>
+            </TouchableOpacity>
+          </View>
+        )}
         {denied && (
           <TouchableOpacity onPress={() => void Linking.openSettings()} activeOpacity={0.7}>
             <Text style={s.note}>Les notificacions estan desactivades al mòbil. <Text style={s.link}>Obrir la configuració</Text></Text>
@@ -109,6 +138,10 @@ export function NotificationsSection({ cardStyle, dividerStyle }: { cardStyle: o
     </>
   );
 }
+
+const DAYS = ['dg.', 'dl.', 'dt.', 'dc.', 'dj.', 'dv.', 'ds.'];
+const fmtNext = (d: Date) =>
+  `${DAYS[d.getDay()]} ${d.getDate()}/${d.getMonth() + 1} ${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`;
 
 const TITLE: Record<Kind, string> = { morning: 'Hora de la feina del dia', evening: 'Hora de «Et queda»', exam: 'Hora dels avisos de l\'examen' };
 
@@ -158,6 +191,9 @@ const s = StyleSheet.create({
   timeText: { fontFamily: 'Barlow-SemiBold', fontSize: 13, color: Colors.textPrimary },
   note:     { fontFamily: 'Barlow-Regular', fontSize: 11, color: Colors.textMuted, paddingBottom: 10 },
   link:     { fontFamily: 'Barlow-SemiBold', color: Colors.blueLight },
+  testLink: { fontFamily: 'Barlow-SemiBold', fontSize: 12, color: Colors.blueLight },
+  diag:     { flexDirection: 'row', alignItems: 'center', gap: 10, paddingBottom: 10 },
+  diagTxt:  { flex: 1, fontFamily: 'Barlow-Regular', fontSize: 11, color: Colors.textMuted },
 
   backdrop: { flex: 1, backgroundColor: 'rgba(0,0,0,0.6)', alignItems: 'center', justifyContent: 'center', padding: 24 },
   card:     { width: '100%', maxWidth: 360, backgroundColor: Colors.surface, borderWidth: 1, borderColor: Colors.border, borderRadius: 20, padding: 20, gap: 16 },

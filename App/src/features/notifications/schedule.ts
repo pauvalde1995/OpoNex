@@ -164,6 +164,44 @@ export function rescheduleAll(): Promise<void> {
         await Notifications.cancelScheduledNotificationAsync(n.identifier);
       }
     }
-  }).catch(() => { /* sense notificacions: l'app va igual */ });
+    lastError = null;
+  }).catch((e: unknown) => { lastError = e instanceof Error ? e.message : String(e); /* l'app va igual */ });
   return chain;
+}
+
+// ─── DIAGNÒSTIC (Pau, 18/12/2026: «no m'arriben les del matí ni les del vespre») ─────────
+// A Perfil → Notificacions: estat del permís, quantes n'hi ha de programades i la pròxima,
+// i un botó «Provar» que n'envia una al cap de 10 s. Així se sap si falla el permís,
+// la programació o el mòbil (estalvi de bateria).
+let lastError: string | null = null;
+
+export type NotifDiag = { granted: boolean; count: number; next: Date | null; error: string | null };
+
+export async function notifDiagnostics(): Promise<NotifDiag | null> {
+  if (!native) return null;
+  await rescheduleAll();
+  try {
+    const granted = (await Notifications.getPermissionsAsync()).granted;
+    const list = await Notifications.getAllScheduledNotificationsAsync();
+    const times = list.map(n => {
+      const t = n.trigger as { value?: number; date?: number | string } | null;
+      const v = t?.value ?? t?.date;
+      return v === undefined ? NaN : new Date(v).getTime();
+    }).filter(Number.isFinite).sort((a, b) => a - b);
+    return { granted, count: list.length, next: times.length ? new Date(times[0]) : null, error: lastError };
+  } catch (e) {
+    return { granted: false, count: 0, next: null, error: e instanceof Error ? e.message : String(e) };
+  }
+}
+
+/** Una notificació de prova al cap de 10 s (pel mateix canal que els recordatoris) */
+export async function sendTestNotification(): Promise<boolean> {
+  if (!native) return false;
+  await setupNotifications();
+  if (!(await ensurePermission(true))) return false;
+  await Notifications.scheduleNotificationAsync({
+    content: { title: 'Prova d\'Opovers', body: 'Si veus això, les notificacions funcionen.', sound: false, data: { kind: 'test' } },
+    trigger: { type: Notifications.SchedulableTriggerInputTypes.TIME_INTERVAL, seconds: 10, channelId: CHANNEL_ID },
+  });
+  return true;
 }
