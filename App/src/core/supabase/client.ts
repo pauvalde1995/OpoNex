@@ -35,15 +35,3 @@ export const supabase: SupabaseClient<Database> | null = isSupabaseConfigured
       },
     })
   : null;
-
-// Usar esto en vez de `supabase!` cuando una llamada NO puede seguir sin backend.
-// Falla con un mensaje que dice qué hacer, en vez de un "cannot read of null".
-export function requireSupabase(): SupabaseClient<Database> {
-  if (!supabase) {
-    throw new Error(
-      'Supabase no está configurat. Copia App/.env.example a App/.env i omple ' +
-        'EXPO_PUBLIC_SUPABASE_URL i EXPO_PUBLIC_SUPABASE_ANON_KEY (veure supabase/README.md).',
-    );
-  }
-  return supabase;
-}

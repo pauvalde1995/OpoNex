@@ -8,7 +8,7 @@ import { SubjectSelectorModal } from './SubjectSelectorModal';
 import { FormatFields } from './FormatFields';
 import { StartTestButton } from './StartTestButton';
 import { DEFAULT_TEMA_PREGUNTES, TEMPS_OPTIONS } from '../types';
-import { MOCK_TEMES } from '../mock';
+import { TEMES } from '../blocs';
 import { TEMARI_SURFACE_DEEP } from '../temariTheme';
 import type { QuestionCount, StudyBloc } from '../types';
 
@@ -189,7 +189,7 @@ export function TestConfigurator({ blocs, preselectBlocId, onStart, noMarkNote }
       <SubjectSelectorModal
         visible={modalOpen}
         blocs={blocs}
-        temesByBloc={MOCK_TEMES}
+        temesByBloc={TEMES}
         initial={isAll ? new Set(allTemes) : selected}
         onClose={() => setModalOpen(false)}
         onApply={(temes) => {

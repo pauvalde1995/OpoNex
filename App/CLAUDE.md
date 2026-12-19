@@ -44,7 +44,7 @@ Excepciones deliberadas, y son sólo tres:
 1. **`OPONEX_COLORS`** en `OpoNexLogo.tsx` — la marca tiene sus propios naranja y teal
    (`#ff6a2b` / `#2fe0a8`) y NO se re-tiñe con el tema. Lo que está al lado del logo y lo
    imita (los dos puntos del splash) apunta ahí, no a `Colors`.
-2. **`mock.ts`** — los colores por bloc del temari son DATOS inventados, pendientes de
+2. **`blocs.ts`** (abans `mock.ts`) — los colores por bloc del temari son DATOS inventados, pendientes de
    sustituir; no son tema.
 3. **Blanco, negro y velos** (`#FFFFFF`, `rgba(0,0,0,.6)`) — no son de la paleta.
 
@@ -104,22 +104,11 @@ No hay tests configurados aún.
 
 ---
 
-## ⚠️ Build de SOLO ESTUDIO — `src/core/config.ts`
-
-```ts
-export const STUDY_ONLY = true;   // build de validación con amigos (06/09/2026)
-```
-
-Con `true` la app **arranca en Estudi y oculta las otras cuatro pestañas** (`href: null`, que
-las saca del tab bar sin desregistrar la ruta, así los enlaces internos siguen resolviendo).
-
-No es cosmética: Inici y Fit siguen con datos escritos a mano, y Rànquing y Perfil están
-vacías. Repartir eso pediría a los amigos que ignoren tres cuartas partes de lo que ven, y el
-feedback vendría contaminado. **A `false` reaparecen las cinco, sin tocar nada más.**
-
-🚀 **Desplegado en https://oponex-study.netlify.app** — `npx expo export --platform web`
-genera `dist/`, que se arrastra a la página de Deploys del sitio en Netlify.
-⚠️ Al **renombrar** un sitio de Netlify, la URL vieja queda vacía y hay que re-subir.
+## 🧹 Neteja abans de producció (19/12/2026)
+- ❌ **`STUDY_ONLY`** (build de només Estudi per a Netlify) i ❌ l'interruptor **`BRAND`** amb les marques OpoNex/OpoDelta: eliminats. Recuperables del commit `551db30`. `BRAND_NAME = 'Opovers'` es queda.
+- `src/features/study/mock.ts` → **`blocs.ts`**; `MOCK_BLOCS`/`MOCK_TEMES` → **`BLOCS`/`TEMES`** (és l'estructura oficial, no mock). Les notes inventades que hi havia van a `null`.
+- ❌ Component `TimeField` (substituït per les rodetes): les funcions que quedaven són a `src/features/fit/timeDraft.ts`.
+- 🔴 **Icones de Tabler**: `babel-plugin-tabler-icons.js` (a `babel.config.js`) reescriu cada `import { IconX } from '@tabler/icons-react-native'` al fitxer de la icona. Abans entraven les ~6.000 icones: el bundle d'Android ha passat de **8,3 MB a 4,0 MB**. S'importa com sempre; si s'afegeix una icona, no cal fer res.
 
 ---
 
@@ -271,7 +260,7 @@ src/
     │   ├── types.ts           StudyBloc, StudyTema, StudySort, TestPurpose, CONVOCATORIES,
     │   │                      PersonalStats/BlocScore/TemaScore,
     │   │                      UserTestStats, TEMPS_OPTIONS, SIMULACRE_SPECS…
-    │   ├── mock.ts            ⚠️ 9 blocs OFICIALES (A–I) + 34 temes del temari 2026 — estructura
+    │   ├── blocs.ts           ⚠️ 9 blocs OFICIALES (A–I) + 34 temes del temari 2026 — estructura
     │   │                      REAL, no mock (fuente: `OPOVAULT/.../_Index_Temari.md`). Mock solo
     │   │                      `seenTemes`/`mark`/`score`. Más MOCK_MARKS (medias de notas) +
     │   │                      TEMA_INDEX / temaLabel (índice plano de temes por número).
@@ -396,7 +385,7 @@ aquatic      Rescat aquàtic         +10 s / penalització
 - Les gràfiques pinten la **nota** (escala fixa 0–10, línia discontínua al 5), no el temps.
 - Icones per exercici a `src/features/fit/icons.ts` (`IconTrees` · `IconFlame` · `IconSwimming`).
 
-### Study — modelo de datos (`src/features/study/types.ts` + `mock.ts`)
+### Study — modelo de datos (`src/features/study/types.ts` + `blocs.ts`)
 ```ts
 type StudyBloc = { id; name; short; icon; color;        // color = base/identitario
                    bgColor?; textColor?;                // tonos oscuro/claro del tile (solo con test)
@@ -618,7 +607,7 @@ Totes **locals** (sense servidor), totes configurables a **Perfil → NOTIFICACI
 - Icona: `assets/images/notification-icon.png` (V blanca, la genera el plugin com `notification_icon`). 🔴 **Només es pot provar a l'APK** (a web els interruptors surten desactivats).
 
 ### Marca — Opovers (03/12/2026)
-- Interruptor **`BRAND`** a `src/core/config.ts` (`'opovers'` ara; `'opodelta'` i `'oponex'` es conserven). `BRAND_NAME` per als textos.
+- 🧹 19/12/2026: ja no hi ha interruptor `BRAND` (OpoNex/OpoDelta eliminats, commit `551db30`). `BRAND_NAME = 'Opovers'` a `src/core/config.ts` per als textos.
 - Símbol = **V** (la X partida): `\` teal = Study · `/` taronja = Fit (`BRAND_MARK` a `OpoNexLogo.tsx`; també `ModuleMark`).
 - Logotip «opo·V·ers» en minúscules: **un sol SVG** amb els contorns de Barlow SemiBold (`components/wordmark.ts`, generat amb fontTools; amb `<Text>`+`<Svg>` la V quedava baixa a Android). V de traç 136. `alignOnV` centra la V sota el símbol (splash).
 - 🔄 **Símbol amb traç 20** (abans 14; Pau, 10/12/2026 — mostres a `App/.design/v_propostes.html` i `v_gruix.html`). Al `ModuleMark` el braç encès es pinta l'últim. Les icones PNG s'han tornat a generar amb el traç 20, a la mateixa mida (la V d'Android queda dins el cercle segur: 328 de 338 px). El logotip «opoVers» manté la seva V.
@@ -747,7 +736,7 @@ Cargadas en `app/_layout.tsx`. Solo 4 variantes: `BarlowCondensed-Bold`, `Barlow
   - **Trams amb selecció MÚLTIPLE, només consecutius** (24/11/2026, Pau): `Draft.parts` = parcials de la marca (`from`–`to`, `sec`) que cobreixen tots els trams; arrenquen amb l'agrupació del cronòmetre (`cuts`). Tocar el xip del costat l'afegeix a la tria (`nextSel`); tocar una punta la treu; un no consecutiu comença una tria nova. En posar temps a la rodeta, el bloc triat **s'ajunta** en un parcial («1–2»); un botó de **RESET** (`IconRotate`, neutre, sense vermell) **al costat de la rodeta** (només si hi ha temps; el lloc hi és sempre perquè la rodeta no salti) l'esborra — al TOTAL buida la prova; a un bloc, el torna a separar en trams buits. Xips amb amplada proporcional als trams que ajunten.
   - **Es pot desar NOMÉS AMB PARCIALS** (25/11/2026, Pau): sense total, l'entrada porta `partial: true` i `timeSec` = suma dels anotats. No té nota: `countsForMark` la descarta (nota, gràfic, millor) i «Última» / l'arrencada de la rodeta busquen la darrera SENCERA (`isComplete`). A l'historial la fila porta **vora discontínua teal** i «Trams 1–2» (en teal) sota el nom de la prova; les dades del centre, iguals que una marca sencera. Sí que compta com a sessió feta al Planning.
   - **Màxim de les rodetes** = temps límit de la prova (el més llarg dels dos barems) + 1 min (`maxWheelSec`)
-  - **`TimeField`** (`src/features/fit/components/`): el temps en **dues caselles MIN : SEG**, teclat numèric, sense escriure ":". Escrit el minut **salta sol als segons** (escriure "433" seguit = 4:33); esborrar amb els segons buits torna als minuts; un sol dígit de segons es llegeix com `0X` en sortir. Segons ≥ 60 → vora vermella
+  - ❌ (19/12/2026: component eliminat; helpers a `fit/timeDraft.ts`) **`TimeField`**: el temps en **dues caselles MIN : SEG**, teclat numèric, sense escriure ":". Escrit el minut **salta sol als segons** (escriure "433" seguit = 4:33); esborrar amb els segons buits torna als minuts; un sol dígit de segons es llegeix com `0X` en sortir. Segons ≥ 60 → vora vermella
   - Disseny de la targeta (19/11, Pau): capçalera amb la prova a l'esquerra i una **píndola "Nota X"** en directe a la dreta · **el temps CENTRAT**, protagonista · penalitzacions sota un divisor amb **toc de vermell** (`Colors.error`: botons, número quan > 0 i "Temps total: 2:30 (+10 s)") — és temps que se suma. Excepció conscient a [no alarmar]: és una pantalla de registre, no la que es mira cada dia
   - **Gimnàs** en comptes de lloc lliure (`GymSelect`, modal): llista base `BASE_GYMS` (de moment només *Crossfit La Guarida* — Pau completarà la llista) + **"Afegir"** (es guarden a `fit:gyms`); recorda l'últim triat (`fit:lastGym`). Es desa al camp `place` de la marca. Llavor del marketplace de Connect
   - 🗺️ **Gimnasos compartits ✅ FET (26/11/2026)** — `supabase/11_gyms.sql` (⚠️ **Pau l'ha d'executar**; fins llavors els nous es queden només al mòbil), `features/fit/gyms.ts` (Supabase + còpia `fit:gymsCache`, locals a `fit:gyms` amb format antic acceptat, ubicació amb `expo-location`, Nominatim per adreça/poble), `gymSearch.ts` (lògica pura: normalitzar, semblança, distància, duplicats), `components/AddGym.tsx` + `components/gymMap/` (Leaflet + OSM dins WebView natiu / iframe web, agulla fixa al centre, cua d'ordres fins a `ready`). Es desa el NOM a `place` (sense `gymId` encara: arribarà amb els rànquings per gimnàs). Disseny original: base de dades compartida que fan créixer els usuaris. Llista base de Pau (20–30 gyms) + cerca tolerant (sense accents/majúscules ni «gym/crossfit/box») amb els **més propers a dalt** (GPS). **Mapa només a «Afegir gimnàs»**: agulla on hi ha les icones dels ja registrats; si n'hi ha un a < 100 m amb nom semblant → «És aquest?». Cada gym amb coordenades i poble; els nous entren com a «pendent» i Pau fusiona duplicats. Google Places, més endavant (marketplace). Pau ha de passar la llista base (nom + poble)

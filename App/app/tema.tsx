@@ -5,7 +5,7 @@ import { useLocalSearchParams, useRouter } from 'expo-router';
 import { IconChevronLeft, IconWifiOff, IconArrowUp } from '@tabler/icons-react-native';
 import { Colors, alpha } from '@/core/theme/colors';
 import { Markdown } from '@/features/study/components/Markdown';
-import { temaLabel } from '@/features/study/mock';
+import { temaLabel } from '@/features/study/blocs';
 import { fetchTema, resolveCita, type TemariSeccio } from '@/features/study/temariService';
 import { findKeySpot } from '@/features/study/keyPhrase';
 

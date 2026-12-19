@@ -1,4 +1,4 @@
-export { supabase, isSupabaseConfigured, requireSupabase } from './client';
+export { supabase, isSupabaseConfigured } from './client';
 export type {
   Database,
   QuestionRow, QuestionOption, QuestionOrigen, QuestionStatus, EstatContingut,

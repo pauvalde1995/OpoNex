@@ -378,7 +378,7 @@ export function buildUserTestStats(log: TestResult[]): UserTestStats {
 
 /**
  * Los blocs con su nota y sus temes vistos, para los tiles del Temari.
- * Devuelve una copia: `MOCK_BLOCS` describe la ESTRUCTURA del temari (oficial),
+ * Devuelve una copia: `BLOCS` describe la ESTRUCTURA del temari (oficial),
  * y el progreso es del usuario — mezclarlos haría que la estructura pareciera
  * variable.
  */

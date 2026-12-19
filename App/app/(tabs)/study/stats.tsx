@@ -14,7 +14,7 @@ import {
   testAverage, simulacreAverage, scoringCounts, accuracyTrend, timePerQuestion, EXAM_MINUTES, RENDIMENT_WINDOW,
 } from '@/features/study/resultsLog';
 import { useTestResults } from '@/features/study/hooks/useTestResults';
-import { MOCK_BLOCS, MOCK_TEMES } from '@/features/study/mock';
+import { BLOCS, TEMES } from '@/features/study/blocs';
 import type {
   ScoreMode, ScoreSort, StatGroupBy, TemaScore,
 } from '@/features/study/types';
@@ -40,7 +40,7 @@ const kindSeg = (value: ScoreMode, onChange: (m: ScoreMode) => void) => (
 const kindTrend = (latest: number | null, mean: number | null) =>
   latest !== null && mean !== null ? latest - mean : null;
 
-const blocById = (id: string) => MOCK_BLOCS.find(b => b.id === id)!;
+const blocById = (id: string) => BLOCS.find(b => b.id === id)!;
 const fmt = (n: number | null) => (n === null ? '—' : n.toFixed(1).replace('.', ','));
 
 // Estadísticas de Study. Dos vistas conmutadas arriba:
@@ -58,10 +58,10 @@ export default function StudyStatsScreen() {
 
   // Notas y KPIs salen del registro LOCAL de resultados, no de un mock.
   const { results } = useTestResults();
-  const temaName = (b: typeof MOCK_BLOCS[number], n: number) =>
-    MOCK_TEMES[b.id]?.find(t => t.numero === n)?.name ?? `Tema ${n}`;
+  const temaName = (b: typeof BLOCS[number], n: number) =>
+    TEMES[b.id]?.find(t => t.numero === n)?.name ?? `Tema ${n}`;
 
-  const personal = useMemo(() => buildPersonalStats(MOCK_BLOCS, results, temaName), [results]);
+  const personal = useMemo(() => buildPersonalStats(BLOCS, results, temaName), [results]);
   const userStats = useMemo(() => buildUserTestStats(results), [results]);
   // Tests i simulacres per separat (Pau, 01/12/2026): són dues proves diferents
   // i barrejar-les amagava com vas en cadascuna.

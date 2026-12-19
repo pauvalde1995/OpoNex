@@ -17,7 +17,7 @@ import { SHOW_QUESTION_FEEDBACK } from '@/core/config';
 import { QuizResults } from '@/features/study/components/QuizResults';
 import { QuestionMap } from '@/features/study/components/QuestionMap';
 import { CelebrationOverlay } from '@/shared/components/CelebrationOverlay';
-import { temaLabel } from '@/features/study/mock';
+import { temaLabel } from '@/features/study/blocs';
 import { fetchExamQuestions, fetchQuestionsWithSource, OFFICIAL_EXAMS, OFFICIAL_EXAM_TOTAL } from '@/features/study/questionsService';
 import { citaNumbers } from '@/features/study/temariService';
 import { getProfile, type LocalProfile } from '@/features/study/profileService';

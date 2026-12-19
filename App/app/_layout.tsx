@@ -5,7 +5,7 @@ import * as SplashScreen from 'expo-splash-screen';
 import { useEffect } from 'react';
 import { View, StyleSheet } from 'react-native';
 import { Colors } from '@/core/theme/colors';
-import { Barlow_600SemiBold, Barlow_700Bold } from '@expo-google-fonts/barlow';
+import { Barlow_700Bold } from '@expo-google-fonts/barlow';
 import { StudySessionProvider } from '@/features/study/SessionProvider';
 import { NotificationsRoot } from '@/features/notifications/NotificationsRoot';
 import { AwayModal } from '@/features/study/components/AwayModal';
@@ -26,8 +26,7 @@ export default function RootLayout() {
     'Barlow-SemiBold':      require('../assets/fonts/Barlow-SemiBold.ttf'),
     // Xifres del compte enrere de l'Inici (Pau, 10/12/2026 — proposta 3)
     'SpaceGrotesk-Bold':    require('@expo-google-fonts/space-grotesk/700Bold/SpaceGrotesk_700Bold.ttf'),
-    Barlow_600SemiBold,
-    Barlow_700Bold,
+    Barlow_700Bold,   // només el botó «Comença» del splash
   });
 
   // 🔴 20/11/2026 — el 1r APK es quedava en NEGRE: a Android les fonts no

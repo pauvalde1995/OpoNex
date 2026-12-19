@@ -3,7 +3,7 @@ import { Colors } from '@/core/theme/colors';
 import { CelebrationOverlay } from '@/shared/components/CelebrationOverlay';
 import { useStudySession } from '../SessionProvider';
 import { fmtDuration } from '../hoursLog';
-import { temaLabel } from '../mock';
+import { temaLabel } from '../blocs';
 
 // Celebración de la sesión de estudio — la MISMA que la de Fit al guardar marcas
 // (mismo componente, cambia el acento a teal). Salta sola en cuanto la sesión

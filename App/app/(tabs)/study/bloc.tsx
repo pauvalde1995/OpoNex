@@ -8,7 +8,7 @@ import {
 import { Colors, alpha } from '@/core/theme/colors';
 import { SectionCard } from '@/features/study/components/SectionCard';
 import { StartTestButton } from '@/features/study/components/StartTestButton';
-import { MOCK_BLOCS, MOCK_TEMES } from '@/features/study/mock';
+import { BLOCS, TEMES } from '@/features/study/blocs';
 import {
   historyByTema, temaTotals, temaNoteRaw,
 } from '@/features/study/resultsLog';
@@ -29,7 +29,7 @@ const fmt = (n: number | null) => (n === null ? '—' : n.toFixed(1).replace('.'
 export default function BlocScreen() {
   const router = useRouter();
   const { bloc: blocParam } = useLocalSearchParams<{ bloc?: string }>();
-  const bloc = MOCK_BLOCS.find(b => b.id === blocParam) ?? MOCK_BLOCS[0];
+  const bloc = BLOCS.find(b => b.id === blocParam) ?? BLOCS[0];
 
   const { results } = useTestResults();
   const [mode, setMode] = useState<ScoreMode>('mean');
@@ -50,7 +50,7 @@ export default function BlocScreen() {
       : (latest !== null && mean3 !== null && h.length > 1 ? latest - mean3 : null);
     return {
       numero,
-      name: MOCK_TEMES[bloc.id]?.find(x => x.numero === numero)?.name ?? `Tema ${numero}`,
+      name: TEMES[bloc.id]?.find(x => x.numero === numero)?.name ?? `Tema ${numero}`,
       raw, note: raw === null ? null : Math.round(raw * 10) / 10, trend,
       // Preguntes, no tests (Pau): un test pot tenir-ne 3 o 50 d'aquest tema
       questions: t?.total ?? 0,

@@ -4,7 +4,7 @@ import { Colors, FitColors, alpha } from '@/core/theme/colors';
 import { SectionCard } from './SectionCard';
 import type { QuizAnswer, QuizQuestion } from '../types';
 import { SIMULACRE_SPECS, EXAM_PACE_MIN, EXAM_TOTAL_PREGUNTES, WRONG_PENALTY } from '../types';
-import { temaLabel } from '../mock';
+import { temaLabel } from '../blocs';
 import { rewardFor } from '../rewards';
 
 const OK   = FitColors.success;

@@ -18,8 +18,8 @@ import {
 } from '@/features/fit/types';
 import type { ExerciseKey, ScoreEntry, ScoreType, Barem } from '@/features/fit/types';
 import { EXERCISE_ICON, EXERCISE_COLOR } from '@/features/fit/icons';
-import { timeDraftToSec, timeDraftInvalid } from '@/features/fit/components/TimeField';
-import type { TimeDraft } from '@/features/fit/components/TimeField';
+import { timeDraftToSec, timeDraftInvalid } from '@/features/fit/timeDraft';
+import type { TimeDraft } from '@/features/fit/timeDraft';
 import { GymSelect } from '@/features/fit/components/GymSelect';
 import { TimeWheel, draftFromSec } from '@/features/fit/components/TimeWheel';
 import { VestToggle } from '@/features/fit/components/VestToggle';

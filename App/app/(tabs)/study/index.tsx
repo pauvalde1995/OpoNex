@@ -9,7 +9,7 @@ import { TemarioCard } from '@/features/study/components/TemarioCard';
 import { AddHoursModal } from '@/features/study/components/AddHoursModal';
 import { TimerModal } from '@/features/study/components/TimerModal';
 import { useRouter } from 'expo-router';
-import { MOCK_BLOCS, MOCK_TEMES } from '@/features/study/mock';
+import { BLOCS, TEMES } from '@/features/study/blocs';
 import { testAverage, simulacreAverage, questionsStats, blocsWithProgress, buildPersonalStats } from '@/features/study/resultsLog';
 import { useTestResults } from '@/features/study/hooks/useTestResults';
 import { getProfile, profileFromSession } from '@/features/study/profileService';
@@ -42,10 +42,10 @@ export default function StudyPage() {
   }), [hours, goalHours, results]);
 
   // Los tiles del Temari llevan la nota y los temes vistos REALES del usuario.
-  const blocs = useMemo(() => blocsWithProgress(MOCK_BLOCS, results), [results]);
+  const blocs = useMemo(() => blocsWithProgress(BLOCS, results), [results]);
   // Per a la vista «Temes» de la targeta Temari: última nota de cada un dels 34
   const temes = useMemo(() => buildPersonalStats(
-    MOCK_BLOCS, results, (b, n) => MOCK_TEMES[b.id]?.find(t => t.numero === n)?.name ?? `Tema ${n}`,
+    BLOCS, results, (b, n) => TEMES[b.id]?.find(t => t.numero === n)?.name ?? `Tema ${n}`,
   ).temes, [results]);
 
   return (

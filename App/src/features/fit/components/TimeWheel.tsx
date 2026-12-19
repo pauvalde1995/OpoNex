@@ -2,7 +2,7 @@ import { View, Text, StyleSheet, TouchableOpacity } from 'react-native';
 import { IconRotate } from '@tabler/icons-react-native';
 import { Colors } from '@/core/theme';
 import { WheelPicker } from '@/features/study/components/WheelPicker';
-import type { TimeDraft } from './TimeField';
+import type { TimeDraft } from '../timeDraft';
 
 // Temps amb RODETES MIN · SEG (24/11/2026, Pau), com la resta de diàlegs de l'app.
 // Sempre visible i SENSE atenuar (atenuada semblava desactivada): moure-la o tocar-ne

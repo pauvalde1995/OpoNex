@@ -2,7 +2,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { Colors } from '@/core/theme/colors';
 import { EXERCISE_KEYS, EXERCISE_META } from './types';
-import { TEMA_INDEX } from '@/features/study/mock';
+import { TEMA_INDEX } from '@/features/study/blocs';
 export type EntryType = 'fit' | 'study' | 'rest' | 'simulacro';
 
 export type PlanEntry = {

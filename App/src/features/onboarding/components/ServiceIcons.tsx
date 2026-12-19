@@ -12,16 +12,16 @@
 // All accept { size?: number; color?: string }.
 
 import React from 'react';
-import Svg, { Path, Circle, Line } from 'react-native-svg';
+import Svg, { Path, Circle } from 'react-native-svg';
 import { Colors } from '@/core/theme/colors';
 import { BRAND_MARK } from './OpoNexLogo';
 
 type IconProps = { size?: number; color?: string };
 
 // ── ModuleMark ────────────────────────────────────────────────────────────
-// La X de la marca (misma geometría que OponexMark) usada como icono de módulo:
+// La V de la marca (misma geometría que OponexMark) usada como icono de módulo:
 // se enciende el trazo de la disciplina y el otro queda atenuado. Así el icono
-// dice dos cosas a la vez: "esto es OpoNex" y "estás en Fit / en Study".
+// dice dos cosas a la vez: "esto es Opovers" y "estás en Fit / en Study".
 //
 //   trazo "\" (30,30 → 70,70) = STUDY   ·   trazo "/" (30,70 → 70,30) = FIT
 //
@@ -39,37 +39,18 @@ type ModuleMarkProps = { module: 'fit' | 'study'; size?: number };
 
 export function ModuleMark({ module, size = 30 }: ModuleMarkProps) {
   const isFit = module === 'fit';
-  // Marca de dos brazos (V de Opovers o Δ de OpoDelta, ver OpoNexLogo)
-  if (BRAND_MARK) {
-    const mark = BRAND_MARK;
-    return (
-      // El braç ENCÈS es pinta l'últim: amb el traç gruixut (20) l'apagat li tapava la punta
-      <Svg width={size} height={size} viewBox="0 0 100 100">
-        {(isFit ? (['study', 'fit'] as const) : (['fit', 'study'] as const)).map(arm => (
-          <Path
-            key={arm} d={mark[arm]} fill="none"
-            stroke={arm === 'fit' ? Colors.orange : Colors.teal}
-            strokeOpacity={(arm === 'fit') === isFit ? LIVE_ALPHA : DIM_ALPHA}
-            strokeWidth={mark.stroke} strokeLinecap="round" strokeLinejoin="round"
-          />
-        ))}
-      </Svg>
-    );
-  }
+  const mark = BRAND_MARK;
   return (
+    // El braç ENCÈS es pinta l'últim: amb el traç gruixut (20) l'apagat li tapava la punta
     <Svg width={size} height={size} viewBox="0 0 100 100">
-      {/* "\" — Study */}
-      <Line
-        x1="30" y1="30" x2="70" y2="70"
-        stroke={Colors.teal} strokeOpacity={isFit ? DIM_ALPHA : LIVE_ALPHA}
-        strokeWidth={16} strokeLinecap="round"
-      />
-      {/* "/" — Fit */}
-      <Line
-        x1="30" y1="70" x2="70" y2="30"
-        stroke={Colors.orange} strokeOpacity={isFit ? LIVE_ALPHA : DIM_ALPHA}
-        strokeWidth={16} strokeLinecap="round"
-      />
+      {(isFit ? (['study', 'fit'] as const) : (['fit', 'study'] as const)).map(arm => (
+        <Path
+          key={arm} d={mark[arm]} fill="none"
+          stroke={arm === 'fit' ? Colors.orange : Colors.teal}
+          strokeOpacity={(arm === 'fit') === isFit ? LIVE_ALPHA : DIM_ALPHA}
+          strokeWidth={mark.stroke} strokeLinecap="round" strokeLinejoin="round"
+        />
+      ))}
     </Svg>
   );
 }

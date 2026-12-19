@@ -1,7 +1,7 @@
 import { supabase, isSupabaseConfigured, type QuestionRow } from '@/core/supabase';
 import { readCacheMany, writeCacheMany, cacheKeys, cacheAge } from './cache';
 import type { QuizQuestion } from './types';
-import { TEMA_INDEX } from './mock';
+import { TEMA_INDEX } from './blocs';
 
 // Fuente de las preguntas del test. Habla con Supabase; si no está configurado
 // (sin `.env`), cae a las 12 mock para que la app siga arrancando.
@@ -197,11 +197,6 @@ async function bankStamp(): Promise<string> {
 }
 async function readStamps(): Promise<Record<string, string>> {
   return (await readCacheMany<Record<string, string>>([STAMPS_KEY])).get(STAMPS_KEY) ?? {};
-}
-
-/** Igual, para quien no necesita saber de dónde vienen. */
-export async function fetchQuestions(temes: number[] = []): Promise<QuizQuestion[]> {
-  return (await fetchQuestionsWithSource(temes)).questions;
 }
 
 // ── EXAMEN OFICIAL (Pau, 30/11/2026) ─────────────────────────────────────────

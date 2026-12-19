@@ -14,7 +14,7 @@ import { SegmentedControl } from '@/features/study/components/SegmentedControl';
 import { HoursChart } from '@/features/study/components/HoursChart';
 import { useStudyHours } from '@/features/study/hooks/useStudyHours';
 import { bucketHours, computeAverages, fmtDuration, GOAL_MAX, GOAL_MIN, isoDate } from '@/features/study/hoursLog';
-import { temaLabel } from '@/features/study/mock';
+import { temaLabel } from '@/features/study/blocs';
 import type { Granularity, HourSource } from '@/features/study/hoursLog';
 import type { TablerIcon } from '@/features/study/types';
 

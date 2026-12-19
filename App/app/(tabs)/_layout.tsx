@@ -6,7 +6,6 @@ import { IconHome, IconUsers, IconUser } from '@tabler/icons-react-native';
 import { FitIcon, StudyIcon } from '@/features/onboarding/components/ServiceIcons';
 import { SessionPill } from '@/features/study/components/SessionPill';
 import { Colors } from '@/core/theme/colors';
-import { STUDY_ONLY } from '@/core/config';
 import { onCloudData } from '@/core/sync/userData';
 
 // 02/12/2026 — a Android sortia una línia BLANCA just sobre la barra: React
@@ -83,16 +82,12 @@ export default function TabLayout() {
           name="index"
           options={{
             title: 'Inici', tabBarLabel: 'Inici', tabBarIcon: tabIcon(IconHome),
-            // `href: null` la saca del tab bar pero NO desregistra la ruta: los
-            // enlaces internos siguen resolviendo y expo-router no protesta.
-            href: STUDY_ONLY ? null : undefined,
           }}
         />
         <Tabs.Screen
           name="fit"
           options={{
             title: 'Fit', tabBarLabel: 'Fit', tabBarIcon: serviceTabIcon(FitIcon),
-            href: STUDY_ONLY ? null : undefined,
           }}
           listeners={resetToRootOnPress('fit')}
         />
@@ -105,14 +100,12 @@ export default function TabLayout() {
           name="ranking/index"
           options={{
             title: 'Rànquing', tabBarLabel: 'Rànquing', tabBarIcon: tabIcon(IconUsers),
-            href: STUDY_ONLY ? null : undefined,
           }}
         />
         <Tabs.Screen
           name="perfil/index"
           options={{
             title: 'Perfil', tabBarLabel: 'Perfil', tabBarIcon: tabIcon(IconUser),
-            href: STUDY_ONLY ? null : undefined,
           }}
         />
       </Tabs>

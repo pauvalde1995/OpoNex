@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import { Modal, View, Text, StyleSheet, TouchableOpacity, Pressable, TextInput, ScrollView } from 'react-native';
 import { IconX, IconSearch, IconCheck } from '@tabler/icons-react-native';
 import { Colors, alpha } from '@/core/theme/colors';
-import { TEMA_INDEX } from '../mock';
+import { TEMA_INDEX } from '../blocs';
 
 const PRIMARY = Colors.green;
 

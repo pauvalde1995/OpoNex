@@ -1,7 +1,7 @@
 import { View, Text, StyleSheet, TouchableOpacity } from 'react-native';
 import { IconPlus, IconX, IconBook2 } from '@tabler/icons-react-native';
 import { Colors, alpha } from '@/core/theme/colors';
-import { temaLabel } from '../mock';
+import { temaLabel } from '../blocs';
 
 const PRIMARY = Colors.green;
 

@@ -10,7 +10,7 @@ import { SimulacreOptions } from '@/features/study/components/SimulacreOptions';
 import { PurposeRow } from '@/features/study/components/PurposeRow';
 import { StartTestButton } from '@/features/study/components/StartTestButton';
 import { TEST_PURPOSES } from '@/features/study/testPurposes';
-import { MOCK_BLOCS } from '@/features/study/mock';
+import { BLOCS } from '@/features/study/blocs';
 import { pendingByTema, pendingCodis, resetRepas } from '@/features/study/resultsLog';
 import { useTestResults } from '@/features/study/hooks/useTestResults';
 import { TEMARI } from '@/features/study/temariTheme';
@@ -78,7 +78,7 @@ export default function StudyTestScreen() {
     await resetRepas();
     setRepasResetAt(new Date().toISOString());
   }
-  const focusBloc = MOCK_BLOCS.find(b => b.id === blocParam);
+  const focusBloc = BLOCS.find(b => b.id === blocParam);
 
   const [open, setOpen] = useState<TestPurpose | null>(purposeFromParam(mode, blocParam));
 
@@ -97,7 +97,7 @@ export default function StudyTestScreen() {
       case 'test':
         return (
           <TestConfigurator
-            blocs={MOCK_BLOCS}
+            blocs={BLOCS}
             preselectBlocId={focusBloc?.id}
             // La config viaja entera. `temes` como CSV — los params de
             // expo-router son cadenas, no arrays.
@@ -226,7 +226,7 @@ export default function StudyTestScreen() {
       case 'vocabulari':
         return (
           <TestConfigurator
-            blocs={MOCK_BLOCS}
+            blocs={BLOCS}
             noMarkNote="Surt la paraula i tries la definició. No dona nota per a la mitjana."
             onStart={cfg => router.push({
               pathname: '/test-run',

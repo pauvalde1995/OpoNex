@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react';
 import { Redirect } from 'expo-router';
-import { STUDY_ONLY } from '@/core/config';
 import { getSession, syncProfile } from '@/features/auth/services/authService';
 import { syncAccount, withTimeout } from '@/core/sync/userData';
 
@@ -15,7 +14,7 @@ export default function Index() {
   const [loggedIn, setLoggedIn] = useState<boolean | undefined>(undefined);
 
   useEffect(() => {
-    if (STUDY_ONLY || DEV_START === 'dashboard') return;
+    if (DEV_START === 'dashboard') return;
     void getSession().then(async session => {
       if (session) {
         // Perfil (o reintento de subirlo) + datos de la cuenta, antes de entrar (máx. 4 s:
@@ -26,8 +25,6 @@ export default function Index() {
     });
   }, []);
 
-  // En el build de solo-Estudio se entra directo a Estudi: es lo único que hay.
-  if (STUDY_ONLY) return <Redirect href="/study" />;
   if (DEV_START === 'dashboard') return <Redirect href="/(tabs)" />;
   if (loggedIn === undefined) return null;
   return <Redirect href={loggedIn ? '/(tabs)' : '/welcome'} />;

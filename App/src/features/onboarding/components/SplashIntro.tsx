@@ -95,7 +95,7 @@ export function useWordmarkIntro(size: number): { logo: ReactNode; overlay: Reac
 
   const logo = (
     <Animated.View ref={wrap} onLayout={measureLogo} style={lettersStyle}>
-      <OponexLogo variant="split" size={size} alignOnV hideV={!done} />
+      <OponexLogo size={size} alignOnV hideV={!done} />
     </Animated.View>
   );
   const box = logoAt && layer ? { x: logoAt.x - layer.x, y: logoAt.y - layer.y } : null;

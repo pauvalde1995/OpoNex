@@ -5,7 +5,7 @@ import * as Haptics from 'expo-haptics';
 import { Colors } from '@/core/theme/colors';
 import { CelebrationOverlay } from '@/shared/components/CelebrationOverlay';
 import { fmtDuration } from '../hoursLog';
-import { temaLabel } from '../mock';
+import { temaLabel } from '../blocs';
 import { WheelPicker } from './WheelPicker';
 import { STUDY_HOURS, STUDY_SUBJECTS } from '@/features/fit/planner';
 
