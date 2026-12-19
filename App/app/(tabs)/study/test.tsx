@@ -264,9 +264,9 @@ export default function StudyTestScreen() {
         <View />
         <View style={{ width: 36 }} />
       </View>
-      {/* Títol de l'opció A (Pau, 01/12/2026): etiqueta PRACTICA + pregunta */}
+      {/* Títol de l'opció A (Pau, 01/12/2026): etiqueta PRÀCTICA + pregunta */}
       <View style={s.titleBox}>
-        <Text style={s.kicker}>PRACTICA</Text>
+        <Text style={s.kicker}>PRÀCTICA</Text>
         <Text style={s.title}>Què vols fer avui?</Text>
       </View>
 
