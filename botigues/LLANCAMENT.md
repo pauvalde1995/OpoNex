@@ -71,7 +71,7 @@ respostes dels formularis i la llista del que falta. Les imatges són en aquesta
 |---|---|---|
 | Icona | 512 × 512 PNG | ✅ `icona_512.png` |
 | Gràfic destacat | 1024 × 500 PNG | ✅ `grafic_destacat_1024x500.png` (revisa'l) |
-| Captures de mòbil | 2 a 8, proporció màx. 2:1 | ✅ provisionals a `captures_play/` (18/12: les 8 de la web, 675 × 1200, vores amb el fons de l'app). Per a la fitxa definitiva, millor fer-les a 1080 px amb el mòbil |
+| Captures de mòbil | 2 a 8, proporció màx. 2:1 | ✅ **19/12: 8 captures noves a `captures_play/`, 1080 × 2100** (compte de revisió amb dades de mostra només al navegador; pestanya «Estudi»). Les 7 triades per Pau: Inici · Fit · Cronòmetre · Rànquing · Estudi · Pràctica (test, simulacre, xuleta…) · Planning |
 
 ---
 
@@ -94,7 +94,7 @@ Respostes segons el que fa l'app avui (comprovat al codi el 15/12/2026):
 | Activitat a l'app → Altres accions | Resultats dels tests, hores d'estudi, planificació | No | Funcionalitat de l'app, millora del banc de preguntes |
 | Activitat a l'app → Altre contingut generat | Comentaris a les preguntes (ara amagat) | No | Millora del banc |
 
-- **Ubicació**: **no es recull**. L'app la fa servir al mòbil només per ordenar els gimnasos i no l'envia al servidor. (Si Google ho interpreta diferent, marcar «Ubicació aproximada · opcional · funcionalitat de l'app».)
+- **Ubicació** (🔄 revisat el 19/12): **declarar-la**. Marcar **Ubicació aproximada · recollida · opcional · funcionalitat de l'app**, i **no** «compartida». Motiu: per afegir un gimnàs (Parc), l'app envia la posició a OpenStreetMap per saber el poble, i desa al servidor les coordenades del gimnàs nou. Per ordenar els gimnasos per proximitat no l'envia enlloc. Declarar-la de més no penalitza; no declarar-la sí.
 
 ## 4. Altres formularis de Play Console
 
