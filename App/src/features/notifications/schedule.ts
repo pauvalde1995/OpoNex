@@ -97,24 +97,45 @@ async function schedule(id: string, content: Notifications.NotificationContentIn
 
 let chain: Promise<void> = Promise.resolve();
 
+// 🔴 19/12/2026: una passada penjada (una crida nativa o de Supabase que no torna mai)
+// bloquejava la cua per sempre: cap reprogramació posterior s'executava. Ara cada
+// passada té un límit i, si s'hi arriba, l'error diu en quin pas s'havia quedat.
+const RUN_TIMEOUT_MS = 20_000;
+let step = '';
+
 /** Torna a programar-ho tot segons el Planning i les preferències d'ara. */
 export function rescheduleAll(): Promise<void> {
   if (!native) return Promise.resolve();
-  chain = chain.then(async () => {
+  chain = chain.then(() => {
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    const limit = new Promise<void>((_, reject) => {
+      timer = setTimeout(() => reject(new Error(`Temps esgotat (${step || 'inici'})`)), RUN_TIMEOUT_MS);
+    });
+    return Promise.race([runReschedule(), limit]).finally(() => clearTimeout(timer));
+  }).catch((e: unknown) => { lastError = e instanceof Error ? e.message : String(e); /* l'app va igual */ });
+  return chain;
+}
+
+async function runReschedule(): Promise<void> {
+    step = 'preparar el canal';
     await setupNotifications();
+    step = 'llegir el permís';
     if (!(await ensurePermission(false))) return;
     // Sense sessió (has sortit o has esborrat el compte) no queda cap recordatori: ni de
     // tasques que ja no són teves ni de la data d'examen per defecte (15/12/2026)
+    step = 'llegir la sessió';
     const signedOut = supabase ? !(await supabase.auth.getSession()).data.session : false;
     if (signedOut) {
       await Notifications.cancelAllScheduledNotificationsAsync();
       return;
     }
+    step = 'llegir el Planning';
     const st = await readNotifSettings();
     const keep = new Set<string>();
 
     const today = new Date(); today.setHours(0, 0, 0, 0);
     const weeks = await loadWeeks(0, 2);
+    step = 'programar';
     for (let i = 0; i < DAYS_AHEAD; i++) {
       const day = new Date(today); day.setDate(today.getDate() + i);
       const dIso = iso(day);
@@ -159,14 +180,14 @@ export function rescheduleAll(): Promise<void> {
 
     // Els que ja no toquen (tasca feta, apagats…). Tots els programats són d'aquí (el
     // crono és un mòdul a part): també cau qualsevol de les versions d'abans (id aleatori)
+    step = 'netejar les velles';
     for (const n of await Notifications.getAllScheduledNotificationsAsync()) {
       if (!keep.has(n.identifier)) {
         await Notifications.cancelScheduledNotificationAsync(n.identifier);
       }
     }
     lastError = null;
-  }).catch((e: unknown) => { lastError = e instanceof Error ? e.message : String(e); /* l'app va igual */ });
-  return chain;
+    step = '';
 }
 
 // ─── DIAGNÒSTIC (Pau, 18/12/2026: «no m'arriben les del matí ni les del vespre») ─────────

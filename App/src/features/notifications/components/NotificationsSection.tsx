@@ -110,12 +110,14 @@ export function NotificationsSection({ cardStyle, dividerStyle }: { cardStyle: o
           </TouchableOpacity>
         )}
         {!native && <Text style={s.note}>Les notificacions funcionen a l&apos;app del mòbil.</Text>}
-        {native && diag && (
+        {native && (
           <View style={s.diag}>
             <Text style={s.diagTxt}>
-              {diag.granted ? 'Permís: sí' : 'Permís: NO'} · Programades: {diag.count}
-              {diag.next ? ` · pròxima: ${fmtNext(diag.next)}` : ''}
-              {diag.error ? `\nError: ${diag.error}` : ''}
+              {!diag ? 'Comprovant…' : <>
+                {diag.granted ? 'Permís: sí' : 'Permís: NO'} · Programades: {diag.count}
+                {diag.next ? ` · pròxima: ${fmtNext(diag.next)}` : ''}
+                {diag.error ? `\nError: ${diag.error}` : ''}
+              </>}
             </Text>
             <TouchableOpacity onPress={() => void test()} activeOpacity={0.7} hitSlop={6}>
               <Text style={s.testLink}>{testSent ? 'Enviada (10 s)' : 'Provar'}</Text>
