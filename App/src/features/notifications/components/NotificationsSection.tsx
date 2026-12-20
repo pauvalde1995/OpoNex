@@ -40,16 +40,18 @@ export function NotificationsSection({ cardStyle, dividerStyle }: { cardStyle: o
   }, []);
   const anyTimed = settings.morning.on || settings.evening.on || settings.exam.on;
 
-  // Diagnòstic: es torna a mirar en obrir, en canviar preferències i en tornar a l'app
+  // Diagnòstic AMAGAT (19/12/2026, Pau: massa tècnic per a l'usuari): surt mantenint premut
+  // «Provar». Es torna a mirar en canviar preferències i en tornar a l'app, si està obert.
   const [diag, setDiag] = useState<NotifDiag | null>(null);
+  const [showDiag, setShowDiag] = useState(false);
   const [testSent, setTestSent] = useState(false);
-  const refreshDiag = () => { void notifDiagnostics().then(setDiag); };
+  const refreshDiag = () => { if (showDiag) void notifDiagnostics().then(setDiag); };
   useEffect(() => {
-    if (Platform.OS === 'web') return;
-    refreshDiag();
-    const sub = AppState.addEventListener('change', st => { if (st === 'active') refreshDiag(); });
+    if (Platform.OS === 'web' || !showDiag) return;
+    void notifDiagnostics().then(setDiag);
+    const sub = AppState.addEventListener('change', st => { if (st === 'active') void notifDiagnostics().then(setDiag); });
     return () => sub.remove();
-  }, []);
+  }, [showDiag]);
   const test = async () => {
     const ok = await sendTestNotification();
     setDenied(!ok);
@@ -113,13 +115,13 @@ export function NotificationsSection({ cardStyle, dividerStyle }: { cardStyle: o
         {native && (
           <View style={s.diag}>
             <Text style={s.diagTxt}>
-              {!diag ? 'Comprovant…' : <>
+              {!showDiag ? 'Prova que els avisos arribin' : !diag ? 'Comprovant…' : <>
                 {diag.granted ? 'Permís: sí' : 'Permís: NO'} · Programades: {diag.count}
                 {diag.next ? ` · pròxima: ${fmtNext(diag.next)}` : ''}
                 {diag.error ? `\nError: ${diag.error}` : ''}
               </>}
             </Text>
-            <TouchableOpacity onPress={() => void test()} activeOpacity={0.7} hitSlop={6}>
+            <TouchableOpacity onPress={() => void test()} onLongPress={() => setShowDiag(v => !v)} activeOpacity={0.7} hitSlop={6}>
               <Text style={s.testLink}>{testSent ? 'Enviada (10 s)' : 'Provar'}</Text>
             </TouchableOpacity>
           </View>
