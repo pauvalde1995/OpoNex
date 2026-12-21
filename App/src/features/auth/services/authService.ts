@@ -330,6 +330,8 @@ function message(err: AuthError | Error): string {
       return 'Correu o contrasenya incorrectes.';
     case 'email_not_confirmed':
       return 'Encara no has confirmat el correu. Mira la safata d\'entrada (i el correu brossa).';
+    case 'same_password':
+      return 'La contrasenya nova ha de ser diferent de la que tenies.';
     case 'weak_password':
       return `La contrasenya ha de tenir com a mínim ${PASSWORD_MIN} caràcters.`;
     case 'email_address_invalid':
@@ -452,7 +454,14 @@ export async function requestPasswordReset(email: string): Promise<AuthResult> {
 /** Comprova el codi i posa la contrasenya nova. Si va bé, la sessió queda iniciada. */
 export async function resetPasswordWithCode(email: string, code: string, password: string): Promise<AuthResult> {
   if (!supabase) return { status: 'error', message: 'No hi ha connexió amb el servidor.' };
-  const { data, error } = await supabase.auth.verifyOtp({ email: email.trim().toLowerCase(), token: code.trim(), type: 'recovery' });
+  const mail = email.trim().toLowerCase();
+  // 21/12/2026: si un intent anterior ja va validar el codi (i va fallar la contrasenya,
+  // p. ex. per ser la mateixa), la sessió ja hi és i el codi ja no serveix: no es torna a validar.
+  const { data: cur } = await supabase.auth.getSession();
+  const verified = cur.session?.user.email?.toLowerCase() === mail;
+  const { data, error } = verified
+    ? { data: { user: cur.session!.user, session: cur.session }, error: null }
+    : await supabase.auth.verifyOtp({ email: mail, token: code.trim(), type: 'recovery' });
   if (error) {
     const c = (error as AuthError).code;
     return { status: 'error', message: c === 'otp_expired' || /token|otp/i.test(error.message)
