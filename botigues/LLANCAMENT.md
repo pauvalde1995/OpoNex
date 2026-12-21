@@ -94,7 +94,7 @@ Respostes segons el que fa l'app avui (comprovat al codi el 15/12/2026):
 | Activitat a l'app → Altres accions | Resultats dels tests, hores d'estudi, planificació | No | Funcionalitat de l'app, millora del banc de preguntes |
 | Activitat a l'app → Altre contingut generat | Comentaris a les preguntes (ara amagat) | No | Millora del banc |
 
-- **Ubicació** (🔄 revisat el 19/12): **declarar-la**. Marcar **Ubicació aproximada · recollida · opcional · funcionalitat de l'app**, i **no** «compartida». Motiu: per afegir un gimnàs (Parc), l'app envia la posició a OpenStreetMap per saber el poble, i desa al servidor les coordenades del gimnàs nou. Per ordenar els gimnasos per proximitat no l'envia enlloc. Declarar-la de més no penalitza; no declarar-la sí.
+- **Ubicació** (🔄 revisat el 19/12): **declarar-la**. Marcar **Ubicació aproximada i Ubicació precisa · recollida · opcional · funcionalitat de l'app** (🔄 21/12: l'AAB demana `ACCESS_FINE_LOCATION`, i les coordenades del gimnàs són precises), i **no** «compartida». Motiu: per afegir un gimnàs (Parc), l'app envia la posició a OpenStreetMap per saber el poble, i desa al servidor les coordenades del gimnàs nou. Per ordenar els gimnasos per proximitat no l'envia enlloc. Declarar-la de més no penalitza; no declarar-la sí.
 
 ## 4. Altres formularis de Play Console
 
@@ -123,10 +123,10 @@ Respostes segons el que fa l'app avui (comprovat al codi el 15/12/2026):
 - [ ] `DEV_START = 'onboarding'` · `TIME_SCALE = 1` · `ALLOW_PAST_PLANNING = false` · `SHOW_OFICIAL = false` (✅ tots correctes el 15/12)
 - [x] `npm run type-check` i `npm run lint` nets (✅ 18/12)
 - [x] hola@opovers.com rep correus (✅ 18/12: Email Routing → Gmail de desenvolupament; hola · pau · bombers. Falta `revisio`)
-- [ ] opovers.com publicat amb la pàgina de privacitat
+- [x] opovers.com publicat amb la pàgina de privacitat (✅ 20/12, a Netlify)
 - [ ] Provar al mòbil la recuperació de contrasenya amb el correu nou (Resend)
 - [ ] Provar els recordatoris amb «Alarmes i recordatoris» activat
-- [ ] `npx eas-cli build -p android --profile production` (genera l'AAB)
+- [x] `npx eas-cli build -p android --profile production` (✅ 20/12: versionCode 2)
 - [ ] Pujar l'AAB a la **prova tancada** de Play Console, convidar els 12 testers i esperar 14 dies
 - [ ] Sol·licitar l'accés a producció
 
