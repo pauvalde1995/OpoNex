@@ -81,7 +81,7 @@ respostes dels formularis i la llista del que falta. Les imatges són en aquesta
 | Què | Mida | Estat |
 |---|---|---|
 | Icona | 512 × 512 PNG | ✅ `icona_512.png` |
-| Gràfic destacat | 1024 × 500 PNG | ✅ `grafic_destacat_1024x500.png` (revisa'l) |
+| Gràfic destacat | 1024 × 500 PNG | ✅ `grafic_destacat_1024x500.png` (22/12: opció A — text + Inici i Fit; canvas https://claude.ai/artifact/WnEtkUMEmB9HyLQAbLbJ4C) |
 | Captures de mòbil | 2 a 8, proporció màx. 2:1 | ✅ **19/12: 8 captures noves a `captures_play/`, 1080 × 2100** (compte de revisió amb dades de mostra només al navegador; pestanya «Estudi»). Les 7 triades per Pau: Inici · Fit · Cronòmetre · Rànquing · Estudi · Pràctica (test, simulacre, xuleta…) · Planning |
 
 ---
