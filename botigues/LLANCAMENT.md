@@ -47,7 +47,7 @@ respostes dels formularis i la llista del que falta. Les imatges són en aquesta
 > • Estadístiques per bloc i per tema: la teva nota, la tendència i els temes on més fluixeges.
 >
 > PROVES FÍSIQUES
-> • Les tres proves de la convocatòria: incendi de vegetació, incendi estructural i rescat aquàtic.
+> • Registra les marques de les tres proves de la convocatòria (incendi de vegetació, incendi estructural i rescat aquàtic), amb els parcials inclosos.
 > • La nota del barem oficial (Dones o Resta) al moment, i quants segons et falten per pujar mig punt.
 > • Cronòmetre de prova amb parcials per trams i penalitzacions, per saber exactament on perds temps.
 > • Gràfics d'evolució de cada prova, per dies, setmanes o mesos, amb el detall de cada tram.
