@@ -26,37 +26,48 @@ respostes dels formularis i la llista del que falta. Les imatges són en aquesta
 *(27 caràcters. Quan hi hagi Mossos, es pot canviar a «Opovers: oposicions».)*
 
 **Descripció breu** (màx. 80 caràcters)
-> Prepara l'oposició de Bombers: temari, tests, simulacres i proves físiques.
+> Oposicions de Bombers de la Generalitat de Catalunya: teoria i proves físiques.
 
-*(75 caràcters.)*
+*(79 caràcters; 22/12/2026. Nom de la fitxa: «Opovers», decisió de Pau.)*
 
-**Descripció completa** (màx. 4.000 caràcters)
+**Descripció completa** (màx. 4.000 caràcters; 🔄 22/12/2026: versió llarga, 2.624)
 
-> Opovers t'ajuda a preparar l'oposició de Bombers de la Generalitat amb tot en una sola app: la prova teòrica i les proves físiques.
+> Opovers és l'app per preparar l'oposició de Bombers de la Generalitat de Catalunya. Hi tens la prova teòrica i les proves físiques en un sol lloc, i cada dia saps què et toca fer.
 >
 > GRATIS DURANT EL LLANÇAMENT: tota l'app, sense anuncis.
 >
 > ESTUDI
-> • Temari 2026: els 34 temes, per seccions i pensats per llegir al mòbil.
-> • Tests per tema que es corregeixen al moment. Si falles, obres el temari a la frase on hi ha la resposta.
-> • Simulacres amb el format de l'examen: 70 preguntes en 80 minuts, i cada error resta ¼.
+> • Temari 2026: els 34 temes de la convocatòria, dividits per seccions i pensats per llegir al mòbil.
+> • Tests per tema amb correcció immediata. Si falles, obres el temari a la secció exacta, amb la frase de la resposta marcada.
+> • Simulacres amb el format de l'examen: 70 preguntes en 80 minuts, i cada error resta ¼, com a la prova oficial. En acabar, veus la nota, el ritme per pregunta i si arribaries a temps.
 > • Repàs: les preguntes que falles o deixes en blanc tornen fins que les encertes.
-> • Tests de vocabulari i una xuleta amb les fórmules i els valors clau.
-> • Hores d'estudi amb crono, temporitzador o pomodoro.
+> • Tests de vocabulari per dominar els termes tècnics de cada tema.
+> • Xuleta amb les fórmules, les propietats físiques i els valors clau, sempre a mà.
+> • Hores d'estudi amb cronòmetre, temporitzador o pomodoro. El temps continua comptant encara que surtis de l'app.
+> • Estadístiques per bloc i per tema: la teva nota, la tendència i els temes on més fluixeges.
 >
-> FIT
-> • Les tres proves físiques: incendi de vegetació, incendi estructural i rescat aquàtic.
+> PROVES FÍSIQUES
+> • Les tres proves de la convocatòria: incendi de vegetació, incendi estructural i rescat aquàtic.
 > • La nota del barem oficial (Dones o Resta) al moment, i quants segons et falten per pujar mig punt.
-> • Cronòmetre per trams per veure on perds temps.
-> • Torns: un mòbil cronometra tot el grup i cada company rep la seva marca.
-> • Rànquings del teu Torn, del teu gimnàs i de tota la comunitat.
+> • Cronòmetre de prova amb parcials per trams i penalitzacions, per saber exactament on perds temps.
+> • Gràfics d'evolució de cada prova, per dies, setmanes o mesos, amb el detall de cada tram.
+> • Medalles de bronze, plata i or quan la teva nota global puja.
+>
+> ENTRENA EN GRUP
+> • Torns: crea el teu grup d'entrenament. Un sol mòbil cronometra tothom i cada company rep la seva marca.
+> • Parcs: el gimnàs on entrenes, amb tots els seus Torns.
+> • Rànquings del teu Torn, del teu gimnàs i de tota la comunitat. Només es veu el nom d'usuari.
 >
 > CADA DIA
-> • Planifica la setmana i llança cada tasca des de l'Inici.
-> • Recordatoris al matí amb la feina del dia i al vespre amb el que et queda.
-> • Puja de casc (de Bomber a Inspector) amb la nota i la feina de cada setmana.
+> • Planifica la setmana: estudi, entrenaments i simulacres.
+> • La pantalla d'inici et diu què et queda avui i et deixa començar cada tasca amb un toc.
+> • Compte enrere fins al dia de l'examen.
+> • Recordatoris al matí amb la feina del dia i al vespre amb el que et queda, amb l'opció de passar una tasca a demà.
+> • Puja de casc, de Bomber a Inspector, amb la teva nota i la constància de cada setmana.
 >
-> Les teves dades es guarden al teu compte: canvies de mòbil i ho tens tot.
+> Les teves dades es guarden al teu compte: si canvies de mòbil, ho tens tot. I els temes i les preguntes que ja has obert funcionen també sense connexió.
+>
+> Comencem per Bombers de la Generalitat. Aviat, més oposicions.
 >
 > Opovers no té cap vinculació amb la Generalitat de Catalunya ni amb el cos de Bombers. El material és de pràctica i no garanteix cap resultat a l'oposició.
 
