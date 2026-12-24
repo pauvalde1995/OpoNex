@@ -143,7 +143,7 @@ Respostes segons el que fa l'app avui (comprovat al codi el 15/12/2026):
 
 **App Review Information**: compte `revisio@opovers.com` + contrasenya (`supabase/.env.revisio`) · contacte: hola@opovers.com · Notes: «App per preparar l'oposició de Bombers de la Generalitat de Catalunya. No és una app oficial; les fonts oficials són a Perfil → Legal i a la descripció.»
 
-**Privacitat de l'app (etiquetes)**: «Sí, recollim dades». Totes **vinculades a l'usuari**, **cap per a seguiment (tracking)**, finalitat **Funcionalitat de l'app** (correu també **Gestió del compte**... a Apple: «App Functionality»):
+**Privacitat de l'app (etiquetes)**: «Sí, recollim dades». Totes **vinculades a l'usuari**, **cap per a seguiment (tracking)**, finalitat **Funcionalitat de l'app** (App Functionality):
 - Informació de contacte: **Nom** (nom d'usuari), **Correu electrònic**
 - Identificadors: **ID d'usuari**
 - Ubicació: **Ubicació precisa** i **aproximada** (opcional, gimnasos)
