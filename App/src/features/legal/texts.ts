@@ -41,7 +41,7 @@ export const LEGAL_TEXTS: Record<LegalDoc, LegalText> = {
       {
         title: 'Sense vinculació oficial',
         body: [
-          `${BRAND_NAME} no té cap relació amb la Generalitat de Catalunya, amb el cos de Bombers ni amb cap tribunal d'oposicions. Les preguntes, el temari i les notes que dona l'app són material de pràctica: no garanteixen cap resultat a l'examen. La informació oficial és la que publica el DOGC.`,
+          `${BRAND_NAME} no té cap relació amb la Generalitat de Catalunya, amb el cos de Bombers ni amb cap tribunal d'oposicions. Les preguntes, el temari i les notes que dona l'app són material de pràctica: no garanteixen cap resultat a l'examen. La informació oficial és la que publica la Generalitat: la convocatòria 81/26 (https://tramits.gencat.cat, tràmit 24688) i el DOGC (https://dogc.gencat.cat).`,
         ],
       },
       {

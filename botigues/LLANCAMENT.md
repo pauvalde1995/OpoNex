@@ -30,9 +30,11 @@ respostes dels formularis i la llista del que falta. Les imatges són en aquesta
 
 *(79 caràcters; 22/12/2026. Nom de la fitxa: «Opovers», decisió de Pau.)*
 
-**Descripció completa** (màx. 4.000 caràcters; 🔄 22/12/2026: versió llarga, 2.624)
+**Descripció completa** (màx. 4.000 caràcters; 🔄 24/12/2026: + avís i FONTS OFICIALS, per la política d'afirmacions enganyoses de Google)
 
 > Opovers és l'app per preparar l'oposició de Bombers de la Generalitat de Catalunya. Hi tens la prova teòrica i les proves físiques en un sol lloc, i cada dia saps què et toca fer.
+>
+> ⚠️ Opovers és una app independent: no representa cap entitat pública ni té cap vinculació amb la Generalitat de Catalunya ni amb el cos de Bombers. La informació oficial de l'oposició és la que publica la Generalitat (enllaços al final).
 >
 > GRATIS DURANT EL LLANÇAMENT: tota l'app, sense anuncis.
 >
@@ -69,7 +71,12 @@ respostes dels formularis i la llista del que falta. Les imatges són en aquesta
 >
 > Comencem per Bombers de la Generalitat. Aviat, més oposicions.
 >
-> Opovers no té cap vinculació amb la Generalitat de Catalunya ni amb el cos de Bombers. El material és de pràctica i no garanteix cap resultat a l'oposició.
+> FONTS OFICIALS
+> La informació de l'oposició (temari, format de l'examen i barems de les proves físiques) surt de la convocatòria oficial 81/26, publicada per la Generalitat de Catalunya:
+> • Convocatòria 81/26 (Tràmits gencat): https://tramits.gencat.cat/ca/tramits/tramits-temes/24688_-_Acces-a-la-categoria-de-bomber-a-de-primera-de-lescala-tecnica-del-Cos-de-Bombers-de-la-Generalitat-convocatoria-81-26
+> • Diari Oficial de la Generalitat de Catalunya (DOGC): https://dogc.gencat.cat/ca
+>
+> AVÍS: Opovers no és una app oficial i no representa cap entitat pública. No té cap vinculació amb la Generalitat de Catalunya ni amb el cos de Bombers. El material és de pràctica i no garanteix cap resultat a l'oposició. Consulta sempre les fonts oficials.
 
 **Categoria**: Educació · **Etiquetes**: Educació, Estudi, Fitness
 **Correu de contacte**: hola@opovers.com (⚠️ ha de funcionar abans de publicar: Cloudflare Email Routing)

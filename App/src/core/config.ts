@@ -36,3 +36,10 @@ export const SHOW_QUESTION_FEEDBACK = false;
  */
 /** Nom visible de la marca, per als textos («Entra al meu Torn… a Opovers»). */
 export const BRAND_NAME = 'Opovers';
+
+// 24/12/2026: Google Play exigeix enllaçar la font oficial de la informació de l'oposició
+// (política d'afirmacions enganyoses). Es mostren a Perfil → Legal i a l'Avís legal.
+export const FONTS_OFICIALS = [
+  { label: 'Convocatòria 81/26 (tràmits gencat.cat)', url: 'https://tramits.gencat.cat/ca/tramits/tramits-temes/24688_-_Acces-a-la-categoria-de-bomber-a-de-primera-de-lescala-tecnica-del-Cos-de-Bombers-de-la-Generalitat-convocatoria-81-26' },
+  { label: 'Diari Oficial de la Generalitat (DOGC)', url: 'https://dogc.gencat.cat/ca' },
+] as const;

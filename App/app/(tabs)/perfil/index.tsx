@@ -1,11 +1,11 @@
 import { useCallback, useState } from 'react';
-import { BRAND_NAME } from '@/core/config';
-import { View, Text, StyleSheet, TouchableOpacity, ScrollView } from 'react-native';
+import { BRAND_NAME, FONTS_OFICIALS } from '@/core/config';
+import { View, Text, StyleSheet, TouchableOpacity, ScrollView, Linking } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import {
   IconUser, IconChevronRight, IconClipboardCheck, IconTrash,
   IconCalendar, IconLogout,
-  IconScale, IconLock, IconFileText, IconCookie, IconPencil, IconRun,
+  IconScale, IconLock, IconFileText, IconCookie, IconPencil, IconRun, IconExternalLink,
 } from '@tabler/icons-react-native';
 import { FitIcon, StudyIcon } from '@/features/onboarding/components/ServiceIcons';
 import { Colors, alpha } from '@/core/theme/colors';
@@ -286,7 +286,22 @@ export default function PerfilPage() {
             </View>
             <IconChevronRight size={14} color={Colors.textMuted} />
           </TouchableOpacity>
+          {/* 24/12/2026: fonts oficials, exigides per Google Play (afirmacions enganyoses) */}
+          {FONTS_OFICIALS.map(f => (
+            <View key={f.url}>
+              <View style={s.divider} />
+              <TouchableOpacity style={s.legalRow} activeOpacity={0.7} onPress={() => Linking.openURL(f.url)}>
+                <View style={s.rowLabelRow}>
+                  <IconExternalLink size={13} color={Colors.textMuted} />
+                  <Text style={s.rowLabel}>{f.label}</Text>
+                </View>
+              </TouchableOpacity>
+            </View>
+          ))}
         </View>
+        <Text style={s.disclaimer}>
+          {BRAND_NAME} no representa cap entitat pública ni té cap vinculació amb la Generalitat de Catalunya ni amb el cos de Bombers. La informació oficial és la de la convocatòria i el DOGC.
+        </Text>
 
         {/* Versión app */}
         <View style={s.versionBlock}>
@@ -384,5 +399,6 @@ const s = StyleSheet.create({
 
   versionBlock: { alignItems: 'center', gap: 4, paddingTop: 12, paddingBottom: 8 },
   versionText:  { fontFamily: 'Barlow-SemiBold', fontSize: 10, color: Colors.textVeryMuted, letterSpacing: 1 },
+  disclaimer:   { fontFamily: 'Barlow-Regular', fontSize: 11, lineHeight: 15, color: Colors.textMuted, marginTop: 8, paddingHorizontal: 4 },
   versionSub:   { fontFamily: 'Barlow-Regular', fontSize: 9, color: Colors.textVeryMuted },
 });
