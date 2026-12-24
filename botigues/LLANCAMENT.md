@@ -30,7 +30,7 @@ respostes dels formularis i la llista del que falta. Les imatges són en aquesta
 
 *(79 caràcters; 22/12/2026. Nom de la fitxa: «Opovers», decisió de Pau.)*
 
-**Descripció completa** (màx. 4.000 caràcters; 🔄 24/12/2026: + avís i FONTS OFICIALS, per la política d'afirmacions enganyoses de Google)
+**Descripció completa** (màx. 4.000 caràcters; 🔄 24/12/2026: versió editada per Pau + avís i FONTS OFICIALS)
 
 > Opovers és l'app per preparar l'oposició de Bombers de la Generalitat de Catalunya. Hi tens la prova teòrica i les proves físiques en un sol lloc, i cada dia saps què et toca fer.
 >
@@ -39,21 +39,18 @@ respostes dels formularis i la llista del que falta. Les imatges són en aquesta
 > GRATIS DURANT EL LLANÇAMENT: tota l'app, sense anuncis.
 >
 > ESTUDI
-> • Temari 2026: els 34 temes de la convocatòria, dividits per seccions i pensats per llegir al mòbil.
 > • Tests per tema amb correcció immediata. Si falles, obres el temari a la secció exacta, amb la frase de la resposta marcada.
-> • Simulacres amb el format de l'examen: 70 preguntes en 80 minuts, i cada error resta ¼, com a la prova oficial. En acabar, veus la nota, el ritme per pregunta i si arribaries a temps.
+> • Simulacres amb el format de l'examen.
 > • Repàs: les preguntes que falles o deixes en blanc tornen fins que les encertes.
 > • Tests de vocabulari per dominar els termes tècnics de cada tema.
-> • Xuleta amb les fórmules, les propietats físiques i els valors clau, sempre a mà.
-> • Hores d'estudi amb cronòmetre, temporitzador o pomodoro. El temps continua comptant encara que surtis de l'app.
+> • Xuleta amb les fórmules, les propietats físiques i els valors clau.
+> • Hores d'estudi amb cronòmetre, temporitzador o pomodoro.
 > • Estadístiques per bloc i per tema: la teva nota, la tendència i els temes on més fluixeges.
 >
 > PROVES FÍSIQUES
 > • Registra les marques de les tres proves de la convocatòria (incendi de vegetació, incendi estructural i rescat aquàtic), amb els parcials inclosos.
-> • La nota del barem oficial (Dones o Resta) al moment, i quants segons et falten per pujar mig punt.
 > • Cronòmetre de prova, amb parcials o sense i amb penalitzacions. Crea el teu Torn (grup) i desa també les marques dels teus companys.
 > • Gràfics d'evolució de cada prova, per dies, setmanes o mesos, amb el detall de cada tram.
-> • Medalles de bronze, plata i or quan la teva nota global puja.
 >
 > ENTRENA EN GRUP
 > • Torns: crea el teu grup d'entrenament. Un sol mòbil cronometra tothom i cada company rep la seva marca.
