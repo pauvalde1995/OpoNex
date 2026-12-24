@@ -122,13 +122,36 @@ Respostes segons el que fa l'app avui (comprovat al codi el 15/12/2026):
 
 ---
 
-## 5. App Store (quan toqui)
+## 5. App Store (🔄 24/12/2026: en marxa, compte individual de Pau)
 
-- Nom: **Opovers** · Subtítol (30): **Oposicions de Bombers** · Categoria: Educació.
-- Etiquetes de privacitat: les mateixes dades que la taula de dalt, «vinculades a l'usuari», **cap per a seguiment**.
-- Compte de prova a «App Review Information».
-- Captures per a iPhone de 6,7" i 6,5".
-- Esborrar el compte dins l'app: ✅ ja hi és (Apple ho exigeix).
+**Decisió (24/12, Pau):** compte **individual** → a la fitxa hi surt el nom legal de Pau com a venedor (Apple no permet nom comercial sense societat). Acceptat.
+
+**Configuració ja feta al codi**: bundle id `com.opovers.app` · només iPhone (`supportsTablet: false`) · `ITSAppUsesNonExemptEncryption: false` · text del permís d'ubicació · el crono a la barra és només Android (a iOS no fa res).
+
+**Fitxa (App Store Connect)**
+- Nom (30): **Opovers**
+- Subtítol (30): **Oposicions de Bombers** (21)
+- Text promocional (170): **Prepara l'oposició de Bombers de la Generalitat: temari, tests, simulacres i proves físiques en una sola app. Gratis durant el llançament.**
+- Paraules clau (100, separades per comes, sense espais): **bombers,oposicions,generalitat,test,simulacre,temari,proves físiques,cronòmetre,examen,estudi** (98)
+- Descripció: **la mateixa que Google** (la de dalt, amb FONTS OFICIALS i AVÍS).
+- Categoria principal: **Educació** · secundària: **Salut i forma física**
+- URL d'assistència: **https://opovers.com** · URL de privacitat: **https://opovers.com/privacitat/** · URL de màrqueting: https://opovers.com
+- Copyright: **2026 Opovers**
+- Edat: qüestionari tot «Cap» → **4+** (contingut generat per usuaris: només noms d'usuari als rànquings; sense xat).
+- Preu: **Gratis** · Disponibilitat: Espanya (o tots els països; l'app és en català).
+- Captures: **`captures_appstore/`**, 7 de 1290 × 2796 (iPhone 6,9"/6,7"), mateixes pantalles que a Play.
+
+**App Review Information**: compte `revisio@opovers.com` + contrasenya (`supabase/.env.revisio`) · contacte: hola@opovers.com · Notes: «App per preparar l'oposició de Bombers de la Generalitat de Catalunya. No és una app oficial; les fonts oficials són a Perfil → Legal i a la descripció.»
+
+**Privacitat de l'app (etiquetes)**: «Sí, recollim dades». Totes **vinculades a l'usuari**, **cap per a seguiment (tracking)**, finalitat **Funcionalitat de l'app** (correu també **Gestió del compte**... a Apple: «App Functionality»):
+- Informació de contacte: **Nom** (nom d'usuari), **Correu electrònic**
+- Identificadors: **ID d'usuari**
+- Ubicació: **Ubicació precisa** i **aproximada** (opcional, gimnasos)
+- Salut i forma física: **Forma física** (marques de les proves)
+- Contingut de l'usuari: **Altre contingut de l'usuari** (planificació, resultats de tests)
+- Dades d'ús: **Interacció amb el producte** (hores d'estudi, tests fets)
+
+**Passos**: 1) Pau: Apple Developer Program (individual, 99 €) · 2) App Store Connect → Apps → + → Opovers, `com.opovers.app`, SKU `opovers` · 3) `npx eas-cli build -p ios --profile production` (Pau fa login d'Apple el primer cop) · 4) `npx eas-cli submit -p ios` → TestFlight · 5) provar a l'iPhone (sobretot notificacions) · 6) fitxa + captures + privacitat · 7) Envia a revisió.
 
 ---
 
