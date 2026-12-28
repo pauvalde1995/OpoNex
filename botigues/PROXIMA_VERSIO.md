@@ -12,11 +12,11 @@ Llista de correccions per a la pròxima pujada a Play (i la primera d'iOS). Afeg
 - ⚠️ El mòdul natiu ha canviat (Kotlin): **provar el registre a l'APK/AAB** abans de pujar-lo.
 
 ## ⏳ Pendent de fer
-- [ ] **`web/.well-known/assetlinks.json`:** posar-hi la SHA-256 de la **clau de signatura de Play** (Play Console → Prova i llança → Configuració → Integritat de l'aplicació → Signatura d'aplicacions) en lloc de `PLAY_APP_SIGNING_SHA256`, i publicar la web.
 - [ ] **`web/.well-known/apple-app-site-association`:** quan hi hagi compte d'Apple, amb el Team ID: `{"webcredentials":{"apps":["TEAMID.com.opovers.app"]}}`, i publicar la web.
 - [ ] *(afegir aquí el que surti dels testers)*
 
 ## 🌐 Ja arreglat sense AAB (no cal compilar)
+- [x] **`opovers.com/.well-known/assetlinks.json`** publicat amb la clau de Play (F4:77…) i la de pujada (9D:14…); verificat amb l'API de Google (28/12).
 - [x] **Pantalla negra «localhost»** en tocar l'enllaç del correu de confirmació del compte → Site URL de Supabase = `https://opovers.com/compte/` (Pau, 28/12) + pàgina nova `web/compte/` publicada a Netlify.
 - [x] Plantilla «Reset Password» revisada: només porta el codi `{{ .Token }}`, cap enllaç.
 
