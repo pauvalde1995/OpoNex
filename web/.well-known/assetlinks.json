@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.get_login_creds", "delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.opovers.app",
+      "sha256_cert_fingerprints": [
+        "PLAY_APP_SIGNING_SHA256",
+        "9D:14:77:FC:77:E8:EF:F2:52:23:78:10:14:1D:DB:A4:4D:EC:EA:E9:1E:9C:2D:1E:2E:66:30:21:23:43:C9:88"
+      ]
+    }
+  }
+]

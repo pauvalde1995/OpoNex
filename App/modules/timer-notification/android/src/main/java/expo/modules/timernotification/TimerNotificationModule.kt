@@ -9,6 +9,7 @@ import android.content.Intent
 import android.net.Uri
 import android.os.Build
 import android.provider.Settings
+import android.view.autofill.AutofillManager
 import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
 import expo.modules.kotlin.modules.Module
@@ -92,6 +93,18 @@ class TimerNotificationModule : Module() {
         ctx.startActivity(Intent(action, pkg).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
       } catch (e: Exception) {
         ctx.startActivity(Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, pkg).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+      }
+    }
+
+    // 28/12/2026: diu a Android que el formulari d'entrada/registre s'ha enviat bé.
+    // Amb React Native la pantalla no es tanca de debò i Android no ho detecta sol:
+    // sense això no surt «Vols desar la contrasenya?» i la contrasenya suggerida es perd.
+    // (No té res a veure amb el crono: aprofita aquest mòdul per no crear-ne un altre.)
+    Function("commitAutofill") {
+      if (Build.VERSION.SDK_INT < Build.VERSION_CODES.O) return@Function
+      val act = appContext.currentActivity ?: return@Function
+      act.runOnUiThread {
+        try { act.getSystemService(AutofillManager::class.java)?.commit() } catch (_: Exception) { }
       }
     }
   }

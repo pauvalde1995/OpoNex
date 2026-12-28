@@ -21,6 +21,7 @@ import { Starfield } from '@/features/onboarding/components/Starfield';
 import { FitIcon, StudyIcon, ConnectIcon } from '@/features/onboarding/components/ServiceIcons';
 import { OnboardingNav } from '@/features/onboarding/components/OnboardingNav';
 import { TextField } from '@/features/onboarding/components/TextField';
+import { commitAutofill } from '../../modules/timer-notification';
 import {
   signUp, isValidEmail, isAliasAvailable, FIT_GOAL_MIN, FIT_GOAL_MAX, FIT_GOAL_DEFAULT,
   isAliasOffensive, ALIAS_MIN, ALIAS_MAX, NOM_MAX, COGNOMS_MAX, EDAT_MIN, EDAT_MAX, PASSWORD_MIN,
@@ -502,6 +503,7 @@ function RegistroStep(props: StepProps & {
             invalid={passBad}
           />
           {passBad && <Text style={styles.fieldError}>Ha de tenir com a mínim {PASSWORD_MIN} caràcters.</Text>}
+          {!passBad && <Text style={styles.fieldHint}>Desa-la o apunta-la: {"la necessitaràs per entrar des d'un altre mòbil."}</Text>}
         </View>
 
         {error && (
@@ -680,8 +682,9 @@ export default function OnboardingScreen() {
     setError(null);
     const r = await signUp(email, password, data);
     setLoading(false);
-    if (r.status === 'error') setError(r.message);
-    else if (r.status === 'confirm') setNeedsConfirm(true);
+    if (r.status === 'error') { setError(r.message); return; }
+    commitAutofill(); // compte creat: que Android ofereixi desar la contrasenya
+    if (r.status === 'confirm') setNeedsConfirm(true);
     else goNext();
   }
 

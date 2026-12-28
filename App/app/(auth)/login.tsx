@@ -7,6 +7,7 @@ import { useRouter } from 'expo-router';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { IconMail, IconLock, IconChevronLeft, IconKey, IconCheck } from '@tabler/icons-react-native';
 import * as Haptics from 'expo-haptics';
+import { commitAutofill } from '../../modules/timer-notification';
 import { Colors, alpha } from '@/core/theme/colors';
 import { OponexMark } from '@/features/onboarding/components/OpoNexLogo';
 import { TextField } from '@/features/onboarding/components/TextField';
@@ -54,8 +55,9 @@ export default function LoginScreen() {
     setError(null);
     const r = await signIn(email, password);
     setLoading(false);
-    if (r.status === 'error') setError(r.message);
-    else router.replace('/(tabs)');
+    if (r.status === 'error') { setError(r.message); return; }
+    commitAutofill(); // entrada bona: que Android ofereixi desar la contrasenya
+    router.replace('/(tabs)');
   }
 
   async function submitReset() {
@@ -72,6 +74,7 @@ export default function LoginScreen() {
     const r = await resetPasswordWithCode(email, code, newPass);
     setLoading(false);
     if (r.status === 'error') { setError(r.message); return; }
+    commitAutofill();
     // 28/12/2026: abans entrava directament i no quedava clar que s'havia canviat
     setDone(true);
     if (Platform.OS !== 'web') void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success);

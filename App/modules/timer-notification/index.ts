@@ -8,6 +8,7 @@ type Native = {
   hide(): void;
   canExactAlarms(): boolean;
   openExactAlarmSettings(): void;
+  commitAutofill(): void;
 };
 
 const native = Platform.OS === 'android' ? requireOptionalNativeModule<Native>('TimerNotification') : null;
@@ -33,4 +34,9 @@ export function canExactAlarms(): boolean {
 /** Obre «Alarmes i recordatoris» de l'app al sistema */
 export function openExactAlarmSettings(): void {
   try { native?.openExactAlarmSettings(); } catch { /* noop */ }
+}
+
+/** Android: avisa que el formulari d'entrada s'ha enviat → surt «Vols desar la contrasenya?» (28/12/2026) */
+export function commitAutofill(): void {
+  try { native?.commitAutofill(); } catch { /* sense gestor de contrasenyes */ }
 }

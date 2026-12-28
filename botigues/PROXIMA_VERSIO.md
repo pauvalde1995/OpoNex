@@ -6,7 +6,14 @@ Llista de correccions per a la pròxima pujada a Play (i la primera d'iOS). Afeg
 ## ✅ Fet al codi, entra al pròxim AAB
 - [x] **Pantalla «Contrasenya canviada»** després de recuperar-la amb el codi: ✓, vibració i entra sol al compte (abans entrava directe i no quedava clar). `app/(auth)/login.tsx` · commit ea2c90b (28/12).
 
+- [x] **Desar la contrasenya amb el gestor (Android):** en registrar-se, entrar o canviar la contrasenya, l'app avisa Android que el formulari s'ha enviat (`commitAutofill`, al mòdul natiu `timer-notification`) → surt «Vols desar la contrasenya?». Abans la contrasenya suggerida es perdia (cas Guillermo). (28/12)
+- [x] **Avís al registre** sota la contrasenya: «Desa-la o apunta-la: la necessitaràs per entrar des d'un altre mòbil.» (28/12)
+- [x] **iOS:** `associatedDomains: webcredentials:opovers.com` a `app.json` (el clauer d'Apple guarda la contrasenya com a opovers.com). (28/12)
+- ⚠️ El mòdul natiu ha canviat (Kotlin): **provar el registre a l'APK/AAB** abans de pujar-lo.
+
 ## ⏳ Pendent de fer
+- [ ] **`web/.well-known/assetlinks.json`:** posar-hi la SHA-256 de la **clau de signatura de Play** (Play Console → Prova i llança → Configuració → Integritat de l'aplicació → Signatura d'aplicacions) en lloc de `PLAY_APP_SIGNING_SHA256`, i publicar la web.
+- [ ] **`web/.well-known/apple-app-site-association`:** quan hi hagi compte d'Apple, amb el Team ID: `{"webcredentials":{"apps":["TEAMID.com.opovers.app"]}}`, i publicar la web.
 - [ ] *(afegir aquí el que surti dels testers)*
 
 ## 🌐 Ja arreglat sense AAB (no cal compilar)

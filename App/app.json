@@ -45,7 +45,10 @@
             ]
           }
         ]
-      }
+      },
+      "associatedDomains": [
+        "webcredentials:opovers.com"
+      ]
     },
     "android": {
       "adaptiveIcon": {
