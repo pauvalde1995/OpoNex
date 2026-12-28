@@ -84,8 +84,14 @@ export function fitGoalOf(info: { objectiuFit: number } | null): number {
   return Math.min(FIT_GOAL_MAX, Math.max(FIT_GOAL_MIN, Math.round(info.objectiuFit)));
 }
 
+// 29/12/2026: fora espais i caràcters invisibles que hi posen alguns teclats o
+// l'emplenament automàtic (cas Guillermo: el botó no s'activava amb el correu escrit)
+export function cleanEmail(email: string): string {
+  return email.replace(/[\s\u200B-\u200D\u2060\uFEFF]/g, '').toLowerCase();
+}
+
 export function isValidEmail(email: string): boolean {
-  return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.trim());
+  return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(cleanEmail(email));
 }
 
 // ── Efectos locales ─────────────────────────────────────────────────────────
@@ -361,7 +367,7 @@ export async function signUp(email: string, password: string, d: OnboardingData)
   await saveOnboardingLocal(d);
   try {
     const { data, error } = await supabase.auth.signUp({
-      email: email.trim(),
+      email: cleanEmail(email),
       password,
       // Les respostes viatgen DINS el compte: si confirma el correu i entra des
       // d'un altre dispositiu, `syncProfile` crea el perfil amb això.
@@ -392,7 +398,7 @@ export async function signUp(email: string, password: string, d: OnboardingData)
 export async function signIn(email: string, password: string): Promise<AuthResult> {
   if (!isSupabaseConfigured || !supabase) return NO_BACKEND;
   try {
-    const { data, error } = await supabase.auth.signInWithPassword({ email: email.trim(), password });
+    const { data, error } = await supabase.auth.signInWithPassword({ email: cleanEmail(email), password });
     if (error) return { status: 'error', message: message(error) };
     // Perfil + marques, Planning i estudi del compte, ABANS d'entrar (màxim 15 s;
     // si arriben més tard, `onCloudData` fa que les pantalles es tornin a llegir)
@@ -447,14 +453,14 @@ export async function deleteAccount(): Promise<AuthResult> {
 /** Envia el codi de recuperació al correu. */
 export async function requestPasswordReset(email: string): Promise<AuthResult> {
   if (!supabase) return { status: 'error', message: 'No hi ha connexió amb el servidor.' };
-  const { error } = await supabase.auth.resetPasswordForEmail(email.trim().toLowerCase());
+  const { error } = await supabase.auth.resetPasswordForEmail(cleanEmail(email));
   return error ? { status: 'error', message: message(error) } : { status: 'ok' };
 }
 
 /** Comprova el codi i posa la contrasenya nova. Si va bé, la sessió queda iniciada. */
 export async function resetPasswordWithCode(email: string, code: string, password: string): Promise<AuthResult> {
   if (!supabase) return { status: 'error', message: 'No hi ha connexió amb el servidor.' };
-  const mail = email.trim().toLowerCase();
+  const mail = cleanEmail(email);
   // 21/12/2026: si un intent anterior ja va validar el codi (i va fallar la contrasenya,
   // p. ex. per ser la mateixa), la sessió ja hi és i el codi ja no serveix: no es torna a validar.
   const { data: cur } = await supabase.auth.getSession();

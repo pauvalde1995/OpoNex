@@ -15,7 +15,7 @@ type Props = Omit<TextInputProps, 'style' | 'secureTextEntry'> & {
   password?: boolean;
 };
 
-export function TextField({ icon, invalid = false, password = false, onFocus, onBlur, ...input }: Props) {
+export function TextField({ icon, invalid = false, password = false, onFocus, onBlur, onEndEditing, ...input }: Props) {
   const [focused, setFocused] = useState(false);
   const [visible, setVisible] = useState(false);
 
@@ -31,6 +31,13 @@ export function TextField({ icon, invalid = false, password = false, onFocus, on
         secureTextEntry={password && !visible}
         onFocus={e => { setFocused(true); onFocus?.(e); }}
         onBlur={e => { setFocused(false); onBlur?.(e); }}
+        // 29/12/2026: en alguns Android, el que omple l'emplenament automàtic no arriba per
+        // onChangeText (es veu escrit però l'estat queda buit). En sortir del camp es recupera.
+        onEndEditing={e => {
+          const t = e.nativeEvent.text;
+          if (typeof t === 'string' && t !== input.value) input.onChangeText?.(t);
+          onEndEditing?.(e);
+        }}
       />
       {password && (
         <TouchableOpacity

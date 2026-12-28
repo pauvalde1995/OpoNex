@@ -48,8 +48,17 @@ export default function LoginScreen() {
 
   function go(m: Mode) { setMode(m); setError(null); setInfo(null); }
 
+  // 29/12/2026: el botó ja no queda mort sense explicació: diu què falta
+  function missing(): string {
+    if (!isValidEmail(email)) return 'Escriu el correu sencer, per exemple nom@gmail.com.';
+    if (mode === 'login') return 'Escriu la contrasenya.';
+    if (mode === 'resetCode' && !/^\d{6,8}$/.test(code.trim())) return 'Escriu el codi de 6 xifres que t\'hem enviat per correu.';
+    return `La contrasenya nova ha de tenir com a mínim ${PASSWORD_MIN} caràcters.`;
+  }
+
   async function submit() {
-    if (!ready || loading) return;
+    if (loading) return;
+    if (!ready) { setError(missing()); return; }
     if (mode !== 'login') { await submitReset(); return; }
     setLoading(true);
     setError(null);
@@ -199,7 +208,9 @@ export default function LoginScreen() {
               {loading ? <ActivityIndicator color={Colors.bgDark} /> : <Text style={s.btnText}>{LABEL[mode]}</Text>}
             </TouchableOpacity>
           ) : (
-            <View style={s.btnDisabled}><Text style={s.btnDisabledText}>{LABEL[mode]}</Text></View>
+            <TouchableOpacity style={s.btnDisabled} onPress={() => void submit()} activeOpacity={0.75}>
+              <Text style={s.btnDisabledText}>{LABEL[mode]}</Text>
+            </TouchableOpacity>
           )}
           {mode === 'login' ? (
             <Text style={s.alt}>
