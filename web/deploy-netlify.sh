@@ -4,7 +4,7 @@
 set -e
 cd "$(dirname "$0")"
 DIST=$(mktemp -d)
-cp -R index.html favicon.png og.png img privacitat "$DIST"/
+cp -R index.html favicon.png og.png img privacitat compte "$DIST"/
 # www i opovers.app → opovers.com (abans ho feia worker.js)
 cat > "$DIST/_redirects" <<'R'
 https://www.opovers.com/*  https://opovers.com/:splat  301!

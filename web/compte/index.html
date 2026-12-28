@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compte — Opovers</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#03101C">
+<link rel="icon" href="../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&amp;family=Barlow:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#03101C;color:#C9DBE2;font-family:'Barlow',system-ui,sans-serif;font-size:17px;line-height:1.6}
+a{color:#2fe0a8;text-decoration:none}
+.wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;box-sizing:border-box}
+.card{max-width:440px;width:100%;box-sizing:border-box;background:#0B2E3F;border:1px solid #164A61;border-radius:22px;padding:36px 28px;text-align:center;display:flex;flex-direction:column;gap:14px;align-items:center}
+.logo{display:flex;align-items:center;gap:.5px;color:#fff;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:26px;letter-spacing:-.75px;margin-bottom:8px}
+.icon{width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:32px}
+.ok{background:rgba(47,224,168,.14);color:#2fe0a8}.warn{background:rgba(255,106,43,.14);color:#ff6a2b}
+h1{margin:0;font-family:'Space Grotesk',sans-serif;font-size:26px;line-height:1.2;color:#fff}
+p{margin:0}.small{font-size:14px;color:#7FA3B2;margin-top:6px}
+</style>
+</head>
+<body>
+<!-- 28/12/2026: destí dels enllaços dels correus de Supabase (Site URL). Abans anaven a localhost. -->
+<div class="wrap"><div class="card">
+  <div class="logo"><span>opo</span><svg width="27" height="26" viewBox="0 0 100 100" aria-hidden="true"><line x1="12" y1="10" x2="50" y2="90" stroke="#2fe0a8" stroke-width="20" stroke-linecap="round"/><line x1="88" y1="10" x2="50" y2="90" stroke="#ff6a2b" stroke-width="20" stroke-linecap="round"/></svg><span>ers</span></div>
+  <div id="icon" class="icon ok">✓</div>
+  <h1 id="title">Correu confirmat</h1>
+  <p id="text">Ja està. Torna a l'app d'Opovers i inicia sessió amb el teu correu i la teva contrasenya.</p>
+  <p class="small">Pots tancar aquesta pàgina.</p>
+  <p class="small">Problemes? Escriu a <a href="mailto:hola@opovers.com">hola@opovers.com</a></p>
+</div></div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.hash.slice(1) + '&' + location.search.slice(1));
+  var err = q.get('error_code') || q.get('error');
+  var type = q.get('type');
+  function set(icon, cls, title, text) {
+    var i = document.getElementById('icon'); i.textContent = icon; i.className = 'icon ' + cls;
+    document.getElementById('title').textContent = title;
+    document.getElementById('text').textContent = text;
+  }
+  if (err) {
+    set('!', 'warn', 'Aquest enllaç ja no funciona',
+      err === 'otp_expired'
+        ? "L'enllaç ja s'ha fet servir o ha caducat. Si ja havies confirmat el correu, torna a l'app i inicia sessió. Si no, crea el compte de nou o demana ajuda."
+        : "No s'ha pogut completar. Torna a l'app i prova-ho de nou.");
+  } else if (type === 'recovery') {
+    set('i', 'ok', 'Canvia la contrasenya a l\u2019app',
+      "Torna a l'app d'Opovers, toca «Has oblidat la contrasenya?» i escriu el codi que t'hem enviat per correu.");
+  }
+  // Fora els tokens de la barra d'adreces: aquí no fan falta
+  if (location.hash || location.search) history.replaceState(null, '', location.pathname);
+})();
+</script>
+</body>
+</html>

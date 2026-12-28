@@ -5,7 +5,8 @@ import {
 } from 'react-native';
 import { useRouter } from 'expo-router';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { IconMail, IconLock, IconChevronLeft, IconKey } from '@tabler/icons-react-native';
+import { IconMail, IconLock, IconChevronLeft, IconKey, IconCheck } from '@tabler/icons-react-native';
+import * as Haptics from 'expo-haptics';
 import { Colors, alpha } from '@/core/theme/colors';
 import { OponexMark } from '@/features/onboarding/components/OpoNexLogo';
 import { TextField } from '@/features/onboarding/components/TextField';
@@ -30,6 +31,7 @@ export default function LoginScreen() {
   const [code, setCode] = useState('');
   const [newPass, setNewPass] = useState('');
   const [info, setInfo] = useState<string | null>(null);
+  const [done, setDone] = useState(false);
 
   // "Hola de nou, futur Bomber / futura Bombera / futur Mosso…": surt de qui va
   // entrar l'últim cop en aquest dispositiu (sobreviu al tancar sessió). En un
@@ -69,8 +71,21 @@ export default function LoginScreen() {
     }
     const r = await resetPasswordWithCode(email, code, newPass);
     setLoading(false);
-    if (r.status === 'error') setError(r.message);
-    else router.replace('/(tabs)');
+    if (r.status === 'error') { setError(r.message); return; }
+    // 28/12/2026: abans entrava directament i no quedava clar que s'havia canviat
+    setDone(true);
+    if (Platform.OS !== 'web') void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success);
+    setTimeout(() => router.replace('/(tabs)'), 1800);
+  }
+
+  if (done) {
+    return (
+      <SafeAreaView style={[s.root, s.doneWrap]} edges={['top', 'bottom']}>
+        <View style={s.doneIcon}><IconCheck size={34} color={Colors.teal} strokeWidth={2.5} /></View>
+        <Text style={s.title}>Contrasenya <Text style={s.accent}>canviada</Text></Text>
+        <Text style={[s.sub, { textAlign: 'center' }]}>Ja pots entrar amb la nova. Entrant al teu compte…</Text>
+      </SafeAreaView>
+    );
   }
 
   return (
@@ -235,5 +250,10 @@ const s = StyleSheet.create({
   alt: { fontFamily: 'Barlow-Regular', fontSize: 13, color: Colors.textVeryMuted, textAlign: 'center' },
   altLink: { fontFamily: 'Barlow-SemiBold', color: Colors.blue },
   forgot: { fontFamily: 'Barlow-SemiBold', fontSize: 13, color: Colors.blue, alignSelf: 'flex-end' },
+  doneWrap: { alignItems: 'center', justifyContent: 'center', gap: 12, paddingHorizontal: 32 },
+  doneIcon: {
+    width: 72, height: 72, borderRadius: 36, alignItems: 'center', justifyContent: 'center',
+    backgroundColor: alpha(Colors.teal, 0.14), marginBottom: 8,
+  },
   info: { fontSize: 13, color: Colors.textMuted, fontFamily: 'Barlow-Regular', lineHeight: 18 },
 });
