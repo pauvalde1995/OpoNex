@@ -1084,15 +1084,15 @@
   "tema": 1,
   "bloc": "GEN",
   "dif": "⚫",
-  "stem": "Assenyala la resposta **CORRECTA** sobre l'article 2 de l'Estatut:",
+  "stem": "Assenyala la resposta **CORRECTA** sobre la Generalitat segons l'article 2 de l'Estatut:",
   "opts": {
-   "A": "L'apartat 2 integra la Generalitat pel Parlament, la Presidència, el Govern i els ens locals que les lleis determinin.",
-   "B": "L'apartat 3 afegeix al sistema institucional els municipis, les vegueries i les comarques, sens perjudici de la seva autonomia.",
-   "C": "L'apartat 4 estableix que els poders de la Generalitat emanen del Parlament de Catalunya.",
-   "D": "L'apartat 1 defineix la Generalitat com l'Administració ordinària en què s'organitza l'autogovern."
+   "A": "La integren el Parlament, la Presidència, el Govern i els ens locals que les lleis determinin.",
+   "B": "Els municipis, les vegueries i les comarques també integren el seu sistema institucional, sens perjudici de la seva autonomia.",
+   "C": "Els poders de la Generalitat emanen del Parlament de Catalunya.",
+   "D": "És l'Administració ordinària en què s'organitza l'autogovern de Catalunya."
   },
   "ans": "B",
-  "expl": "els **ens locals** s'afegeixen al sistema institucional a l'**apartat 3**, no a l'integració de l'apartat 2 (Parlament, Presidència, Govern i **altres institucions del capítol V** del títol II). Els poders emanen del **poble de Catalunya** (apartat 4) i la Generalitat és el **sistema institucional** de l'autogovern (apartat 1), no l'Administració ordinària. *(§5)*"
+  "expl": "`[art. 2.3]` els **municipis, les vegueries, les comarques** i els altres ens locals **també integren el sistema institucional** de la Generalitat, com a ens en què s'**organitza territorialment**, **sens perjudici de la seva autonomia**. Els ens locals **no** són entre les institucions que **integren** la Generalitat (Parlament, Presidència, Govern i les **altres institucions del capítol V** del títol II); els poders emanen del **poble de Catalunya**, no del Parlament; i la Generalitat és el **sistema institucional** en què s'organitza **políticament** l'autogovern, no una Administració. *(§5)*"
  },
  {
   "id": "P01-INST-01",
@@ -4284,10 +4284,10 @@
    "A": "El primer principi és avaluar els riscos existents al lloc de treball.",
    "B": "La protecció individual té prioritat sobre la col·lectiva quan el risc és greu i imminent, perquè s'aplica més de pressa.",
    "C": "Els principis obliguen a adaptar la persona a les exigències del treball, i no el treball a les característiques de la persona.",
-   "D": "Les tres primeres lletres són, per aquest ordre, evitar els riscos, avaluar els que no es poden evitar i combatre'ls en el seu origen."
+   "D": "Els tres primers principis són, per aquest ordre, evitar els riscos, avaluar els que no es poden evitar i combatre'ls en el seu origen."
   },
   "ans": "D",
-  "expl": "l'ordre de les tres primeres lletres és **evitar els riscos → avaluar els que no es poden evitar → combatre'ls en el seu origen**. 🔑 la **regla d'or** de tot el tema: **evitar → avaluar el que no s'ha pogut evitar → col·lectiva → individual**. L'avaluació **no és el primer pas** (només s'avalua el que **no s'ha pogut evitar**), la **col·lectiva sempre va primer** i el principi és adaptar **la feina a la persona**, no al revés. *(§1.2)*"
+  "expl": "l'ordre dels tres primers principis és **evitar els riscos → avaluar els que no es poden evitar → combatre'ls en el seu origen**. 🔑 la **regla d'or** de tot el tema: **evitar → avaluar el que no s'ha pogut evitar → col·lectiva → individual**. L'avaluació **no és el primer pas** (només s'avalua el que **no s'ha pogut evitar**), la **col·lectiva sempre va primer** i el principi és adaptar **la feina a la persona**, no al revés. *(§1.2)*"
  },
  {
   "id": "P03-PRIN-08",
@@ -8766,7 +8766,7 @@
   "dif": "🟡",
   "stem": "Indica la resposta **INCORRECTA** sobre la capacitació lingüística del personal (art. 11 de la Llei 1/1998):",
   "opts": {
-   "A": "L'exigència de l'apartat 1 abasta l'expressió oral i l'escrita.",
+   "A": "L'exigència de coneixement del català abasta l'expressió oral i l'escrita.",
    "B": "L'acreditació en la selecció inclou el personal laboral.",
    "C": "La llei fixa directament el nivell de català exigible a cada grup de classificació.",
    "D": "El Govern ha de fomentar mesures de reciclatge lingüístic."
@@ -11134,15 +11134,15 @@
   "tema": 6,
   "bloc": "ALC",
   "dif": "🟡",
-  "stem": "Quines competències de l'article 48.2 de la Llei 4/1997 **NO** pot delegar l'alcalde?",
+  "stem": "Quina d'aquestes combinacions recull **només competències que l'alcalde NO pot delegar** en matèria de protecció civil (Llei 4/1997)?",
   "opts": {
-   "A": "Les de les lletres a, c, e, j i k.",
-   "B": "Les de les lletres a, d, e, f i j.",
-   "C": "Les de les lletres a, b, c, d i e.",
-   "D": "Totes: la direcció de la protecció civil municipal és indelegable."
+   "A": "Elaborar el pla bàsic d'emergència municipal, mantenir el catàleg de recursos mobilitzables i exercir la potestat sancionadora.",
+   "B": "Elaborar el pla bàsic d'emergència municipal, declarar l'activació del pla i exercir la potestat sancionadora.",
+   "C": "Mantenir el catàleg de recursos mobilitzables, presidir la Comissió Municipal de Protecció Civil i exercir la potestat sancionadora.",
+   "D": "Exercir el comandament superior del pla activat, requerir la col·laboració de particulars i mantenir el catàleg de recursos."
   },
   "ans": "A",
-  "expl": "`[art. 48.3]` **no** pot delegar les de les lletres **a, c, e, j i k**: **elaborar i sotmetre el pla al ple** (a) · el **catàleg de recursos** (c) · la **direcció i comandament superiors** del pla activat (e) · la **potestat sancionadora** (j) · i **les altres funcions legals** (k). *(§2.4)*"
+  "expl": "`[art. 48.3]` l'alcalde **no** pot delegar **elaborar el pla i sotmetre'l al ple**, **elaborar i mantenir el catàleg de recursos**, la **direcció i el comandament superiors** del pla activat, la **potestat sancionadora** ni **les altres funcions que li atribueixin les lleis**. Cada distractor hi cola una competència **delegable**: **declarar l'activació** del pla, **presidir la Comissió Municipal de Protecció Civil** o **requerir la col·laboració** d'entitats privades i particulars. *(§2.4)*"
  },
  {
   "id": "P06-ALC-02",
@@ -11152,12 +11152,12 @@
   "stem": "Pot l'alcalde **delegar la declaració d'activació** d'un pla municipal segons la Llei 4/1997?",
   "opts": {
    "A": "No, perquè comporta l'exercici de la direcció del pla.",
-   "B": "Sí: la lletra d) de l'article 48.2 és delegable.",
+   "B": "Sí: declarar l'activació és una de les competències delegables.",
    "C": "Només si el pla ho preveu expressament.",
    "D": "Sí, però en el tinent d'alcalde de seguretat ciutadana."
   },
   "ans": "B",
-  "expl": "**sí que la pot delegar**: la **lletra d)** de l'**article 48.2** és una de les delegables. La pregunta oficial `81/19.2#41` demana justament quina funció **pot** ser delegada. ⚠️ **Sorprèn** que **declarar l'activació (d) sí que és delegable** mentre que **exercir-ne el comandament (e) no ho és**. La lletra d) inclou també **declarar-ne la desactivació** i **comunicar-ho al conseller mitjançant el Cecat**. *(§2.4)*"
+  "expl": "**sí que la pot delegar** `[art. 48.2 i 48.3]`. La pregunta oficial `81/19.2#41` demana justament quina funció **pot** ser delegada. ⚠️ **Sorprèn** que **declarar l'activació sí que és delegable** mentre que **exercir-ne la direcció i el comandament superiors no ho és**. La mateixa competència inclou **declarar-ne la desactivació** i **comunicar-ho al conseller mitjançant el Cecat**. *(§2.4)*"
  },
  {
   "id": "P06-ALC-03",
@@ -11209,15 +11209,15 @@
   "tema": 6,
   "bloc": "ALC",
   "dif": "⚫",
-  "stem": "Quantes de les onze competències de l'article 48.2 de la Llei 4/1997 pot delegar l'alcalde, i quina n'és una d'aquestes?",
+  "stem": "Quina d'aquestes competències de l'alcalde en matèria de protecció civil **NO** es pot delegar (Llei 4/1997)?",
   "opts": {
-   "A": "Cinc; la declaració de l'activació dels plans municipals.",
-   "B": "Sis; la declaració de l'activació dels plans municipals.",
-   "C": "Sis; l'exercici de la direcció i el comandament superiors del pla activat.",
-   "D": "Set; l'elaboració i el manteniment del catàleg de recursos i serveis mobilitzables."
+   "A": "Declarar la desactivació del pla municipal i comunicar-ho al conseller mitjançant el Cecat.",
+   "B": "Exercir la direcció superior del Centre de Coordinació Operativa Local.",
+   "C": "Exercir la direcció i el comandament superiors del pla municipal activat.",
+   "D": "Exercir les facultats d'inspecció que la Llei de protecció civil atribueix als municipis."
   },
-  "ans": "B",
-  "expl": "l'alcalde pot delegar tot **llevat de les lletres a, c, e, j i k** `[art. 48.3]`: de les **onze** competències, **cinc** són indelegables i **sis** delegables (b, d, f, g, h, i), entre elles **declarar l'activació** (d). El **cinc** és el nombre d'**indelegables**, i el **comandament superior** (e) i el **catàleg** (c) no es poden delegar. *(§2.4)*"
+  "ans": "C",
+  "expl": "`[art. 48.3]` la **direcció i el comandament superiors** del pla activat són **indelegables**. El parany és que **dues direccions sí que es deleguen**: la **direcció superior del Centre de Coordinació Operativa Local** (el centre, no el pla) i, amb la declaració d'**activació**, també la de **desactivació** i la **comunicació al conseller via Cecat**. Les **facultats d'inspecció** també són delegables. *(§2.4)*"
  },
  {
   "id": "P06-SANC-01",

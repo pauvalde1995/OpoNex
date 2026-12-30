@@ -59,6 +59,21 @@ DIF_S5 = {"🔴": 0.50, "⚫": 0.50}
 SIMS["S5"] = dict(SIMS["S1"], titol="Simulacre 5 · Temari complet", dif=DIF_S5,
                   exclou=" ".join(os.path.join(HERE, f) for f in ("usades_S1_S2.txt", "usades_S3.txt", "usades_S4.txt", "usades_S5_v1.txt")))
 
+# S6 (29/12/2026): mateix repartiment de temes i mateixa dificultat que el S5. Exclou S1–S5
+USADES_S1_S5 = " ".join(os.path.join(HERE, f) for f in
+                        ("usades_S1_S2.txt", "usades_S3.txt", "usades_S4.txt", "usades_S5_v1.txt", "usades_S5.txt"))
+SIMS["S6"] = dict(SIMS["S1"], titol="Simulacre 6 · Temari complet", dif=DIF_S5, exclou=USADES_S1_S5)
+# Especial Eudald (29/12/2026, Pau): NO és un simulacre (no prediu l'examen): carrega els temes on
+# més falla sumant S1+S3+S5 (T10 17 %, T21 33 %, T8 39 %, T11 44 %, T9/T13/T28 50 %, T12 53 %),
+# amb poques lleis (Pau). Dificultat d'entrenament DIF_2026_12, no la del S5. Exclou S1–S6.
+SIMS["E1"] = dict(
+    titol="Especial Eudald · Els teus punts fluixos", n=50, minuts=57,
+    quota={2: 1, 5: 1, 7: 1,
+           8: 10, 9: 5, 10: 5, 11: 6, 12: 4, 13: 6, 15: 2,
+           21: 3, 23: 1, 25: 1, 28: 3, 24: 1},
+    reserva={}, dif=DIF_2026_12,
+    exclou=USADES_S1_S5 + " " + os.path.join(HERE, "usades_S6.txt"))
+
 
 def dif_targets(quota, mix):
     # Reparteix la barreja de dificultat (p. ex. {"🟡": .3, "🔴": .7}) entre els temes amb
@@ -284,7 +299,8 @@ if __name__ == "__main__":
     for key, seed in jobs:
         s, main, res = build(key, seed)
         slug = {"S1": "Simulacre_1_Temari_complet", "S2": "Simulacre_2_FQEH", "S3": "Simulacre_3_Temari_complet",
-                "S4": "Simulacre_4_Temari_complet", "S5": "Simulacre_5_Temari_complet"}[key]
+                "S4": "Simulacre_4_Temari_complet", "S5": "Simulacre_5_Temari_complet",
+                "S6": "Simulacre_6_Temari_complet", "E1": "Especial_Eudald_punts_fluixos"}[key]
         open(f"{outdir}/{slug}.html", "w").write(exam_html(s, main, res))
         open(f"{outdir}/{slug}_SOLUCIONS.html", "w").write(sol_html(s, main, res))
         c = collections.Counter(q["ans"] for q in main)
