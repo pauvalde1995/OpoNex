@@ -483,7 +483,8 @@ function RegistroStep(props: StepProps & {
             autoCapitalize="none"
             autoCorrect={false}
             autoComplete="email"
-            textContentType="emailAddress"
+            // iOS: «username» (no «emailAddress») perquè el clauer associï el correu a la contrasenya
+            textContentType="username"
             invalid={emailBad}
           />
           {emailBad && <Text style={styles.fieldError}>Aquest correu no sembla vàlid.</Text>}

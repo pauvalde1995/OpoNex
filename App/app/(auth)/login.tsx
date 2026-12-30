@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import {
   View, Text, StyleSheet, TouchableOpacity, ScrollView, ActivityIndicator,
-  KeyboardAvoidingView, Platform,
+  KeyboardAvoidingView, Platform, Keyboard,
 } from 'react-native';
 import { useRouter } from 'expo-router';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -28,6 +28,15 @@ export default function LoginScreen() {
   const [password, setPassword] = useState('');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  // 30/12/2026 (simulador iOS): amb el teclat obert no hi cabien logo + títol + dos camps i la
+  // contrasenya quedava mig tapada pel botó. Mentre el teclat és obert, fora el logo i la línia de sota.
+  const [kb, setKb] = useState(false);
+  useEffect(() => {
+    const ios = Platform.OS === 'ios';
+    const show = Keyboard.addListener(ios ? 'keyboardWillShow' : 'keyboardDidShow', () => setKb(true));
+    const hide = Keyboard.addListener(ios ? 'keyboardWillHide' : 'keyboardDidHide', () => setKb(false));
+    return () => { show.remove(); hide.remove(); };
+  }, []);
   const [mode, setMode] = useState<Mode>('login');
   const [code, setCode] = useState('');
   const [newPass, setNewPass] = useState('');
@@ -113,7 +122,7 @@ export default function LoginScreen() {
         </TouchableOpacity>
 
         <ScrollView contentContainerStyle={s.scroll} keyboardShouldPersistTaps="handled">
-          <View style={s.mark}><OponexMark size={56} /></View>
+          {!kb && <View style={s.mark}><OponexMark size={56} /></View>}
 
           <View style={s.header}>
             {mode !== 'login' ? (
@@ -140,7 +149,8 @@ export default function LoginScreen() {
                 autoCapitalize="none"
                 autoCorrect={false}
                 autoComplete="email"
-                textContentType="emailAddress"
+                // iOS: «username» (no «emailAddress») perquè el clauer associï el correu a la contrasenya
+                textContentType="username"
               />
             </View>
             {mode === 'login' && (<>
@@ -212,7 +222,7 @@ export default function LoginScreen() {
               <Text style={s.btnDisabledText}>{LABEL[mode]}</Text>
             </TouchableOpacity>
           )}
-          {mode === 'login' ? (
+          {kb ? null : mode === 'login' ? (
             <Text style={s.alt}>
               {'Encara no tens compte? '}
               <Text style={s.altLink} onPress={() => router.replace('/welcome')}>Crea&apos;n un</Text>
